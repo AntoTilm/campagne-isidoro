@@ -1,9 +1,8 @@
 ---
-savoir: isidoro
 titre: Aventure 3 — La chute de Saelmur
 sous-titre: Séance du 24 octobre 2026
 ordre: 3
-campagne: Campagne d'Isidoro
+campagne: Table d'Isidoro
 periode: Nuit du 20 au 21 Ches 1373 CV
 points: Chez Mirel, les nécrophages montent de la cave ; nécrophages, rats explosifs, rats-garous et vampires : Saelmur tombe | Les génasi de Radagar, entrés dans la garde de Heaume, se changent en rats-garous | Isola sauvée ; un renvoi fait exploser des rats et tue onze fuyards | Garrick de Bridgestone et ses hommes de Kzelter se cachent parmi les réfugiés ; quatre sont pris | Mission : rapporter la belladone de Mirel, puis rejoindre Théodoric et les Lames de Tymora
 resume: La nuit de la chute de Saelmur, Isola, le renvoi qui tue, les hommes de Kzelter, la fuite par les remparts, le maréchal Sébastien et le livre néthérisien des puits d'ombre.
@@ -325,7 +324,7 @@ Après la lecture, le MJ a expliqué ce que sait Isidoro (Histoire 20, Religion 
 
 Le butin de la nuit (pièces et chemises de mailles des deux gardes zhentarim), les objets remis au camp et l'expérience sont reportés sur [la fiche d'Isidoro](../isidoro.html#butin-et-finances-de-l-aventure-3). Le pense-bête pour la séance suivante est sur la page [Prochaine séance](../prochaine-seance.html).
 
-## Notes hors-jeu {@mj}
+## Notes hors-jeu
 
 ::: hors-jeu
 Ces informations sont connues des joueurs, pas des personnages.

@@ -1,4 +1,4 @@
-// Génère le site du Registre d'Isidoro à partir de src/contenu.
+// Génère le site des Lames de Tymora (registre de la campagne) à partir de src/contenu.
 // Usage : node src/build.mjs   (aucune dépendance, Node 18 ou plus)
 //
 //   src/contenu/pages/*.html       fragments HTML (accueil, personnages, lieux…)
@@ -23,20 +23,20 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  seances: { lien: 'seances.html', titre: 'Séances', onglets: [['seances.html', 'Les séances'], ['prochaine-seance.html', 'Prochaine séance']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'Prochaine séance']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents']] },
-  isidoro: { lien: 'isidoro.html', titre: 'Isidoro', onglets: [['isidoro.html', 'Fiche'], ['progression.html', 'Progression'], ['regles.html', 'Règles']] },
+  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
 
 const COLLECTIONS = {
-  seances: { titre: 'Séances', index: 'seances.html', rubrique: 'seances' },
-  journal: { titre: 'Séances', index: 'seances.html', rubrique: 'seances' },
+  seances: { titre: 'Séances', index: 'seances.html', rubrique: 'campagne' },
+  journal: { titre: 'Journal', index: 'journal.html', rubrique: 'campagne' },
   documents: { titre: 'Documents', index: 'documents.html', rubrique: 'monde' },
 };
 
-// ---------------------------------------------------------------- savoir (filtre « point de vue »)
-// Chaque information peut être étiquetée selon qui la connaît : {@isidoro}, {@theodoric}, {@mj}.
-// Sans étiquette, elle est commune et s'affiche toujours.
+// ---------------------------------------------------------------- savoir (ancien filtre « point de vue »)
+// Le sélecteur de point de vue a été retiré en novembre 2026 : tout le contenu est commun aux deux tables.
+// Les étiquettes {@isidoro}, {@theodoric}, {@mj} restent lues (et ignorées à l'affichage) pour ne rien casser.
 
 const SAVOIRS = {
   isidoro: { nom: 'Isidoro', voile: 'Cette page relève de la table d’Isidoro' },
@@ -239,11 +239,6 @@ function markdown(source, titres, idsPris = new Set(), herite = '') {
 
 // ---------------------------------------------------------------- gabarit
 
-const VUES = [
-  ['isidoro', 'Isidoro', 'Ce que sait Isidoro : ses séances, son journal, ses visions.'],
-  ['tout', 'Tout', 'Tout afficher, avec la provenance de chaque information.'],
-];
-
 function onglets(rubrique, actif, r) {
   const rub = RUBRIQUES[rubrique];
   if (!rub || rub.onglets.length < 2) return '';
@@ -251,46 +246,27 @@ function onglets(rubrique, actif, r) {
     `<li><a href="${r}${href}"${actif === href ? ' aria-current="page"' : ''}>${typo(echapper(label))}</a></li>`).join('') + `</ul></nav>`;
 }
 
-function voile(savoirPage) {
-  if (!savoirPage) return '';
-  const premier = savoirPage.split(' ')[0];
-  return `<div class="voile" role="note"><p class="voile__titre">${typo(SAVOIRS[premier].voile)}.</p>` +
-    `<p>Le point de vue choisi masque cette page. Rien n’est supprimé : elle reste là, pour qui veut la lire.</p>` +
-    `<p><button type="button" class="voile__bouton" data-choisir-vue="tout">Afficher en vue « Tout »</button></p></div>`;
-}
-
 function gabarit({ chemin, titre, description, corps, classe = '', rubrique = '', actif = '', savoirPage = '' }) {
   const prof = chemin.split('/').length - 1;
   const r = prof ? '../'.repeat(prof) : '';
   const nav = Object.entries(RUBRIQUES).map(([cle, rub]) =>
     `<li><a href="${r}${rub.lien}"${cle === rubrique ? ' aria-current="page"' : ''}>${typo(echapper(rub.titre))}</a></li>`).join('');
-  const vues = VUES.map(([cle, label, aide]) =>
-    `<button type="button" data-choisir-vue="${cle}" aria-pressed="false"><b>${label}</b><span>${typo(echapper(aide))}</span></button>`).join('');
   return `<!doctype html>
-<html lang="fr" data-vue="isidoro">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${echapper(titre)} · Le Registre d'Isidoro</title>
+<title>${echapper(titre)} · Les Lames de Tymora</title>
 <meta name="description" content="${echapper(description || '')}">
-<script>try{var v=localStorage.getItem('registre-vue');if(v==='isidoro'||v==='tout')document.documentElement.setAttribute('data-vue',v);}catch(e){}</script>
 <link rel="stylesheet" href="${r}assets/css/site.css?v=${V_CSS}">
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">
 </head>
-<body class="${classe}" data-racine="${r}"${savoirPage ? ` data-savoir-page="${savoirPage}"` : ''}>
+<body class="${classe}" data-racine="${r}">
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="bandeau">
   <div class="bandeau__haut">
-    <a class="marque" href="${r}index.html"><span class="marque__soleil" aria-hidden="true"></span>Le Registre d'Isidoro</a>
+    <a class="marque" href="${r}index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <details class="vue">
-        <summary aria-label="Point de vue : quelles informations afficher"><span class="vue__titre">Point de vue</span> <b class="vue__courante">Isidoro</b><span class="vue__fleche" aria-hidden="true"></span></summary>
-        <div class="vue__panneau" role="group" aria-label="Point de vue">
-          <p class="vue__intro">Masque ce que le personnage choisi n’est pas censé savoir. Rien n’est supprimé.</p>
-          ${vues}
-          <p class="vue__compte" aria-live="polite"></p>
-        </div>
-      </details>
       <div class="recherche" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
@@ -301,11 +277,11 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
   <nav class="nav" aria-label="Rubriques du registre"><ul>${nav}</ul></nav>
 </header>
 <main id="contenu">
-${onglets(rubrique, actif, r)}${voile(savoirPage)}
+${onglets(rubrique, actif, r)}
 ${corps}
 </main>
 <footer class="pied">
-  <p>Campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et sa table ; généré par <code>src/build.mjs</code>.</p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="${r}registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
 <script src="${r}assets/js/site.js?v=${V_JS}"></script>
@@ -579,7 +555,7 @@ console.log(`Site généré : ${recherche.length} sections indexées.`);
   const copier = (src, dest, filtre = () => true) => { if (existsSync(src)) parcourir(src).filter(filtre).forEach((f) => ajouter(`${dest}/${f}`, readFileSync(join(src, f)))); };
   const P = 'registre-isidoro';
   ajouter(`${P}/LISEZMOI.txt`, [
-    "Le Registre d'Isidoro : archive complète",
+    "Les Lames de Tymora : archive complète de la campagne",
     `Générée le ${new Date().toISOString().slice(0, 10)}.`, '',
     '1-Textes/       Tous les textes en Markdown : séances, journal d\'Isidoro, documents de campagne, pages (personnages, lieux, fiche, règles, chronologie...).',
     '2-PDF/          Les documents de campagne d\'origine (PDF).',

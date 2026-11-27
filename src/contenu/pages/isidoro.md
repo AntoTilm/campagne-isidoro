@@ -1,5 +1,5 @@
 ---
-rubrique: isidoro
+rubrique: heros
 titre: Isidoro
 sous-titre: Prêtre cloîtré de Lathandre, fils du Père Théodoro de Derlusk.
 description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiques, compétences, sorts, traits, jeu de rôle et chemin vers le Serviteur radieux.
@@ -163,7 +163,7 @@ Pour lui, un mort-vivant n'est pas une horreur : c'est une **dette non honorée 
 
 ## Les rêves
 
-- Des cauchemars récurrents d'une divinité qui relève les morts : Velsharoon<span data-savoir="theodoric">, dont Alcatar est l'Élu</span>.
+- Des cauchemars récurrents d'une divinité qui relève les morts : Velsharoon, dont Alcatar est l'Élu.
 - Ils commencent l'année de l'ascension de Velsharoon (1368 CV selon les chroniques).
 - À 8 ans, ses parents lui expliquent que ce n'est pas une maladie mais un message divin. Le père en tire qu'il faut **savoir** ; la mère, qu'il faut **protéger**.
 - À l'abbaye du Cœur Radieux, Isidoro voit enfin le visage de ses rêves : [Alcatar](personnages.html#alcatar-et-les-siens).

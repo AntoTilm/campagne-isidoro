@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Le carnet d'Urth
 sous-titre: « Le livre néthérisien des puits d'ombre »
 ordre: 10

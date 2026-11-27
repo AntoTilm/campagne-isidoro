@@ -1,28 +1,19 @@
 <!doctype html>
-<html lang="fr" data-vue="isidoro">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Journal d'Isidoro · Le Registre d'Isidoro</title>
+<title>Journal d'Isidoro · Les Lames de Tymora</title>
 <meta name="description" content="Le journal d'Isidoro, prêtre cloîtré de Lathandre, aventure par aventure.">
-<script>try{var v=localStorage.getItem('registre-vue');if(v==='isidoro'||v==='tout')document.documentElement.setAttribute('data-vue',v);}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/site.css?v=897bab92">
+<link rel="stylesheet" href="assets/css/site.css?v=e58b629a">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
 </head>
 <body class="page-journal" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="bandeau">
   <div class="bandeau__haut">
-    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Le Registre d'Isidoro</a>
+    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <details class="vue">
-        <summary aria-label="Point de vue : quelles informations afficher"><span class="vue__titre">Point de vue</span> <b class="vue__courante">Isidoro</b><span class="vue__fleche" aria-hidden="true"></span></summary>
-        <div class="vue__panneau" role="group" aria-label="Point de vue">
-          <p class="vue__intro">Masque ce que le personnage choisi n’est pas censé savoir. Rien n’est supprimé.</p>
-          <button type="button" data-choisir-vue="isidoro" aria-pressed="false"><b>Isidoro</b><span>Ce que sait Isidoro : ses séances, son journal, ses visions.</span></button><button type="button" data-choisir-vue="tout" aria-pressed="false"><b>Tout</b><span>Tout afficher, avec la provenance de chaque information.</span></button>
-          <p class="vue__compte" aria-live="polite"></p>
-        </div>
-      </details>
       <div class="recherche" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
@@ -30,21 +21,21 @@
       </div>
     </div>
   </div>
-  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html" aria-current="page">Séances</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html">Isidoro</a></li></ul></nav>
+  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html" aria-current="page">La campagne</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html">Les héros</a></li></ul></nav>
 </header>
 <main id="contenu">
-<nav class="onglets" aria-label="Séances"><ul><li><a href="seances.html">Les séances</a></li><li><a href="prochaine-seance.html">Prochaine séance</a></li></ul></nav>
+<nav class="onglets" aria-label="La campagne"><ul><li><a href="seances.html">Les séances</a></li><li><a href="journal.html" aria-current="page">Le journal</a></li><li><a href="prochaine-seance.html">Prochaine séance</a></li></ul></nav>
 <div class="page"><div class="entete"><h1>Journal d’Isidoro</h1><p class="entete__sous">« J’inscris ici les événements tels qu’ils se sont produits, et non tels qu’on pourrait vouloir s’en souvenir plus tard. »</p></div><div class="prose">
   <p>Le journal est écrit par Isidoro lui-même : il ne contient que ce qu’il a vu, vécu ou appris de vive voix. Chaque partie est aussi accessible depuis sa <a href="seances.html">séance</a>, avec l’essentiel et le déroulé complet.</p>
 </div>
 
-<ol class="registre-liste"><li data-savoir="isidoro"><a href="journal/partie-1.html"><span class="registre-liste__titre">Journal d’Isidoro — Partie 1</span></a><span class="registre-liste__etiquette">Aventure 1</span><p class="registre-liste__resume">Le départ de Derlusk, la traversée du Lac de Vapeur, le contrat d’assassinat découvert à Ankhapur et la fuite vers le Clos.</p><p class="registre-liste__details"><span>Hiver 1372 CV</span></p></li><li data-savoir="isidoro"><a href="journal/aventure-2.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 2</span></a><span class="registre-liste__etiquette">Aventure 2</span><p class="registre-liste__resume">Ghlinin et son voleur, la charge malheureuse contre les orques, Fort Corner, l’abbaye du Cœur Radieux et le visage d’Alcatar, Nour sur la route, l’hospice du père Damino et Mirel, le magicien de la rue des Tanneurs.</p><p class="registre-liste__details"><span>Fin d’hiver 1373 CV (Ches)</span></p></li><li data-savoir="isidoro"><a href="journal/aventure-3.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 3</span></a><span class="registre-liste__etiquette">Aventure 3</span><p class="registre-liste__resume">Les quatre lumières, les nécrophages de la cave, les génasi de Radagar, Isola, les onze morts, les hommes de Kzelter, le rempart et la douve, le maréchal, ce que dit le livre des puits d’ombre et le mot de Kaelen.</p><p class="registre-liste__details"><span>20 – 21 Ches 1373 CV</span></p></li><li data-savoir="isidoro"><a href="journal/aventure-4.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 4</span></a><span class="registre-liste__etiquette">Aventure 4</span><p class="registre-liste__resume">Les carnets de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le journal de Morgus, le nom de Faeltar, Velsharoon vu de Thay et les nouvelles du Nord.</p><p class="registre-liste__details"><span>24 – 25 Ches 1373 CV, puis la Pinte sans Fond</span></p></li></ol>
+<ol class="registre-liste"><li><a href="journal/partie-1.html"><span class="registre-liste__titre">Journal d’Isidoro — Partie 1</span></a><span class="registre-liste__etiquette">Aventure 1</span><p class="registre-liste__resume">Le départ de Derlusk, la traversée du Lac de Vapeur, le contrat d’assassinat découvert à Ankhapur et la fuite vers le Clos.</p><p class="registre-liste__details"><span>Hiver 1372 CV</span></p></li><li><a href="journal/aventure-2.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 2</span></a><span class="registre-liste__etiquette">Aventure 2</span><p class="registre-liste__resume">Ghlinin et son voleur, la charge malheureuse contre les orques, Fort Corner, l’abbaye du Cœur Radieux et le visage d’Alcatar, Nour sur la route, l’hospice du père Damino et Mirel, le magicien de la rue des Tanneurs.</p><p class="registre-liste__details"><span>Fin d’hiver 1373 CV (Ches)</span></p></li><li><a href="journal/aventure-3.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 3</span></a><span class="registre-liste__etiquette">Aventure 3</span><p class="registre-liste__resume">Les quatre lumières, les nécrophages de la cave, les génasi de Radagar, Isola, les onze morts, les hommes de Kzelter, le rempart et la douve, le maréchal, ce que dit le livre des puits d’ombre et le mot de Kaelen.</p><p class="registre-liste__details"><span>20 – 21 Ches 1373 CV</span></p></li><li><a href="journal/aventure-4.html"><span class="registre-liste__titre">Journal d’Isidoro — Aventure 4</span></a><span class="registre-liste__etiquette">Aventure 4</span><p class="registre-liste__resume">Les carnets de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le journal de Morgus, le nom de Faeltar, Velsharoon vu de Thay et les nouvelles du Nord.</p><p class="registre-liste__details"><span>24 – 25 Ches 1373 CV, puis la Pinte sans Fond</span></p></li></ol>
 </div>
 </main>
 <footer class="pied">
-  <p>Campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et sa table ; généré par <code>src/build.mjs</code>.</p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="assets/js/site.js?v=aeed1927"></script>
+<script src="assets/js/site.js?v=065e1c6f"></script>
 </body>
 </html>

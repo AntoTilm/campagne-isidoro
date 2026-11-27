@@ -1,5 +1,5 @@
 ---
-rubrique: isidoro
+rubrique: heros
 titre: Règles
 sous-titre: Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d'Antoine.
 description: Règles D&D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table, bibliothèque et photos du Manuel des Joueurs.

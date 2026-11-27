@@ -1,98 +1,7 @@
-// Le Registre d'Isidoro — recherche hors ligne et petits confort de lecture.
+// Les Lames de Tymora — recherche hors ligne et petits conforts de lecture.
 (function () {
   'use strict';
   var racine = document.body.getAttribute('data-racine') || '';
-
-  // ------------------------------------------------------------ point de vue
-  // Isidoro (par défaut), Théodoric, Monde ou Tout. Chaque information étiquetée
-  // data-savoir="isidoro|theodoric|mj" n'apparaît que dans les vues concernées.
-  var NOMS = { isidoro: 'Isidoro', theodoric: 'Théodoric', monde: 'Monde', tout: 'Tout' };
-  var ETIQUETTE_VUE = { isidoro: 'isidoro', theodoric: 'theodoric', monde: 'mj' };
-  var html = document.documentElement;
-
-  function vueCourante() {
-    var v = html.getAttribute('data-vue');
-    return NOMS[v] ? v : 'isidoro';
-  }
-  function visiblePourVue(savoir, vue) {
-    if (!savoir || vue === 'tout') return true;
-    return (' ' + savoir + ' ').indexOf(' ' + ETIQUETTE_VUE[vue] + ' ') !== -1;
-  }
-  var selecteur = document.querySelector('details.vue');
-
-  // Compte discret, dans le menu « Point de vue » : jamais injecté au-dessus du contenu.
-  function compterMasques(vue) {
-    if (vue === 'tout') return 0;
-    var page = document.body.getAttribute('data-savoir-page');
-    if (page && !visiblePourVue(page, vue)) return -1;
-    var n = 0;
-    document.querySelectorAll('#contenu [data-savoir]').forEach(function (el) {
-      if (el.closest('.sommaire') || visiblePourVue(el.getAttribute('data-savoir'), vue)) return;
-      var parent = el.parentElement && el.parentElement.closest('[data-savoir]');
-      if (parent && !visiblePourVue(parent.getAttribute('data-savoir'), vue)) return;
-      n++;
-    });
-    return n;
-  }
-  function majCompte() {
-    var vue = vueCourante();
-    var courante = document.querySelector('.vue__courante');
-    if (courante) courante.textContent = NOMS[vue];
-    var compte = document.querySelector('.vue__compte');
-    if (!compte) return;
-    var n = compterMasques(vue);
-    compte.textContent = vue === 'tout' ? 'Tout est affiché ; la marge colorée indique qui connaît chaque information.'
-      : n === -1 ? 'Cette page entière est masquée dans ce point de vue.'
-      : n ? n + (n > 1 ? ' informations masquées' : ' information masquée') + ' sur cette page.'
-      : 'Rien n’est masqué sur cette page.';
-  }
-
-  // Lien vers une section masquée : un petit message flottant plutôt qu'une page qui ne bouge pas.
-  function signalerCibleMasquee() {
-    var ancien = document.querySelector('.cible-masquee');
-    if (ancien) ancien.remove();
-    if (!location.hash || vueCourante() === 'tout') return;
-    var cible = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (!cible || cible.getClientRects().length) return;
-    var boite = document.createElement('div');
-    boite.className = 'cible-masquee';
-    boite.setAttribute('role', 'status');
-    boite.innerHTML = '<p>Cette section est masquée en point de vue <b>' + NOMS[vueCourante()] + '</b>.</p>' +
-      '<button type="button" data-choisir-vue="tout" data-revenir>Tout afficher</button><button type="button" class="cible-masquee__fermer" aria-label="Fermer">×</button>';
-    document.body.appendChild(boite);
-  }
-  document.addEventListener('click', function (ev) {
-    var f = ev.target.closest && ev.target.closest('.cible-masquee__fermer');
-    if (f) f.parentNode.remove();
-  });
-  window.addEventListener('hashchange', signalerCibleMasquee);
-
-  function choisirVue(v, revenir) {
-    if (!NOMS[v]) v = 'isidoro';
-    html.setAttribute('data-vue', v);
-    try { localStorage.setItem('registre-vue', v); } catch (e) { /* stockage indisponible : le choix vaut pour cette page */ }
-    document.querySelectorAll('.vue [data-choisir-vue]').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-choisir-vue') === v ? 'true' : 'false');
-    });
-    majCompte();
-    signalerCibleMasquee();
-    if (revenir && location.hash) {
-      var cible = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-      if (cible) cible.scrollIntoView();
-    }
-    if (champ && champ.value) chercher(champ.value);
-  }
-  document.addEventListener('click', function (ev) {
-    var b = ev.target.closest && ev.target.closest('[data-choisir-vue]');
-    if (b) {
-      choisirVue(b.getAttribute('data-choisir-vue'), b.hasAttribute('data-revenir'));
-      if (selecteur && selecteur.contains(b)) selecteur.removeAttribute('open');
-    }
-    if (selecteur && selecteur.open && !selecteur.contains(ev.target)) selecteur.removeAttribute('open');
-  });
-  document.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape' && selecteur && selecteur.open) { selecteur.removeAttribute('open'); selecteur.querySelector('summary').focus(); }
-  });
 
   // ------------------------------------------------------------ déroulé replié des séances
   // Un lien vers une section du déroulé (sommaire, recherche, autre page) ouvre d'abord le bloc replié.
@@ -138,7 +47,6 @@
   // ------------------------------------------------------------ recherche
   var champ = document.getElementById('recherche');
   var boite = document.getElementById('recherche-resultats');
-  choisirVue(vueCourante());
   if (!champ || !boite) return;
 
   var index = null, chargement = null, actif = -1, synonymes = {};
@@ -205,9 +113,7 @@
     if (!mots.length) { fermer(); return; }
     charger().then(function (idx) {
       var res = [];
-      var vue = vueCourante();
       idx.forEach(function (e) {
-        if (!visiblePourVue(e.v, vue)) return;
         var score = 0;
         for (var i = 0; i < mots.length; i++) {
           var variantes = alternatives(mots[i]), trouve = false;
@@ -231,7 +137,7 @@
   function afficher(res, mots) {
     actif = -1;
     if (!res.length) {
-      boite.innerHTML = '<p class="recherche__vide">Rien trouvé' + (vueCourante() !== 'tout' ? ' dans le point de vue ' + NOMS[vueCourante()] + ' (essayez « Tout »)' : '') + '. Essayez aussi une orthographe proche (Saelmur, Alcatar, Kismet…).</p>';
+      boite.innerHTML = '<p class="recherche__vide">Rien trouvé. Essayez aussi une orthographe proche (Saelmur, Alcatar, Kismet…).</p>';
     } else {
       boite.innerHTML = '<ol>' + res.map(function (r) {
         var lieu = r.e.p + (r.e.s && r.e.s !== r.e.p ? ' — ' + r.e.s : '');

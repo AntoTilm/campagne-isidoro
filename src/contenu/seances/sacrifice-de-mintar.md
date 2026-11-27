@@ -1,9 +1,8 @@
 ---
-savoir: theodoric
 titre: Le sacrifice de Mintar
 sous-titre: Dernière séance de la table de Théodoric, nuit du 15 Tarsakh 1373 CV
 ordre: 0
-campagne: Campagne de Théodoric
+campagne: Table de Théodoric
 periode: 15 Tarsakh 1373 CV
 pdf: sacrifice-de-mintar.pdf
 points: Le commando de Théodoric s'infiltre dans Mintar par les égouts | Teldorn et le tyramort tués ; Théodoric meurt en brisant le bouclier anti-dragon | Le dracosire Balagos incendie la citadelle | Kismet et les documents de Teldorn apparaissent à la Pinte sans Fond

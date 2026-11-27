@@ -1,9 +1,8 @@
 ---
-savoir: isidoro
 titre: Aventure 4 — La belladone de Saelmur
 sous-titre: Séance du 7 novembre 2026
 ordre: 4
-campagne: Campagne d'Isidoro
+campagne: Table d'Isidoro
 periode: Nuit du 24 au 25 Ches 1373 CV, puis la route du Clos
 points: Le journal de Mirel : la Sombre Académie de Lunargent, le cercueil, Kzelter | Sur la grève, Théodoric de Bridgestone, Marius, Nour et Roland | La nage, les docks, les goules détruites, la façade qui s'effondre | Morgus, le mohrg du cercueil, prêtre de Cyric, et son journal | La catapulte de la caserne de Heaume et la fausse potion | Le procès du marchand, la belladone remise au père Damino | Le maréchal, la Pinte sans Fond, le journal de Vandor, Velsharoon selon Thay et les nouvelles du Nord
 resume: Le commando de la belladone : les notes de Mirel, Théodoric sur la grève, la ville morte, les goules, le mohrg Morgus et son journal, la catapulte et la potion du disque, le procès, le maréchal, puis la Pinte sans Fond, le journal de Vandor et Velsharoon selon Thay.
@@ -109,7 +108,7 @@ Le MJ revient aussi sur la vision d'Isidoro depuis le rempart, la nuit de la chu
 - **La Pinte sans Fond** : Isidoro dit l'avoir vue en vision. Théodoric y voit un signe : il ouvre justement une charte pour les aventuriers qui veulent s'en prendre à un certain Alcatar. Quel que soit le nom de l'auberge, la pinte ou la chope, ils s'y retrouveront.
 - Isidoro se dit ravi que la famille Bridgestone n'ait pas entièrement sombré. Théodoric conseille d'avancer par deux. Isidoro et Lucas partent en quatrième.
 
-::: hors-jeu {@mj}
+::: hors-jeu
 Selon le compte-rendu du MJ, cette nuit-là, Théodoric et Marius affrontent Vandor dans les égouts, et Nour et Roland sont sur la piste de Famaruth. Isidoro et Lucas ne l'apprendront qu'en partie, par le maréchal et à la Pinte sans Fond.
 :::
 
@@ -202,7 +201,7 @@ Ils remontent vers le nord, sans escorte et sans rencontre. La Pinte sans Fond e
 - **Velsharoon selon Thay** : Nour et Roland ont aussi laissé à Isidoro et Lucas une histoire de Velsharoon écrite par un scribe de Thay et annotée par Szass Tam, qu'ils ont négociée à l'enclave thayenne. Voir [Velsharoon selon Thay](../documents/velsharoon-thay.html).
 - **Les documents de Mintar** : Nour et Roland leur remettent aussi [les chroniques de Teldorn Sombrespoir](../documents/chroniques-teldorn-sombrespoir.html), [celles des inquisiteurs Dreadnis et Barthélemy](../documents/chroniques-dreadnis-barthelemy.html) et [le mandat du Trône de Fer](../documents/mandat-trone-de-fer.html).
 
-::: hors-jeu {@mj}
+::: hors-jeu
 Dans la campagne de Théodoric, ces trois documents sont pris à Mintar le 15 Tarsakh 1373 et apparaissent ce jour-là à la Pinte sans Fond, avec Kismet. À la table d'Isidoro, Nour et Roland les remettent dès la fin de Ches.
 :::
 
@@ -229,7 +228,7 @@ Renseignements à 18 ; le Sud n'en a que des échos.
 
 Le butin et l'expérience sont à reporter sur [la fiche d'Isidoro](../isidoro.html). Le pense-bête est sur la page [Prochaine séance](../prochaine-seance.html).
 
-## Notes hors-jeu {@mj}
+## Notes hors-jeu
 
 ::: hors-jeu
 Ces informations sont connues des joueurs, pas des personnages.

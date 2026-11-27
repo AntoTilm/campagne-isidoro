@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Velsharoon selon Thay
 sous-titre: « Le Parvenu de la Haute-Thay : chroniques de l'usurpateur Velsharoon »
 ordre: 13

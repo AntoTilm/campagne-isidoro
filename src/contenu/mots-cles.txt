@@ -2,10 +2,7 @@
 #
 # Ces mots ne s'affichent nulle part : ils aident seulement la recherche (touche /) à trouver la bonne page.
 #
-#   [page.html#ancre] @isidoro      les lignes suivantes, séparées par des virgules, s'attachent à cette section
-#                                   pour ce savoir (@isidoro, @theodoric, @mj, ou rien pour la partie commune).
-#                                   Les mots respectent le point de vue : en vue Isidoro, un mot-clé @theodoric
-#                                   ne fait rien apparaître.
+#   [page.html#ancre]               les lignes suivantes, séparées par des virgules, s'attachent à cette section.
 #   = mot, variante, synonyme       une recherche sur l'un trouve aussi les autres. Réservé aux orthographes,
 #                                   fautes de dictée et termes anglais : jamais de révélation (pas « Radagar = lycanthrope »).
 #
@@ -115,21 +112,24 @@
 # ============================================================ accueil, prochaine séance
 
 [index.html]
-accueil, sommaire, où en est-on, résumé rapide, dernière séance, point de vue, filtre, aide, mode d'emploi
+accueil, sommaire, où en est-on, résumé rapide, dernière séance, aide, mode d'emploi, Lames de Tymora, registre d'Isidoro
 
-[index.html#le-point-de-vue]
-filtre, masquer, cacher, spoiler, divulgâcher, savoir de joueur, qui sait quoi, vue Tout, vue Monde, provenance
+[lames-de-tymora.html]
+Lames de Tymora, compagnie, Théodoric, Marius, Bern, Ninfaya, Micheline, Kismet, Lame du Surtaut, Pinte sans Fond, charte, deux tables, ancienne campagne, Antoine, François, Thôn, David
+
+[index.html#deux-tables]
+deux tables, ancienne campagne, table de Théodoric, table d'Isidoro, spoiler, divulgâcher, savoir de joueur, qui sait quoi, provenance, point de vue
 
 [prochaine-seance.html#avant-de-jouer]
 préparer, préparation, niveau 3, fiche à jour, photo de la fiche, level up, combien d'XP, 5 200 XP, sorts du soir, discrétion, équipement prêté, sac sans fond, armes d'argent, renvoi, nécrophages, 4 DV, renvoi supérieur, domaine du Soleil, eau bénite, rats explosifs, à faire, checklist, liste
 
-[prochaine-seance.html#priorites-en-jeu] @isidoro
+[prochaine-seance.html#priorites-en-jeu]
 objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneaux, cave de Mirel, rue des Tanneurs, pleine lune, rats-garous, réfugiés griffés, entrer dans la ville, remparts, nager, armure bruyante, Isola, promesse, onze morts, Garrick, Kzelter, dessin, quête, prisonnier de Kzelter, prêtre d'Amaunator, fils du traqueur, libérer, bastion du maréchal
 
-[prochaine-seance.html#autres-fils-ouverts] @isidoro
+[prochaine-seance.html#autres-fils-ouverts]
 quêtes, pistes, intrigues, mystères, questions, à suivre, fils ouverts, Théodoric, Lames de Tymora, Pinte sans Fond, comté du Clos, mythal, forêt de Qurth, puits d'ombre, Urs, lumière, prismes, volumes du livre, Famaruth, hospice, copies des livres, Alcatar, Ménestrels, harpe, sentier caché, forteresse, falaise, confrères, temple vendu, Bridgestone, pont, guerre de l'ombre, familles marchandes, pendu, barde, Milil, Alaundo, prophéties, voleur, Ghlinin, Glen, habit bleu, Corvath, F, Taldanik, Talos, dette de Velsharoon, enclave thayenne
 
-[prochaine-seance.html#savoir-de-joueur-ne-pas-l-utiliser-en-jeu] @mj
+[prochaine-seance.html#savoir-de-joueur-ne-pas-l-utiliser-en-jeu]
 métajeu, méta, secret, attention, piège, Théodoric de nom, mort de Théodoric, Kismet, Micheline, QG, quartier général, Vandor, égouts, Peter, abbaye incendiée, 26 Ches, rats incontrôlés, trahison
 
 
@@ -138,109 +138,109 @@ métajeu, méta, secret, attention, piège, Théodoric de nom, mort de Théodori
 [journal.html]
 récit, première personne, carnet, chronique d'Isidoro, histoire racontée
 
-[journal/partie-1.html] @isidoro
+[journal/partie-1.html]
 aventure 1, première aventure, départ, Derlusk, Ankhapur, scriptorium, Père Pascal, assassins, contrat, Lucas, El Tiempo
 
-[journal/partie-1.html#preambule-pourquoi-l-on-m-envoie-loin-de-chez-moi] @isidoro
+[journal/partie-1.html#preambule-pourquoi-l-on-m-envoie-loin-de-chez-moi]
 pourquoi partir, cauchemars, rêves, visions nocturnes, insomnie, morts-vivants, père Théodoro, livre d'Amaunator, lignée, Temps Sombres, Antonio, Lucas El Tiempo, roublard
 
-[journal/partie-1.html#premier-jour-la-derniere-nuit-a-derlusk] @isidoro
+[journal/partie-1.html#premier-jour-la-derniere-nuit-a-derlusk]
 taverne, bière coupée d'eau, bière de table, Lily, serveuse, timide, bas quartiers, misère, temple de Tymora, mère, grondé, soirée
 
-[journal/partie-1.html#deuxieme-jour-la-traversee-du-lac-de-la-vapeur] @isidoro
+[journal/partie-1.html#deuxieme-jour-la-traversee-du-lac-de-la-vapeur]
 bateau, traversée, prière commune, prêche, sermon, homme de la proue, pièce lancée, pile ou face, bien et mal
 
-[journal/partie-1.html#troisieme-jour-ankhapur] @isidoro
+[journal/partie-1.html#troisieme-jour-ankhapur]
 douane, taxe d'entrée, 50 po, dockers, contrebande, entrée clandestine, scriptorium, Frère Blaise, désordre, rangement, contrat d'assassinat, Père Pascal, minuit
 
-[journal/partie-1.html#quatrieme-jour-la-nuit-du-sauvetage-et-la-fuite] @isidoro
+[journal/partie-1.html#quatrieme-jour-la-nuit-du-sauvetage-et-la-fuite]
 sauvetage, embuscade, deux tueurs, assassins, bénédiction, combat, fuite, rempart, corde, escalade, chute, rivière, nager
 
-[journal/partie-1.html#cinquieme-jour-la-route-de-saelmur] @isidoro
+[journal/partie-1.html#cinquieme-jour-la-route-de-saelmur]
 convoi, mages, hippogriffes, flèches qui rebondissent, protection magique, soins, blessés, route du Clos
 
-[journal/aventure-2.html#le-pissenlit-bleu-ou-l-on-repart-a-pied] @isidoro
+[journal/aventure-2.html#le-pissenlit-bleu-ou-l-on-repart-a-pied]
 auberge, chevaux morts, viande de cheval, aubergiste, nouvelles de la guerre, prime, récompense, péage, taxe, livres et rues
 
-[journal/aventure-2.html#ghlinin-deux-nuits-au-baladin-joyeux] @isidoro
+[journal/aventure-2.html#ghlinin-deux-nuits-au-baladin-joyeux]
 casino, jeu, roulette, cartes, poker, blackjack, portier, caniche, vol, voleur, bourse, piège, appât, deux bières, gérant, habit bleu
 
-[journal/aventure-2.html#la-route-de-l-ouest-de-la-charge-et-de-ce-qu-il-en-coute] @isidoro
+[journal/aventure-2.html#la-route-de-l-ouest-de-la-charge-et-de-ce-qu-il-en-coute]
 orques, embuscade, charge, tombé, inconscient, potion, Radagar, Pierrot, génasi, voyageurs, fronde, Pierre magique, récit du combat, attestation, mauvaise route, ouest
 
-[journal/aventure-2.html#fort-corner-du-nom-de-mon-pere-et-d-une-querelle] @isidoro
+[journal/aventure-2.html#fort-corner-du-nom-de-mon-pere-et-d-une-querelle]
 primes, têtes, marché, vente, offre et demande, marchand, histoire de Mintar, réputation, nom du père, fierté, lettre aux confrères, don, laissez-passer, dispute, querelle, fâché, réconciliation, coincé, tu fabules
 
-[journal/aventure-2.html#vers-le-nord-champ-dore] @isidoro
+[journal/aventure-2.html#vers-le-nord-champ-dore]
 patrouille, soldats, arrière-ban, orientation, comté du Clos, plaines, cochons, grange, paille, temple, cellule, prêtre de Champ-Doré, comte, pont, sang et foi, révolte des esclaves, carte, abreuvoir, savon
 
-[journal/aventure-2.html#l-abbaye-du-coeur-radieux-a-la-maison] @isidoro
+[journal/aventure-2.html#l-abbaye-du-coeur-radieux-a-la-maison]
 abbaye, laver les pieds, ruisseau, sandales, autels, Milil, théâtre, Patricius, ami d'enfance, prière, larme, mère, libre arbitre, mort venue du ciel, Alaundo, Château-Suif, Rayana, musicienne, pendentif, harpe, Gaspard, Tymora, cartes, office
 
-[journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau] @isidoro
+[journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau]
 vision, vasque, eau, avenir, futur, Alcatar, elfe d'or, nécrophages, vampires, égouts, magicien, elfe sauvage, temples qui sautent, bibliothèque qui brûle, marque verte, mourir, bras perdu, tombe le héros, perdition, falaise, rappel, aubergiste, père et magicien, marteau, harpe, Velsharoon, nouveau dieu, enfants
 
-[journal/aventure-2.html#le-depart-de-l-abbaye] @isidoro
+[journal/aventure-2.html#le-depart-de-l-abbaye]
 gueule de bois, visions partagées, peur des morts-vivants, devoir, destinée, Ménestrels, harpe, eau bénite, Encensoir, petit martinet, morgenstern, rations purifiées
 
-[journal/aventure-2.html#saelmur-l-hospice-du-pere-damino] @isidoro
+[journal/aventure-2.html#saelmur-l-hospice-du-pere-damino]
 arrivée à Saelmur, collines, remparts, réfugiés, camp, bidonville, Tyr, hospice, soupe, rations, Damino, Damien, temple vendu, choqué, charité, pirates, disparitions, maladie, fièvre, crachat, sang, guérison, foulard, lycanthropes, moniale, belladone
 
-[journal/aventure-2.html#la-rue-des-tanneurs] @isidoro
+[journal/aventure-2.html#la-rue-des-tanneurs]
 loi martiale, guerre de l'ombre, temple d'Oghma, cadastre, archives, n°6, numéro 6, maison, Ménestrels, potions de poison, liches, demi-liche, phylactère, déguisement, mendiant, cas de conscience, Madame Irma, servante, squelettes, renvoi, brute, hache, notes, comptes, contrat, livre néthérisien, puits d'ombre, cave, fers, sang, or, butin, Mirel, orc, Famaruth, belladone, tonneaux, El Mundo, pleine lune
 
-[journal/aventure-2.html#la-nuit-du-squelette-vert] @isidoro
+[journal/aventure-2.html#la-nuit-du-squelette-vert]
 squelette vert, crâne vert, ciel vert, explosions, attaque, début de l'attaque, rats, fin de séance, cliffhanger
 
-[journal/aventure-3.html#les-quatre-lumieres] @isidoro
+[journal/aventure-3.html#les-quatre-lumieres]
 bibliothèque d'Oghma, bûcher, livres, quatre faisceaux, quatre collines, crâne vert, temple de Torm, temple de Heaume, université des mages, porte de pierre, cave, foule, chemise de nuit, voix des docks, flotte de Mintar, guide moral
 
-[journal/aventure-3.html#ce-qui-monta-de-la-cave] @isidoro
+[journal/aventure-3.html#ce-qui-monta-de-la-cave]
 nécrophages, six, fenêtre, symbole, renvoi raté, eau bénite, niveau négatif, fuite
 
-[journal/aventure-3.html#la-garde-de-heaume] @isidoro
+[journal/aventure-3.html#la-garde-de-heaume]
 génasi, Radagar, lettre de recommandation, garde de Heaume, rats-garous, argent, culpabilité, document exact, mensonge
 
-[journal/aventure-3.html#isola] @isidoro
+[journal/aventure-3.html#isola]
 rat explosif, squelette de rat, cent explosions, petite fille, père, nécrophage, vous avez tué mon papa, niveau négatif, Isola, six ans, renoncer à la bibliothèque, choix, Oghma
 
-[journal/aventure-3.html#onze] @isidoro
+[journal/aventure-3.html#onze]
 renvoi, rats, explosion, onze morts, cinq hommes, cinq femmes, un enfant, foule, porte ouest, culpabilité, responsabilité, prière des morts, ce n'était pas Lui
 
-[journal/aventure-3.html#la-debacle] @isidoro
+[journal/aventure-3.html#la-debacle]
 débâcle, retraite, soldats de Torm, Heaume, Tyriens, phare, Bainiens, Zhentarim, pauvre fou, vampires ailés
 
-[journal/aventure-3.html#les-hommes-de-kzelter] @isidoro
+[journal/aventure-3.html#les-hommes-de-kzelter]
 Kzelter, blason, Sombrespoir, Bridgestone, Miracle, déguisement, paysans, réfugiés, Alcatar nous a trahis, trahison
 
-[journal/aventure-3.html#le-rempart] @isidoro
+[journal/aventure-3.html#le-rempart]
 gardes zhentarim, tonneau, promesse, bibliothèque en feu, temples disparus, profanation, tache d'huile, dernière lumière, prière, elfe d'or, bâton d'onyx, corbeau, regard, descente en rappel, corde, mains brûlées, douve, nager, vase, apnée, flèche, roseaux
 
-[journal/aventure-3.html#le-camp] @isidoro
+[journal/aventure-3.html#le-camp]
 infiltrés, quatre, garde, vivants, foule, rue de la Biscotte, adresse, cadastre, petite sœur, père absent, étendards zhentarim
 
-[journal/aventure-3.html#le-matin] @isidoro
+[journal/aventure-3.html#le-matin]
 père Damino, rats-garous, hospice, doute, faiblesse, Alcatar, elfes d'or, île, haute magie elfique, raz-de-marée, elfe sauvage
 
-[journal/aventure-3.html#le-marechal] @isidoro
+[journal/aventure-3.html#le-marechal]
 maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, prisonniers pendus, gibets, Garrick, journal de Mirel, grimoire, copies, belladone, pleine lune, mission, Théodoric de Bridgestone, Lames de Tymora, Pinte sans Fond, Chope sans Fond, Isola, cuisines, Patrick, soins, niveau 3
 
-[journal/aventure-3.html#le-livre-et-les-dieux] @isidoro
+[journal/aventure-3.html#le-livre-et-les-dieux]
 livre néthérisien, carnet d'Urth, Kaelen, Corvus Corvath, Famaruth, dieux, Temps des Troubles, Myrkul, Cyric, le Fou, Kelemvor, Minuit, Mystra, Baine, Talos, vassal, Azuth, Savras, Velsharoon, demi-dieu, écoles de magie, Shar, Toile d'ombre, entre plusieurs chaises, Élu, passé effacé, réécrire l'histoire, marché, Pénombre, Karsus, cités volantes, Urth, prismes, lumière
 
-[journal/aventure-4.html] @isidoro
+[journal/aventure-4.html]
 journal, quatrième fragment, belladone, Mirel, Morgus, catapulte, procès, Pinte sans Fond
 
-[journal/aventure-4.html#ce-que-disaient-les-carnets-de-mirel] @isidoro
+[journal/aventure-4.html#ce-que-disaient-les-carnets-de-mirel]
 Mirel, Lunargent, Sombre Académie, Alustriel, Talos, prophétie, dragon rouge, mal nécessaire, Corvath, pli signé F, livre d'Urth, pas lourds
 
-[journal/aventure-4.html#la-catapulte] @isidoro
+[journal/aventure-4.html#la-catapulte]
 caserne de Heaume, uniformes de Baine, livrée, déguisement, catapulte, agrandissement, disque, potion
 
-[journal/aventure-4.html#le-journal-de-morgus] @isidoro
+[journal/aventure-4.html#le-journal-de-morgus]
 Morgus, Bhaal, traqueur, Elrayck, emmuré, Cyric, Brixen, baguettes corrompues, lettre, prêtre idiot, Radagar, prisonnier, Kzelter, Amaunator, Derlusk, momie
 
-[journal/aventure-4.html#velsharoon-vu-de-thay] @isidoro
+[journal/aventure-4.html#velsharoon-vu-de-thay]
 Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
 
 
@@ -249,151 +249,151 @@ Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mys
 [seances.html]
 résumés, comptes rendus, notes de séance, sessions, parties jouées
 
-[seances/aventure-2.html#etape-1-l-auberge-du-pissenlit-bleu] @isidoro
+[seances/aventure-2.html#etape-1-l-auberge-du-pissenlit-bleu]
 itinéraire, route, Ghlinin, Glen, Quatre Bras, échangeur, péages, taxes, contrôles, guildes, sauf-conduit, nouvelles de la guerre, aubergiste, prime, zhentarim, espions, 10 po, 5 po, motivations, 60 km, élevage de chevaux, hiver doux, température
 
-[seances/aventure-2.html#etape-2-ghlinin-et-le-baladin-joyeux] @isidoro
+[seances/aventure-2.html#etape-2-ghlinin-et-le-baladin-joyeux]
 casino, jetons, roulette, Bluff, Profession joueur, chambre, prix, 3 pa, caisses, croupiers, vol, 2 po, Détection, Tom Martino, Mickellow Beretta, loi, flagrant délit, shérif, main coupée, piège, deux bières
 
-[seances/aventure-2.html#etape-3-l-embuscade-des-orques] @isidoro
+[seances/aventure-2.html#etape-3-l-embuscade-des-orques]
 orques, combat, initiative, round de surprise, Agrandissement, Bouclier de la foi, archer, cimeterre à deux mains, critique, feinte, négatif, stabilisé, potion de soins, 300 XP, butin, têtes, chemises de mailles, dés en os, Radagar, Pierrot, génasi roux, Île de Berck, tyranoïdes, Calimshan, elfes, bois, récit du combat
 
-[seances/aventure-2.html#etape-4-fort-corner] @isidoro
+[seances/aventure-2.html#etape-4-fort-corner]
 garnison, château, palissade, primes, 20 po, Estimation, 405 po, partage, 212 po, cartes, marchands, génasi partent, garde de Heaume, histoire de Mintar, éloquence, réputation familiale, missionnaires, lettre, don, laissez-passer, 10 po, dispute
 
-[seances/aventure-2.html#etape-5-vers-le-nord-champ-dore-et-le-comte-du-clos] @isidoro
+[seances/aventure-2.html#etape-5-vers-le-nord-champ-dore-et-le-comte-du-clos]
 patrouille, papiers, arrière-ban, orientation, village pauvre, auberge, plaines céréalières, cochons, grange, temple de Heaume, cellule, comte, hommes valides, pont, sang et foi, révolte des esclaves, souterrains, Diplomatie, seul, Malachie, Aurélia, Patricius, carte, 5 po, abreuvoir, Survie, panneau
 
-[seances/aventure-2.html#etape-6-l-abbaye-du-coeur-radieux] @isidoro
+[seances/aventure-2.html#etape-6-l-abbaye-du-coeur-radieux]
 jardins, ruisseau, pieds, sandales, marbre, autels, dieux mineurs, Milil, théâtre, applaudissements, Religion, encens, bougies, Patricius, office, vasques, libre arbitre, cellules, paillasse, offrandes, Alaundo, prophéties, années, magie sauvage, Manshoon, Sammaster, Fureur du Dragon, Château-Suif, bibliothèque, Deneir, Rayana, musicienne, luth, mailles, lames, pendentif, harpe, Gaspard, Tymora, cartes, nuit
 
-[seances/aventure-2.html#les-visions-des-vasques-futurs-possibles] @isidoro
+[seances/aventure-2.html#les-visions-des-vasques-futurs-possibles]
 vision de Lucas, vision d'Isidoro, futur, avenir, rue des Tanneurs, runes, Chope sans Fond, sentier, forteresse, falaise, Alcatar, elfe d'or, haute magie elfique, île, nécrophages, vampires, égouts, atelier, magicien, elfe sauvage, Torm, Heaume, Oghma, marque verte, flotte, débarquement, rappel, tour, signal, aubergiste, livres, manchot, bras, tombe, le héros, perdition, tour isolée, père, magicien, poignée de main, marteau, harpe, Velsharoon, nouveau dieu, mort-vivant, âme, enfants
 
-[seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur] @isidoro
+[seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur]
 gueule de bois, visions échangées, peur, devoir, Ménestrels, baguettes, eau bénite, fioles, Encensoir, petit martinet, morgenstern, 10 po, objets magiques, enclave, rations, route du sud, collines, temples, université, mages-lames, Parlement, remparts, catapultes, balistes, réfugiés, camp militaire, navires, population, hospice, soupe, Damino, Damien, hôpital de campagne, pirates, hippogriffes, disparitions, cimetière, Kelemvor, maladie, 300 lits, temple vendu, Loi, femme de Derlusk, belladone, pleine lune, crachat, Vigueur, Dextérité, Constitution, enquête, écussons, milice, moniale, Roland, Nour, rencontre, Bane, maladie circulaire
 
-[seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6] @isidoro
+[seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6]
 loi martiale, miliciens, garde de Heaume, tension, Psychologie, héritier pendu, guerre de l'ombre, entrepôts brûlés, Renseignements, ancien temple, cadastre, 2 po, vente de maison, Ménestrels, potions, poison, Constitution, 250 po, identification, 50 po, sacoche à potions, 40 po, liches, phylactère, demi-liche, repérage, déguisement, mendiant, cas de conscience, Injonction, Madame Irma, servante, bureau, encrier, défense totale, draconique, squelettes, armoires, renvoi, test 23, métamorphose, brute, grande hache, rage, feinte, fouille, notes, cinquantaine, contrat, livre néthérisien, puits d'ombre, scrutation, coffre piégé, fléchette, 2 400 po, bijoux, 400 po, grimoire, gobelinoïdes, cave, fers, grenier, vêtements, Mirel, tanneur, orc, Famaruth, 100 cadavres, belladone, tonneaux, El Mundo, encyclopédie, docks, filature
 
-[seances/aventure-2.html#fin-de-seance-l-attaque-de-saelmur-commence] @isidoro
+[seances/aventure-2.html#fin-de-seance-l-attaque-de-saelmur-commence]
 squelette vert, crâne vert, lumière verte, cris, explosions, collines, temples, panique, rats, fin de séance
 
-[seances/aventure-2.html#noms-et-lieux] @isidoro
+[seances/aventure-2.html#noms-et-lieux]
 index, glossaire, liste des noms, liste des lieux, PNJ
 
-[seances/aventure-2.html#notes-hors-jeu] @mj
+[seances/aventure-2.html#notes-hors-jeu]
 ancienne campagne, Lames de Tymora, Marius, légionnaires, deux tables, synchronisation, Thôn, Tonon, David, François, oncle, baron, QG, scène du bateau, réécrite, prochaine séance, 10 octobre
 
-[seances/aventure-3.html#etape-1-minuit-chez-mirel] @isidoro
+[seances/aventure-3.html#etape-1-minuit-chez-mirel]
 minuit, cloches, grondements, bibliothèque d'Oghma, bûcher, Détection 17, quatre faisceaux, crâne vert, quatre collines, temple de Torm, temple de Heaume, université des mages, Connaissance des mystères, énergie nécromantique, Perception auditive, porte de pierre, Diplomatie 18, Bouclier de la foi, Volonté, sort amplifié, flotte de Mintar
 
-[seances/aventure-3.html#etape-2-les-necrophages-de-la-cave] @isidoro
+[seances/aventure-3.html#etape-2-les-necrophages-de-la-cave]
 nécrophages, wights, six, plan de la pièce, renvoi, test 14, 3 DV, 4 DV, eau bénite, attaque d'opportunité, niveau négatif, absorption d'énergie, 300 XP, règle du renvoi, renvoi supérieur, destruction
 
-[seances/aventure-3.html#etape-3-la-garde-de-heaume] @isidoro
+[seances/aventure-3.html#etape-3-la-garde-de-heaume]
 grande artère, docks, renfort, garde de Heaume, Détection 18, génasi, Radagar, lettre, rats-garous, lycanthropes, cinquantaine, combat de rue, cuirasse, armure naturelle, griffes, argent, réduction des dégâts, régénération, Survie 11, fuite, bruit
 
-[seances/aventure-3.html#etape-4-les-rats-explosifs] @isidoro
+[seances/aventure-3.html#etape-4-les-rats-explosifs]
 rat squelette, renvoi raté, test 4, arc, explosion, 5d6, force, cratère, centaine d'explosions, bombes
 
-[seances/aventure-3.html#etape-5-isola] @isidoro
+[seances/aventure-3.html#etape-5-isola]
 place d'Armes, panique, fillette, petite fille, père, nécrophage, charge, tenaille, niveau négatif, Isola, six ans, rappel, remparts, baguette, 300 XP
 
-[seances/aventure-3.html#etape-6-le-renvoi-et-les-onze-morts] @isidoro
+[seances/aventure-3.html#etape-6-le-renvoi-et-les-onze-morts]
 porte ouest, bataillon de Tyr, pavois, foule, rats-garous, rabattre, renvoi, test 11, explosion, onze morts, cinq hommes, cinq femmes, un enfant, Volonté 10, culpabilité, Religion 14, prière des morts, explosion des docks
 
-[seances/aventure-3.html#etape-7-la-debacle] @isidoro
+[seances/aventure-3.html#etape-7-la-debacle]
 retraite, Torm, Heaume, Religion 24, soldat, Zhentarim, Bainiens, flotte, phare, Tyriens, colonne, priez pauvre fou, vampires, ailes, Déplacement silencieux
 
-[seances/aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter] @isidoro
+[seances/aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter]
 derrière les lignes, place, Survie 21, Détection 19, blason, Kzelter, poing noir, rose rouge, Miracle de Kzelter, Elrayck, Sombrespoir, Brixen, Bridgestone, Histoire 17, lieutenant, déguisement, habits de paysans, Alcatar nous a trahis, sac sans fond, Psychologie, élite
 
-[seances/aventure-3.html#etape-9-les-remparts-et-la-douve] @isidoro
+[seances/aventure-3.html#etape-9-les-remparts-et-la-douve]
 gardes zhentarim, tonneau, charge, attaque sournoise, butin, chemises de mailles, arme de maître, Détection 12, incendie, bibliothèque d'Oghma, phare, profanation, prière, Concentration, Religion 13, elfe d'or, bâton d'onyx, corbeau, rappel, Escalade, corde, cicatrice, archers, douve, apnée, vase, flèche, 7 dégâts, roseaux, Discrétion 23, 300 XP
 
-[seances/aventure-3.html#etape-10-le-camp-de-refugies-et-les-infiltres] @isidoro
+[seances/aventure-3.html#etape-10-le-camp-de-refugies-et-les-infiltres]
 camp de réfugiés, hospice, lycanthropes, fil de l'épée, vampires, reproduction, Religion 26, Isola, yeux noirs, trois mille, infiltrés, quatre, garde, Diplomatie, vivants, filature, poignards, feinte, Bluff 23, foule, prisonniers, 200 XP, rue de la Biscotte, n°42
 
-[seances/aventure-3.html#etape-11-la-nuit-au-camp] @isidoro
+[seances/aventure-3.html#etape-11-la-nuit-au-camp]
 séchage, matériel trempé, manger, petite sœur, explosions, étendards zhentarim, cauchemars, acte maléfique
 
-[seances/aventure-3.html#etape-12-le-pere-damino] @isidoro
+[seances/aventure-3.html#etape-12-le-pere-damino]
 père Damino, rats-garous, hospice, contamination, troupes de Torm, Tyr, docks, maréchal Sébastien, attaque coordonnée, vision, elfe d'or, Alcatar, groupe d'aventuriers, elfes, Histoire 19, île, haute magie elfique, raz-de-marée, elfe sauvage
 
-[seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal] @isidoro
+[seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal]
 camp de Torm, armée, siège, échelles, béliers, bois, logistique, nourriture, seigneur de Trèfleure, baronnie, chevaux, prisonniers, pendus, gibets, tatouage, poing, rose rouge, chiffre romain, Garrick, croquis, grimoire, objet souillé, belladone, pleine lune, sac sans fond, gouvernante, armes d'argent, copies des livres, Isola, cuisinière, maréchal, Sébastien de Saint-Lun, cousin du comte, Heaumites, Tormites, noblesse, moustache, commandos, Alcatar, sous-traitant, Sombrespoir, Théodoric de Bridgestone, cinquième fils, Lames de Tymora, Pinte sans Fond, comté du Clos, Patrick
 
-[seances/aventure-3.html#etape-14-patrick-le-niveau-3-et-les-achats] @isidoro
+[seances/aventure-3.html#etape-14-patrick-le-niveau-3-et-les-achats]
 Patrick, soins, niveaux rendus, restauration, niveau 3, level up, achats, Arme alignée, Extérieurs, réduction des dégâts, Protection contre le Mal, potions, potion de force, université, objets profanes
 
-[seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux] @isidoro
+[seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux]
 livre néthérisien, carnet d'Urth, Kaelen, guerre des dieux, politique divine, panthéon, Temps des Troubles, 1358, Myrkul, Cyric, le Fou, Kelemvor, Minuit, Mystra, Baine, prêtres de Myrkul pourchassés, Velsharoon, liche, Magicien Rouge, Talos, vassal, Azuth, Savras, Alaundo, demi-dieu, écoles de magie, hiérarchie, Trame, Shar, Toile d'ombre, domaines convoités, mort, morts-vivants, opportuniste, entre plusieurs chaises, Anauroch, Pénombre, Karsus, cités volantes, plan de l'Ombre, Néthéril
 
-[seances/aventure-3.html#noms-et-lieux] @isidoro
+[seances/aventure-3.html#noms-et-lieux]
 index, glossaire, liste des noms, liste des lieux, PNJ
 
-[seances/aventure-3.html#notes-hors-jeu] @mj
+[seances/aventure-3.html#notes-hors-jeu]
 baguettes d'explosion nécrotique, contrôle, trahison, commandos, Théodoric et Marius, Roland et Nour, barque retournée, cloche, autre table, relique, phare, recoupements, Barthélemy, Vandor, Teldorn, Talos, carte, punaises, prochaine séance, 11 novembre, 18 novembre
 
-[seances/aventure-4.html#l-essentiel] @isidoro
+[seances/aventure-4.html#l-essentiel]
 belladone, commando, Mission Belladone, Opération Belladone, vol plané, catapulte, disque flottant, procès, mohrg, Morgus, cercueil, goules, Pinte sans Fond, Théodoric, journal de Vandor, Velsharoon, Thay, prisonnier, Kzelter, 24 Ches, 25 Ches
 
-[seances/aventure-4.html#etape-1-le-journal-de-mirel] @isidoro
+[seances/aventure-4.html#etape-1-le-journal-de-mirel]
 notes de Mirel, carnets de Mirel, Sombre Académie, Lunargent, cercueil, sac sans fond, Kzelter, Brixen, peau pâle, homme du Nord, nécromancie, Ménestrels, harpe
 
-[seances/aventure-4.html#etape-2-les-preparatifs] @isidoro
+[seances/aventure-4.html#etape-2-les-preparatifs]
 Sir Gareth, cousin, commandement, Isola, père Damino, tonneaux, tisane, catapulte, ingénieurs, marchand, potion de chute ralentie, 250 po, pattes d'araignée, invisibilité, protection contre le mal, ail, harnais, huile
 
-[seances/aventure-4.html#etape-3-sur-la-greve] @isidoro
+[seances/aventure-4.html#etape-3-sur-la-greve]
 grève, Théodoric de Bridgestone, Marius, Nour, Roland, commandos, phare, Tyriens, vasques, charte, Lames de Tymora, Pinte sans Fond
 
-[seances/aventure-4.html#etape-4-l-eau-et-les-docks] @isidoro
+[seances/aventure-4.html#etape-4-l-eau-et-les-docks]
 nager, nage, noyade, boire la tasse, barque retournée, épaves, débris, patrouilles, docks, cimetière de navires, navire de guerre, chantier naval, carnage, griffes
 
-[seances/aventure-4.html#etape-5-le-rat-de-la-maison-obscure] @isidoro
+[seances/aventure-4.html#etape-5-le-rat-de-la-maison-obscure]
 rat mort-vivant, rat explosif, maison du port, explosion, aile effondrée, gravats, déguisement, cotte de mailles, Zhentarim morts, symbole caché
 
-[seances/aventure-4.html#etape-6-les-goules] @isidoro
+[seances/aventure-4.html#etape-6-les-goules]
 goules, tas de cadavres, renvoi supérieur, six goules, défense totale
 
-[seances/aventure-4.html#etape-7-la-maison-de-mirel] @isidoro
+[seances/aventure-4.html#etape-7-la-maison-de-mirel]
 patrouille, torches, cour, nécrophages, rats squelettes, façade effondrée, cuisine, 300 XP, escalier, pied de biche, incendies
 
-[seances/aventure-4.html#etape-8-morgus] @isidoro
+[seances/aventure-4.html#etape-8-morgus]
 mohrg, Morgus, porte secrète, cercueil, langue paralysante, Vigueur, 2 points de vie, baguette de soins, journal de Morgus, bijoux, 500 po, 1 258 po, coffre, chandelier magique, niveau 4, tonneau
 
-[seances/aventure-4.html#etape-9-le-temple-de-torm-et-la-caserne-de-heaume] @isidoro
+[seances/aventure-4.html#etape-9-le-temple-de-torm-et-la-caserne-de-heaume]
 patrouille, bluff, mensonge, temple de Torm profané, consacrer, caserne de Heaume, caserne de Torm, quartier général, 500 hommes, catapultes, relève de la garde, uniformes de Baine, agrandissement, Force de taureau, diversion, pari, cuillère
 
-[seances/aventure-4.html#etape-10-le-disque] @isidoro
+[seances/aventure-4.html#etape-10-le-disque]
 potion, vomir, disque flottant, chute ralentie, Réflexe, douve, atterrissage
 
-[seances/aventure-4.html#etape-11-le-proces-du-marchand] @isidoro
+[seances/aventure-4.html#etape-11-le-proces-du-marchand]
 procès, marchand, dol, mensonge par omission, épée et bouclier, seigneur de Trèfleure, justice militaire, avocat, maître Clavier, remboursement, dédommagement, monopole, père Damino
 
-[seances/aventure-4.html#etape-12-le-marechal] @isidoro
+[seances/aventure-4.html#etape-12-le-marechal]
 maréchal, Sébastien de Saint-Lun, assaut, phare, Caïus, bastion, repérage, citadelle, mine, esclaves, Bridgestone, rendez-vous, dix à quinze jours, vivres, famine
 
-[seances/aventure-4.html#etape-13-la-pinte-sans-fond] @isidoro
+[seances/aventure-4.html#etape-13-la-pinte-sans-fond]
 Pinte sans Fond, auberge en travaux, offrandes, carnet d'Urth, copie, nom gratté, Faeltar, anachronisme, journal de Vandor, Velsharoon selon Thay, enclave thayenne, clones de Manshoon, Fzoul, baguettes, 10 000 po
 
-[seances/aventure-4.html#les-nouvelles-du-nord] @isidoro
+[seances/aventure-4.html#les-nouvelles-du-nord]
 nouvelles, rumeurs, Pénombre, phaerimm, Evereska, Anauroch, elfes d'or, Éternelle-Rencontre, drows, Alustriel, Obould, orques, Porte de Baldur, fer, Damarie, Vaasie, Unther, Tiamat
 
-[seances/aventure-4.html#notes-hors-jeu] @mj
+[seances/aventure-4.html#notes-hors-jeu]
 inversion temporelle, autres tables, XP du scribe, carte murale, nuit du 24, Vandor, Famaruth
 
-[seances/sacrifice-de-mintar.html] @theodoric
+[seances/sacrifice-de-mintar.html]
 Rogue One, opération, commando, assaut, citadelle, mort de Théodoric, mort de Teldorn, fin de la table, dernière séance, Tarsakh
 
-[seances/sacrifice-de-mintar.html#l-assaut-de-la-citadelle] @theodoric
+[seances/sacrifice-de-mintar.html#l-assaut-de-la-citadelle]
 infiltration, tonneaux, nains, Georborg, Lindil, égouts, gauth, alarme télépathique, vannes, inondation, respiration aquatique, puits de sang, temple de Baine, minuit, tyramort, statue, Main Noire, pierre de jade, bouclier anti-dragon, énergie négative, Ninfaya, Bern, documents, Marius, vitrail, falaise, Balagos, souffle
 
-[seances/sacrifice-de-mintar.html#le-destin-des-survivants] @theodoric
+[seances/sacrifice-de-mintar.html#le-destin-des-survivants]
 survivants, Ninfaya, autel, fuite, docks, Bridgestone, Charles, Marius, plongeon, récif, barque, aboleth, Bern mort, Kismet lancée, sac de documents, téléportation
 
-[seances/sacrifice-de-mintar.html#l-arrivee-a-la-pinte-sans-fond] @theodoric
+[seances/sacrifice-de-mintar.html#l-arrivee-a-la-pinte-sans-fond]
 Micheline, aubergiste, enfant, grossesse, enceinte, prophétie, Kismet, documents de Teldorn, bilan, Mintar détruite, flotte décimée
 
 
@@ -402,46 +402,46 @@ Micheline, aubergiste, enfant, grossesse, enceinte, prophétie, Kismet, document
 [personnages.html]
 PNJ, personnages non joueurs, qui est qui, liste des personnages, alliés, ennemis, morts, vivants
 
-[personnages.html#la-compagnie-d-isidoro] @isidoro
+[personnages.html#la-compagnie-d-isidoro]
 groupe, compagnon, joueurs, PJ, Antoine, François, roublard, prêtre, El Tiempo, Encensoir, sacoche
 
-[personnages.html#la-famille-et-les-proches-d-isidoro] @isidoro
+[personnages.html#la-famille-et-les-proches-d-isidoro]
 famille, parents, père, mère, Théodoro, moine, fondateur du temple, Antonio, Lily, serveuse, Tirlin, Baltherese, Blaise, Basile, Pascal, Ankhapur, Derlusk
 
-[personnages.html#rencontres-pendant-l-aventure-3] @isidoro
+[personnages.html#rencontres-pendant-l-aventure-3]
 Isola, fillette, orpheline, maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, baron, Patrick, prêtre du camp, Garrick de Bridgestone, Kzelter, tatouage, Théodoric de Bridgestone, Lames de Tymora, Corvus Corvette, contrebandier, naga-hydre, Urs, Ursulin, auteurs du livre
 
-[personnages.html#rencontres-pendant-l-aventure-4] @isidoro
+[personnages.html#rencontres-pendant-l-aventure-4]
 Morgus, mohrg, prisonnier de Kzelter, fils du traqueur, traqueur, Taldanik, F, Sir Gareth, Marius, Caïus, marchand, Malakar
 
-[personnages.html#rencontres-pendant-l-aventure-2] @isidoro
+[personnages.html#rencontres-pendant-l-aventure-2]
 Radagar, Pierrot, génasi, Tom Martino, Mickellow Beretta, voleur, prêtre de Champ-Doré, Patricius, Malachie, Tyr, Aurélia, Oghma, Rayana, musicienne, Gaspard, Tymora, Damino, Damien, magicien, rue des Tanneurs, Madame Irma, servante, elfe sauvage, égouts, morts, Mirel, Famaruth, Roland, Nour, El Mundo, Deneir, prêtresse, orc
 
-[personnages.html#la-famille-bridgestone] @isidoro @theodoric
+[personnages.html#la-famille-bridgestone]
 comte du Clos, comte, seigneur, pont, famille du comte
 
-[personnages.html#la-famille-bridgestone] @theodoric
+[personnages.html#la-famille-bridgestone]
 arbre généalogique, généalogie, famille noble, frères, fils, bâtard, traîtres, régent, Elrayck, Aurelia, Isoline, Marius, Bertrand, Peter, Jérôme, Charles, Vardak, vieux comte, Xvim, Torm, cassette d'or
 
-[personnages.html#la-compagnie-de-theodoric-les-lames-de-tymora] @theodoric
+[personnages.html#la-compagnie-de-theodoric-les-lames-de-tymora]
 Lames de Tymora, compagnie, commando, Bern, Ninfaya, nains, Georborg, Lindil, Fireblade, vignerons, Micheline, Pinte sans Fond, légionnaires, Chessenta, Kismet, épée intelligente
 
-[personnages.html#la-main-noire-et-mintar] @isidoro @theodoric
+[personnages.html#la-main-noire-et-mintar]
 Teldorn, maître de Mintar, ennemi, combattants volants
 
-[personnages.html#la-main-noire-et-mintar] @theodoric
+[personnages.html#la-main-noire-et-mintar]
 Main Noire, Baine, Xvim, vicaire, tyramort, Brixen, Kzelter, Scyllua, Château-Zhentil, Fzoul, Chembryl, Barthélemy, Roc Noir, Dreadnis, Malekth, Sombre Académie, Kaelen, Rougemélèze, Andbar, Anbar, Maelstrom, pirate, Luskan, Briseur de Vagues, Balagos, dragon rouge
 
-[personnages.html#alcatar-et-les-siens] @isidoro @theodoric
+[personnages.html#alcatar-et-les-siens]
 Alcatar, elfe d'or, liche, antagoniste, grand méchant, ennemi principal, nécromancien
 
-[personnages.html#alcatar-et-les-siens] @theodoric
+[personnages.html#alcatar-et-les-siens]
 Éternelles-Rencontres, Evermeet, bâton d'onyx, corbeau, Élu, Talos, Vandor, vampire, Hauterive, Élysia, Loge de l'Ossement, Faeltar, Arrk, troll, Malakor, Valentin, Valérie, Adrien, Faucon d'Argent, Brant, Lady Isolda, Mastro Corvaux, Iriaebor, Grand Shaar
 
 [personnages.html#puissances-et-figures-lointaines]
 dieux, divinités, panthéon, religion, cultes, Lathandre, Tymora, Milil, Deneir, Oghma, Tyr, Heaume, Torm, Kelemvor, Velsharoon, Alaundo, prophète, Manshoon, Sammaster, organisations, factions, guildes, Ménestrels, Zhentarim, Trône de Fer, Magiciens Rouges, Thay, culte du Dragon
 
-[personnages.html#puissances-et-figures-lointaines] @theodoric
+[personnages.html#puissances-et-figures-lointaines]
 Talos, Cyric, Myrkul, Iyachtu Xvim, Alustriel, Lunargent, Silverymoon, Elminster, Szass Tam, Main Noire, Sombre Académie, Loge de l'Ossement
 
 
@@ -450,16 +450,16 @@ Talos, Cyric, Myrkul, Iyachtu Xvim, Alustriel, Lunargent, Silverymoon, Elminster
 [carte.html#les-comtes]
 carte, plan, schéma, géographie, région, où se trouve, distances, routes, sentiers, ruisseaux, frontières, comtés, comté du Clos, comté de Bridgestone, comté d'Arsogne, comté de Saelmur, comté de Mintar, villages, hameaux, forts, auberges, Bois d'Épines, Minta, Bain Épineux, Fort Corner, Le Clos, abbaye, Champ-Doré, Bridgestone, Ghlinin, Talhoux, Arsogne, Fort Mur, Bourgcavale, Dilsdeg, El Tara, mine Fertail, mont Chamat
 
-[carte.html#la-campagne] @isidoro
+[carte.html#la-campagne]
 villes, villages, bourgs, auberges, endroits, lieux visités, Ghlinin, Glen, Baladin Joyeux, Fort Corner, Pissenlit Bleu, Champ-Doré, rue des Tanneurs, n°6, camp de Torm, camp de réfugiés, baronnie de Trèfleure, chevaux, Ankaria, avant-poste, temple de Shar, temple d'Amaunator, mythal, puits d'ombre, Pinte sans Fond, Kzelter
 
-[carte.html#la-campagne] @isidoro @theodoric
+[carte.html#la-campagne]
 cité, port, Saelmur, Mintar, Derlusk, Ankhapur, comté du Clos, abbaye du Cœur Radieux, Bridgestone, pont, Château-Suif, bibliothèque, temple, ville natale
 
-[carte.html#la-campagne] @theodoric
+[carte.html#la-campagne]
 Bois d'Épines, Pinte sans Fond, Kzelter, Qurth, spriggans, Innarlith, Cyric, repaires d'Alcatar, Loge de l'Ossement, Monts Nethéres, Anauroch, Grand Shaar, bastions de Baine, Pics des Crépuscules, Collines des Serpents, portails, Nord, Lunargent, Roc Noir, Château-Zhentil, Citadelle du Corbeau, Rougemélèze, Longue Route
 
-[carte.html#les-plans-de-mintar] @theodoric
+[carte.html#les-plans-de-mintar]
 plans, cartes dessinées, Mintar, égouts, collecteur, citadelle, château de Teldorn, chapelle, écuries, hippogriffes, docks, quai, caserne, temple de Xvim, gantelet noir, esclaves
 
 [carte.html#lac-de-vapeur]
@@ -480,70 +480,70 @@ Faerûn, carte du monde, dons régionaux, Calimshan, Téthyr, Shaar, Royaumes Ou
 [chronologie.html]
 dates, calendrier, frise, ligne du temps, timeline, histoire, années, quand, Calendrier des Vallées, CV, Vaux
 
-[chronologie.html#1372-l-annee-de-la-magie-sauvage] @isidoro
+[chronologie.html#1372-l-annee-de-la-magie-sauvage]
 départ d'Isidoro, aventure 1, hiver 1372, Ankhapur, Père Pascal
 
-[chronologie.html#1373-l-annee-de-saelmur] @isidoro
+[chronologie.html#1373-l-annee-de-saelmur]
 aventure 2, début Ches, Ghlinin, Glen, orques, abbaye, Ches 1373
 
 [chronologie.html#1373-l-annee-de-saelmur]
 maintenant, aujourd'hui, date actuelle, 20 Ches, où en est-on
 
-[chronologie.html#avant-la-campagne] @theodoric
+[chronologie.html#avant-la-campagne]
 jeunesse d'Elrayck, Kismet, Miracle de Kzelter, naissance de Théodoric, naissance de Marius, Temps des Troubles, mort de Baine, prise de Mintar, chute de Bridgestone, Alcatar devient liche, ascension de Velsharoon, mort de Manshoon, clones
 
-[chronologie.html#1373-l-annee-de-saelmur] @theodoric
+[chronologie.html#1373-l-annee-de-saelmur]
 chute de Saelmur, comte du Clos se soumet, attaque de l'abbaye, 26 Ches, assaut de Mintar, mort de Théodoric, convoi du phylactère, Eleint
 
 
 # ============================================================ prochaine séance : recoupements
 
-[recoupements.html] @mj
+[recoupements.html]
 hypothèses, théories, croisements, analyse, ce qu'on peut deviner, spéculations, indices
 
-[recoupements.html#les-rats-des-egouts] @mj
+[recoupements.html#les-rats-des-egouts]
 rats explosifs, rats morts-vivants, poussière d'onyx, baguettes d'explosion nécrotique, explosions, égouts, vampires, rats-garous
 
-[recoupements.html#la-fievre-et-les-lycanthropes] @mj
+[recoupements.html#la-fievre-et-les-lycanthropes]
 fièvre, maladie, fièvre des marais, rats-garous, lycanthropes, belladone, génasi, Radagar, Pierrot, plan d'Alcatar
 
-[recoupements.html#deux-reseaux-dans-les-egouts] @mj
+[recoupements.html#deux-reseaux-dans-les-egouts]
 égouts, deux groupes, réseaux, elfe sauvage, magicien, Vandor, nécrophages
 
-[recoupements.html#les-temples-qui-tombent] @mj
+[recoupements.html#les-temples-qui-tombent]
 temple de Torm, grand prêtre décapité, mages-lames, temples de Tyr, bibliothèque d'Oghma, destruction
 
-[recoupements.html#la-marque-verte-et-la-flotte] @mj
+[recoupements.html#la-marque-verte-et-la-flotte]
 squelette vert, crâne vert, marque verte, flotte de Mintar, docks, débarquement, chaos, Bainiens
 
-[recoupements.html#charles-bridgestone-a-saelmur] @mj
+[recoupements.html#charles-bridgestone-a-saelmur]
 Charles, Bridgestone, égouts, capturé, cassette d'or
 
-[recoupements.html#l-abbaye-menacee] @mj
+[recoupements.html#l-abbaye-menacee]
 attaque de l'abbaye, incendie, Peter, Jérôme, hippogriffes, 26 Ches, danger, Patricius, fontaine des visions
 
-[recoupements.html#la-forteresse-sur-la-falaise] @mj
+[recoupements.html#la-forteresse-sur-la-falaise]
 forteresse, falaise, rappel, tour, sentier caché, Kzelter, bastions, chapelle de Mintar
 
-[recoupements.html#l-aubergiste-aux-livres] @mj
+[recoupements.html#l-aubergiste-aux-livres]
 aubergiste, Micheline, Pinte sans Fond, Chope sans Fond, livres, documents, tombe, le héros, Théodoric mort
 
-[recoupements.html#les-phylacteres-d-alcatar] @mj
+[recoupements.html#les-phylacteres-d-alcatar]
 phylactère, plusieurs phylactères, Élysia, Anauroch, convoi, Fzoul, Trône de Fer, Thay, Localisation suprême, détruire la liche, comment tuer Alcatar
 
-[recoupements.html#un-dieu-en-devenir] @mj
+[recoupements.html#un-dieu-en-devenir]
 divinité, devenir un dieu, apothéose, Velsharoon, Talos, Baine, ambition
 
-[recoupements.html#la-harpe] @mj
+[recoupements.html#la-harpe]
 harpe, Ménestrels, collier, Alustriel, alliés, méfiance
 
-[recoupements.html#se-cacher-des-divinations] @mj
+[recoupements.html#se-cacher-des-divinations]
 scrutation, divination, puits d'ombre, livre néthérisien, se cacher, retrouver Alcatar, Pénombre
 
-[recoupements.html#bridgestone-et-le-pere-d-isidoro] @mj
+[recoupements.html#bridgestone-et-le-pere-d-isidoro]
 père d'Isidoro, Théodoro, révolte des esclaves, comte du Clos, neveux, traîtres, Peter, Jérôme
 
-[recoupements.html#contradictions-entre-les-sources] @mj
+[recoupements.html#contradictions-entre-les-sources]
 contradictions, incohérences, erreurs de dates, versions différentes, sources, Année des Dragons Regardants, Fureur du Dragon
 
 
@@ -585,7 +585,7 @@ famille, père, mère, Théodoro, fouilleur de ruines, commanditaire, Lucas, Ant
 [isidoro.html#les-reves]
 rêves, cauchemars, visions, insomnie, Velsharoon, 1368, enfance, 8 ans
 
-[isidoro.html#les-reves] @theodoric
+[isidoro.html#les-reves]
 Élu de Velsharoon, Alcatar
 
 [isidoro.html#les-traits]
@@ -666,46 +666,46 @@ photos, Manuel des Joueurs, liste des sorts de prêtre, domaines, bestiaire, tyr
 
 # ============================================================ documents de Théodoric
 
-[documents.html] @theodoric
+[documents.html]
 documents, archives, textes, lettres, journaux, chroniques, sources écrites, PDF, originaux
 
-[documents/testament-comte-elrayck.html] @theodoric
+[documents/testament-comte-elrayck.html]
 testament, Elrayck, Loup de la Minta, rôdeur, Tymora, Torm, Kismet, Bois d'Épines, dragon vert, œufs, Aurelia, Isoline, Marius bâtard, Miracle de Kzelter, plan contre Teldorn
 
-[documents/plan-elrayck-attaque-mintar.html] @theodoric
+[documents/plan-elrayck-attaque-mintar.html]
 plan d'attaque, commando, infiltration, vin, tonneaux, docks, égouts, puits, chapelle, Surtaut, Teldorn, tour des montures, hippogriffes, fuite, Noyau de Jacinthe
 
-[documents/journal-jerome-bridgestone.html] @theodoric
+[documents/journal-jerome-bridgestone.html]
 Jérôme, Pont de Fer, trahison, régent, Xvim, tentatives d'assassinat, Théodoric, ogres, orques, baguettes, coffres vidés, chute de Saelmur, comte du Clos, abbaye, incendie, Peter, hippogriffes
 
-[documents/chroniques-teldorn-sombrespoir.html] @isidoro @theodoric
+[documents/chroniques-teldorn-sombrespoir.html]
 Teldorn, chroniques, vicaire, conquête de Mintar, Kzelter, Bridgestone, Scyllua, elfe d'or, Shaar, Main Noire, Derlusk, espion, sceptre de fer, pacte de Saelmur, silos, fiasco, haine télépathique, phylactère, convoi blindé
 
-[documents/chroniques-dreadnis-barthelemy.html] @isidoro @theodoric
+[documents/chroniques-dreadnis-barthelemy.html]
 inquisiteurs, Dreadnis, Barthélemy, Roc Noir, origines d'Alcatar, Lunargent, Alustriel, Sombre Académie, Monts Nethéres, Île Noire, collier de la harpe, Château-Suif, cartographie, Néthéril, Velsharoon, Fzoul, Manshoon, clones
 
-[documents/journal-vandor.html] @isidoro @theodoric
+[documents/journal-vandor.html]
 Vandor, vampire, Hauterive, Faucon, Malakor, Élysia, Faeltar, portail, trahison, Loge de l'Ossement, Talos, bibliothèque néthérisienne, Pénombre, Saelmur, rats, baguettes, sac de Saelmur, Lady Isolda, égouts
 
-[documents/mandat-trone-de-fer.html] @isidoro @theodoric
+[documents/mandat-trone-de-fer.html]
 mandat, saisie, convoi noir, Trône de Fer, Conseil des Scribes, phylactère, Magiciens Rouges, trahison de Teldorn
 
-[documents/notes-de-bern.html] @theodoric
+[documents/notes-de-bern.html]
 Bern, renseignements, chiens d'ombre, docks, vignoble, nains, logistique, tyramort, lentille fissurée, chapelle
 
-[documents/kismet-lame-du-surtaut.html] @theodoric
+[documents/kismet-lame-du-surtaut.html]
 épée, épée intelligente, arme magique, ego, propriétés magiques, lois de la lame, téléportation, Surtaut, chaotique bon
 
-[documents/carnet-urth.html] @isidoro
+[documents/carnet-urth.html]
 carnet d'Urth, livre néthérisien, livre des puits d'ombre, livre de Mirel, Gaelenath, Urth, Urth le Jeune, Nagahydra, Reine Sssila, Sseth, Ankharia, Scelptar, Mini-Mythallar, mythallar, mythal, puits d'ombres, Demi-Plan de l'Ombre, temple de Shar, temple d'Amaunator, Mhéshaa, Grand Vert, Shaar, Bois de Chondal, mer d'Arnaden, Lac de Vapeur, Lhesper, Calimshan, Calishites, Sept Brûlures, Amahl Shoon, malédiction de Qurth, nef volante, chardalyn, laboratoire du Shaar, prismes, diamants, lentilles, lumière contre l'ombre, Alcatar Livre-Gris, Arrk, Myrkul, Velsharoon, Talos, Anauroch, phylactère, âme dans le cristal, nécrophages d'orques, Famaruth, Corvus Corvath, Kaelen, emballage cacheté, 684, 1128, 1365, 1372, Nuiteuse
 
-[documents/carnets-mirel.html] @isidoro
+[documents/carnets-mirel.html]
 carnets de Mirel, journal de Mirel, Mirel d'Alvarin, Sombre Académie, Lunargent, Alustriel, Ménestrels, Obould, Castel-Mithral, Bruenor, Talos, tribut, Château-Suif, Alaundo, Rage des Dragons, wyrm rouge, Kelton, Kzelter, Brixen, Morgus, sac sans fond, rue des Tanneurs, belladone, Radagast, rats-garous, lettre de recommandation, prêtre naïf, Famaruth, réfugiés, somnifère, Corvath, F, livre néthérisse, sloop
 
-[documents/journal-morgus.html] @isidoro
+[documents/journal-morgus.html]
 journal de Morgus, registre d'os et de sang, mohrg, Bhaal, traqueur, Elrayck, emmuré, cachot, Kzelter, Temps des Troubles, Cyric, Soleil Noir, Brixen, Teldorn, guerre des clones, Alcatar, baguettes, Taldanik, Alaster, Donjon d'Alaster, invocation instable, flotte de Mintar, Radagast, prêtre idiot, belladone, prisonnier, Amaunator, Derlusk, momie, bibliothèque d'Oghma, Corvath, Famaruth
 
-[documents/velsharoon-thay.html] @isidoro
+[documents/velsharoon-thay.html]
 Velsharoon, Thay, Magicien Rouge, Szass Tam, zulkir, Vaelin, Eltabbar, Tharch de la Nécromancie, Imaskar, Féérune, Mer de Lune, Talos, tempête, phylactère d'onyx, Demi-Plan de l'Ombre, Azouth, Mystra, enclave thayenne, Nour, Roland
 
 [carte.html]

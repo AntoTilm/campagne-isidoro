@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Journal d'Isidoro — Aventure 3
 sous-titre: La nuit où Saelmur est tombée, 20 et 21 Ches de l'an 1373 des Vaux
 ordre: 3

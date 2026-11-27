@@ -1,9 +1,8 @@
 ---
-savoir: isidoro
 titre: Aventure 1 — De Derlusk à la route de Saelmur
 sous-titre: Reconstituée à partir du journal d'Isidoro : il n'existe pas de résumé de table pour cette séance
 ordre: 1
-campagne: Campagne d'Isidoro
+campagne: Table d'Isidoro
 periode: Hiver 1372 CV
 points: Départ de Derlusk avec Lucas, pour l'abbaye du Cœur Radieux | Ankhapur : un contrat d'assassinat contre le Père Pascal, déjoué | Fuite d'Ankhapur par les remparts | Route de Saelmur : mages zhentarim sur hippogriffes ; cap sur le Clos
 resume: Le départ de Derlusk, la traversée du Lac de Vapeur, le contrat d'assassinat découvert à Ankhapur et la fuite vers le Clos.
@@ -22,7 +21,7 @@ resume: Le départ de Derlusk, la traversée du Lac de Vapeur, le contrat d'assa
 - **La nuit du sauvetage** : ils tuent les deux tueurs postés devant chez le Père Pascal, le préviennent à travers la porte et fuient la ville par une tour des remparts. Isidoro chute lourdement à la descente.
 - **La route de Saelmur** : leur convoi est attaqué par des **mages zhentarim sur hippogriffes**, protégés contre les flèches. Ils survivent sans vaincre ; Isidoro soigne les blessés.
 
-::: hors-jeu {@mj}
+::: hors-jeu
 L'homme de la proue est le personnage de Thôn. Pour l'autre table, le MJ a réécrit la scène : c'est le personnage de David qui vient lui parler.
 :::
 

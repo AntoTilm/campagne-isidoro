@@ -1,5 +1,4 @@
 ---
-savoir: theodoric isidoro
 titre: Le journal de Vandor
 sous-titre: « Chroniques de l'Ombre et de la Cendre »
 ordre: 6

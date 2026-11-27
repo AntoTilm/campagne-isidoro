@@ -1,9 +1,8 @@
 ---
-savoir: isidoro
 titre: Aventure 2 — De la route du Clos à l'attaque de Saelmur
 sous-titre: Séance du 26 septembre 2026
 ordre: 2
-campagne: Campagne d'Isidoro
+campagne: Table d'Isidoro
 periode: Fin d'hiver 1372 – 20 Ches 1373 CV
 points: Ghlinin : Lucas volé deux fois au Baladin Joyeux | Embuscade d'orques zhentarim avec les génasi de Radagar ; Isidoro tombe | Abbaye du Cœur Radieux : Patricius, Rayana et le visage d'Alcatar dans les vasques | Sur la route : Roland et Nour ; à Saelmur, le père Damino, puis Mirel tué rue des Tanneurs | Fin : pleine lune, un squelette vert dans le ciel, l'attaque de Saelmur commence
 resume: Ghlinin et le Baladin Joyeux, les orques, l'abbaye du Cœur Radieux et ses visions, Roland et Nour, l'hospice de Saelmur, le magicien Mirel de la rue des Tanneurs et le squelette vert dans le ciel.
@@ -68,7 +67,7 @@ Isidoro et Lucas voyagent vers l'abbaye du Cœur Radieux pour éclairer les rêv
 - **Isidoro** (Antoine) : prêtre cloîtré de Lathandre, le Seigneur du Matin, originaire de Derlusk. Niveau 2, domaines Soleil, Force et Connaissance. Méthodique, attaché aux rites et aux écrits exacts.
 - **Lucas** (François) : compagnon d'Isidoro, enfant des villes, joueur et bluffeur, autonome depuis ses 10-12 ans. Proche de Tymora, il découvre Milil pendant la séance.
 - **Équipement d'Isidoro au départ** : masse d'armes lourde, arbalète légère, baguette de soins, quatre rations.
-- **Deux tables** : Thôn et David jouent en parallèle sur la même chronologie. Le MJ garde les dates floues jusqu'à l'attaque de Saelmur, puis jouera jour par jour (voir Notes hors-jeu). {@mj}
+- **Deux tables** : Thôn et David jouent en parallèle sur la même chronologie. Le MJ garde les dates floues jusqu'à l'attaque de Saelmur, puis jouera jour par jour (voir Notes hors-jeu).
 
 ## Étape 1 — L'auberge du Pissenlit Bleu
 
@@ -395,7 +394,7 @@ Isidoro et Lucas partent pour Saelmur, croisent Roland et Nour en chemin, puis p
 **L'enquête de Lucas dans le camp**
 
 - Une autre équipe est passée il y a quelques jours. Cinq hommes portant des écussons de la milice (de Heaume ?) cherchaient la bagarre avec les réfugiés : c'étaient des lycanthropes qui propageaient la maladie.
-- Trois ont été tués, deux se sont échappés. L'équipe est ensuite remontée vers l'abbaye : c'est le groupe de **Roland et Nour**, croisé en route<span data-savoir="mj"> (les personnages de l'autre table)</span>.
+- Trois ont été tués, deux se sont échappés. L'équipe est ensuite remontée vers l'abbaye : c'est le groupe de **Roland et Nour**, croisé en route (les personnages de l'autre table).
 - La femme venue du temple de Derlusk dont parle le père Damino est donc **Nour**, qu'Isidoro a reconnue sur la route.
 
 ## Étape 8 — Saelmur intra-muros et la rue des Tanneurs n°6
@@ -461,7 +460,7 @@ Au moment où Isidoro et Lucas sortent de l'atelier avec leurs documents, l'atta
 
 Le butin, les achats et l'expérience de cette séance sont reportés sur [la fiche d'Isidoro](../isidoro.html#butin-et-finances-de-l-aventure-2). Le pense-bête pour la séance suivante est sur la page [Prochaine séance](../prochaine-seance.html).
 
-## Notes hors-jeu {@mj}
+## Notes hors-jeu
 
 ::: hors-jeu
 Ces informations sont connues des joueurs, pas des personnages.
@@ -507,7 +506,7 @@ Repères pour relire la séance ; les lieux sans équivalent officiel sont des c
 | Famaruth | Égouts de Saelmur | Elfe sauvage, complice d'Alcatar |
 | Roland et Nour | Route de l'abbaye | Aventuriers ; Nour vient du temple de Derlusk |
 | Père El Mundo | Temple d'Oghma, Saelmur | Bibliothécaire |
-| Radagar | Route, puis Saelmur | Chef des génasi<span data-savoir="mj"> ; lycanthrope (hors-jeu)</span> |
+| Radagar | Route, puis Saelmur | Chef des génasi ; lycanthrope (hors-jeu) |
 | Père Patricius | Abbaye | Prêtre de Lathandre, vieille connaissance d'Isidoro venue de Derlusk |
 | Frère Malachie | Abbaye | Grand prêtre de Tyr, intendant |
 | Sœur Aurélia | Abbaye | Prêtresse d'Oghma, interprète des visions |

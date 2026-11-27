@@ -1,6 +1,6 @@
-# Le Registre d'Isidoro
+# Les Lames de Tymora
 
-Site de la campagne D&D 3.5 d'Isidoro, prêtre cloîtré de Lathandre, au Lac de Vapeur (Royaumes Oubliés) : séances, journal, documents de campagne, personnages, lieux, fiche du personnage et règles.
+Site de la campagne D&D 3.5 des Lames de Tymora, au Lac de Vapeur (Royaumes Oubliés), jouée à deux tables : séances, journal d'Isidoro, documents de campagne, personnages, lieux, fiches des héros et règles. Le dépôt garde son nom d'origine (`campagne-isidoro`) pour ne pas changer l'adresse du site.
 
 ## Utilisation
 
@@ -37,27 +37,21 @@ Une remarque.
 :::
 ```
 
-### Le point de vue (qui sait quoi)
+### Deux tables, une campagne
 
-Le sélecteur « Point de vue » du bandeau (Isidoro, Théodoric, Monde, Tout) masque ce que le personnage choisi n'est pas censé savoir. Rien n'est supprimé : la vue « Tout » montre tout. Sans étiquette, une information est commune.
+Le site réunit les deux tables de la campagne des Lames de Tymora (celle de Théodoric, l'ancienne campagne, et celle d'Isidoro) sans filtre : depuis novembre 2026, tout le contenu est commun et il n'y a plus de sélecteur « Point de vue ».
 
-- Une page entière : `savoir: theodoric` dans l'en-tête `---`.
-- Une section : `## Titre {@isidoro}` (jusqu'au titre suivant de même niveau).
-- Une ligne de tableau, un élément de liste ou un paragraphe : `{@theodoric}` en fin de ligne ; plusieurs : `{@isidoro @theodoric}`.
-- Un encadré : `::: hors-jeu {@mj}` ; un bloc neutre : `::: bloc {@mj}`.
-- Un bout de phrase : `<span data-savoir="theodoric">…</span>` (et `data-savoir="…"` dans les pages HTML).
-
-Valeurs : `isidoro`, `theodoric`, `mj` (la vue « Monde » : MJ, hors-jeu, recoupements).
-
-Quand Isidoro apprendra une information jusque-là réservée à Théodoric (par exemple en récupérant les documents des Lames de Tymora), il faut ajouter `@isidoro` aux étiquettes concernées : `savoir: theodoric isidoro` pour un document entier, `{@theodoric @isidoro}` pour une ligne. Rien n'est à réécrire, seulement à réétiqueter.
+- La table de Théodoric est allée plus loin dans le temps (Mintar, 15 Tarsakh 1373) : on date les informations plutôt que de les cacher (« Tient Mintar en Ches 1373. Tué le 15 Tarsakh 1373 »).
+- Ce que les joueurs savent et que les personnages ignorent encore va dans un encadré `::: hors-jeu`, et la liste « savoir de joueur » de `prochaine-seance.md` sert de garde-fou à la table.
+- N'ajoutez plus d'étiquettes `{@isidoro}`, `{@theodoric}`, `{@mj}` ni de `data-savoir` : le build les lit encore pour ne rien casser, mais elles n'ont plus d'effet.
 
 ### Mots-clés cachés de la recherche
 
-`src/contenu/mots-cles.txt` ajoute des mots invisibles sur le site mais trouvés par la recherche : synonymes, termes VO, questions (« combien d'or », « level up »), fautes de dictée (« Akampour », « Timora »). Le mode d'emploi est en tête du fichier. Les mots-clés respectent le point de vue ; à compléter à chaque nouvelle séance.
+`src/contenu/mots-cles.txt` ajoute des mots invisibles sur le site mais trouvés par la recherche : synonymes, termes VO, questions (« combien d'or », « level up »), fautes de dictée (« Akampour », « Timora »). Le mode d'emploi est en tête du fichier ; à compléter à chaque nouvelle séance.
 
 ### Rubriques
 
-Trois rubriques : Séances (les séances, prochaine séance ; le journal d'Isidoro y est rattaché), Le monde (personnages, carte et lieux, chronologie, recoupements, documents de Théodoric), Isidoro (fiche, progression, règles). Une page choisit sa rubrique avec `rubrique:` dans son en-tête ; les onglets sont définis en haut de `src/build.mjs`. Une page qui a déménagé garde son ancienne adresse avec un en-tête `redirection: nouvelle-page.html` (voir `src/contenu/pages/lieux.html`).
+Trois rubriques : La campagne (`rubrique: campagne` : les séances des deux tables, le journal, la prochaine séance), Le monde (`rubrique: monde` : personnages, carte et lieux, chronologie, recoupements, documents), Les héros (`rubrique: heros` : Isidoro, sa progression, les règles, les Lames de Tymora). Si un nouveau héros remplace Isidoro, sa fiche s'ajoute aux onglets des héros. Une page choisit sa rubrique avec `rubrique:` dans son en-tête ; les onglets sont définis en haut de `src/build.mjs`. Une page qui a déménagé garde son ancienne adresse avec un en-tête `redirection: nouvelle-page.html` (voir `src/contenu/pages/lieux.html`).
 
 ### Une séance : l'essentiel, le journal, le déroulé
 
@@ -80,7 +74,7 @@ Les lieux sont la liste de `src/contenu/pages/carte.html` : chaque `<li data-car
 - `data-carte` : `campagne`, `repaire`, `capitale`, `ville`, `ruine`, `region`, `mer` ou `relief` ; pour les comtés de la rive nord, aussi `bourg`, `hameau`, `fort`, `auberge`, `mine`, `site` (lieu marqué d'une croix), `lieudit`, `comte`, `eau` (rivière) et `route` ;
 - `data-x`, `data-y` : la position (le cadre fait 1585 × 1194, soit 1,5 × les pixels de `src/carte/reference.png` ; Saelmur est en 865,5, 921) ;
 - `data-niv` : 1 toujours visible, 2, 3 ou 4 à mesure qu'on zoome, 5 et 6 pour les bourgs puis les hameaux des comtés ;
-- au besoin `data-pos="g|d|h|b"` (côté du nom), `data-rot` (inclinaison en degrés), `data-approx` (position supposée) et `data-savoir`.
+- au besoin `data-pos="g|d|h|b"` (côté du nom), `data-rot` (inclinaison en degrés) et `data-approx` (position supposée).
 
 Le fond illustré (côtes, reliefs, forêts) se régénère avec les scripts de `src/carte/` (voir leur README).
 

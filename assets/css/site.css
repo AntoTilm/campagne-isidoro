@@ -606,88 +606,15 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding:
   .entete h1 { font-size: 2.1rem; }
 }
 
-/* ---------------------------------------------------------------- point de vue (filtre)
-   data-savoir="isidoro | theodoric | mj" : qui connaît l'information. Sans étiquette : commune.
-   La vue choisie (html[data-vue]) masque ce que le personnage n'est pas censé savoir. */
+/* ---------------------------------------------------------------- onglets et outils du bandeau */
+.onglets { max-width: 1240px; margin: 0 auto; padding-left: var(--gouttiere); padding-right: var(--gouttiere); }
 
-:root { --s-isidoro: #B8862E; --s-theodoric: #3F7A8C; --s-mj: #7B62A8; }
-@media (prefers-color-scheme: dark) { :root { --s-isidoro: #E0B25C; --s-theodoric: #7FB6C7; --s-mj: #B7A0E0; } }
-
-html[data-vue="isidoro"] [data-savoir]:not([data-savoir~="isidoro"]),
-html[data-vue="theodoric"] [data-savoir]:not([data-savoir~="theodoric"]),
-html[data-vue="monde"] [data-savoir]:not([data-savoir~="mj"]) { display: none !important; }
-
-/* Page entière réservée à un savoir : un voile remplace le contenu. */
-.voile { display: none; }
-html[data-vue="isidoro"] body[data-savoir-page]:not([data-savoir-page~="isidoro"]) .voile,
-html[data-vue="theodoric"] body[data-savoir-page]:not([data-savoir-page~="theodoric"]) .voile,
-html[data-vue="monde"] body[data-savoir-page]:not([data-savoir-page~="mj"]) .voile { display: block; }
-html[data-vue="isidoro"] body[data-savoir-page]:not([data-savoir-page~="isidoro"]) #contenu > :not(.voile):not(.onglets),
-html[data-vue="theodoric"] body[data-savoir-page]:not([data-savoir-page~="theodoric"]) #contenu > :not(.voile):not(.onglets),
-html[data-vue="monde"] body[data-savoir-page]:not([data-savoir-page~="mj"]) #contenu > :not(.voile):not(.onglets) { display: none; }
-
-.voile, .onglets { max-width: 1240px; margin: 0 auto; padding-left: var(--gouttiere); padding-right: var(--gouttiere); }
-.voile { padding-top: clamp(2rem, 6vw, 3.5rem); padding-bottom: 3rem; }
-.voile > * { max-width: 52ch; }
-.voile__titre { font-family: var(--display); font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin-bottom: .8rem; }
-.voile__bouton {
-  font: inherit; font-family: var(--capitales); font-size: .95rem; cursor: pointer;
-  background: var(--papier-2); color: var(--encre); border: 1px solid var(--filet); border-radius: 4px; padding: .3rem .8rem;
-}
-.voile__bouton:hover { border-color: var(--aurore); color: var(--aurore); }
-
-/* sélecteur « Point de vue » : un menu déroulant compact, à côté de la recherche */
+/* outils du bandeau : la recherche */
 .bandeau__outils { display: flex; align-items: center; gap: .6rem; flex: 0 1 auto; min-width: 0; }
-.vue { position: relative; flex: none; }
-.vue summary {
-  list-style: none; cursor: pointer; user-select: none;
-  display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap;
-  font-family: var(--capitales); font-size: .9rem; line-height: 1.2;
-  color: var(--sur-nuit-doux); border: 1px solid #4A456B; border-radius: 6px; padding: .45rem .7rem;
-}
-.vue summary::-webkit-details-marker { display: none; }
-.vue summary:hover, .vue[open] summary { color: var(--sur-nuit); border-color: var(--sur-nuit-doux); }
-.vue__courante { font-weight: 500; color: var(--or-clair); }
-.vue__fleche { width: .45rem; height: .45rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
-.vue[open] .vue__fleche { transform: translateY(1px) rotate(-135deg); }
-.vue__panneau {
-  position: absolute; right: 0; top: calc(100% + 6px); z-index: 30;
-  width: min(22rem, calc(100vw - 2 * var(--gouttiere)));
-  background: var(--papier); color: var(--encre);
-  border: 1px solid var(--filet); border-radius: 8px; padding: .5rem;
-  box-shadow: 0 18px 40px rgba(15, 14, 26, .35);
-}
-.vue__intro, .vue__compte { margin: .3rem .5rem .5rem; font-size: .88rem; line-height: 1.4; color: var(--encre-douce); }
-.vue__compte { margin: .6rem .5rem .2rem; padding-top: .55rem; border-top: 1px solid var(--filet); font-style: italic; }
-.vue__compte:empty { display: none; }
-.vue__panneau button {
-  display: block; width: 100%; text-align: left; cursor: pointer;
-  font: inherit; color: inherit; background: transparent;
-  border: 0; border-left: 3px solid transparent; border-radius: 4px; padding: .45rem .6rem;
-}
-.vue__panneau button:hover { background: var(--papier-2); }
-.vue__panneau button[aria-pressed="true"] { background: var(--papier-2); border-left-color: var(--aurore); }
-.vue__panneau button b { display: block; font-family: var(--capitales); font-weight: 500; font-size: .98rem; }
-.vue__panneau button[aria-pressed="true"] b { color: var(--aurore); }
-.vue__panneau button span { display: block; font-size: .86rem; line-height: 1.35; color: var(--encre-douce); }
 @media (max-width: 720px) {
   .bandeau__outils { display: contents; }
-  .vue { order: 1; }
-  .vue__titre { display: none; }
   .recherche { order: 2; }
 }
-
-/* lien vers une section masquée par le point de vue */
-.cible-masquee {
-  position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); z-index: 40;
-  display: flex; align-items: center; gap: .6rem; flex-wrap: wrap;
-  width: max-content; max-width: calc(100vw - 2rem);
-  background: var(--nuit); color: var(--sur-nuit); padding: .6rem .7rem .6rem 1rem; border-radius: 8px;
-  box-shadow: 0 12px 30px rgba(15, 14, 26, .4); font-size: .95rem;
-}
-.cible-masquee p { margin: 0; }
-.cible-masquee button { font: inherit; font-family: var(--capitales); font-size: .88rem; cursor: pointer; border-radius: 4px; padding: .2rem .7rem; background: var(--or-clair); color: var(--nuit); border: 0; }
-.cible-masquee .cible-masquee__fermer { background: transparent; color: var(--sur-nuit-doux); font-size: 1.2rem; padding: 0 .4rem; }
 
 /* onglets d'une rubrique */
 .onglets ul { list-style: none; margin: 0; padding: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; border-bottom: 1px solid var(--filet); }
@@ -695,31 +622,7 @@ html[data-vue="monde"] body[data-savoir-page]:not([data-savoir-page~="mj"]) #con
 .onglets a { display: inline-block; padding: .3rem 0 .45rem; font-family: var(--capitales); font-size: 1.02rem; text-decoration: none; color: var(--encre-douce); border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .onglets a:hover { color: var(--aurore); }
 .onglets a[aria-current="page"] { color: var(--encre); border-bottom-color: var(--aurore); }
-.onglets + .page .entete, .onglets + .voile + .page .entete { padding-top: 1.6rem; }
-
-/* vue « Tout » : la provenance devient visible */
-html[data-vue="tout"] [data-savoir] { --s: var(--s-mj); }
-html[data-vue="tout"] [data-savoir~="theodoric"] { --s: var(--s-theodoric); }
-html[data-vue="tout"] [data-savoir~="isidoro"] { --s: var(--s-isidoro); }
-html[data-vue="tout"] [data-savoir~="isidoro"][data-savoir~="theodoric"] { --s: var(--encre-douce); }
-html[data-vue="tout"] section[data-savoir], html[data-vue="tout"] p[data-savoir], html[data-vue="tout"] div[data-savoir],
-html[data-vue="tout"] li[data-savoir]:not(.sommaire li), html[data-vue="tout"] aside[data-savoir]:not(.registre--vision) {
-  box-shadow: inset 3px 0 0 var(--s); padding-left: .8rem;
-}
-html[data-vue="tout"] ul.taches li[data-savoir] { padding-left: 2.4rem; }
-html[data-vue="tout"] ol.registre-liste > li[data-savoir] { padding-left: 3.6rem; }
-html[data-vue="tout"] ul.taches li[data-savoir]::before { left: .7rem; }
-/* la frise garde sa grille : la provenance passe sur le corps seul (sélecteur assez fort pour battre la règle li générale) */
-html[data-vue="tout"] ol.frise > li[data-savoir][data-savoir] { box-shadow: none; padding-left: 0; }
-@media (max-width: 640px) { html[data-vue="tout"] ol.frise > li[data-savoir][data-savoir] { padding-left: 1.8rem; } }
-html[data-vue="tout"] ol.frise > li[data-savoir] .frise__corps { box-shadow: inset 3px 0 0 var(--s); padding-left: 1rem; }
-html[data-vue="tout"] tr[data-savoir] > td:first-child { box-shadow: inset 3px 0 0 var(--s); padding-left: .6rem; }
-html[data-vue="tout"] span[data-savoir] { text-decoration: underline dotted var(--s); text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.provenances { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; list-style: none; padding: 0; margin: .6rem 0 0; font-size: .95rem; }
-.provenances li { margin: 0; padding-left: 1rem; position: relative; }
-.provenances li::before { content: ""; position: absolute; left: 0; top: .3em; width: 4px; height: 1em; background: var(--c); }
-.provenances .p-isidoro { --c: var(--s-isidoro); } .provenances .p-theodoric { --c: var(--s-theodoric); }
-.provenances .p-mj { --c: var(--s-mj); } .provenances .p-deux { --c: var(--encre-douce); }
+.onglets + .page .entete { padding-top: 1.6rem; }
 
 /* bloc neutre étiqueté */
 .bloc-savoir > :last-child { margin-bottom: 0; }

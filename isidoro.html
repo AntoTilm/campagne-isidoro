@@ -1,28 +1,19 @@
 <!doctype html>
-<html lang="fr" data-vue="isidoro">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Isidoro · Le Registre d'Isidoro</title>
+<title>Isidoro · Les Lames de Tymora</title>
 <meta name="description" content="La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiques, compétences, sorts, traits, jeu de rôle et chemin vers le Serviteur radieux.">
-<script>try{var v=localStorage.getItem('registre-vue');if(v==='isidoro'||v==='tout')document.documentElement.setAttribute('data-vue',v);}catch(e){}</script>
-<link rel="stylesheet" href="assets/css/site.css?v=897bab92">
+<link rel="stylesheet" href="assets/css/site.css?v=e58b629a">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
 </head>
 <body class="page-isidoro" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="bandeau">
   <div class="bandeau__haut">
-    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Le Registre d'Isidoro</a>
+    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <details class="vue">
-        <summary aria-label="Point de vue : quelles informations afficher"><span class="vue__titre">Point de vue</span> <b class="vue__courante">Isidoro</b><span class="vue__fleche" aria-hidden="true"></span></summary>
-        <div class="vue__panneau" role="group" aria-label="Point de vue">
-          <p class="vue__intro">Masque ce que le personnage choisi n’est pas censé savoir. Rien n’est supprimé.</p>
-          <button type="button" data-choisir-vue="isidoro" aria-pressed="false"><b>Isidoro</b><span>Ce que sait Isidoro : ses séances, son journal, ses visions.</span></button><button type="button" data-choisir-vue="tout" aria-pressed="false"><b>Tout</b><span>Tout afficher, avec la provenance de chaque information.</span></button>
-          <p class="vue__compte" aria-live="polite"></p>
-        </div>
-      </details>
       <div class="recherche" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
@@ -30,10 +21,10 @@
       </div>
     </div>
   </div>
-  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html">Séances</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html" aria-current="page">Isidoro</a></li></ul></nav>
+  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html">La campagne</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html" aria-current="page">Les héros</a></li></ul></nav>
 </header>
 <main id="contenu">
-<nav class="onglets" aria-label="Isidoro"><ul><li><a href="isidoro.html" aria-current="page">Fiche</a></li><li><a href="progression.html">Progression</a></li><li><a href="regles.html">Règles</a></li></ul></nav>
+<nav class="onglets" aria-label="Les héros"><ul><li><a href="isidoro.html" aria-current="page">Isidoro</a></li><li><a href="progression.html">Progression</a></li><li><a href="regles.html">Règles</a></li><li><a href="lames-de-tymora.html">Les Lames de Tymora</a></li></ul></nav>
 <div class="page"><div class="entete"><h1>Isidoro</h1><p class="entete__sous">Prêtre cloîtré de Lathandre, fils du Père Théodoro de Derlusk.</p></div><p class="chapeau">Un érudit de 24 ans qui n’avait jamais quitté son monastère. Il corrige ce qui est inexact, sépare ce qu’on sait de ce qu’on suppose, et rêve depuis des années d’un elfe d’or qui relève les morts.</p>
 <h2 id="identite">Identité</h2>
 <div class="tableau"><table><tbody><tr><td>Joueur</td><td>Antoine</td></tr><tr><td>Race et alignement</td><td>Humain, neutre bon</td></tr><tr><td>Classe</td><td>Prêtre cloîtré (<em>Arcanes Exhumés</em> p. 56-57), niveau 3 depuis le 21 Ches 1373 ; vers 5 200 XP selon Antoine (à vérifier sur la fiche)</td></tr><tr><td>Âge</td><td>24 ans</td></tr><tr><td>Origine</td><td>Derlusk, Royaumes Frontaliers, rive sud-est du Lac de Vapeur</td></tr><tr><td>Divinité</td><td>Lathandre, au sein de la Confrérie du Soleil Glorieux, qui tient Lathandre pour Amaunator revenu</td></tr><tr><td>Domaines</td><td>Soleil, Force, Connaissance</td></tr><tr><td>Langues</td><td>Shaarien, néthérisien (appris de son père), chondathan</td></tr><tr><td>Compagnon</td><td><a href="personnages.html#la-compagnie-d-isidoro">Lucas « El Tiempo »</a>, joué par François</td></tr></tbody></table></div>
@@ -89,7 +80,7 @@
 <h2 id="la-famille">La famille</h2>
 <ul><li><strong>Le père, Père Théodoro</strong> : ancien fouilleur de ruines néthérisiennes pour un commanditaire, devenu prêtre du temple de Lathandre de Derlusk ; il a appris le néthérisien à son fils, veut qu’il parte et a payé la traversée. Pour qui fouillait-il ? La question reste ouverte (Château-Suif, Ménestrels, collectionneur sembien…).</li><li><strong>La mère</strong> : maternelle, veut le garder près d’elle ; seize ans de désaccord poli avec le père.</li><li><strong>Lucas</strong> : fils d’Antonio, l’ancien compagnon de fouille du père.</li></ul>
 <h2 id="les-reves">Les rêves</h2>
-<ul><li>Des cauchemars récurrents d’une divinité qui relève les morts : Velsharoon<span data-savoir="theodoric">, dont Alcatar est l’Élu</span>.</li><li>Ils commencent l’année de l’ascension de Velsharoon (1368 CV selon les chroniques).</li><li>À 8 ans, ses parents lui expliquent que ce n’est pas une maladie mais un message divin. Le père en tire qu’il faut <strong>savoir</strong> ; la mère, qu’il faut <strong>protéger</strong>.</li><li>À l’abbaye du Cœur Radieux, Isidoro voit enfin le visage de ses rêves : <a href="personnages.html#alcatar-et-les-siens">Alcatar</a>.</li><li>Le MJ autorise explicitement la petite contradiction de dates (1368, 8 ans, 24 ans, campagne en 1373) : raconter par âges, pas par dates.</li></ul>
+<ul><li>Des cauchemars récurrents d’une divinité qui relève les morts : Velsharoon, dont Alcatar est l’Élu.</li><li>Ils commencent l’année de l’ascension de Velsharoon (1368 CV selon les chroniques).</li><li>À 8 ans, ses parents lui expliquent que ce n’est pas une maladie mais un message divin. Le père en tire qu’il faut <strong>savoir</strong> ; la mère, qu’il faut <strong>protéger</strong>.</li><li>À l’abbaye du Cœur Radieux, Isidoro voit enfin le visage de ses rêves : <a href="personnages.html#alcatar-et-les-siens">Alcatar</a>.</li><li>Le MJ autorise explicitement la petite contradiction de dates (1368, 8 ans, 24 ans, campagne en 1373) : raconter par âges, pas par dates.</li></ul>
 <h2 id="les-traits">Les traits</h2>
 <p><span class="statut statut--maison">règle maison</span> Chaque déclenchement d’un trait rapporte de l’expérience, le double pour la version difficile. À ne pas confondre avec les traits des <em>Arcanes Exhumés</em> (p. 87), un tout autre système.</p>
 <div class="tableau"><table><thead><tr><th scope="col">Trait</th><th scope="col">Déclencheur</th><th scope="col">Version difficile</th></tr></thead><tbody><tr><td>La Correction (acquis)</td><td>Rectifier toute information inexacte</td><td>Sans jet de Connaissances</td></tr><tr><td>La Première Fois (recommandé)</td><td>Découvrir une chose banale avec la mauvaise référence livresque</td><td>Citer le texte fautif et admettre à voix haute qu’il était faux</td></tr><tr><td>Le Doute Accepté (recommandé)</td><td>Agir sur une information invérifiable, sur la seule parole de quelqu’un</td><td>Le reconnaître publiquement après coup</td></tr></tbody></table></div>
@@ -108,9 +99,9 @@
 <ul><li>Vitalité sacrée : coût en tentatives et durée (<em>Libris Mortis</em> p. 25 et suivantes).</li><li>Le nom VF de l’arme courante à deux mains avec allonge (<em>Manuel des Joueurs</em> p. 116, table 7-5).</li><li>La région à choisir pour les dons régionaux, et l’accès au néthérisien comme langue morte.</li></ul></div>
 </main>
 <footer class="pied">
-  <p>Campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et sa table ; généré par <code>src/build.mjs</code>.</p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="assets/js/site.js?v=aeed1927"></script>
+<script src="assets/js/site.js?v=065e1c6f"></script>
 </body>
 </html>

@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Journal d'Isidoro — Aventure 4
 sous-titre: La belladone de Saelmur, 24 et 25 Ches de l'an 1373 des Vaux
 ordre: 4

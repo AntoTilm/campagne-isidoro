@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Les carnets de Mirel
 sous-titre: « Les carnets de cuir noir de Mirel d'Alvarin »
 ordre: 11

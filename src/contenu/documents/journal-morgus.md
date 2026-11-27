@@ -1,5 +1,4 @@
 ---
-savoir: isidoro
 titre: Le journal de Morgus
 sous-titre: « Le Registre d'os et de sang : chroniques de Morgus »
 ordre: 12
