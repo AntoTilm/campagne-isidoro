@@ -1,11 +1,11 @@
 ---
-savoir: theodoric
+savoir: theodoric isidoro
 titre: L'histoire d'Alcatar, par deux inquisiteurs
 sous-titre: « Les chroniques inquisitrices » des Pères Dreadnis et Barthélemy
 ordre: 5
 auteur: Père Dreadnis (vol. I), puis Père Barthélemy l'Austère (vol. II et III), inquisiteurs de Baine
 periode: 1355 – 1371 CV
-provenance: Rapports chiffrés envoyés à Château-Zhentil, puis transférés aux archives secrètes de Teldorn à Mintar.
+provenance: Rapports chiffrés envoyés à Château-Zhentil, puis transférés aux archives secrètes de Teldorn à Mintar. À la table d'Isidoro, Nour et Roland les remettent à Isidoro et Lucas à la Pinte sans Fond (aventure 4).
 regard: Ennemis d'Alcatar puis alliés ; Barthélemy éprouve pour lui une amitié qu'il avoue.
 pdf: chroniques-dreadnis-barthelemy.pdf
 resume: D'où vient Alcatar, comment il est devenu l'Élu de Velsharoon et comment il a livré Manshoon à Fzoul.

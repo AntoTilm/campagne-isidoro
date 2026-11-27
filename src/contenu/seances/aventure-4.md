@@ -33,7 +33,7 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 - **Le procès** : au camp, Isidoro empoigne le marchand. Devant le seigneur de Trèfleure (?), il plaide qu'on leur a vendu autre chose que ce qu'ils avaient demandé, au péril des milliers de vies qui attendaient la belladone. Le marchand est reconnu coupable de dol : remboursement et dédommagement.
 - **La belladone** est remise au **père Damino**.
 - **Le 25 Ches, le maréchal** : leurs renseignements sur la caserne de Heaume aideront l'assaut. Il leur demande ensuite de repérer un bastion tenu par l'ennemi (voir plus bas).
-- **La Pinte sans Fond** : Théodoric y a laissé le **journal de Vandor** ; Nour et Roland, une copie du carnet d'Urth et une **histoire de Velsharoon** écrite à Thay, qu'ils ont négociée à l'enclave thayenne.
+- **La Pinte sans Fond** : Théodoric y a laissé le **journal de Vandor** ; Nour et Roland, une copie du carnet d'Urth et une **histoire de Velsharoon** écrite à Thay, qu'ils ont négociée à l'enclave thayenne. Ils leur remettent aussi trois documents de Mintar : les **chroniques de Teldorn Sombrespoir**, celles des inquisiteurs **Dreadnis et Barthélemy**, et le **mandat** par lequel Teldorn engage le Trône de Fer.
 
 **Ce que l'on sait désormais**
 
@@ -42,6 +42,7 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 - **Le prisonnier de Kzelter** : le fils de ce traqueur, un jeune prêtre d'Amaunator, orphelin élevé à Derlusk, est enfermé dans l'ancienne cellule de Morgus. Le mohrg voulait en faire une momie consciente, emmurée sous la bibliothèque d'Oghma.
 - **Les Corvath** : un pli signé « F. », d'un lieutenant d'Alcatar infiltré au Zhentarim, ordonnait à Famaruth d'exterminer cette famille marchande, l'un des siens ayant volé un bien d'Alcatar. Le pli est arrivé chez Mirel avec un livre néthérisse sur les puits d'ombres.
 - **Velsharoon selon Thay** : un Magicien Rouge renégat qui a défié Szass Tam, puis volé les carnets de Talos et siphonné sa tempête en 1368 pour devenir dieu ; il doit sa survie à Azouth et à Mystra, et Talos réclame toujours son dû. Voir [Velsharoon selon Thay](../documents/velsharoon-thay.html).
+- **Les documents de Mintar** : [Teldorn](../documents/chroniques-teldorn-sombrespoir.html) raconte la conquête de Mintar, la trahison des Bridgestone, son pacte avec Alcatar et le convoi blindé qui emporte le phylactère d'Alcatar vers Fzoul ; [Dreadnis et Barthélemy](../documents/chroniques-dreadnis-barthelemy.html) retracent les origines d'Alcatar et son pacte avec Fzoul ; par le [mandat](../documents/mandat-trone-de-fer.html), Teldorn paie en secret le Trône de Fer pour piller ce convoi.
 - **La vision de Lucas** : la forteresse de la falaise, où ils descendaient en rappel, portait les étendards de **Kzelter**.
 - **Saelmur** : la caserne de Heaume est le quartier général des Bainiens et du Zhentarim (environ 500 hommes, des ateliers, trois catapultes). Patrouilles d'une dizaine d'hommes, torches levées. La ville est plus vide qu'attendu.
 - **Le phare** : Caïus (?) et un compagnon y tiennent un petit bastion avec des soldats regroupés sur les docks ; le camp va attaquer pour les rejoindre.
@@ -58,7 +59,7 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 - **Avant l'attaque, depuis le rempart** : Isidoro avait vu de loin l'elfe d'or sur les ruines du temple de Torm, entouré des têtes d'une quinzaine de paladins et de trois prêtres.
 :::
 
-**Où l'on s'est arrêté** : à la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, gagnée après le 25 Ches 1373 CV (jour exact à confirmer). Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d'Urth et reçu de Nour et Roland l'histoire de Velsharoon écrite à Thay. Le maréchal attend d'eux un repérage discret du bastion avant le rendez-vous de Bridgestone. Deux fils de vision restent ouverts.
+**Où l'on s'est arrêté** : à la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, gagnée après le 25 Ches 1373 CV (jour exact à confirmer). Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d'Urth et reçu de Nour et Roland l'histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d'eux un repérage discret du bastion avant le rendez-vous de Bridgestone. Deux fils de vision restent ouverts.
 
 **Bilan** : Isidoro a joué la séance au **niveau 4** ; Lucas y est passé après le combat contre Morgus. XP de rencontres (300 pour la maison de Mirel, les goules, Morgus, la patrouille bluffée) et de traits (marchandage, procès, consignation des informations) : montants à reporter sur la fiche.
 :::
@@ -199,6 +200,12 @@ Ils remontent vers le nord, sans escorte et sans rencontre. La Pinte sans Fond e
 - **Le carnet d'Urth** : Nour et Roland y ont laissé une copie du carnet ; Isidoro a l'original. L'original est un livre magique : son encre résiste au feu, au froid, à l'acide et à l'eau ; il n'est pas piégé. Dans la copie, un nom a été gratté : dans l'original, c'est **Faeltar**.
 - **L'anachronisme** : le carnet fait venir Faeltar à Qurth à la fin de 1372 ; le journal de Vandor le dit exécuté en 1371, sa tête présentée.
 - **Velsharoon selon Thay** : Nour et Roland ont aussi laissé à Isidoro et Lucas une histoire de Velsharoon écrite par un scribe de Thay et annotée par Szass Tam, qu'ils ont négociée à l'enclave thayenne. Voir [Velsharoon selon Thay](../documents/velsharoon-thay.html).
+- **Les documents de Mintar** : Nour et Roland leur remettent aussi [les chroniques de Teldorn Sombrespoir](../documents/chroniques-teldorn-sombrespoir.html), [celles des inquisiteurs Dreadnis et Barthélemy](../documents/chroniques-dreadnis-barthelemy.html) et [le mandat du Trône de Fer](../documents/mandat-trone-de-fer.html).
+
+::: hors-jeu {@mj}
+Dans la campagne de Théodoric, ces trois documents sont pris à Mintar le 15 Tarsakh 1373 et apparaissent ce jour-là à la Pinte sans Fond, avec Kismet. À la table d'Isidoro, Nour et Roland les remettent dès la fin de Ches.
+:::
+
 - **Le journal de Vandor** : Vandor tenait Faeltar, le bras droit d'Alcatar, pour un traître, et rivalisait avec lui pour les faveurs d'Alcatar. Alcatar voulait effacer qu'il avait été prêtre de Myrkul et faire voir Velsharoon partout. Il est revenu avec la tête de Faeltar, a envoyé Vandor dans le sud, et a fait transporter un cercueil par un membre de l'Académie dans un sac sans fond : Mirel et Morgus.
 - **Histoire** (Connaissances 26, folklore local 22) : il y a deux ans, au moment où la tête fut montrée, éclata la **guerre des clones de Manshoon** : tous ses clones se réveillèrent à la fois, chacun se croyant le maître du Zhentarim. Dans la même période, **Fzoul Chembryl**, l'Élu de Baine, prit le pouvoir et fit du Zhentarim l'instrument des Bainiens ; un clone de Manshoon est devenu son second. Une tête de clone pour Faeltar ? C'est une hypothèse. Les Bainiens ont en tout cas beaucoup payé pour l'attaque de Saelmur : une quarantaine de baguettes, à 10 000 po au moins chacune.
 

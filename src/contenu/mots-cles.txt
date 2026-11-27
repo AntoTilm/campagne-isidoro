@@ -678,16 +678,16 @@ plan d'attaque, commando, infiltration, vin, tonneaux, docks, égouts, puits, ch
 [documents/journal-jerome-bridgestone.html] @theodoric
 Jérôme, Pont de Fer, trahison, régent, Xvim, tentatives d'assassinat, Théodoric, ogres, orques, baguettes, coffres vidés, chute de Saelmur, comte du Clos, abbaye, incendie, Peter, hippogriffes
 
-[documents/chroniques-teldorn-sombrespoir.html] @theodoric
+[documents/chroniques-teldorn-sombrespoir.html] @isidoro @theodoric
 Teldorn, chroniques, vicaire, conquête de Mintar, Kzelter, Bridgestone, Scyllua, elfe d'or, Shaar, Main Noire, Derlusk, espion, sceptre de fer, pacte de Saelmur, silos, fiasco, haine télépathique, phylactère, convoi blindé
 
-[documents/chroniques-dreadnis-barthelemy.html] @theodoric
+[documents/chroniques-dreadnis-barthelemy.html] @isidoro @theodoric
 inquisiteurs, Dreadnis, Barthélemy, Roc Noir, origines d'Alcatar, Lunargent, Alustriel, Sombre Académie, Monts Nethéres, Île Noire, collier de la harpe, Château-Suif, cartographie, Néthéril, Velsharoon, Fzoul, Manshoon, clones
 
-[documents/journal-vandor.html] @theodoric
+[documents/journal-vandor.html] @isidoro @theodoric
 Vandor, vampire, Hauterive, Faucon, Malakor, Élysia, Faeltar, portail, trahison, Loge de l'Ossement, Talos, bibliothèque néthérisienne, Pénombre, Saelmur, rats, baguettes, sac de Saelmur, Lady Isolda, égouts
 
-[documents/mandat-trone-de-fer.html] @theodoric
+[documents/mandat-trone-de-fer.html] @isidoro @theodoric
 mandat, saisie, convoi noir, Trône de Fer, Conseil des Scribes, phylactère, Magiciens Rouges, trahison de Teldorn
 
 [documents/notes-de-bern.html] @theodoric

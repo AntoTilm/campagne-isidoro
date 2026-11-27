@@ -1,12 +1,12 @@
 ---
-savoir: theodoric
+savoir: theodoric isidoro
 titre: Mandat de saisie du convoi noir
 sous-titre: « Document secret : mandat de saisie et d'interception du convoi noir »
 ordre: 7
 auteur: Teldorn Sombrespoir, vicaire de Mintar
 destinataire: Le Conseil des Scribes, cartel du Trône de Fer
 periode: Ches 1373 CV
-provenance: Retrouvé dissimulé dans les doubles-fonds du bureau de Teldorn, à Mintar.
+provenance: Retrouvé dissimulé dans les doubles-fonds du bureau de Teldorn, à Mintar. À la table d'Isidoro, Nour et Roland le remettent à Isidoro et Lucas à la Pinte sans Fond (aventure 4).
 regard: Ennemi, écrit de sa main. Contredit sa propre chronique sur le sort du phylactère.
 pdf: mandat-trone-de-fer.pdf
 resume: Teldorn engage le Trône de Fer pour piller le convoi qui emporte le phylactère d'Alcatar vers Fzoul.
