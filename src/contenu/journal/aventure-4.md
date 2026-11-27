@@ -1,22 +1,30 @@
 ---
 savoir: isidoro
 titre: Journal d'Isidoro — Aventure 4
-sous-titre: La belladone de Saelmur, 21 et 22 Ches de l'an 1373 des Vaux
+sous-titre: La belladone de Saelmur, 24 et 25 Ches de l'an 1373 des Vaux
 ordre: 4
-periode: 21 – 23 Ches 1373 CV
+periode: 24 – 25 Ches 1373 CV, puis la Pinte sans Fond
 aventure: Aventure 4
-resume: Les notes de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le nom de Faeltar et les nouvelles du Nord.
+resume: Les carnets de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le journal de Morgus, le nom de Faeltar, Velsharoon vu de Thay et les nouvelles du Nord.
 ---
 
 **Prêtre cloîtré d'Amaunator-Lathandre, fils du Père Théodoro de Derlusk**
 
-*Nuit du 21 au 22 Ches, an 1373 des Vaux — Quatrième fragment, commencé à la Pinte sans Fond, au sud du Clos. Mes mains sentent encore la belladone.*
+*24 et 25 Ches, an 1373 des Vaux — Quatrième fragment, écrit à la Pinte sans Fond, au sud du Clos. Mes mains sentent encore la belladone.*
 
-## Ce que disaient les papiers de Mirel
+## Ce que disaient les carnets de Mirel
 
-Avant de rentrer dans Saelmur, j'ai lu les notes de Mirel. Je m'étais demandé, en voyant son teint, d'où venait ce magicien : il avait la peau des gens du Nord, pâle comme un parchemin neuf, quand nous autres, au bord du Lac de Vapeur, avons tous un peu de soleil sur le visage. Il venait de Lunargent. Il étudiait dans une école récente, ouverte à tous les magiciens qui veulent se spécialiser : la Sombre Académie. On l'a fondée, écrit-il, sous l'impulsion d'Alcatar.
+Nous sommes rentrés dans Saelmur la nuit du 24, plus tard que je ne l'avais écrit. Avant de partir, j'avais lu les notes de Mirel ; à la Pinte sans Fond, j'ai lu ses carnets d'un bout à l'autre.
 
-Mirel est descendu vers le sud avec un cercueil dans un sac sans fond, et une seule consigne : le déposer dans les égouts de Saelmur. Il a fait halte à Kzelter, où il avait de bons amis, et c'est là qu'Alcatar lui a donné ses dernières instructions. En paiement, l'elfe lui enseignait ce que l'Académie n'enseigne pas. J'ai pensé à mon père, qui m'a appris que le savoir se mérite et ne s'achète pas. Mirel l'a acheté. Je sais désormais à quel prix, et ce n'est pas lui qui l'a payé.
+Je m'étais demandé, en voyant son teint, d'où venait ce magicien : il avait la peau des gens du Nord, pâle comme un parchemin neuf, quand nous autres, au bord du Lac de Vapeur, avons tous un peu de soleil sur le visage. Il venait de Lunargent, où il disséquait des ivrognes dans la cave d'une tannerie en se croyant savant. Il appartenait à un cercle de nécromanciens cachés, la Sombre Académie. Alcatar y est entré il y a cinq ans, l'a pris en main, puis il est monté en plein jour au palais de Dame Alustriel. Depuis, la nécromancie est tolérée à Lunargent, et l'Académie a pignon sur rue.
+
+Alcatar a choisi Mirel pour préparer Saelmur. À Kzelter, un Sombrespoir lui a remis un coffre d'or et un sac sans fond, et dans ce sac il a fait entrer en ville le monstre dont je parle plus loin. Avec cet or, il a racheté toute la belladone de la région. Avec du vin et un somnifère, il a endormi des journaliers qui le remerciaient en pleurant de sa générosité, puis il les a livrés à Famaruth par la grille de sa cave.
+
+Le plus terrible n'est pas là. Mirel se croyait du bon côté. Alcatar lui avait dit que Talos exigeait la destruction d'une ville, que les prophéties d'Alaundo désignaient Saelmur, qu'un dragon rouge la brûlerait de toute façon au printemps, et qu'en frappant le premier il laissait aux habitants le temps de fuir. Un mal nécessaire, écrivait Mirel. J'ai pensé à mon père, qui m'a appris que le savoir se mérite et ne s'achète pas. Mirel l'a acheté. Je sais désormais à quel prix, et ce n'est pas lui qui l'a payé.
+
+Il lisait le courrier des autres, et c'est par lui que j'ai compris le livre d'Urth. Il est arrivé chez Mirel deux jours avant l'attaque, avec un pli signé « F. » qui ordonnait à Famaruth d'exterminer une famille marchande de Saelmur, les Corvath, parce que l'un d'eux avait volé Alcatar. Mirel a gardé le livre par vanité, pour le copier avant de le remettre. Sa vanité me l'a laissé. Je porte donc un livre pour lequel une famille entière devait mourir, et je ne sais pas si elle est morte.
+
+Ses dernières lignes datent du soir où nous sommes entrés chez lui. Il entendait des pas lourds dans la rue et pensait que c'étaient les derniers réfugiés qu'il avait convoqués. C'étaient peut-être les nôtres.
 
 ## Sur la grève
 
@@ -28,21 +36,21 @@ Il y avait aussi Nour, une moine du temple de Derlusk, pieds nus dans le froid c
 
 ## L'eau
 
-Je ne sais pas nager. Je le savais en entrant dans l'eau, presque nu, toutes mes affaires roulées dans le sac sans fond. L'eau d'hiver vous serre la poitrine avant même qu'on ait fait trois brasses. À mi-chemin de la barque, j'ai bu, j'ai voulu remonter et je n'ai pas pu. Je ne sais toujours pas ce qui m'a rendu l'air. J'ai fini accroché à une barque retournée, que Lucas a poussée entre les débris jusqu'aux docks, et je n'ai pas eu honte de ma prière.
+Je ne sais pas nager. Je le savais en entrant dans l'eau, presque nu, toutes mes affaires roulées dans le sac sans fond. L'eau d'hiver vous serre la poitrine avant même qu'on ait fait trois brasses. À mi-chemin de la barque, j'ai bu, j'ai voulu remonter et je n'ai pas pu. Je ne sais toujours pas ce qui m'a rendu l'air. J'ai fini accroché à une barque retournée, que Lucas a poussée entre les débris, dans le sillage d'une patrouille qui rentrait au port, et je n'ai pas eu honte de ma prière.
 
 Les docks de Saelmur sont un cimetière de navires. Des mâts sortent de l'eau partout, comme des arbres morts. Parmi les épaves gît un grand navire de guerre de Mintar, la ville qui avait le plus grand chantier du Lac. Sur les quais, les morts de toutes les bannières : Tyriens, gardes de Heaume, soldats de Torm, Zhentarim, et ce qui reste des nécrophages. Beaucoup avaient été soufflés par les rats, en morceaux. Au loin, des créatures à griffes achevaient d'autres combattants avant de rentrer dans l'ombre.
 
-Dans une maison du port, nous avons voulu nous changer dans le noir. Un rat est venu. Nous l'avons fait sortir, et je l'ai renvoyé à l'abri d'un mur : la façade a sauté, et une pierre est venue me frapper la main, celle qui tient mon symbole. Puis nous avons pris les cottes de mailles de deux Zhentarim morts. J'ai caché le soleil de Lathandre contre mon bras, sous la maille de l'ennemi. Je ne m'étais jamais déguisé. Lucas, lui, avait l'air d'être né sous cette livrée.
+Dans une maison du port, nous avons voulu nous changer dans le noir. Un rat est venu. Nous l'avons fait sortir, et je l'ai renvoyé à l'abri d'un mur : toute une aile de la maison s'est effondrée, et une pierre est venue me frapper la main, celle qui tient mon symbole. Nous avons tiré nos affaires des gravats, jusqu'à la dernière. Puis nous avons pris les cottes de mailles de deux Zhentarim morts. J'ai caché le soleil de Lathandre contre mon bras, sous la maille de l'ennemi. Je ne m'étais jamais déguisé. Lucas, lui, avait l'air d'être né sous cette livrée.
 
 ## Les goules
 
 La ville était plus vide que je ne l'avais craint, et c'était pire. Plus d'explosions, quelques cris, des bruits de lutte sous les pavés. Au détour d'une ruelle, un tas de cadavres s'est mis à bouger. Des goules : ceux qui ont aimé le goût de la chair humaine reviennent, dit-on, sous cette forme. J'ai levé mon symbole.
 
-Ce n'était pas comme la nuit précédente. La lumière est venue d'un coup, plus forte que je ne l'avais jamais sentie, et six d'entre elles se sont défaites en poussière, dont certaines que nous n'avions même pas vues. J'ai compris que le Seigneur du Matin ne m'avait pas abandonné quand mes renvois échouaient : il attendait que j'en sois digne, ou que j'en aie besoin. Je ne sais pas lequel des deux. Je l'en ai remercié dans la ruelle même.
+Ce n'était pas comme la nuit de l'attaque. La lumière est venue d'un coup, plus forte que je ne l'avais jamais sentie, et six d'entre elles se sont défaites en poussière, dont certaines que nous n'avions même pas vues. J'ai compris que le Seigneur du Matin ne m'avait pas abandonné quand mes renvois échouaient : il attendait que j'en sois digne, ou que j'en aie besoin. Je ne sais pas lequel des deux. Je l'en ai remercié dans la ruelle même.
 
 ## La maison de Mirel
 
-Derrière la maison de Mirel, deux formes se tenaient dans l'ombre. Je les ai renvoyées de loin : c'étaient des nécrophages, avec des rats morts à leurs pieds. Tout a explosé ensemble, et la moitié de la façade, haute comme trois hommes, s'est effondrée dans un nuage de poussière. À l'intérieur, d'autres rats, une autre explosion, et la maison s'est mise à tomber sur nous. Une poutre allait me prendre quand Lucas m'a tiré en arrière. Je lui dois la vie pour la deuxième fois en deux nuits, et il ne m'a pas laissé le remercier.
+Derrière la maison de Mirel, deux formes se tenaient dans l'ombre. Je les ai renvoyées de loin : c'étaient des nécrophages, avec des rats morts à leurs pieds. Tout a explosé ensemble, et la moitié de la façade, haute comme trois hommes, s'est effondrée dans un nuage de poussière. À l'intérieur, d'autres rats, une autre explosion, et la maison s'est mise à tomber sur nous. Une poutre allait me prendre quand Lucas m'a tiré en arrière. Je lui dois la vie pour la deuxième fois en quatre nuits, et il ne m'a pas laissé le remercier.
 
 La porte de la cave était ensevelie sous l'escalier. Nous avons percé les marches au pied de biche, cachés le temps qu'une patrouille fouille les décombres, puis nous sommes descendus avec nos torches.
 
@@ -56,7 +64,7 @@ Je ne raconterai pas tout le combat. Sa langue m'a touché et j'ai senti mes mem
 
 Il s'appelait Morgus. Il faisait le lien entre les nécrophages et Mirel. Et Mirel lui livrait des vivants. Des esclaves, quatre ici, cinq là, notés comme on note des sacs de farine. J'ai fait le compte : une bonne centaine. Les nécrophages qui sont montés de cette cave la nuit de l'attaque avaient été des hommes, vendus par un magicien qui n'avait pas besoin d'argent. Je les ai renvoyés sans savoir qui ils étaient. Je ne le saurai jamais.
 
-Le plus étrange est que ce monstre avait ses scrupules : il refusait de faire d'autres mohrgs, et trouvait stupide qu'Alcatar veuille multiplier les morts. Il avait un ami, un autre mohrg, à Kzelter, lié à un vampire nommé Vandor. Même les morts-vivants ont leurs querelles d'orgueil. Cela ne me console pas.
+Il tenait aussi un journal. Je l'ai emporté, et je l'ai lu à la Pinte sans Fond ; j'en parle plus loin.
 
 Nous avons vidé un tonneau dans le sac sans fond et écrasé les deux autres dans des sacs de toile. Chacun de nous a remonté l'escalier avec un ballot de belladone sur le dos, comme deux colporteurs.
 
@@ -68,7 +76,9 @@ Puis nous avons longé le grand temple de Torm. Je l'ai senti avant de le voir. 
 
 ## La catapulte
 
-La caserne de Torm est devenue le repaire de l'ennemi : des centaines d'hommes, des ateliers, des lumières, et trois catapultes rangées contre un mur. Notre plan, je l'écris tel quel pour que la postérité en juge : sortir une catapulte, la tourner vers les remparts, l'armer et nous faire lancer par-dessus.
+La caserne de Heaume est devenue le repaire de l'ennemi : des centaines d'hommes, des ateliers, des lumières, et trois catapultes rangées contre un mur. Notre plan, je l'écris tel quel pour que la postérité en juge : sortir une catapulte, la tourner vers les remparts, l'armer et nous faire lancer par-dessus.
+
+Nos cottes zhentarim n'y valaient plus rien : dans cette caserne, on porte les couleurs de Baine. À la relève de la garde, nous avons passé le mur et volé deux uniformes. Deux fois dans la même nuit, j'ai porté la livrée de l'ennemi.
 
 Le Seigneur du Matin m'a donné la force, et un sort m'a donné la taille : grand comme deux hommes, j'ai sorti la catapulte et je l'ai armée seul, pendant que Lucas racontait aux gardes qu'il avait parié sur la force de son camarade. Deux d'entre eux sont venus voir de plus près. Nous avons sauté dans la cuillère, et la nuit nous a pris.
 
@@ -82,7 +92,7 @@ Je l'ai saisi. On nous a menés devant le seigneur de Trèfleure. J'ai rappelé 
 
 Le marchand a été reconnu coupable. Il doit nous rembourser, et payer le double. Je n'en veux rien. Je voulais qu'on sache que cet homme ment, et qu'il ne mette plus de vies en danger.
 
-Au matin, nous avons remis la belladone au père Damino. Le sac sans fond en gardera longtemps l'odeur. Lucas grimace. Moi, je trouve que c'est l'odeur des vies qu'on vient de sauver.
+Au matin, nous avons remis la belladone au père Damino, à qui nous avions confié Isola avant de partir. Le sac sans fond en gardera longtemps l'odeur. Lucas grimace. Moi, je trouve que c'est l'odeur des vies qu'on vient de sauver.
 
 ## Le maréchal
 
@@ -94,22 +104,38 @@ Il nous a dit enfin que les incendies de la nuit avaient dévoré les réserves 
 
 ## La Pinte sans Fond
 
-La Pinte sans Fond est encore en travaux, et sent la sciure fraîche. Théodoric y avait laissé ce qu'il avait promis : le journal d'un vampire, Vandor, qu'il a presque terrassé. Nour et Roland, eux, y avaient laissé une copie du livre d'Urth.
+La Pinte sans Fond est encore en travaux, et sent la sciure fraîche. Théodoric y avait laissé ce qu'il avait promis : le journal d'un vampire, Vandor, qu'il a presque terrassé. Nour et Roland, eux, y avaient laissé une copie du livre d'Urth, et un autre livre, rapporté de l'enclave thayenne.
 
 J'ai posé la copie à côté de mon original. L'original est un livre magique : son encre ne craint ni le feu, ni l'eau, ni l'acide. Dans la copie, quelqu'un a gratté un nom. Dans l'original, on le lit encore : Faeltar. Or le livre d'Urth fait venir ce Faeltar à Qurth à la fin de l'an passé, et le journal de Vandor le dit exécuté par Alcatar l'année d'avant, sa tête montrée à tous. Un mort qui voyage.
 
-Je me suis souvenu de ce que tout le monde a entendu il y a deux ans : les clones de Manshoon, réveillés tous ensemble, chacun se croyant le maître du Réseau Noir, et le Zhentarim tombé aux mains de Fzoul Chembryl, l'Élu de Baine, avec l'un de ces clones pour second. Une tête coupée ne prouve rien quand un homme peut avoir plusieurs corps. Ce n'est qu'une hypothèse, mais je n'aime pas la façon dont les dates s'emboîtent. Et Baine a payé cher la chute de Saelmur.
+Je me suis souvenu de ce que tout le monde a entendu il y a deux ans : les clones de Manshoon, réveillés tous ensemble, chacun se croyant le maître du Réseau Noir, et le Zhentarim tombé aux mains de Fzoul Chembryl, l'Élu de Baine, avec l'un de ces clones pour second. Une tête coupée ne prouve rien quand un homme peut avoir plusieurs corps. Ce n'est qu'une hypothèse, mais je n'aime pas la façon dont les dates s'emboîtent. Et Baine a payé cher la chute de Saelmur. Je repense aussi à ce pli signé d'une seule lettre, chez Mirel. Je n'en tire rien encore ; je le note.
+
+## Le journal de Morgus
+
+Morgus n'avait rien d'un monstre à scrupules. Il était né homme, assassin au service de Bhaal. Un traqueur l'a pris dans les bois de la Minta et livré au comte Elrayck Bridgestone, qui l'a fait emmurer vivant dans un cachot de Kzelter. Il y est mort sans tomber. Quand Bhaal a péri, c'est Cyric qui est venu lui parler dans le noir. Depuis, il servait le Prince des Mensonges, et il trompait tout le monde : Brixen Sombrespoir, à qui il soufflait ses conseils ; Alcatar, dont il a corrompu les baguettes pour retourner les rats contre la flotte de Mintar ; Mirel, qu'il méprisait. Mirel croyait qu'on laisserait fuir les habitants. Morgus voulait que Saelmur soit leur tombeau.
+
+Puis j'ai lu la ligne qui me concerne. Les rats-garous de Radagar sont entrés dans la garde de Heaume grâce à « un bout de papier signé par un prêtre idiot ». J'avais déjà écrit ma faute dans le fragment précédent. Je ne savais pas qu'un mort en avait ri. Je n'efface rien de ce que j'ai écrit alors. J'ajoute seulement que la belladone que nous avons rapportée soignera ceux que ma lettre a livrés aux griffes. Ce n'est pas un pardon. C'est un commencement.
+
+Il y a enfin la dernière page, et c'est elle qui m'empêche de dormir. Le traqueur qui avait livré Morgus est mort dans son lit, mais il a laissé un fils, un orphelin recueilli et élevé par les prêtres d'Amaunator de Derlusk. Un rat de bibliothèque, écrit le monstre. Morgus l'a fait enlever sur les routes par les éclaireurs de Brixen et jeter dans sa propre cellule, à Kzelter. Il comptait l'en tirer après la chute de Saelmur, pour en faire une momie consciente et l'emmurer sous la bibliothèque d'Oghma.
+
+Le monstre parle d'un monastère d'Amaunator à Derlusk. Ce pourrait être notre maison, que les étrangers prennent souvent pour un temple de l'ancien dieu ; ce pourrait en être une autre. Je l'ignore, et cela me ronge. Morgus est détruit, mais ce jeune frère ne le sait pas. Il prie dans le noir, derrière les murs de Kzelter, un dieu que son geôlier croyait mort. À Derlusk, nous savons qu'il ne l'est pas. Je ne peux pas le laisser là.
+
+## Velsharoon vu de Thay
+
+Le livre de Nour et Roland est une histoire de Velsharoon écrite par un scribe de Thay, et annotée de la main de Szass Tam. C'est un pamphlet : on y crache sur Velsharoon à chaque ligne, et je me méfie de ce que ses ennemis disent de lui autant que de ce qu'en disent ses fidèles. Selon Thay, il n'était qu'un Magicien Rouge renégat, qui a fui après avoir défié Szass Tam.
+
+Mais si un fait y est vrai, il éclaire tout le reste. Velsharoon aurait volé à Talos les secrets et la force de sa tempête pour devenir dieu, et Talos réclamerait toujours son dû. Mirel écrivait que Talos exigeait une ville. Saelmur aurait donc payé la dette d'un dieu voleur envers un dieu destructeur. Je ne sais pas ce qui m'indigne le plus, du marché ou de ceux qui l'ont exécuté. Velsharoon, dit encore le livre, ne doit sa survie qu'à Azouth et à Mystra. Encore Mystra.
 
 ## Les nouvelles du Nord
 
 Lucas est allé aux nouvelles. Pénombre, la cité néthérisse dont j'ai parlé au fragment précédent, n'est pas revenue seule : les phaerimm sont revenus avec elle, ces créatures qui dévoraient la magie et que Karsus voulait vaincre quand il brisa la Trame. Elles ravagent la région d'Evereska, au sud de l'Anauroch. Les Élus de Mystra n'en viennent pas à bout, et des armées d'elfes d'or seraient venues d'Éternelle-Rencontre pour combattre aux côtés des elfes d'Evereska. Pendant que les grands du monde regardent vers le Nord, personne ne regardait Saelmur. Alcatar le savait peut-être.
 
-Il y a pire, ou plus troublant. La Sombre Académie a pignon sur rue à Lunargent, sous les yeux de Dame Alustriel, une Élue de Mystra. Je ne comprends pas qu'on tolère une école fondée par Alcatar dans la ville d'une protectrice de la magie. Ou bien elle ne sait pas, ou bien elle a ses raisons. Les deux m'inquiètent.
+Il y a pire, ou plus troublant. La Sombre Académie a pignon sur rue à Lunargent, et les carnets de Mirel disent pourquoi : Dame Alustriel, une Élue de Mystra, a reçu Alcatar dans son palais et y a consenti. Ou bien elle a été trompée, ou bien elle a ses raisons. Les deux m'inquiètent.
 
-On dit encore qu'un roi orque, Obould, rassemble des milliers des siens aux portes des Marches d'Argent. Le monde est plus grand que le Lac de Vapeur, et il brûle par plusieurs bouts.
+On dit encore qu'un roi orque, Obould, rassemble des milliers des siens aux portes des Marches d'Argent. Mirel se vantait pourtant d'avoir, avec Alcatar, forcé ce même Obould à la paix il y a trois ans. Ou la paix des orques ne dure pas, ou Mirel mentait. Le monde est plus grand que le Lac de Vapeur, et il brûle par plusieurs bouts.
 
 ---
 
-*Ainsi s'achève ce quatrième fragment. J'y laisse une centaine de noms que je ne connaîtrai jamais, un temple que je n'ai pas consacré, et deux visions qui m'attendent encore : une longue conversation avec un magicien de la génération de mon père, et une compagnie à reformer. Je voudrais savoir qui était mon père quand il avait mon âge.*
+*Ainsi s'achève ce quatrième fragment. J'y laisse une centaine de noms que je ne connaîtrai jamais, un temple que je n'ai pas consacré, un jeune frère dans le noir de Kzelter, et deux visions qui m'attendent encore : une longue conversation avec un magicien de la génération de mon père, et une compagnie à reformer. Je voudrais savoir qui était mon père quand il avait mon âge.*
 
 *— Isidoro*

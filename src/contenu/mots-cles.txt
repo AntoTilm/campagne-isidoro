@@ -18,13 +18,13 @@
 = Théodoric, Théodric, Theodric, Théodorik
 = Tymora, Timora, Dame de la Chance
 = Oghma, Ogma
-= Zhentarim, Zentarim, Zontarim, Zhents, Réseau Noir
+= Zhentarim, Zentarim, Zontarim, Zhents, Santarim, Intarim, Réseau Noir
 = Derlusk, Derdus, Derlus
 = Ankhapur, Akampour, Ankapour
 = Saelmur, Selmur, Saëlmur
 = Lathandre, Lathander, Seigneur du Matin
 = Amaunator, Amaunatore
-= Velsharoon, Velsharon, Velsharun
+= Velsharoon, Velsharon, Velsharun, Velcharoun, Velsharoun
 = Alcatar, Alkatar, Alcattar
 = Teldorn, Teldor
 = Sombrespoir, Sombre-Espoir, Sombre Espoir, Darkhope
@@ -96,7 +96,20 @@
 = Nagahydra, naga-hydre, naga hydre, nagaïde, naga, Reine Sssila, Sssila, Ombre aux Cinq Têtes
 = Ankharia, Ankaria, Ankarie, Ancaria
 = Urth, Urs, Urth le Jeune, Urs le Jeune, Ursulin, Ursuline, Urth le Père
-= Damino, Domino
+= Damino, Domino, Amino, d'Amino
+= Morgus, Morgüs, Morgous, Morgue
+= mohrg, morg, mohrgs
+= Taldanik, Taldanic, Taldanique
+= Alaster, Alastair, Allaster
+= Radagar, Radagast
+= Gareth, Garett, Garreth
+= Alvarin, Alvarain
+= Szass Tam, Sass Tam, Szastam
+= Eltabbar, Eltabar
+= Cyric, Ciric, Sirik
+= Bhaal, Baal
+= Thay, thayen, thayenne, taïen, taïenne
+= chute ralentie, feuille morte, feather fall
 
 
 # ============================================================ accueil, prochaine séance
@@ -111,10 +124,10 @@ filtre, masquer, cacher, spoiler, divulgâcher, savoir de joueur, qui sait quoi,
 préparer, préparation, niveau 3, fiche à jour, photo de la fiche, level up, combien d'XP, 5 200 XP, sorts du soir, discrétion, équipement prêté, sac sans fond, armes d'argent, renvoi, nécrophages, 4 DV, renvoi supérieur, domaine du Soleil, eau bénite, rats explosifs, à faire, checklist, liste
 
 [prochaine-seance.html#priorites-en-jeu] @isidoro
-objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneaux, cave de Mirel, rue des Tanneurs, pleine lune, rats-garous, réfugiés griffés, entrer dans la ville, remparts, nager, armure bruyante, Isola, promesse, onze morts, Garrick, Kzelter, dessin, quête
+objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneaux, cave de Mirel, rue des Tanneurs, pleine lune, rats-garous, réfugiés griffés, entrer dans la ville, remparts, nager, armure bruyante, Isola, promesse, onze morts, Garrick, Kzelter, dessin, quête, prisonnier de Kzelter, prêtre d'Amaunator, fils du traqueur, libérer, bastion du maréchal
 
 [prochaine-seance.html#autres-fils-ouverts] @isidoro
-quêtes, pistes, intrigues, mystères, questions, à suivre, fils ouverts, Théodoric, Lames de Tymora, Pinte sans Fond, comté du Clos, mythal, forêt de Qurth, puits d'ombre, Urs, lumière, prismes, volumes du livre, Famaruth, hospice, copies des livres, Alcatar, Ménestrels, harpe, sentier caché, forteresse, falaise, confrères, temple vendu, Bridgestone, pont, guerre de l'ombre, familles marchandes, pendu, barde, Milil, Alaundo, prophéties, voleur, Ghlinin, Glen, habit bleu
+quêtes, pistes, intrigues, mystères, questions, à suivre, fils ouverts, Théodoric, Lames de Tymora, Pinte sans Fond, comté du Clos, mythal, forêt de Qurth, puits d'ombre, Urs, lumière, prismes, volumes du livre, Famaruth, hospice, copies des livres, Alcatar, Ménestrels, harpe, sentier caché, forteresse, falaise, confrères, temple vendu, Bridgestone, pont, guerre de l'ombre, familles marchandes, pendu, barde, Milil, Alaundo, prophéties, voleur, Ghlinin, Glen, habit bleu, Corvath, F, Taldanik, Talos, dette de Velsharoon, enclave thayenne
 
 [prochaine-seance.html#savoir-de-joueur-ne-pas-l-utiliser-en-jeu] @mj
 métajeu, méta, secret, attention, piège, Théodoric de nom, mort de Théodoric, Kismet, Micheline, QG, quartier général, Vandor, égouts, Peter, abbaye incendiée, 26 Ches, rats incontrôlés, trahison
@@ -215,6 +228,21 @@ maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, prisonniers pendus, 
 [journal/aventure-3.html#le-livre-et-les-dieux] @isidoro
 livre néthérisien, carnet d'Urth, Kaelen, Corvus Corvath, Famaruth, dieux, Temps des Troubles, Myrkul, Cyric, le Fou, Kelemvor, Minuit, Mystra, Baine, Talos, vassal, Azuth, Savras, Velsharoon, demi-dieu, écoles de magie, Shar, Toile d'ombre, entre plusieurs chaises, Élu, passé effacé, réécrire l'histoire, marché, Pénombre, Karsus, cités volantes, Urth, prismes, lumière
 
+[journal/aventure-4.html] @isidoro
+journal, quatrième fragment, belladone, Mirel, Morgus, catapulte, procès, Pinte sans Fond
+
+[journal/aventure-4.html#ce-que-disaient-les-carnets-de-mirel] @isidoro
+Mirel, Lunargent, Sombre Académie, Alustriel, Talos, prophétie, dragon rouge, mal nécessaire, Corvath, pli signé F, livre d'Urth, pas lourds
+
+[journal/aventure-4.html#la-catapulte] @isidoro
+caserne de Heaume, uniformes de Baine, livrée, déguisement, catapulte, agrandissement, disque, potion
+
+[journal/aventure-4.html#le-journal-de-morgus] @isidoro
+Morgus, Bhaal, traqueur, Elrayck, emmuré, Cyric, Brixen, baguettes corrompues, lettre, prêtre idiot, Radagar, prisonnier, Kzelter, Amaunator, Derlusk, momie
+
+[journal/aventure-4.html#velsharoon-vu-de-thay] @isidoro
+Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
+
 
 # ============================================================ séances
 
@@ -308,6 +336,54 @@ index, glossaire, liste des noms, liste des lieux, PNJ
 [seances/aventure-3.html#notes-hors-jeu] @mj
 baguettes d'explosion nécrotique, contrôle, trahison, commandos, Théodoric et Marius, Roland et Nour, barque retournée, cloche, autre table, relique, phare, recoupements, Barthélemy, Vandor, Teldorn, Talos, carte, punaises, prochaine séance, 11 novembre, 18 novembre
 
+[seances/aventure-4.html#l-essentiel] @isidoro
+belladone, commando, Mission Belladone, Opération Belladone, vol plané, catapulte, disque flottant, procès, mohrg, Morgus, cercueil, goules, Pinte sans Fond, Théodoric, journal de Vandor, Velsharoon, Thay, prisonnier, Kzelter, 24 Ches, 25 Ches
+
+[seances/aventure-4.html#etape-1-le-journal-de-mirel] @isidoro
+notes de Mirel, carnets de Mirel, Sombre Académie, Lunargent, cercueil, sac sans fond, Kzelter, Brixen, peau pâle, homme du Nord, nécromancie, Ménestrels, harpe
+
+[seances/aventure-4.html#etape-2-les-preparatifs] @isidoro
+Sir Gareth, cousin, commandement, Isola, père Damino, tonneaux, tisane, catapulte, ingénieurs, marchand, potion de chute ralentie, 250 po, pattes d'araignée, invisibilité, protection contre le mal, ail, harnais, huile
+
+[seances/aventure-4.html#etape-3-sur-la-greve] @isidoro
+grève, Théodoric de Bridgestone, Marius, Nour, Roland, commandos, phare, Tyriens, vasques, charte, Lames de Tymora, Pinte sans Fond
+
+[seances/aventure-4.html#etape-4-l-eau-et-les-docks] @isidoro
+nager, nage, noyade, boire la tasse, barque retournée, épaves, débris, patrouilles, docks, cimetière de navires, navire de guerre, chantier naval, carnage, griffes
+
+[seances/aventure-4.html#etape-5-le-rat-de-la-maison-obscure] @isidoro
+rat mort-vivant, rat explosif, maison du port, explosion, aile effondrée, gravats, déguisement, cotte de mailles, Zhentarim morts, symbole caché
+
+[seances/aventure-4.html#etape-6-les-goules] @isidoro
+goules, tas de cadavres, renvoi supérieur, six goules, défense totale
+
+[seances/aventure-4.html#etape-7-la-maison-de-mirel] @isidoro
+patrouille, torches, cour, nécrophages, rats squelettes, façade effondrée, cuisine, 300 XP, escalier, pied de biche, incendies
+
+[seances/aventure-4.html#etape-8-morgus] @isidoro
+mohrg, Morgus, porte secrète, cercueil, langue paralysante, Vigueur, 2 points de vie, baguette de soins, journal de Morgus, bijoux, 500 po, 1 258 po, coffre, chandelier magique, niveau 4, tonneau
+
+[seances/aventure-4.html#etape-9-le-temple-de-torm-et-la-caserne-de-heaume] @isidoro
+patrouille, bluff, mensonge, temple de Torm profané, consacrer, caserne de Heaume, caserne de Torm, quartier général, 500 hommes, catapultes, relève de la garde, uniformes de Baine, agrandissement, Force de taureau, diversion, pari, cuillère
+
+[seances/aventure-4.html#etape-10-le-disque] @isidoro
+potion, vomir, disque flottant, chute ralentie, Réflexe, douve, atterrissage
+
+[seances/aventure-4.html#etape-11-le-proces-du-marchand] @isidoro
+procès, marchand, dol, mensonge par omission, épée et bouclier, seigneur de Trèfleure, justice militaire, avocat, maître Clavier, remboursement, dédommagement, monopole, père Damino
+
+[seances/aventure-4.html#etape-12-le-marechal] @isidoro
+maréchal, Sébastien de Saint-Lun, assaut, phare, Caïus, bastion, repérage, citadelle, mine, esclaves, Bridgestone, rendez-vous, dix à quinze jours, vivres, famine
+
+[seances/aventure-4.html#etape-13-la-pinte-sans-fond] @isidoro
+Pinte sans Fond, auberge en travaux, offrandes, carnet d'Urth, copie, nom gratté, Faeltar, anachronisme, journal de Vandor, Velsharoon selon Thay, enclave thayenne, clones de Manshoon, Fzoul, baguettes, 10 000 po
+
+[seances/aventure-4.html#les-nouvelles-du-nord] @isidoro
+nouvelles, rumeurs, Pénombre, phaerimm, Evereska, Anauroch, elfes d'or, Éternelle-Rencontre, drows, Alustriel, Obould, orques, Porte de Baldur, fer, Damarie, Vaasie, Unther, Tiamat
+
+[seances/aventure-4.html#notes-hors-jeu] @mj
+inversion temporelle, autres tables, XP du scribe, carte murale, nuit du 24, Vandor, Famaruth
+
 [seances/sacrifice-de-mintar.html] @theodoric
 Rogue One, opération, commando, assaut, citadelle, mort de Théodoric, mort de Teldorn, fin de la table, dernière séance, Tarsakh
 
@@ -334,6 +410,9 @@ famille, parents, père, mère, Théodoro, moine, fondateur du temple, Antonio, 
 
 [personnages.html#rencontres-pendant-l-aventure-3] @isidoro
 Isola, fillette, orpheline, maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, baron, Patrick, prêtre du camp, Garrick de Bridgestone, Kzelter, tatouage, Théodoric de Bridgestone, Lames de Tymora, Corvus Corvette, contrebandier, naga-hydre, Urs, Ursulin, auteurs du livre
+
+[personnages.html#rencontres-pendant-l-aventure-4] @isidoro
+Morgus, mohrg, prisonnier de Kzelter, fils du traqueur, traqueur, Taldanik, F, Sir Gareth, Marius, Caïus, marchand, Malakar
 
 [personnages.html#rencontres-pendant-l-aventure-2] @isidoro
 Radagar, Pierrot, génasi, Tom Martino, Mickellow Beretta, voleur, prêtre de Champ-Doré, Patricius, Malachie, Tyr, Aurélia, Oghma, Rayana, musicienne, Gaspard, Tymora, Damino, Damien, magicien, rue des Tanneurs, Madame Irma, servante, elfe sauvage, égouts, morts, Mirel, Famaruth, Roland, Nour, El Mundo, Deneir, prêtresse, orc
@@ -619,6 +698,15 @@ Bern, renseignements, chiens d'ombre, docks, vignoble, nains, logistique, tyramo
 
 [documents/carnet-urth.html] @isidoro
 carnet d'Urth, livre néthérisien, livre des puits d'ombre, livre de Mirel, Gaelenath, Urth, Urth le Jeune, Nagahydra, Reine Sssila, Sseth, Ankharia, Scelptar, Mini-Mythallar, mythallar, mythal, puits d'ombres, Demi-Plan de l'Ombre, temple de Shar, temple d'Amaunator, Mhéshaa, Grand Vert, Shaar, Bois de Chondal, mer d'Arnaden, Lac de Vapeur, Lhesper, Calimshan, Calishites, Sept Brûlures, Amahl Shoon, malédiction de Qurth, nef volante, chardalyn, laboratoire du Shaar, prismes, diamants, lentilles, lumière contre l'ombre, Alcatar Livre-Gris, Arrk, Myrkul, Velsharoon, Talos, Anauroch, phylactère, âme dans le cristal, nécrophages d'orques, Famaruth, Corvus Corvath, Kaelen, emballage cacheté, 684, 1128, 1365, 1372, Nuiteuse
+
+[documents/carnets-mirel.html] @isidoro
+carnets de Mirel, journal de Mirel, Mirel d'Alvarin, Sombre Académie, Lunargent, Alustriel, Ménestrels, Obould, Castel-Mithral, Bruenor, Talos, tribut, Château-Suif, Alaundo, Rage des Dragons, wyrm rouge, Kelton, Kzelter, Brixen, Morgus, sac sans fond, rue des Tanneurs, belladone, Radagast, rats-garous, lettre de recommandation, prêtre naïf, Famaruth, réfugiés, somnifère, Corvath, F, livre néthérisse, sloop
+
+[documents/journal-morgus.html] @isidoro
+journal de Morgus, registre d'os et de sang, mohrg, Bhaal, traqueur, Elrayck, emmuré, cachot, Kzelter, Temps des Troubles, Cyric, Soleil Noir, Brixen, Teldorn, guerre des clones, Alcatar, baguettes, Taldanik, Alaster, Donjon d'Alaster, invocation instable, flotte de Mintar, Radagast, prêtre idiot, belladone, prisonnier, Amaunator, Derlusk, momie, bibliothèque d'Oghma, Corvath, Famaruth
+
+[documents/velsharoon-thay.html] @isidoro
+Velsharoon, Thay, Magicien Rouge, Szass Tam, zulkir, Vaelin, Eltabbar, Tharch de la Nécromancie, Imaskar, Féérune, Mer de Lune, Talos, tempête, phylactère d'onyx, Demi-Plan de l'Ombre, Azouth, Mystra, enclave thayenne, Nour, Roland
 
 [carte.html]
 carte, carte interactive, map, carte du monde, plan, géographie, Royaumes Oubliés, Forgotten Realms, où se trouve

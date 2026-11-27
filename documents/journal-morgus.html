@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr" data-vue="isidoro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le journal de Morgus · Le Registre d'Isidoro</title>
+<meta name="description" content="Le meurtrier de Bhaal emmuré à Kzelter, relevé en mohrg et béni par Cyric ; Brixen manipulé, les baguettes d'Alcatar corrompues, le pacte avec les rats-garous, et le prisonnier d'Amaunator de Kzelter.">
+<script>try{var v=localStorage.getItem('registre-vue');if(v==='isidoro'||v==='tout')document.documentElement.setAttribute('data-vue',v);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=897bab92">
+<link rel="icon" href="../assets/img/soleil.svg" type="image/svg+xml">
+</head>
+<body class="page-documents" data-racine="../" data-savoir-page="isidoro">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="bandeau">
+  <div class="bandeau__haut">
+    <a class="marque" href="../index.html"><span class="marque__soleil" aria-hidden="true"></span>Le Registre d'Isidoro</a>
+    <div class="bandeau__outils">
+      <details class="vue">
+        <summary aria-label="Point de vue : quelles informations afficher"><span class="vue__titre">Point de vue</span> <b class="vue__courante">Isidoro</b><span class="vue__fleche" aria-hidden="true"></span></summary>
+        <div class="vue__panneau" role="group" aria-label="Point de vue">
+          <p class="vue__intro">Masque ce que le personnage choisi n’est pas censé savoir. Rien n’est supprimé.</p>
+          <button type="button" data-choisir-vue="isidoro" aria-pressed="false"><b>Isidoro</b><span>Ce que sait Isidoro : ses séances, son journal, ses visions.</span></button><button type="button" data-choisir-vue="tout" aria-pressed="false"><b>Tout</b><span>Tout afficher, avec la provenance de chaque information.</span></button>
+          <p class="vue__compte" aria-live="polite"></p>
+        </div>
+      </details>
+      <div class="recherche" role="search">
+        <label class="sr" for="recherche">Rechercher dans le registre</label>
+        <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
+        <div id="recherche-resultats" class="recherche__resultats" hidden></div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="../seances.html">Séances</a></li><li><a href="../personnages.html" aria-current="page">Le monde</a></li><li><a href="../isidoro.html">Isidoro</a></li></ul></nav>
+</header>
+<main id="contenu">
+<nav class="onglets" aria-label="Le monde"><ul><li><a href="../personnages.html">Personnages</a></li><li><a href="../carte.html">Carte et lieux</a></li><li><a href="../chronologie.html">Chronologie</a></li><li><a href="../recoupements.html">Recoupements</a></li><li><a href="../documents.html" aria-current="page">Documents</a></li></ul></nav><div class="voile" role="note"><p class="voile__titre">Cette page relève de la table d’Isidoro.</p><p>Le point de vue choisi masque cette page. Rien n’est supprimé : elle reste là, pour qui veut la lire.</p><p><button type="button" class="voile__bouton" data-choisir-vue="tout">Afficher en vue « Tout »</button></p></div>
+<article class="lecture lecture--documents">
+<div class="entete"><p class="fil"><a href="../documents.html">Documents</a></p><h1>Le journal de Morgus</h1><p class="entete__sous">« Le Registre d’os et de sang : chroniques de Morgus »</p></div>
+
+<div class="lecture__grille">
+<div class="lecture__cote"><aside class="provenance" aria-label="Fiche de provenance"><p class="provenance__titre">Fiche de provenance</p><dl><dt>Auteur</dt><dd>Morgus, mohrg et prêtre de Cyric, détruit par Isidoro et Lucas dans la cave de Mirel</dd><dt>Période</dt><dd>Avant le Temps des Troubles – 20 Ches 1373 CV</dd><dt>Provenance</dt><dd>Feuillets retrouvés au fond de la cave de Mirel, 6, rue des Tanneurs, à Saelmur, par Isidoro et Lucas après le combat contre Morgus (aventure 4).</dd><dt>Regard</dt><dd>Ennemi, fou et haineux, qui se croit plus malin que tous ses alliés. Il écrit avant l’attaque : ce qu’il annonce est un plan, pas un fait accompli.</dd><dt>Original</dt><dd><a href="../assets/pdf/journal-morgus.pdf">Ouvrir le PDF</a></dd></dl></aside><nav class="sommaire" aria-label="Sommaire"><details open><summary>Sommaire</summary><ol><li class="n2"><a href="#i-le-mur-de-pierre-et-les-murmures-du-soleil-noir">I. Le mur de pierre et les murmures du Soleil Noir</a></li><li class="n3"><a href="#fragment-i-l-obscurite-de-kzelter-annees-de-la-pierre">Fragment I — L’obscurité de Kzelter (Années de la Pierre)</a></li><li class="n3"><a href="#fragment-ii-le-poison-dans-l-oreille-de-brixen-1362-1372-cv">Fragment II — Le poison dans l’oreille de Brixen (1362 – 1372 CV)</a></li><li class="n2"><a href="#ii-l-opportunite-d-alcatar-et-le-sort-d-alaster">II. L’opportunité d’Alcatar et le sort d’Alaster</a></li><li class="n3"><a href="#fragment-iii-la-rencontre-avec-le-cadavre-d-or-nightal-1372-">Fragment III — La rencontre avec le cadavre d’or (Nightal 1372 CV)</a></li><li class="n3"><a href="#fragment-iv-le-pacte-avec-taldanik-et-la-corruption-des-bagu">Fragment IV — Le pacte avec Taldanik et la corruption des baguettes</a></li><li class="n2"><a href="#iii-la-boucherie-de-saelmur-et-la-dette-du-sang">III. La boucherie de Saelmur et la dette du sang</a></li><li class="n3"><a href="#fragment-v-l-idiot-de-lunargent-et-la-meute-de-radagast-hive">Fragment V — L’idiot de Lunargent et la meute de Radagast (hiver 1373 CV)</a></li><li class="n3"><a href="#fragment-vi-l-enfant-d-amaunator-et-l-insuffisance-des-cadav">Fragment VI — L’enfant d’Amaunator et l’insuffisance des cadavres (15 Ches 1373 CV)</a></li><li class="n3"><a href="#fragment-vii-la-nuit-du-grand-rire-20-ches-1373-cv-minuit-mo">Fragment VII — La nuit du Grand Rire (20 Ches 1373 CV, minuit moins un quart)</a></li></ol></details></nav></div>
+<div class="texte"><p><em>Feuillets de parchemin tanné à la graisse humaine, tracés d’une griffe tremblante dans une encre noire mêlée de bile séchée. Retrouvé au fond de la cave de Mirel, 6, rue des Tanneurs, Saelmur.</em></p>
+<h2 id="i-le-mur-de-pierre-et-les-murmures-du-soleil-noir">I. Le mur de pierre et les murmures du Soleil Noir</h2>
+<h3 id="fragment-i-l-obscurite-de-kzelter-annees-de-la-pierre">Fragment I — L’obscurité de Kzelter (Années de la Pierre)</h3>
+<p>Gratte. Gratte la pierre. La chair a pourri, mais la haine est dure comme le fer. Le Comte Elrayck Bridgestone... Et ce chien de traqueur qui m’a livré à lui... Que leurs noms soient maudits dans les fosses.</p>
+<p>Ils m’ont pris dans les bois de la Minta. Un assassin du Seigneur du Meurtre, un couteau béni par Bhaal. C’est un limier implacable au service de Bridgestone qui a remonté ma piste pendant trois lunes sans jamais lâcher prise. Il m’a brisé les genoux d’un coup de masse avant de me jeter aux pieds du Comte. Ils m’ont jugé sans corde ni hache. « Trop dangereux pour la potence », a dit ce chien d’Elrayck. Ils m’ont descendu au fond d’un cachot de Kzelter et ils ont maçonné la porte. Pierre après pierre. Mortier après mortier. Dans le noir absolu.</p>
+<p>Combien d’années ? Le temps n’existe plus quand les rats mangent tes yeux et que ta langue gonfle de soif. J’ai prié Bhaal jusqu’à ce que mes gencives saignent. J’ai hurlé dans la pierre. La douleur a dévoré mon âme, la rage a soudé mes os. Je suis mort dans ce trou, mais je ne suis pas tombé. Ma langue est devenue une lame d’acier pourpre, mes griffes ont percé le granit. Je suis devenu un mohrg. Un monument de meurtre pur.</p>
+<p>Puis le ciel a tremblé (le Temps des Troubles). Bhaal est mort, ont murmuré les pierres.</p>
+<p>J’ai cru sombrer dans le néant... jusqu’à ce que Lui vienne. Une voix de verre brisé et de rire fou dans mon crâne vide. Cyric, le Prince des Mensonges, le nouveau Maître des Morts ! Durant des mois, avant que les bottes du Zhentarim ne brisent enfin mon mur de prison, Cyric m’a parlé. Il a caressé ma folie, il a nourri ma faim. Il m’a béni de sa magie noire (prêtre de Cyric) et m’a donné un but : « Détruis leurs temples. Brise la Main Noire. Fais couler le sang en Mon nom, et Saelmur sera ton autel. »</p>
+<h3 id="fragment-ii-le-poison-dans-l-oreille-de-brixen-1362-1372-cv">Fragment II — Le poison dans l’oreille de Brixen (1362 – 1372 CV)</h3>
+<p>Quand les légions de Mintar ont pris Kzelter et ouvert mon cachot, ils ont cru trouver une bête sauvage. Ils ont trouvé un prophète.</p>
+<p>Brixen Sombrespoir... Un bloc de granit sans cervelle, cousu d’orgueil familial. Il est le cousin du Vicaire Teldorn, alors Teldorn lui fait une confiance aveugle. Quelle délicieuse faiblesse ! Je me suis glissé dans l’ombre de Brixen. La nuit, quand il dort, je murmure à son esprit. Le jour, je lui conseille la prudence.</p>
+<p>Petit à petit, j’ai étouffé la foi de Baine entre les murs de Kzelter. Pas d’église ! Pas d’autel au Gantelet Noir ! J’ai convaincu Brixen que la religion affaiblissait la discipline militaire. Lorsque la Guerre des Clones de Manshoon a ravagé le Nord en 1370 CV, j’ai tiré les ficelles pour que Kzelter reste silencieuse, invisible, loin du carnage. Et quand Baine est revenu d’entre les morts l’an dernier, j’ai redoublé d’efforts. Brixen écoute ma voix avant même de lire les ordres de son propre cousin Teldorn. Il croit gouverner une forteresse bainienne ; il garde en réalité le berceau secret de Cyric ! Haha... Les voix rient dans mon crâne. Elles aiment cette blague.</p>
+<h2 id="ii-l-opportunite-d-alcatar-et-le-sort-d-alaster">II. L’opportunité d’Alcatar et le sort d’Alaster</h2>
+<h3 id="fragment-iii-la-rencontre-avec-le-cadavre-d-or-nightal-1372-">Fragment III — La rencontre avec le cadavre d’or (Nightal 1372 CV)</h3>
+<p>L’elfe d’or est descendu du Nord. Alcatar. Un être fascinant, froid comme le givre des tombes, drapé dans la puissance de ce parvenu de Velsharoon.</p>
+<p>Je l’ai rencontré dans les cryptes de Kzelter. J’ai baissé ma tête d’os devant lui, jouant le rôle d’un serviteur docile de la non-vie. Il m’a fixé de ses yeux d’ambre, pesant mon âme morte. Il ne se doute de rien. Il me prend pour un simple outil tactique de Brixen. Lorsqu’il a exposé son plan pour raser Saelmur à l’aide de deux mille rats morts-vivants chargés de baguettes d’explosion nécrotique, mon cœur mort a bondi d’extase.</p>
+<p>« Prends-le ! », a hurlé Cyric dans ma tête. « Vole son jouet ! Retourne sa lame contre le ventre de Baine ! »</p>
+<p>Teldorn Sombrespoir devenait trop puissant dans le Lac de la Vapeur. S’il s’emparait de Saelmur intacte, rien ne pourrait plus l’arrêter. Il fallait que l’assaut soit un massacre mutuel. J’ai plaidé avec ferveur en faveur d’Alcatar auprès de Brixen. J’ai convaincu le seigneur de Kzelter de prendre en charge la fabrication d’une grande partie des baguettes d’explosion nécrotique dans nos propres ateliers, tout en lui soufflant de n’envoyer qu’un contingent minimal de soldats à Saelmur sous prétexte de « garder nos frontières ». Brixen a signé sans réfléchir.</p>
+<h3 id="fragment-iv-le-pacte-avec-taldanik-et-la-corruption-des-bagu">Fragment IV — Le pacte avec Taldanik et la corruption des baguettes</h3>
+<p>Pour pirater la magie d’Alcatar, il me fallait une clé ancienne. J’ai fouillé dans les souvenirs de ma vie passée, avant le mur de pierre. Jadis, j’avais exploré les profondeurs maudites du Donjon d’Alaster aux côtés d’un groupe d’aventuriers sans scrupules. L’un d’eux a survécu : le mage renégat Taldanik.</p>
+<p>J’ai repris contact avec lui par messager clandestin. Taldanik détenait encore les notes interdites d’Alaster sur l’invocation instable — une magie perverse conçue pour créer des créatures qui échappent violemment au contrôle de leur maître dès que celui-ci dépasse sa limite mentale.</p>
+<p>Normalement, un mort-vivant qui perd le lien avec son créateur se contente d’exécuter son dernier ordre. Grâce à la matrice arcanique fournie par Taldanik, j’ai secrètement corrompu les baguettes nécrotiques qui ont transité par Kzelter ! Dès qu’Alcatar relâchera sa concentration pour animer sa seconde vague de monstres, le sort d’Alaster s’activera : les rats ne s’arrêteront pas, ils basculeront instantanément sous mon autorité mentale ! Et mon ordre est déjà gravé dans leur chair morte : « Retournez-vous. Dévorez les navires de Mintar. Faites sauter la flotte de Baine. »</p>
+<h2 id="iii-la-boucherie-de-saelmur-et-la-dette-du-sang">III. La boucherie de Saelmur et la dette du sang</h2>
+<h3 id="fragment-v-l-idiot-de-lunargent-et-la-meute-de-radagast-hive">Fragment V — L’idiot de Lunargent et la meute de Radagast (hiver 1373 CV)</h3>
+<p>Me voici dans les égouts de Saelmur, caché dans le sac sans fond de ce paon prétentieux de Mirel. Ce mage de Lunargent me répugne. Il parle de « science » et de « mal nécessaire » parce qu’il a peur de salir ses belles robes. Il croit qu’Alcatar attaque la ville pour sauver les civils du feu d’un dragon ! Quel imbécile.</p>
+<p>Moi, je ne veux pas que les civils fuient. Cyric exige que Saelmur devienne leur tombeau collectif.</p>
+<p>Dès mon arrivée dans les conduits, j’ai agi dans le dos de Mirel et d’Alcatar. J’ai contacté une meute de rats-garous fraîchement débarquée du Bois d’Épines — la bande de Radagast. Ces bêtes sauvages ont réussi l’exploit d’infiltrer la garde de Heaume grâce à un bout de papier signé par un prêtre idiot ! J’ai scellé un pacte de sang avec Radagast : ils répandent la lycanthropie dans toute la ville basse et parmi les soldats, tandis que j’ai manipulé l’ego de Mirel pour qu’il rachète tous les stocks de belladone de la région. Sans remède, la peste va dévorer la population de l’intérieur. Les réfugiés ne trouveront aucun salut dehors : ils s’entretueront sur les routes !</p>
+<h3 id="fragment-vi-l-enfant-d-amaunator-et-l-insuffisance-des-cadav">Fragment VI — L’enfant d’Amaunator et l’insuffisance des cadavres (15 Ches 1373 CV)</h3>
+<p>La faim... La faim griffe mes côtes. Les voix crient plus fort chaque nuit.</p>
+<p>Mirel est trop lent ! Il me livre ses réfugiés endormis au compte-gouttes. Ce lâche a peur de se faire repérer par la milice. J’ai dû monter dans sa cave pour le menacer. Il me faut des centaines de nécrophages supplémentaires ! Si les portes de la ville s’ouvrent, les gens vont s’échapper. Mes goules et mes morts-vivants doivent boucher chaque rue, chaque ruelle, chaque égout.</p>
+<p>J’ai croisé Alcatar hier soir dans le collecteur central, près du Puits d’Ombre. Il inspectait les rats piégés avec son bâton au corbeau. Il n’avait aucune joie sur son visage d’or, juste une froideur mathématique. Il m’a demandé si la liaison mentale des baguettes était stable. Je lui ai souri de toutes mes dents jaunes et j’ai incliné ma tête d’os : « Parfaite, Maître. La toile tiendra jusqu’au bout. » Il m’a tourné le dos sans un mot. Il est si intelligent qu’il en est aveugle.</p>
+<p>Mais ma véritable récompense n’est pas dans la chute de cette ville. Elle m’attend derrière les murs de Kzelter. Avant de partir, j’ai retrouvé la trace de ce traqueur qui m’avait autrefois livré au Comte Bridgestone. Le vieux chien est mort de sa belle mort, me privant du plaisir de l’écorcher vif... mais il a laissé un fils. Un jeune orphelin recueilli et élevé par les prêtres du Monastère d’Amaunator à Derlusk !</p>
+<p>J’ai ordonné aux éclaireurs de Brixen d’enlever ce petit rat de bibliothèque sur les routes et de le jeter dans ma propre ancienne cellule à Kzelter. Il croupit actuellement dans le noir, priant son dieu solaire mort ! Dès que Saelmur sera réduite en cendres, je ferai rapatrier ce prêtre d’Amaunator ici même. Je le viderai de ses entrailles, je le banderai de lin imbibé de natron et je le transformerai en momie consciente, avant de l’emmurer vivant pour l’éternité sous les ruines effondrées de la Bibliothèque d’Oghma ! Que le fils paie dans l’obscurité éternelle la dette de pierre de son père. Oui... Cyric aime la symétrie.</p>
+<h3 id="fragment-vii-la-nuit-du-grand-rire-20-ches-1373-cv-minuit-mo">Fragment VII — La nuit du Grand Rire (20 Ches 1373 CV, minuit moins un quart)</h3>
+<p>L’heure approche. Le crâne vert va bientôt illuminer les nuages.</p>
+<p>Famaruth, ce sauvage des bois, rassemble les nécrophages pour traquer les Corvath. Mirel boucle ses malles là-haut, croyant pouvoir s’enfuir sur son petit bateau. Qu’il parte, je n’ai plus besoin de lui.</p>
+<p>Moi, je suis posté au plus près des docks, tapi derrière la grille de fer du grand collecteur maritime. Je vois les galères de guerre de Mintar approcher dans le brouillard. Les imbéciles de Baine préparent leurs grappins, persuadés que la ville va leur tomber dans les mains comme un fruit mûr.</p>
+<p>Dans quelques minutes, Alcatar va lâcher la bride des deux mille rats pour lancer la vague suivante. À la seconde où le lien se brisera, le sortilège d’Alaster prendra le relais. Je lancerai les rats directement sur les pontons de Mintar et dans les cales des navires de Teldorn ! Les explosions vont pulvériser la flotte de Baine, les survivants de Mintar croiront à une trahison d’Alcatar et massacreront nos propres morts-vivants, et la foule piégée au milieu se fera déchiqueter par les loups de Radagast.</p>
+<p>Écoutez... Le Soleil Noir chante dans ma tête. Saelmur va brûler, Baine va saigner, le fils du traqueur pourrira sous les livres d’Oghma, et le rire de Cyric résonnera sur les cendres du Lac de la Vapeur !</p></div>
+</div>
+<nav class="suite" aria-label="Pages voisines"><a class="suite__prec" href="carnets-mirel.html"><span>Précédent</span>Les carnets de Mirel</a><a class="suite__suiv" href="velsharoon-thay.html"><span>Suivant</span>Velsharoon selon Thay</a></nav>
+</article>
+</main>
+<footer class="pied">
+  <p>Campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et sa table ; généré par <code>src/build.mjs</code>.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="../registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+</footer>
+<script src="../assets/js/site.js?v=aeed1927"></script>
+</body>
+</html>
