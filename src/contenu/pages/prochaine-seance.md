@@ -2,11 +2,12 @@
 rubrique: campagne
 titre: Prochaine séance
 sous-titre: Le pense-bête du joueur : ce qu'il faut avoir en tête en s'asseyant à la table.
-description: Pense-bête pour la prochaine séance d'Isidoro : fiche du niveau 4, butin de l'aventure 4, mission de repérage du maréchal, le prisonnier de Kzelter, fils ouverts et savoir de joueur à ne pas utiliser.
+description: Pense-bête pour la prochaine séance d'Isidoro : fiche du niveau 4, butin de l'aventure 4, mission de repérage du maréchal, le prisonnier de Kzelter, renvoi vers les fils ouverts et savoir de joueur à ne pas utiliser.
 ---
 
-<p class="maintenant"><span class="maintenant__date">La Pinte sans Fond, au sud du Clos, après le 25 Ches 1373 CV</span>
-La belladone est sauvée et remise au père Damino. Le maréchal attend d'Isidoro et Lucas un repérage discret d'un bastion de l'ennemi avant un rendez-vous à Bridgestone, dans dix à quinze jours. Le journal de Morgus révèle qu'un jeune prêtre d'Amaunator, élevé à Derlusk, est enfermé à Kzelter. À la Pinte sans Fond, ils ont le journal de Vandor, les deux exemplaires du carnet d'Urth, l'histoire de Velsharoon écrite à Thay et trois documents de Mintar (Teldorn, Dreadnis et Barthélemy, le mandat du Trône de Fer). Prochaine séance pas encore fixée.</p>
+<!-- maintenant:pense-bete -->
+
+Prochaine séance pas encore fixée.
 
 ## Avant de jouer
 
@@ -29,26 +30,7 @@ La belladone est sauvée et remise au père Damino. Le maréchal attend d'Isidor
 
 ## Autres fils ouverts
 
-- [ ] **Faeltar** : son nom, gratté dans la copie du carnet d'Urth, est lisible dans l'original. Le carnet le fait venir à Qurth fin 1372 ; Vandor le dit exécuté en 1371. Un clone ?
-- [ ] **Kaelen** : il signe le mot du carnet d'Urth. Le journal de Vandor nomme un Kaelen parmi les subordonnés de Vandor.
-- [ ] **Les visions** : une grande discussion avec un certain Malakar (?), un magicien de la génération de son père ; Isidoro reformant la compagnie de son père, de ce magicien et d'un moine.
-- [ ] **La Sombre Académie de Lunargent**, cercle secret pris en main par Alcatar en 1368 et légalisé par Dame Alustriel.
-- [ ] **Talos et Velsharoon** : selon Thay, Velsharoon a volé la tempête de Talos, qui réclame toujours son dû ; selon Mirel, Saelmur était le tribut exigé par Talos.
-- [ ] **L'enclave thayenne**, où Nour et Roland ont négocié l'histoire de Velsharoon.
-- [ ] **Le phylactère d'Alcatar** : un convoi blindé l'emporte de Mintar vers Fzoul, à la Citadelle du Corbeau, pour le 11 Eleint ; Teldorn a engagé en secret le Trône de Fer pour le piller.
-- [ ] **Le Nord** : Pénombre et les phaerimm ravagent la région d'Evereska ; des elfes d'or viennent d'Éternelle-Rencontre ; Obould rassemble les orques aux portes des Marches d'Argent.
-- [ ] **Alcatar** : sa part d'âme dans le Mini-Mythallar d'Ankharia, dans la forêt de Qurth, juste à l'ouest de Derlusk ; ses phylactères ; le risque qu'il prenne la place de Velsharoon ; le puits d'ombres à détruire par la lumière.
-- [ ] **Famaruth**, l'elfe sauvage de Qurth qui multipliait les nécrophages dans Saelmur, chargé par « F. » d'exterminer la famille Corvath.
-- [ ] **« F. » et les Corvath** : un lieutenant d'Alcatar infiltré au Zhentarim signe « F. » ; il voulait la mort des Corvath pour un vol commis contre Alcatar, et le livre d'Urth est arrivé chez Mirel avec son pli. Faeltar ?
-- [ ] **Taldanik**, le mage renégat qui a fourni à Morgus les notes d'Alaster pour corrompre les baguettes.
-- [ ] **Isola**, confiée au père Damino, au camp de réfugiés. Isidoro lui a promis de revenir et de prier avec elle pour son père.
-- [ ] **Les onze morts** du renvoi, et la centaine de vivants livrés par Mirel aux nécrophages.
-- [ ] **Garrick de Bridgestone** et ses hommes de Kzelter, en fuite.
-- [ ] **Le temple de Torm**, profané : Isidoro aurait voulu le consacrer.
-- [ ] **Nour et Roland**, partis libérer les esclaves d'une mine à l'ouest de Mintar.
-- [ ] **Le père Damino**, la belladone et les réfugiés ; le camp manque de vivres.
-- [ ] **Les Ménestrels** : Rayana, la harpe des visions.
-- [ ] **Un barde de Milil** pour instruire Lucas ; **Château-Suif** et les écrits d'Alaundo ; **le voleur en bleu** du Baladin Joyeux, à Ghlinin.
+Tous les fils de la campagne, avec leur statut et la séance où ils sont apparus, sont réunis dans [Les fils ouverts](fils-ouverts.html).
 
 ## Savoir de joueur : ne pas l'utiliser en jeu
 

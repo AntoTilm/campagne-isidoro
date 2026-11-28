@@ -1,0 +1,37 @@
+---
+rubrique: heros
+titre: En jeu
+sous-titre: L'écran d'Isidoro pendant la séance : points de vie, renvois, sorts du jour et effets en cours.
+description: Écran de jeu d'Isidoro pour mobile : points de vie, défense, renvois des morts-vivants avec calcul du test, sorts préparés, effets en cours compte à rebours, consommables.
+---
+
+<div class="ecran" id="ecran-jeu">
+  <noscript><p>Cet écran a besoin de JavaScript pour fonctionner.</p></noscript>
+</div>
+
+<aside class="registre registre--note prose">
+  <p class="registre__etiquette">Note</p>
+  <p>Les valeurs fixes (défense, attaques, nombre de sorts et de renvois) sont calculées pour le niveau 4 d'après le build : Charisme 16 après le +1 du niveau 4, prêtre cloîtré (attaque faible, Vigueur et Volonté fortes). Elles sont à vérifier avec la fiche papier du niveau 4, et les points de vie maximum restent à saisir. Ce qui change en jeu (points de vie, cases cochées, sorts préparés, effets) est gardé dans ce navigateur, sur ce téléphone.</p>
+  <p>Pour corriger une valeur fixe : le bloc de données en bas de <code>src/contenu/pages/ecran-de-jeu.html</code>. Les règles du renvoi viennent du <em>Manuel des Joueurs</em> (chapitre 8, renvoi et intimidation des morts-vivants) ; le détail des règles d'Isidoro est dans <a href="regles.html">Règles</a>.</p>
+</aside>
+
+<script type="application/json" id="ecran-donnees">
+{
+  "cle": "isidoro",
+  "nom": "Isidoro",
+  "niveau": 4,
+  "pvMax": null,
+  "defense": [["CA", "16"], ["Contact", "12"], ["Pris au dépourvu", "14"], ["Initiative", "+2"]],
+  "sauvegardes": [["Vigueur", "+6"], ["Réflexes", "+3"], ["Volonté", "+7"]],
+  "attaques": [["Bonus de base", "+2"], ["Masse d'armes lourde", "+4, 1d8+2, ×2"], ["Arbalète légère", "+4, 1d8, 19-20/×2"]],
+  "renvoi": { "tentatives": 10, "detail": "3 + 3 (Charisme 16) + 4 (Emprise sur les morts-vivants)", "bonusTest": 5, "detailTest": "Charisme +3, synergie Connaissances (religion) +2", "bonusDegats": 7, "detailDegats": "niveau 4 + Charisme 3", "supreme": 1 },
+  "unParJour": [["Force du domaine", "+4 en Force pendant 1 round, action libre"]],
+  "sorts": [
+    { "niveau": 0, "dd": 14, "emplacements": 5, "domaine": 0, "prepares": ["Détection de la magie", "Résistance", "Assistance divine", "", ""] },
+    { "niveau": 1, "dd": 15, "emplacements": 4, "domaine": 1, "prepares": ["Bénédiction", "Bouclier de la foi", "", "", "Agrandissement"] },
+    { "niveau": 2, "dd": 16, "emplacements": 3, "domaine": 1, "prepares": ["", "", "", "Force de taureau"] }
+  ],
+  "effetsRapides": [["Bénédiction", 40], ["Bouclier de la foi", 40], ["Agrandissement", 40], ["Force de taureau", 40]],
+  "consommables": [["Charges de la baguette de soins légers", 33], ["Potions de soins légers", 2], ["Eau bénite", 2], ["Parchemins de sanctuaire", 2], ["Carreaux", 46]]
+}
+</script>

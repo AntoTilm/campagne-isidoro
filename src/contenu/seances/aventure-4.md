@@ -4,6 +4,8 @@ sous-titre: Séance du 7 novembre 2026
 ordre: 4
 campagne: Table d'Isidoro
 periode: Nuit du 24 au 25 Ches 1373 CV, puis la route du Clos
+maintenant: La Pinte sans Fond, au sud du Clos
+maintenant-date: après le 25 Ches 1373 CV (?)
 points: Le journal de Mirel : la Sombre Académie de Lunargent, le cercueil, Kzelter | Sur la grève, Théodoric de Bridgestone, Marius, Nour et Roland | La nage, les docks, les goules détruites, la façade qui s'effondre | Morgus, le mohrg du cercueil, prêtre de Cyric, et son journal | La catapulte de la caserne de Heaume et la fausse potion | Le procès du marchand, la belladone remise au père Damino | Le maréchal, la Pinte sans Fond, le journal de Vandor, Velsharoon selon Thay et les nouvelles du Nord
 resume: Le commando de la belladone : les notes de Mirel, Théodoric sur la grève, la ville morte, les goules, le mohrg Morgus et son journal, la catapulte et la potion du disque, le procès, le maréchal, puis la Pinte sans Fond, le journal de Vandor et Velsharoon selon Thay.
 ---
@@ -58,7 +60,7 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 - **Avant l'attaque, depuis le rempart** : Isidoro avait vu de loin l'elfe d'or sur les ruines du temple de Torm, entouré des têtes d'une quinzaine de paladins et de trois prêtres.
 :::
 
-**Où l'on s'est arrêté** : à la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, gagnée après le 25 Ches 1373 CV (jour exact à confirmer). Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d'Urth et reçu de Nour et Roland l'histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d'eux un repérage discret du bastion avant le rendez-vous de Bridgestone. Deux fils de vision restent ouverts.
+**Où l'on s'est arrêté** : la belladone est sauvée et remise au père Damino, et le journal de Morgus révèle qu'un jeune prêtre d'Amaunator est enfermé à Kzelter. À la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d'Urth et reçu de Nour et Roland l'histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d'eux un repérage discret d'un bastion de l'ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours.
 
 **Bilan** : Isidoro a joué la séance au **niveau 4** ; Lucas y est passé après le combat contre Morgus. XP de rencontres (300 pour la maison de Mirel, les goules, Morgus, la patrouille bluffée) et de traits (marchandage, procès, consignation des informations) : montants à reporter sur la fiche.
 :::

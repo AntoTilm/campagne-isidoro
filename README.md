@@ -37,6 +37,21 @@ Une remarque.
 :::
 ```
 
+### Après une séance
+
+1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`.
+2. Dans l'en-tête de la séance : `maintenant:` (le lieu) et `maintenant-date:` (la date, par exemple « après le 25 Ches 1373 CV (?) »), et dans l'essentiel un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, le pense-bête et la chronologie en tirent seuls leur « Où nous en sommes » (repères `<!-- maintenant:accueil -->`, `<!-- maintenant:pense-bete -->`, `<!-- maintenant:frise -->`) : c'est la séance la plus récente qui porte `maintenant:` qui compte.
+3. Dans `pages/fils-ouverts.md`, changer le statut des fils (`statut--encours`, `statut--ouvert`, `statut--resolu`) et ajouter les nouveaux.
+4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.
+
+### Liens automatiques vers les fiches
+
+Dans les séances et le journal, la première mention de chaque personnage et de chaque lieu devient un lien vers sa fiche. Les noms viennent de la première colonne des tableaux de `personnages.md` (le nom entier, ses parties séparées par une virgule ou « et », le nom sans titre comme « Père », et le premier mot s'il fait au moins cinq lettres) et des lieux de `carte.html` (sans l'article). Un nom porté par deux fiches n'est pas lié, pas plus que les fiches dont le nom commence par un article ; la liste `NON_LIES` de `src/build.mjs` écarte les autres (aujourd'hui « Isidoro » et « Vaux »). Chaque ligne de personnage reçoit une ancre `#p-…`.
+
+### L'écran de jeu
+
+`pages/ecran-de-jeu.html` (Les héros → En jeu) est un écran de séance pour mobile : points de vie, défense, renvois avec calcul du test, sorts préparés, effets en cours compte à rebours, consommables. Ses valeurs fixes sont dans le bloc JSON `#ecran-donnees` en bas du fichier, à corriger à chaque niveau ; ce qui change en jeu est gardé dans le navigateur (`localStorage`). Le code est en fin de `assets/js/site.js`.
+
 ### Deux tables, une campagne
 
 Le site réunit les deux tables de la campagne des Lames de Tymora (celle de Théodoric, l'ancienne campagne, et celle d'Isidoro) sans filtre : depuis novembre 2026, tout le contenu est commun et il n'y a plus de sélecteur « Point de vue ».

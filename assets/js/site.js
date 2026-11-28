@@ -189,3 +189,153 @@ document.querySelectorAll('[data-imprimer]').forEach((b) => b.addEventListener('
   if (h1) document.title = h1.textContent.replace(/[’‘]/g, "'").replace(/\s*[—–·:]\s*/g, ' - ').replace(/[\\/?*"<>|]/g, '').replace(/\s+/g, ' ').trim();
   window.print();
 }));
+
+// Écran de jeu (Les héros → En jeu) : construit à partir du bloc #ecran-donnees ; l'état de la partie
+// (points de vie, cases cochées, sorts préparés, effets) est gardé dans le navigateur.
+(function () {
+  'use strict';
+  var hote = document.getElementById('ecran-jeu');
+  var source = document.getElementById('ecran-donnees');
+  if (!hote || !source) return;
+  var D;
+  try { D = JSON.parse(source.textContent); } catch (e) { hote.innerHTML = '<p>Données de l’écran illisibles.</p>'; return; }
+  var CLE = 'lames-ecran-' + D.cle;
+  var etat = {};
+  try { etat = JSON.parse(localStorage.getItem(CLE) || '{}') || {}; } catch (e) { etat = {}; }
+  function sauver() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) { /* stockage indisponible : l'écran marche quand même */ } }
+  function defaut(cle, val) { if (etat[cle] === undefined) etat[cle] = val; return etat[cle]; }
+  defaut('pvMax', D.pvMax);
+  defaut('pv', D.pvMax);
+  defaut('pvTemp', 0);
+  defaut('renvois', 0);
+  defaut('supreme', 0);
+  defaut('unParJour', {});
+  defaut('coches', {});
+  defaut('prepares', {});
+  defaut('effets', []);
+  defaut('conso', {});
+  D.sorts.forEach(function (n) { if (!etat.prepares[n.niveau]) etat.prepares[n.niveau] = n.prepares.slice(); });
+  D.consommables.forEach(function (c) { if (etat.conso[c[0]] === undefined) etat.conso[c[0]] = c[1]; });
+
+  function el(tag, attrs, enfants) {
+    var n = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === 'texte') n.textContent = attrs[k];
+      else if (k.indexOf('on') === 0) n.addEventListener(k.slice(2), attrs[k]);
+      else n.setAttribute(k, attrs[k]);
+    });
+    (enfants || []).forEach(function (c) { if (c) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function bouton(texte, action, classe) { return el('button', { type: 'button', 'class': 'ecran__bouton' + (classe ? ' ' + classe : ''), texte: texte, onclick: function () { action(); sauver(); dessiner(); } }); }
+  function carte(titre, enfants, classe) { return el('section', { 'class': 'ecran__carte' + (classe ? ' ' + classe : '') }, [el('h2', { 'class': 'ecran__titre', texte: titre })].concat(enfants)); }
+  function grille(paires) { return el('dl', { 'class': 'ecran__grille' }, [].concat.apply([], paires.map(function (p) { return [el('dt', { texte: p[0] }), el('dd', { texte: p[1] })]; }))); }
+  function cases(total, coches, basculer, libelle) {
+    var ligne = el('div', { 'class': 'ecran__cases', role: 'group', 'aria-label': libelle });
+    for (var i = 0; i < total; i++) {
+      (function (i) {
+        ligne.appendChild(el('button', { type: 'button', 'class': 'ecran__case' + (i < coches ? ' est-cochee' : ''), 'aria-pressed': String(i < coches), 'aria-label': libelle + ' ' + (i + 1), onclick: function () { basculer(i); sauver(); dessiner(); } }));
+      })(i);
+    }
+    return ligne;
+  }
+  function nombre(valeur, min) { var v = parseInt(valeur, 10); return isNaN(v) ? null : Math.max(min === undefined ? -999 : min, v); }
+
+  // Renvoi des morts-vivants (Manuel des Joueurs) : le test donne le DV maximum affecté, relatif au niveau.
+  function dvMax(test) {
+    var paliers = [[0, -4], [3, -3], [6, -2], [9, -1], [12, 0], [15, 1], [18, 2], [21, 3]];
+    for (var i = 0; i < paliers.length; i++) if (test <= paliers[i][0]) return D.niveau + paliers[i][1];
+    return D.niveau + 4;
+  }
+  var calc = { d20: '', d6: '', resistance: '' };
+
+  function dessiner() {
+    var focus = document.activeElement && document.activeElement.id;
+    hote.innerHTML = '';
+    // --- points de vie
+    var pvMax = etat.pvMax;
+    var champMax = el('input', { type: 'number', inputmode: 'numeric', id: 'ecran-pvmax', 'class': 'ecran__champ ecran__champ--court', value: pvMax === null ? '' : pvMax, placeholder: 'à saisir', 'aria-label': 'Points de vie maximum',
+      onchange: function (e) { etat.pvMax = nombre(e.target.value, 1); if (etat.pv === null) etat.pv = etat.pvMax; sauver(); dessiner(); } });
+    var pv = etat.pv === null ? '—' : etat.pv;
+    var etatPv = etat.pv !== null && pvMax ? (etat.pv <= 0 ? ' est-a-terre' : etat.pv <= pvMax / 2 ? ' est-blesse' : '') : '';
+    function changerPv(d) { return function () { if (etat.pv === null) etat.pv = etat.pvMax || 0; if (d < 0 && etat.pvTemp > 0) { var absorbe = Math.min(etat.pvTemp, -d); etat.pvTemp -= absorbe; d += absorbe; } etat.pv = Math.min(etat.pvMax || 9999, etat.pv + d); }; }
+    hote.appendChild(carte('Points de vie', [
+      el('p', { 'class': 'ecran__pv' + etatPv }, [el('b', { texte: String(pv) }), el('span', { texte: ' / ' }), champMax]),
+      el('div', { 'class': 'ecran__actions' }, [bouton('−5', changerPv(-5)), bouton('−1', changerPv(-1)), bouton('+1', changerPv(1)), bouton('+5', changerPv(5)), bouton('Max', function () { etat.pv = etat.pvMax; }, 'ecran__bouton--discret')]),
+      el('p', { 'class': 'ecran__ligne' }, [el('label', { 'for': 'ecran-pvtemp', texte: 'Points de vie temporaires ' }),
+        el('input', { type: 'number', inputmode: 'numeric', id: 'ecran-pvtemp', 'class': 'ecran__champ ecran__champ--court', value: etat.pvTemp || '', placeholder: '0', onchange: function (e) { etat.pvTemp = nombre(e.target.value, 0) || 0; sauver(); dessiner(); } })])
+    ], 'ecran__carte--pv'));
+    // --- défense et attaque
+    hote.appendChild(carte('Défense et attaque', [grille(D.defense), grille(D.sauvegardes), grille(D.attaques)]));
+    // --- renvoi
+    var R = D.renvoi;
+    var t = nombre(calc.d20), d = nombre(calc.d6), res = nombre(calc.resistance) || 0;
+    var sortie = [];
+    if (t !== null) {
+      var total = t + R.bonusTest;
+      sortie.push('Test ' + total + ' : morts-vivants de ' + (dvMax(total) - res) + ' DV au plus' + (res ? ' (résistance ' + res + ' comprise)' : '') + '.');
+    }
+    if (d !== null) sortie.push('Dégâts de renvoi ' + (d + R.bonusDegats) + ' : total de DV renvoyés, les plus proches d’abord.');
+    sortie.push('Détruits s’ils ont ' + Math.floor(D.niveau / 2) + ' DV ou moins ; le renvoi suprême détruit tous ceux qui sont renvoyés.');
+    function champCalc(cle, libelle, aide) {
+      return el('label', { 'class': 'ecran__calc' }, [el('span', { texte: libelle }), el('input', { type: 'number', inputmode: 'numeric', id: 'ecran-calc-' + cle, 'class': 'ecran__champ ecran__champ--court', value: calc[cle], placeholder: aide,
+        oninput: function (e) { calc[cle] = e.target.value; dessiner(); } })]);
+    }
+    hote.appendChild(carte('Renvoi des morts-vivants', [
+      el('p', { 'class': 'ecran__aide', texte: R.tentatives + ' tentatives par jour : ' + R.detail + '. Touchez une case pour la marquer.' }),
+      cases(R.tentatives, etat.renvois, function (i) { etat.renvois = i < etat.renvois ? i : i + 1; }, 'Tentative'),
+      el('p', { 'class': 'ecran__ligne' }, [el('span', { texte: 'Renvoi suprême (domaine du Soleil) ' }), cases(R.supreme, etat.supreme, function (i) { etat.supreme = i < etat.supreme ? i : i + 1; }, 'Renvoi suprême')]),
+      el('div', { 'class': 'ecran__calcs' }, [champCalc('d20', 'd20', 'jet'), champCalc('d6', '2d6', 'jet'), champCalc('resistance', 'Résistance', '0')]),
+      el('p', { 'class': 'ecran__aide', texte: 'Test : d20 +' + R.bonusTest + ' (' + R.detailTest + ') ; dégâts : 2d6 +' + R.bonusDegats + ' (' + R.detailDegats + ').' }),
+      el('div', { 'class': 'ecran__resultat', 'aria-live': 'polite' }, sortie.map(function (s) { return el('p', { texte: s }); }))
+    ]));
+    // --- sorts du jour
+    var blocs = D.sorts.map(function (n) {
+      var noms = etat.prepares[n.niveau];
+      var lignes = [];
+      for (var i = 0; i < n.emplacements + n.domaine; i++) {
+        (function (i) {
+          var cle = n.niveau + ':' + i;
+          var domaine = i >= n.emplacements;
+          lignes.push(el('li', { 'class': 'ecran__sort' + (etat.coches[cle] ? ' est-lance' : '') }, [
+            el('button', { type: 'button', 'class': 'ecran__case' + (etat.coches[cle] ? ' est-cochee' : ''), 'aria-pressed': String(!!etat.coches[cle]), 'aria-label': 'Lancé', onclick: function () { etat.coches[cle] = !etat.coches[cle]; sauver(); dessiner(); } }),
+            el('input', { type: 'text', id: 'ecran-sort-' + n.niveau + '-' + i, 'class': 'ecran__champ', value: noms[i] || '', placeholder: domaine ? 'sort de domaine' : 'sort préparé', 'aria-label': 'Sort de niveau ' + n.niveau,
+              onchange: function (e) { etat.prepares[n.niveau][i] = e.target.value; sauver(); } }),
+            domaine ? el('span', { 'class': 'ecran__marque', texte: 'D', title: 'Emplacement de domaine' }) : null
+          ]));
+        })(i);
+      }
+      return el('div', { 'class': 'ecran__niveau' }, [el('h3', { texte: (n.niveau === 0 ? 'Oraisons' : 'Niveau ' + n.niveau) + ' · DD ' + n.dd }), el('ul', { 'class': 'ecran__sorts' }, lignes)]);
+    });
+    hote.appendChild(carte('Sorts du jour', blocs));
+    // --- une fois par jour
+    hote.appendChild(carte('Une fois par jour', D.unParJour.map(function (p) {
+      var fait = !!etat.unParJour[p[0]];
+      return el('p', { 'class': 'ecran__ligne' + (fait ? ' est-lance' : '') }, [el('button', { type: 'button', 'class': 'ecran__case' + (fait ? ' est-cochee' : ''), 'aria-pressed': String(fait), 'aria-label': p[0], onclick: function () { etat.unParJour[p[0]] = !fait; sauver(); dessiner(); } }), el('b', { texte: ' ' + p[0] + ' : ' }), p[1]]);
+    })));
+    // --- effets en cours
+    var nomEffet = el('input', { type: 'text', id: 'ecran-effet-nom', 'class': 'ecran__champ', placeholder: 'effet' , 'aria-label': 'Nom de l’effet' });
+    var duree = el('input', { type: 'number', inputmode: 'numeric', id: 'ecran-effet-duree', 'class': 'ecran__champ ecran__champ--court', placeholder: 'rounds', 'aria-label': 'Durée en rounds' });
+    var etendu = !!etat.extension;
+    hote.appendChild(carte('Effets en cours', [
+      etat.effets.length ? el('ul', { 'class': 'ecran__effets' }, etat.effets.map(function (f, i) {
+        return el('li', { 'class': f.rounds <= 2 ? 'est-proche' : '' }, [el('b', { texte: f.nom }), el('span', { texte: ' ' + f.rounds + ' round' + (f.rounds > 1 ? 's' : '') }), bouton('Fin', function () { etat.effets.splice(i, 1); }, 'ecran__bouton--discret')]);
+      })) : el('p', { 'class': 'ecran__aide', texte: 'Aucun effet en cours.' }),
+      el('div', { 'class': 'ecran__actions' }, [bouton('Round suivant', function () { etat.effets.forEach(function (f) { f.rounds -= 1; }); etat.effets = etat.effets.filter(function (f) { return f.rounds > 0; }); }, 'ecran__bouton--fort')]),
+      el('div', { 'class': 'ecran__actions' }, D.effetsRapides.map(function (p) { return bouton(p[0], function () { etat.effets.push({ nom: p[0], rounds: p[1] * (etendu ? 2 : 1) }); }, 'ecran__bouton--discret'); })),
+      el('p', { 'class': 'ecran__ligne' }, [el('button', { type: 'button', 'class': 'ecran__case' + (etendu ? ' est-cochee' : ''), 'aria-pressed': String(etendu), 'aria-label': 'Extension de durée', onclick: function () { etat.extension = !etendu; sauver(); dessiner(); } }), ' Extension de durée (durée doublée)']),
+      el('div', { 'class': 'ecran__actions' }, [nomEffet, duree, bouton('Ajouter', function () { var r = nombre(duree.value, 1); if (nomEffet.value.trim() && r) etat.effets.push({ nom: nomEffet.value.trim(), rounds: r }); })])
+    ]));
+    // --- consommables
+    hote.appendChild(carte('Consommables', [el('ul', { 'class': 'ecran__conso' }, D.consommables.map(function (c) {
+      return el('li', {}, [el('span', { texte: c[0] }), bouton('−', function () { etat.conso[c[0]] = Math.max(0, etat.conso[c[0]] - 1); }, 'ecran__bouton--discret'), el('b', { texte: String(etat.conso[c[0]]) }), bouton('+', function () { etat.conso[c[0]] += 1; }, 'ecran__bouton--discret')]);
+    }))]));
+    // --- journée
+    hote.appendChild(el('div', { 'class': 'ecran__actions ecran__actions--fin' }, [
+      bouton('Nouvelle journée', function () { etat.renvois = 0; etat.supreme = 0; etat.unParJour = {}; etat.coches = {}; etat.effets = []; }, 'ecran__bouton--fort'),
+      bouton('Tout remettre à zéro', function () { if (window.confirm('Effacer l’état de l’écran (PV, cases, sorts préparés) sur ce téléphone ?')) { etat = {}; try { localStorage.removeItem(CLE); } catch (e) {} location.reload(); } }, 'ecran__bouton--discret')
+    ]));
+    if (focus) { var f = document.getElementById(focus); if (f) { f.focus(); if (f.setSelectionRange && f.type === 'text') { var l = f.value.length; f.setSelectionRange(l, l); } } }
+  }
+  dessiner();
+})();

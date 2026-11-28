@@ -114,6 +114,12 @@
 [index.html]
 accueil, sommaire, où en est-on, résumé rapide, dernière séance, aide, mode d'emploi, Lames de Tymora, registre d'Isidoro
 
+[fils-ouverts.html]
+fils ouverts, intrigues, quêtes, pistes, à suivre, statut, en cours, résolu, résolus, questions en suspens
+
+[ecran-de-jeu.html]
+écran de jeu, en jeu, table, séance, points de vie, PV, HP, renvoi, renvois, turn undead, sorts préparés, sorts du jour, emplacements, effets en cours, rounds, consommables, baguette, potions, feuille de personnage
+
 [lames-de-tymora.html]
 Lames de Tymora, compagnie, Théodoric, Marius, Bern, Ninfaya, Micheline, Kismet, Lame du Surtaut, Pinte sans Fond, charte, deux tables, ancienne campagne, Antoine, François, Thôn, David
 

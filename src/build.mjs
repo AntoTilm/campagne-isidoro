@@ -23,9 +23,9 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'Prochaine séance']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['fils-ouverts.html', 'Les fils ouverts'], ['prochaine-seance.html', 'Prochaine séance']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents']] },
-  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
+  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
 
 const COLLECTIONS = {
@@ -398,6 +398,95 @@ function chargerCollection(nom) {
 
 const collections = Object.fromEntries(Object.keys(COLLECTIONS).map((n) => [n, chargerCollection(n)]));
 
+// ---------------------------------------------------------------- liens automatiques vers les fiches
+// Dans les séances et le journal, la première mention de chaque personnage (tableaux de personnages.md)
+// et de chaque lieu (index de carte.html) devient un lien vers sa fiche. Un nom porté par deux fiches
+// (« Kaelen ») n'est pas lié ; les fiches dont le nom commence par un article (« Le traqueur ») non plus.
+const idFiche = (nom) => 'p-' + slug(nom);
+const texteCellule = (s) => s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').replace(/\*|`/g, '').trim();
+const PREFIXES = /^(Père|Mère|Frère|Sœur|Sir|Dame|Lady|Capitaine|Mastro|Maître|Seigneur|Comte|Comtesse)\s+/;
+const NON_LIES = new Set(['Isidoro', 'Vaux']);
+function entitesFiches() {
+  const cles = new Map();
+  const ajouter = (cle, href) => {
+    cle = typo(cle.trim());
+    if (cle.length < 4 || !/^\p{Lu}/u.test(cle) || NON_LIES.has(cle)) return;
+    if (!cles.has(cle)) cles.set(cle, href);
+    else if (cles.get(cle) !== href) cles.set(cle, null);
+  };
+  for (const ligne of readFileSync(join(CONTENU, 'pages', 'personnages.md'), 'utf8').split('\n')) {
+    const m = ligne.match(/^\|\s*([^|]+?)\s*\|/);
+    if (!m || /^:?-+:?$/.test(m[1]) || m[1] === 'Nom') continue;
+    const nom = texteCellule(m[1]);
+    if (/^(Le|La|Les)\s|^L['’]|^«/.test(nom)) continue;
+    const href = `personnages.html#${idFiche(nom)}`;
+    for (const partie of nom.replace(/«[^»]*»/g, '').split(/,\s*|\s+et\s+|\s*\(/)) {
+      const p = partie.replace(/\)\s*$/, '').trim();
+      const sansTitre = p.replace(PREFIXES, '');
+      ajouter(p, href);
+      if (sansTitre !== p) ajouter(sansTitre, href);
+      const premier = sansTitre.split(/\s+/)[0];
+      if (premier !== sansTitre && premier.length >= 5) ajouter(premier, href);
+    }
+  }
+  const carte = readFileSync(join(CONTENU, 'pages', 'carte.html'), 'utf8');
+  for (const m of carte.matchAll(/<li id="(l-[\w-]+)"[^>]*>\s*<b class="lieu__nom">([^<]+)<\/b>/g)) {
+    ajouter(m[2].trim().replace(/^(Le|La|Les)\s+|^L['’]/, ''), `carte.html#${m[1]}`);
+  }
+  return new Map([...cles].filter(([, h]) => h));
+}
+const CIBLES = entitesFiches();
+const echapperRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const MOTIF_FICHES = new RegExp('(?<![\\p{L}\\p{N}])(?:' + [...CIBLES.keys()].sort((a, b) => b.length - a.length).map(echapperRegex).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
+const SAUTER = /^<(a|h[1-6]|code|pre|script|style|summary|button|abbr)\b/i;
+function lierFiches(html, r) {
+  if (!CIBLES.size) return html;
+  const faits = new Set();
+  const pile = [];
+  return html.split(/(<[^>]+>)/).map((m) => {
+    if (m.startsWith('<')) {
+      const ferm = m.match(/^<\/([a-z0-9]+)/i);
+      if (ferm) { if (pile.length && pile[pile.length - 1] === ferm[1].toLowerCase()) pile.pop(); }
+      else if (SAUTER.test(m) && !m.endsWith('/>')) pile.push(m.match(/^<([a-z0-9]+)/i)[1].toLowerCase());
+      return m;
+    }
+    if (pile.length || !m.trim()) return m;
+    return m.replace(MOTIF_FICHES, (nom) => {
+      const href = CIBLES.get(nom);
+      if (!href || faits.has(href)) return nom;
+      faits.add(href);
+      return `<a class="lien-fiche" href="${r}${href}">${nom}</a>`;
+    });
+  }).join('');
+}
+
+// ---------------------------------------------------------------- « Où nous en sommes », tiré de la dernière séance
+// La séance la plus récente qui porte « maintenant: » (lieu) et « maintenant-date: » fournit le point
+// de situation de l'accueil, du pense-bête et de la chronologie, avec son paragraphe « Où l'on s'est arrêté ».
+function maintenant(type, r = '') {
+  const s = [...collections.seances].filter((x) => x.meta.maintenant).sort((a, b) => (+b.meta.ordre || 0) - (+a.meta.ordre || 0))[0];
+  if (!s) return '';
+  const m = s.meta;
+  const ligne = (s.corps.match(/^\*\*Où l['’]on s['’]est arrêté\*\*\s*:\s*(.+)$/m) || [])[1] || '';
+  const texte = enLigne(ligne.charAt(0).toUpperCase() + ligne.slice(1));
+  const date = m['maintenant-date'] || '';
+  const lieuDate = typo(echapper([m.maintenant, date].filter(Boolean).join(', ')));
+  const nomSeance = echapper(String(m.titre).split(' — ')[0]);
+  if (type === 'frise') {
+    const an = (date.match(/\b(1\d{3})\b/) || [])[1] || '';
+    const petit = date.replace(/\s*\b1\d{3}\b(\s*CV)?/, '').replace(/\s+/g, ' ').trim();
+    return `<li class="frise--maintenant"><div class="frise__an">${an}<small>${typo(echapper(petit))}</small></div><div class="frise__corps">
+    <p><strong>Nous en sommes ici.</strong> ${texte}</p>
+    <p class="frise__source">Source : <a href="${r}${s.url}">${nomSeance}</a></p></div></li>`;
+  }
+  if (type === 'accueil') {
+    return `<p class="maintenant"><span class="maintenant__date">Où nous en sommes · ${lieuDate}</span>
+  ${texte} <a class="maintenant__lien" href="${r}${s.url}">L’essentiel de la dernière séance →</a></p>`;
+  }
+  return `<p class="maintenant"><span class="maintenant__date">${lieuDate}</span>
+${texte} <a class="maintenant__lien" href="${r}${s.url}">${nomSeance} →</a></p>`;
+}
+
 for (const [nom, items] of Object.entries(collections)) {
   const col = COLLECTIONS[nom];
   items.forEach((it, k) => {
@@ -421,9 +510,10 @@ for (const [nom, items] of Object.entries(collections)) {
       const carteJournal = journal ? `<a class="aller aller--journal" id="journal"${attrSavoir(lireSavoir(journal.meta.savoir, journal.url))} href="../${journal.url}"><span class="aller__titre">Lire le journal d’Isidoro</span><span class="aller__texte">${enLigne(journal.meta.resume || journal.meta.titre)}</span></a>` : '';
       const allers = carteJournal ? `<div class="allers">${carteJournal}</div>` : '';
       const deroule = aDeroule ? `<details class="deroule" id="deroule"><summary><span class="deroule__titre">Déroulé complet</span><span class="deroule__aide">Toutes les scènes, les jets, les visions et les notes hors-jeu</span></summary><div class="deroule__corps">${htmlDer}</div></details>` : '';
-      contenu = blocEss + allers + deroule;
+      contenu = lierFiches(blocEss + allers + deroule, r);
     } else {
       contenu = markdown(it.corps, titres, idsPris);
+      if (nom === 'journal') contenu = lierFiches(contenu, r);
       if (nom === 'journal') {
         const seance = partenaire('seances', it.meta.ordre);
         if (seance) tete = `<a class="retour-seance" href="../${seance.url}">← L’essentiel de la séance</a>`;
@@ -492,7 +582,18 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     continue;
   }
   const source = f.endsWith('.md') ? markdown(corps, []) : typoHtml(corps);
-  let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n));
+  let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n))
+    .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type));
+  if (sortie === 'personnages.html') {
+    // Chaque ligne de personnage reçoit une ancre, cible des liens automatiques.
+    const pris = new Set();
+    html = html.replace(/<tr><td>([\s\S]*?)<\/td>/g, (tout, cellule) => {
+      const id = idFiche(texteCellule(cellule.replace(/&nbsp;/g, ' ')));
+      if (pris.has(id)) return tout;
+      pris.add(id);
+      return `<tr id="${id}"><td>${cellule}</td>`;
+    });
+  }
   const entete = meta.titre && meta.entete !== 'non'
     ? enteteDePage({ titre: meta.titre, sousTitre: meta['sous-titre'], r: '' }) : '';
   const corpsPage = meta.cadre === 'non' ? html : `<div class="page">${entete}${html}</div>`;
