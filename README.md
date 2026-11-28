@@ -98,7 +98,7 @@ Une page de séance s'affiche en trois niveaux :
    - **Où l'on s'est arrêté** (repris par l'accueil, le pense-bête et la chronologie), puis **Bilan** en une phrase.
 
    Le trajet, les notes de correction (« Corrigé d'après le compte-rendu du MJ… »), le détail des découvertes et de l'expérience vont dans le déroulé : le trajet dans « Personnages et contexte », les corrections dans « Conventions de lecture », la liste complète des découvertes dans une section « Ce que l'on sait désormais, en détail ». Rien ne se perd : l'essentiel résume, le déroulé garde tout.
-2. **Le journal d'Isidoro** : une carte vers l'entrée de `journal/` qui porte le même `ordre`. Le journal renvoie à son tour vers la séance.
+2. **Le journal d'Isidoro** : une carte vers l'entrée de `journal/` qui porte le même `ordre`. Le journal renvoie à son tour vers la séance. L'entrée de journal reste courte, 1 500 à 2 000 mots comme la partie 1, dans la voix d'Isidoro : ce qu'il vit, ressent et retient. Les petits détails (prix, trajets, jets de dés, anecdotes, contenu des documents) vont dans le déroulé de la séance, jamais dans le journal.
 3. **Le déroulé complet** : tout le reste du fichier, replié. Un lien vers une de ses sections (sommaire, recherche, autre page) le déplie.
 
 Dans l'en-tête, `points:` donne les 4 ou 5 puces de la carte de la séance sur la page Séances, séparées par `|`.

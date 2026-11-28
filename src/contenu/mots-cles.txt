@@ -174,19 +174,19 @@ sauvetage, embuscade, deux tueurs, assassins, bénédiction, combat, fuite, remp
 [journal/partie-1.html#cinquieme-jour-la-route-de-saelmur]
 convoi, mages, hippogriffes, flèches qui rebondissent, protection magique, soins, blessés, route du Clos
 
-[journal/aventure-2.html#le-pissenlit-bleu-ou-l-on-repart-a-pied]
+[journal/aventure-2.html#sur-la-route-du-clos]
 auberge, chevaux morts, viande de cheval, aubergiste, nouvelles de la guerre, prime, récompense, péage, taxe, livres et rues
 
-[journal/aventure-2.html#ghlinin-deux-nuits-au-baladin-joyeux]
+[journal/aventure-2.html#sur-la-route-du-clos]
 casino, jeu, roulette, cartes, poker, blackjack, portier, caniche, vol, voleur, bourse, piège, appât, deux bières, gérant, habit bleu
 
-[journal/aventure-2.html#la-route-de-l-ouest-de-la-charge-et-de-ce-qu-il-en-coute]
+[journal/aventure-2.html#de-la-charge-et-de-ce-qu-il-en-coute]
 orques, embuscade, charge, tombé, inconscient, potion, Radagar, Pierrot, génasi, voyageurs, fronde, Pierre magique, récit du combat, attestation, mauvaise route, ouest
 
-[journal/aventure-2.html#fort-corner-du-nom-de-mon-pere-et-d-une-querelle]
+[journal/aventure-2.html#du-nom-de-mon-pere]
 primes, têtes, marché, vente, offre et demande, marchand, histoire de Mintar, réputation, nom du père, fierté, lettre aux confrères, don, laissez-passer, dispute, querelle, fâché, réconciliation, coincé, tu fabules
 
-[journal/aventure-2.html#vers-le-nord-champ-dore]
+[journal/aventure-2.html#du-nom-de-mon-pere]
 patrouille, soldats, arrière-ban, orientation, comté du Clos, plaines, cochons, grange, paille, temple, cellule, prêtre de Champ-Doré, comte, pont, sang et foi, révolte des esclaves, carte, abreuvoir, savon
 
 [journal/aventure-2.html#l-abbaye-du-coeur-radieux-a-la-maison]
@@ -195,7 +195,7 @@ abbaye, laver les pieds, ruisseau, sandales, autels, Milil, théâtre, Patricius
 [journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau]
 vision, vasque, eau, avenir, futur, Alcatar, elfe d'or, nécrophages, vampires, égouts, magicien, elfe sauvage, temples qui sautent, bibliothèque qui brûle, marque verte, mourir, bras perdu, tombe le héros, perdition, falaise, rappel, aubergiste, père et magicien, marteau, harpe, Velsharoon, nouveau dieu, enfants
 
-[journal/aventure-2.html#le-depart-de-l-abbaye]
+[journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau]
 gueule de bois, visions partagées, peur des morts-vivants, devoir, destinée, Ménestrels, harpe, eau bénite, Encensoir, petit martinet, morgenstern, rations purifiées
 
 [journal/aventure-2.html#saelmur-l-hospice-du-pere-damino]
@@ -210,7 +210,7 @@ squelette vert, crâne vert, ciel vert, explosions, attaque, début de l'attaque
 [journal/aventure-3.html#les-quatre-lumieres]
 bibliothèque d'Oghma, bûcher, livres, quatre faisceaux, quatre collines, crâne vert, temple de Torm, temple de Heaume, université des mages, porte de pierre, cave, foule, chemise de nuit, voix des docks, flotte de Mintar, guide moral
 
-[journal/aventure-3.html#ce-qui-monta-de-la-cave]
+[journal/aventure-3.html#les-quatre-lumieres]
 nécrophages, six, fenêtre, symbole, renvoi raté, eau bénite, niveau négatif, fuite
 
 [journal/aventure-3.html#la-garde-de-heaume]
@@ -222,10 +222,10 @@ rat explosif, squelette de rat, cent explosions, petite fille, père, nécrophag
 [journal/aventure-3.html#onze]
 renvoi, rats, explosion, onze morts, cinq hommes, cinq femmes, un enfant, foule, porte ouest, culpabilité, responsabilité, prière des morts, ce n'était pas Lui
 
-[journal/aventure-3.html#la-debacle]
+[seances/aventure-3.html#etape-7-la-debacle]
 débâcle, retraite, soldats de Torm, Heaume, Tyriens, phare, Bainiens, Zhentarim, pauvre fou, vampires ailés
 
-[journal/aventure-3.html#les-hommes-de-kzelter]
+[journal/aventure-3.html#bridgestone]
 Kzelter, blason, Sombrespoir, Bridgestone, Miracle, déguisement, paysans, réfugiés, Alcatar nous a trahis, trahison
 
 [journal/aventure-3.html#le-rempart]
@@ -234,28 +234,28 @@ gardes zhentarim, tonneau, promesse, bibliothèque en feu, temples disparus, pro
 [journal/aventure-3.html#le-camp]
 infiltrés, quatre, garde, vivants, foule, rue de la Biscotte, adresse, cadastre, petite sœur, père absent, étendards zhentarim
 
-[journal/aventure-3.html#le-matin]
+[seances/aventure-3.html#etape-12-le-pere-damino]
 père Damino, rats-garous, hospice, doute, faiblesse, Alcatar, elfes d'or, île, haute magie elfique, raz-de-marée, elfe sauvage
 
-[journal/aventure-3.html#le-marechal]
+[journal/aventure-3.html#le-camp]
 maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, prisonniers pendus, gibets, Garrick, journal de Mirel, grimoire, copies, belladone, pleine lune, mission, Théodoric de Bridgestone, Lames de Tymora, Pinte sans Fond, Chope sans Fond, Isola, cuisines, Patrick, soins, niveau 3
 
-[journal/aventure-3.html#le-livre-et-les-dieux]
+[journal/aventure-3.html#le-livre]
 livre néthérisien, carnet d'Urth, Kaelen, Corvus Corvath, Famaruth, dieux, Temps des Troubles, Myrkul, Cyric, le Fou, Kelemvor, Minuit, Mystra, Baine, Talos, vassal, Azuth, Savras, Velsharoon, demi-dieu, écoles de magie, Shar, Toile d'ombre, entre plusieurs chaises, Élu, passé effacé, réécrire l'histoire, marché, Pénombre, Karsus, cités volantes, Urth, prismes, lumière
 
 [journal/aventure-4.html]
 journal, quatrième fragment, belladone, Mirel, Morgus, catapulte, procès, Pinte sans Fond
 
-[journal/aventure-4.html#ce-que-disaient-les-carnets-de-mirel]
+[journal/aventure-4.html#ce-que-croyait-mirel]
 Mirel, Lunargent, Sombre Académie, Alustriel, Talos, prophétie, dragon rouge, mal nécessaire, Corvath, pli signé F, livre d'Urth, pas lourds
 
 [journal/aventure-4.html#la-catapulte]
 caserne de Heaume, uniformes de Baine, livrée, déguisement, catapulte, agrandissement, disque, potion
 
-[journal/aventure-4.html#le-journal-de-morgus]
+[journal/aventure-4.html#a-la-pinte-sans-fond]
 Morgus, Bhaal, traqueur, Elrayck, emmuré, Cyric, Brixen, baguettes corrompues, lettre, prêtre idiot, Radagar, prisonnier, Kzelter, Amaunator, Derlusk, momie
 
-[journal/aventure-4.html#velsharoon-vu-de-thay]
+[documents/velsharoon-thay.html]
 Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
 
 
