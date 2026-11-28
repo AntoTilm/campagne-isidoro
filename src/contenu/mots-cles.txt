@@ -135,6 +135,12 @@ objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneau
 [prochaine-seance.html#autres-fils-ouverts]
 quêtes, pistes, intrigues, mystères, questions, à suivre, fils ouverts, Théodoric, Lames de Tymora, Pinte sans Fond, comté du Clos, mythal, forêt de Qurth, puits d'ombre, Urs, lumière, prismes, volumes du livre, Famaruth, hospice, copies des livres, Alcatar, Ménestrels, harpe, sentier caché, forteresse, falaise, confrères, temple vendu, Bridgestone, pont, guerre de l'ombre, familles marchandes, pendu, barde, Milil, Alaundo, prophéties, voleur, Ghlinin, Glen, habit bleu, Corvath, F, Taldanik, Talos, dette de Velsharoon, enclave thayenne
 
+[futur-de-la-campagne.html]
+futur, avenir, suite, plan, stratégie, que faire, prochains mois, objectifs, calendrier, coalition, alliés, forces du Bien, convoi, phylactère, Trône de Fer, Banque de Fer, Thay, Cimbar, Selgaunt, Ordulin, Mintar, bastions, Qurth, Mini-Mythallar, Urth, prismes
+
+[operation-kzelter.html]
+Kzelter, opération, assaut, siège, prise du bastion, stratagème, stratagèmes, ruse, ruses, sournois, rappel, escalade, corde, falaise, tour, signal, cheval de Troie, infiltration, commando, corruption, trahison, traître, herse, porte, portail, portails, passer d'un portail à l'autre, clé, Brixen, Garrick, uniformes, tatouage, Miracle de Kzelter, pierre deux coups, histoire, Édimbourg, Antioche, Krak des Chevaliers, Breda, Roxburgh, Linlithgow, 36 stratagèmes
+
 [prochaine-seance.html#savoir-de-joueur-ne-pas-l-utiliser-en-jeu]
 métajeu, méta, secret, attention, piège, Théodoric de nom, mort de Théodoric, Kismet, Micheline, QG, quartier général, Vandor, égouts, Peter, abbaye incendiée, 26 Ches, rats incontrôlés, trahison
 

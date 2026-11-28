@@ -26,11 +26,11 @@ Prochaine séance pas encore fixée.
 - [ ] **Les instructions de Théodoric** laissées à la Pinte sans Fond, et la charte des Lames de Tymora.
 - [ ] **La Pinte sans Fond** est en travaux ; on y accepte les offrandes pour la rénovation.
 - [ ] **Le prisonnier de Kzelter** : un jeune prêtre d'Amaunator, orphelin élevé à Derlusk, fils du traqueur qui avait livré Morgus, croupit dans l'ancienne cellule du mohrg. Morgus est détruit, mais le prisonnier, lui, est toujours enfermé.
-- [ ] **Kzelter** : halte de Mirel, tenue par Brixen Sombrespoir, que Morgus conseillait en secret ; c'est la forteresse de la vision de Lucas, où ils descendaient une falaise en rappel. Le bastion du maréchal est-il Kzelter ? À faire préciser au MJ.
+- [ ] **Kzelter** : halte de Mirel, tenue par Brixen Sombrespoir, que Morgus conseillait en secret ; c'est la forteresse de la vision de Lucas, où ils descendaient une falaise en rappel. Le bastion du maréchal est-il Kzelter ? À faire préciser au MJ. Tous les moyens de faire tomber le bastion sont réunis dans [Opération Kzelter](operation-kzelter.html).
 
 ## Autres fils ouverts
 
-Tous les fils de la campagne, avec leur statut et la séance où ils sont apparus, sont réunis dans [Les fils ouverts](fils-ouverts.html).
+Tous les fils de la campagne, avec leur statut et la séance où ils sont apparus, sont réunis dans [Les fils ouverts](fils-ouverts.html). Le plan à plus long terme (les alliés, les bastions de Teldorn, le phylactère, Qurth) est dans [Le futur de la campagne](futur-de-la-campagne.html).
 
 ## Savoir de joueur : ne pas l'utiliser en jeu
 
