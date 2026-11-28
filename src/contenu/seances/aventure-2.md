@@ -9,37 +9,25 @@ resume: Ghlinin et le Baladin Joyeux, les orques, l'abbaye du Cœur Radieux et s
 ---
 
 ::: essentiel
-**Le trajet** : le Pissenlit Bleu → Ghlinin (comté de Ghlinin) → la vallée des orques → Fort Corner → Champ-Doré (comté du Clos) → l'abbaye du Cœur Radieux → rencontre de Roland et Nour → l'hospice de Saelmur → Saelmur, rue des Tanneurs.
-
-::: note
-Corrigé d'après le compte-rendu du MJ (« Aventure 2 — L'abbaye du Cœur Radieux et le premier acte à Saelmur »), qui fait foi : Ghlinin (et non Glen), Radagar (et non Pierrot), père Damino (et non Damien), Rayana prêtresse de Deneir, la rencontre de Roland et Nour, Mirel, Famaruth, la belladone de la cave et le squelette vert.
-:::
-
 **Ce qui s'est passé**
 
-- **Ghlinin, au Baladin Joyeux** (auberge-casino de la cité, où l'on parle du nez) : Lucas se fait voler deux fois. Le piège imaginé par Isidoro échoue. Suspects : Tom Martino et Mickellow Beretta.
-- **L'embuscade** : avec cinq génasi de feu menés par **Radagar**, ils tuent une dizaine d'orques portant le symbole zhentarim. Isidoro tombe dès le premier échange ; Lucas tient le combat. **300 XP** chacun.
-- **Fort Corner** : primes et vente du butin, environ 425 po. Isidoro apprend que le nom de son père lui ouvre les temples bons de la région. Brève dispute avec Lucas sur la route, réglée par des excuses des deux côtés.
-- **Champ-Doré** : un prêtre leur décrit l'abbaye. Le comte du Clos a envoyé tous ses hommes vers Bridgestone.
-- **L'abbaye du Cœur Radieux** : Isidoro retrouve **Patricius**, vieille connaissance de Derlusk. Lucas découvre Milil et rencontre **Rayana**, prêtresse de Deneir au pendentif en harpe, qui lui apprend un pas de danse.
-- **Les vasques** : Isidoro voit enfin le visage de ses rêves, **Alcatar**, un elfe d'or, et la chute d'une grande cité au sud (voir ci-dessous).
-- **Sur la route** : ils croisent **Roland et Nour**, qui montent à l'abbaye. Isidoro et Nour, du même temple de Derlusk, se reconnaissent ; Nour leur décrit Saelmur au bord de la rupture.
-- **L'hospice de Saelmur** : ils nourrissent les réfugiés avec le **père Damino**. Des lycanthropes y ont répandu la fièvre ; Isidoro tombe malade, puis est guéri aussitôt.
-- **Rue des Tanneurs n°6** : ils entrent par la ruse et tuent **Mirel**, le magicien qui livrait des réfugiés à Alcatar, ainsi que son garde, un orc lourdement armé. Butin : 2 400 po, 400 po de bijoux, son grimoire, dix livres de connaissances et un **livre néthérisien sur les puits d'ombre**. Des tonneaux de **belladone** sont laissés à la cave.
+- **Ghlinin** : au Baladin Joyeux, Lucas se fait voler deux fois ; le piège imaginé par Isidoro échoue.
+- **L'embuscade** : avec les cinq génasi de feu de Radagar, ils tuent une dizaine d'orques zhentarim ; Isidoro tombe dès le premier échange.
+- **L'abbaye du Cœur Radieux** : Isidoro retrouve Patricius, Lucas rencontre Rayana, prêtresse de Deneir au pendentif en harpe.
+- **Les vasques** : Isidoro voit enfin le visage de ses rêves, Alcatar, un elfe d'or, et la chute d'une grande cité au sud.
+- **Sur la route**, ils croisent Roland et Nour ; à l'hospice de Saelmur, ils nourrissent les réfugiés avec le père Damino.
+- **Rue des Tanneurs n°6** : Isidoro démasque Mirel, le magicien qui livrait des réfugiés à Alcatar, et Lucas le tue. Ils emportent son grimoire et un livre néthérisien sur les puits d'ombre.
 
 **Ce que l'on sait désormais**
 
-- Alcatar prépare la chute de Saelmur : des humains enlevés sont changés en nécrophages dans les égouts par un elfe sauvage, **Famaruth**, son complice. Le contrat de Mirel prévoyait plus de 100 cadavres de réfugiés.
-- C'est Mirel qui avait racheté la belladone de la ville.
-- Le symbole de harpe est celui des **Ménestrels**, société secrète qui combat les Zhentarim et aide les aventuriers du bien.
-- Saelmur est sous loi martiale. Elle n'a plus de temple de Lathandre : le père Damino l'a vendu pour financer l'hospice.
-- Isidoro a étudié les liches au temple d'Oghma : le phylactère, et la demi-liche.
+- **Alcatar** prépare la chute de Saelmur : dans les égouts, l'elfe sauvage Famaruth change en nécrophages les réfugiés que Mirel lui livrait.
+- **La belladone** de la ville a été rachetée par Mirel ; ses tonneaux sont restés dans la cave.
+- **La harpe** est le symbole des Ménestrels, une société secrète qui combat le Zhentarim.
+- **Saelmur** est sous loi martiale ; le père Damino a vendu le temple de Lathandre pour financer l'hospice.
 
 ::: vision
-**Les visions à garder en tête** (des futurs possibles, pas des faits)
-
-- Morts-vivants jaillissant des égouts ; temples de Torm et de Heaume détruits ; bibliothèque d'Oghma en flammes ; une marque verte dans le ciel et des troupes de Mintar débarquant par le lac.
-- Une forteresse à l'ouest de Mintar, prise en descendant une falaise jusqu'à une tour. Lucas, lui, a vu le sentier caché qui y mène.
+- Morts-vivants jaillissant des égouts, temples de Torm et de Heaume détruits, bibliothèque d'Oghma en flammes, marque verte dans le ciel, troupes de Mintar débarquant par le lac.
+- Une forteresse à l'ouest de Mintar, prise en descendant une falaise ; Lucas a vu le sentier caché qui y mène.
 - Lucas frappant à la porte de la **Chope sans Fond**.
 - Le père d'Isidoro réconcilié avec un magicien grâce à Isidoro.
 - Alcatar qui pourrait prendre la place de Velsharoon, dieu de la nécromancie.
@@ -60,6 +48,8 @@ Ce résumé couvre toute la séance, de l'auberge du Pissenlit Bleu jusqu'au dé
 
 Les noms viennent d'une transcription automatique, corrigée d'après le compte-rendu du MJ ; les plus incertains portent un (?).
 
+Corrigé d'après le compte-rendu du MJ (« Aventure 2 — L'abbaye du Cœur Radieux et le premier acte à Saelmur »), qui fait foi : Ghlinin (et non Glen), Radagar (et non Pierrot), père Damino (et non Damien), Rayana prêtresse de Deneir, la rencontre de Roland et Nour, Mirel, Famaruth, la belladone de la cave et le squelette vert.
+
 ## Personnages et contexte
 
 Isidoro et Lucas voyagent vers l'abbaye du Cœur Radieux pour éclairer les rêves d'Isidoro. La séance se déroule au début de 1373 CV, l'Année de la Fureur du Dragon, en fin d'hiver.
@@ -67,6 +57,7 @@ Isidoro et Lucas voyagent vers l'abbaye du Cœur Radieux pour éclairer les rêv
 - **Isidoro** (Antoine) : prêtre cloîtré de Lathandre, le Seigneur du Matin, originaire de Derlusk. Niveau 2, domaines Soleil, Force et Connaissance. Méthodique, attaché aux rites et aux écrits exacts.
 - **Lucas** (François) : compagnon d'Isidoro, enfant des villes, joueur et bluffeur, autonome depuis ses 10-12 ans. Proche de Tymora, il découvre Milil pendant la séance.
 - **Équipement d'Isidoro au départ** : masse d'armes lourde, arbalète légère, baguette de soins, quatre rations.
+- **Le trajet** : le Pissenlit Bleu → Ghlinin (comté de Ghlinin) → la vallée des orques → Fort Corner → Champ-Doré (comté du Clos) → l'abbaye du Cœur Radieux → rencontre de Roland et Nour → l'hospice de Saelmur → Saelmur, rue des Tanneurs.
 - **Deux tables** : Thôn et David jouent en parallèle sur la même chronologie. Le MJ garde les dates floues jusqu'à l'attaque de Saelmur, puis jouera jour par jour (voir Notes hors-jeu).
 
 ## Étape 1 — L'auberge du Pissenlit Bleu

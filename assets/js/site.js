@@ -3,24 +3,52 @@
   'use strict';
   var racine = document.body.getAttribute('data-racine') || '';
 
-  // ------------------------------------------------------------ déroulé replié des séances
-  // Un lien vers une section du déroulé (sommaire, recherche, autre page) ouvre d'abord le bloc replié.
+  // ------------------------------------------------------------ passages repliés
+  // Un lien vers un passage replié (déroulé d'une séance, section « repli », fiche) — sommaire, recherche,
+  // autre page — ouvre d'abord tout ce qui le cache. Les lieux de la carte sont laissés à carte.js.
+  function ouvrirAutour(cible) {
+    var ouvert = false;
+    for (var d = cible.closest('details'); d; d = d.parentElement ? d.parentElement.closest('details') : null) {
+      if (!d.open) { d.open = true; ouvert = true; }
+    }
+    return ouvert;
+  }
+  function cibleDe(hash) {
+    var c = hash && hash.length > 1 ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
+    return c && !c.matches('li[data-carte]') ? c : null;
+  }
   function ouvrirPourCible() {
-    if (!location.hash) return;
-    var cible = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (!cible) return;
-    var d = cible.tagName === 'DETAILS' ? cible : cible.closest('details.deroule');
-    if (d && !d.open) { d.open = true; cible.scrollIntoView(); }
+    var cible = cibleDe(location.hash);
+    if (cible && ouvrirAutour(cible)) cible.scrollIntoView();
   }
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest && ev.target.closest('a[href^="#"]');
-    if (!a) return;
-    var cible = document.getElementById(decodeURIComponent(a.hash.slice(1)));
-    var d = cible && (cible.tagName === 'DETAILS' ? cible : cible.closest('details.deroule'));
-    if (d && !d.open) d.open = true;
+    var cible = a && cibleDe(a.hash);
+    if (cible) ouvrirAutour(cible);
   });
   window.addEventListener('hashchange', ouvrirPourCible);
   ouvrirPourCible();
+
+  // Impression : tout ce qui est replié s'imprime déplié, puis reprend son état.
+  var replisFermes = [];
+  window.addEventListener('beforeprint', function () {
+    replisFermes = Array.prototype.filter.call(document.querySelectorAll('details'), function (d) { return !d.open; });
+    replisFermes.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function () { replisFermes.forEach(function (d) { d.open = false; }); replisFermes = []; });
+
+  // ------------------------------------------------------------ onglets
+  // Sur téléphone, les onglets tiennent sur une ligne qui défile : l'onglet courant est ramené en vue.
+  var ongletActif = document.querySelector('.onglets a[aria-current="page"]');
+  function montrerOnglet() {
+    var rangee = ongletActif.closest('ul');
+    if (rangee.scrollWidth > rangee.clientWidth) rangee.scrollLeft = Math.max(0, ongletActif.offsetLeft - 24);
+  }
+  if (ongletActif) {
+    montrerOnglet();
+    // les polices embarquées changent la largeur des onglets une fois chargées
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(montrerOnglet);
+  }
 
   // ------------------------------------------------------------ sommaire
   var sommaire = document.querySelector('.sommaire details');
@@ -157,6 +185,20 @@
     items[actif].scrollIntoView({ block: 'nearest' });
   }
 
+  // Sur téléphone, la recherche se cache derrière la loupe du bandeau.
+  var bandeau = document.querySelector('.bandeau');
+  var loupe = document.querySelector('.recherche__ouvrir');
+  function montrerRecherche(ouvrir) {
+    if (!bandeau || !loupe) return;
+    bandeau.classList.toggle('bandeau--recherche', ouvrir);
+    loupe.setAttribute('aria-expanded', String(ouvrir));
+  }
+  if (loupe) loupe.addEventListener('click', function () {
+    var ouvrir = !bandeau.classList.contains('bandeau--recherche');
+    montrerRecherche(ouvrir);
+    if (ouvrir) champ.focus(); else { fermer(); champ.value = ''; }
+  });
+
   var minuterie;
   champ.addEventListener('focus', function () { charger(); });
   champ.addEventListener('input', function () {
@@ -173,12 +215,83 @@
     } else if (ev.key === 'Escape') { fermer(); champ.blur(); }
   });
   document.addEventListener('click', function (ev) {
-    if (!ev.target.closest || !ev.target.closest('.recherche')) fermer();
+    if (!ev.target.closest || !ev.target.closest('.recherche, .recherche__ouvrir')) fermer();
   });
   document.addEventListener('keydown', function (ev) {
     if (ev.key === '/' && document.activeElement !== champ && !/input|textarea/i.test(document.activeElement.tagName)) {
-      ev.preventDefault(); champ.focus();
+      ev.preventDefault(); montrerRecherche(true); champ.focus();
     }
+  });
+})();
+
+// Bulle d'aperçu : dans les séances et le journal, toucher un nom lié (personnage, lieu) dit qui ou ce que c'est,
+// sans quitter la page. Un second toucher sur le même nom, ou le lien de la bulle, ouvre la fiche.
+(function () {
+  'use strict';
+  if (!document.querySelector('a.lien-fiche')) return;
+  var racine = document.body.getAttribute('data-racine') || '';
+  var bulle = null, lienActif = null, chargement = null;
+  function charger() {
+    if (window.FICHES) return Promise.resolve(window.FICHES);
+    if (!chargement) chargement = new Promise(function (ok, ko) {
+      var s = document.createElement('script');
+      s.src = racine + 'assets/js/fiches-index.js';
+      s.onload = function () { ok(window.FICHES || {}); };
+      s.onerror = ko;
+      document.head.appendChild(s);
+    });
+    return chargement;
+  }
+  function echapper(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function fermer() {
+    if (bulle) { bulle.parentNode.removeChild(bulle); bulle = null; }
+    lienActif = null;
+  }
+  function ouvrir(a, f) {
+    fermer();
+    bulle = document.createElement('div');
+    bulle.className = 'bulle';
+    bulle.setAttribute('role', 'dialog');
+    bulle.setAttribute('aria-label', f.n);
+    bulle.innerHTML = (f.c ? '<p class="bulle__camp">' + echapper(f.c) + '</p>' : '') +
+      '<p class="bulle__nom">' + echapper(f.n) + '</p>' +
+      (f.q ? '<p class="bulle__texte">' + echapper(f.q) + '</p>' : '') +
+      (f.e ? '<p class="bulle__texte"><span class="bulle__label">Où il en est</span> ' + echapper(f.e) + '</p>' : '') +
+      '<p class="bulle__lien"><a href="' + echapper(a.getAttribute('href')) + '">' + (f.c === 'Lieu' ? 'Voir sur la carte' : 'Ouvrir la fiche') + ' →</a></p>' +
+      '<button type="button" class="bulle__fermer" aria-label="Fermer">×</button>';
+    document.body.appendChild(bulle);
+    var r = a.getBoundingClientRect();
+    var vue = document.documentElement.clientWidth;
+    var largeur = Math.min(340, vue - 24);
+    bulle.style.width = largeur + 'px';
+    bulle.style.left = (window.scrollX + Math.min(Math.max(12, r.left), vue - largeur - 12)) + 'px';
+    var h = bulle.offsetHeight;
+    var dessous = r.bottom + 8 + h <= window.innerHeight || r.top - 8 - h < 0;
+    bulle.style.top = (window.scrollY + (dessous ? r.bottom + 8 : r.top - 8 - h)) + 'px';
+    lienActif = a;
+    bulle.querySelector('.bulle__fermer').addEventListener('click', function () { var l = lienActif; fermer(); if (l) l.focus(); });
+  }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.lien-fiche');
+    if (a && !(ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button)) {
+      if (a === lienActif) return; // second toucher : on suit le lien
+      ev.preventDefault();
+      charger().then(function (F) {
+        var f = F[decodeURIComponent((a.hash || '').slice(1))];
+        if (f) ouvrir(a, f); else location.href = a.href;
+      }, function () { location.href = a.href; });
+      return;
+    }
+    if (bulle && !bulle.contains(ev.target)) fermer();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && bulle) { var l = lienActif; fermer(); if (l) l.focus(); }
+  });
+  // Sur téléphone, la barre d'adresse qui se replie déclenche « resize » : on ne ferme que si la largeur change.
+  var largeurVue = document.documentElement.clientWidth;
+  window.addEventListener('resize', function () {
+    var l = document.documentElement.clientWidth;
+    if (l !== largeurVue) { largeurVue = l; if (bulle) fermer(); }
   });
 })();
 

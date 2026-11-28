@@ -163,7 +163,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
 
 .aube {
   position: relative; overflow: hidden;
-  min-height: clamp(380px, 62vh, 620px);
+  min-height: clamp(300px, 46vh, 520px);
   display: flex; align-items: flex-end;
   background:
     linear-gradient(to bottom,
@@ -207,7 +207,14 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
   font-size: clamp(1.05rem, 2.2vw, 1.3rem); line-height: 1.5; font-style: italic;
   color: #FFF4E8; text-shadow: 0 1px 12px rgba(31, 28, 54, .4);
 }
-@media (max-width: 720px) { .aube__soleil { left: 78%; width: 220px; height: 220px; margin-left: -110px; bottom: -110px; } }
+@media (max-width: 720px) {
+  .aube__soleil { left: 78%; width: 200px; height: 200px; margin-left: -100px; bottom: -120px; }
+  /* sur téléphone, un bandeau bas : « Où nous en sommes » apparaît dès le premier écran */
+  .aube { min-height: 0; }
+  .aube__texte { padding-top: 3.2rem; padding-bottom: 1.5rem; }
+  .aube h1 { font-size: 2.6rem; max-width: none; }
+  .aube p { font-size: 1.02rem; margin-top: .55rem; }
+}
 
 /* ---------------------------------------------------------------- pages */
 
@@ -609,11 +616,20 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding:
 /* ---------------------------------------------------------------- onglets et outils du bandeau */
 .onglets { max-width: 1240px; margin: 0 auto; padding-left: var(--gouttiere); padding-right: var(--gouttiere); }
 
-/* outils du bandeau : la recherche */
+/* outils du bandeau : la recherche (sur téléphone, derrière la loupe) */
 .bandeau__outils { display: flex; align-items: center; gap: .6rem; flex: 0 1 auto; min-width: 0; }
+.recherche__ouvrir { display: none; }
 @media (max-width: 720px) {
   .bandeau__outils { display: contents; }
   .recherche { order: 2; }
+  .recherche__ouvrir {
+    display: inline-grid; place-items: center; flex: none; width: 2.6rem; height: 2.6rem; margin-left: auto; padding: 0;
+    border: 1px solid #4A456B; border-radius: 8px; background: var(--nuit-2); color: var(--sur-nuit); cursor: pointer;
+  }
+  .bandeau--recherche .recherche__ouvrir { background: var(--sur-nuit); color: var(--nuit); }
+  .js .recherche { display: none; }
+  .js .bandeau--recherche .recherche { display: block; margin-top: .2rem; }
+  .bandeau__haut { padding-top: .7rem; padding-bottom: .3rem; }
 }
 
 /* onglets d'une rubrique */
@@ -623,6 +639,18 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding:
 .onglets a:hover { color: var(--aurore); }
 .onglets a[aria-current="page"] { color: var(--encre); border-bottom-color: var(--aurore); }
 .onglets + .page .entete { padding-top: 1.6rem; }
+/* sur téléphone : une seule ligne d'onglets, qui défile du doigt ; un fondu à droite signale la suite */
+@media (max-width: 720px) {
+  .onglets ul {
+    flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; gap: 0 1.3rem; padding: .7rem 2rem 0 0; position: relative;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.2rem), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 2.2rem), transparent);
+  }
+  .onglets ul::-webkit-scrollbar { display: none; }
+  .onglets li { flex: none; }
+  .onglets a { white-space: nowrap; margin-bottom: 0; }
+  .onglets + .page .entete, .onglets + .lecture .entete { padding-top: 1.1rem; }
+}
 
 /* bloc neutre étiqueté */
 .bloc-savoir > :last-child { margin-bottom: 0; }
@@ -741,3 +769,91 @@ tr:target > td { background: rgba(200, 150, 58, .16); }
 .ecran__calc .ecran__champ { flex: none; }
 .page-journal a.lien-fiche { color: inherit; text-decoration-color: rgba(166, 60, 90, .4); }
 @media print { a.lien-fiche { color: inherit; text-decoration: none; } }
+
+/* ---------------------------------------------------------------- sections repliées (« ::: repli ») */
+/* Le titre reste visible, avec un chevron ; le contenu s'ouvre au toucher, ou seul quand un lien y mène. */
+.repli { border-top: 1px solid var(--filet); margin: 1.4rem 0 0; }
+.repli + .repli { margin-top: 0; }
+.repli > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .9rem; padding: .85rem 0; }
+.repli > summary::-webkit-details-marker { display: none; }
+.repli > summary > :is(h1, h2, h3, h4, .repli__titre) { margin: 0; }
+.repli > summary > :is(h2, h3, h4, .repli__titre)::before { content: "▸"; display: inline-block; width: 1.05em; color: var(--or); font-style: normal; transition: transform .15s; }
+.repli[open] > summary > :is(h2, h3, h4, .repli__titre)::before { transform: rotate(90deg); }
+.repli > summary:hover > :is(h2, h3, h4, .repli__titre) { color: var(--aurore); }
+.repli__titre { font-family: var(--capitales); color: var(--encre-douce); }
+.repli__compte { font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); }
+.repli__corps { padding: 0 0 1rem; }
+.repli__corps > :first-child { margin-top: .3rem; }
+.page .repli__corps > :is(p, ul, ol, blockquote, .registre, h4) { max-width: var(--mesure); }
+@media (prefers-reduced-motion: reduce) { .repli > summary > *::before { transition: none; } }
+
+/* progression : surtitre au-dessus du titre, niveaux à droite */
+.persistant > .repli { border-top: 0; margin: 0; }
+.persistant > .repli > summary { display: block; padding: .2rem 0 .6rem; }
+.persistant > .repli > summary .surtitre { display: block; }
+.age > .repli { border-top: 0; margin: 0; }
+.age > .repli > summary.age-tete { padding: 0 0 .4rem; }
+
+/* chronologie : retour direct au point doré */
+.aller-maintenant { font-family: var(--capitales); font-size: 1rem; }
+
+/* ---------------------------------------------------------------- fiches des personnages */
+.fiches { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: .8rem; margin: .6rem 0 1.4rem; }
+.fiche {
+  background: var(--papier); border: 1px solid var(--filet); border-left: 4px solid var(--filet);
+  border-radius: 3px 6px 6px 3px; padding: .7rem 1rem .55rem; font-size: 1rem; line-height: 1.5;
+}
+.fiches--allie .fiche { border-left-color: var(--or); }
+.fiches--ennemi .fiche { border-left-color: var(--aurore); }
+.fiches--neutre .fiche { border-left-color: var(--encre-douce); }
+.fiches--histoire .fiche { border-left-style: dashed; border-left-color: var(--encre-douce); }
+.fiche > h3 { font-size: 1.28rem; line-height: 1.2; margin: 0 0 .3rem; }
+.fiche--mort > h3 { color: var(--encre-douce); }
+.fiche--mort > h3::after { content: " †"; }
+.fiche p { margin: 0 0 .35rem; }
+.fiche__label { display: block; font-family: var(--capitales); font-size: .8rem; letter-spacing: .02em; color: var(--encre-douce); line-height: 1.3; }
+.fiche__plus > summary { cursor: pointer; list-style: none; font-family: var(--capitales); font-size: .88rem; color: var(--aurore); padding: .1rem 0; }
+.fiche__plus > summary::-webkit-details-marker { display: none; }
+.fiche__plus > summary::before { content: "+ "; }
+.fiche__plus[open] > summary::before { content: "− "; }
+.fiche__plus > p { margin: .45rem 0 0; }
+.fiche__sources { font-size: .93rem; }
+.fiche:has(> h3:target) { box-shadow: 0 0 0 3px rgba(200, 150, 58, .5); }
+.legende-camps { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; list-style: none; padding: 0; margin: .4rem 0 1rem; font-size: .95rem; color: var(--encre-douce); }
+.legende-camps li { margin: 0; padding-left: .7rem; border-left: 4px solid var(--filet); line-height: 1.3; }
+.legende-camps .c-allie { border-left-color: var(--or); }
+.legende-camps .c-ennemi { border-left-color: var(--aurore); }
+.legende-camps .c-neutre { border-left-color: var(--encre-douce); }
+.legende-camps .c-histoire { border-left-style: dashed; border-left-color: var(--encre-douce); }
+
+/* ---------------------------------------------------------------- bulle d'aperçu (séances, journal) */
+.bulle {
+  position: absolute; z-index: 30; box-sizing: border-box;
+  background: var(--papier); color: var(--encre); border: 1px solid var(--filet); border-top: 3px solid var(--or); border-radius: 6px;
+  box-shadow: 0 14px 34px rgba(15, 14, 26, .3); padding: .65rem 2.3rem .7rem 1rem;
+  font-family: var(--texte); font-size: .98rem; line-height: 1.45; text-align: left; hyphens: manual;
+}
+.bulle p { margin: 0 0 .35rem; }
+.bulle__camp { font-family: var(--capitales); font-size: .82rem; color: var(--aurore); }
+.bulle__nom { font-family: var(--display); font-size: 1.3rem; line-height: 1.15; }
+.bulle__label { display: block; font-family: var(--capitales); font-size: .8rem; color: var(--encre-douce); }
+.bulle p.bulle__lien { margin: .5rem 0 0; font-family: var(--capitales); font-size: .92rem; }
+.bulle__fermer { position: absolute; top: .3rem; right: .3rem; width: 2.1rem; height: 2.1rem; border: 0; border-radius: 4px; background: transparent; color: var(--encre-douce); font-size: 1.45rem; line-height: 1; cursor: pointer; }
+.bulle__fermer:hover { background: var(--papier-2); }
+@media print { .bulle { display: none; } }
+
+/* ---------------------------------------------------------------- « L'essentiel » : des puces courtes */
+.essentiel li { margin: .3rem 0; }
+@media (max-width: 720px) { .page-index .maintenant { margin-top: 1.3rem; } }
+/* sur téléphone, l'essentiel prend toute la largeur de l'écran : plus de mots par ligne, moins d'écrans */
+@media (max-width: 720px) {
+  .essentiel {
+    margin-left: calc(-1 * var(--gouttiere)); margin-right: calc(-1 * var(--gouttiere));
+    padding: .1rem var(--gouttiere) .8rem; border-left: 0; border-top: 3px solid var(--or); border-radius: 0;
+  }
+  .essentiel ul { padding-left: 1.05rem; }
+  .essentiel .registre { margin-left: calc(-1 * var(--gouttiere) / 2); margin-right: calc(-1 * var(--gouttiere) / 2); padding-left: .9rem; padding-right: .9rem; }
+}
+/* titres repliés sur deux lignes : la seconde s'aligne sur le texte, pas sous le chevron */
+.repli > summary > :is(h2, h3, h4, .repli__titre) { padding-left: 1.05em; text-indent: -1.05em; }
+.persistant:has(> .repli:not([open])) { padding-bottom: .3rem; margin-top: .8rem; }

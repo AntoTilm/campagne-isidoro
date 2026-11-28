@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chronologie · Les Lames de Tymora</title>
 <meta name="description" content="Chronologie de la campagne d'Isidoro au Lac de Vapeur, de la jeunesse d'Elrayck Bridgestone à l'attaque de Saelmur et à la chute de Mintar.">
-<link rel="stylesheet" href="assets/css/site.css?v=c91ba659">
+<link rel="stylesheet" href="assets/css/site.css?v=3ea15559">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="page-chronologie" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -14,7 +15,8 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <div class="recherche" role="search">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
@@ -26,10 +28,11 @@
 <main id="contenu">
 <nav class="onglets" aria-label="Le monde"><ul><li><a href="personnages.html">Personnages</a></li><li><a href="carte.html">Carte et lieux</a></li><li><a href="chronologie.html" aria-current="page">Chronologie</a></li><li><a href="recoupements.html">Recoupements</a></li><li><a href="documents.html">Documents</a></li></ul></nav>
 <div class="page"><div class="entete"><h1>Chronologie</h1><p class="entete__sous">Des siècles d’Ankharia à 1373 CV, d’après les séances et les documents.</p></div><div class="prose">
-  <p>Les dates sont en Calendrier des Vallées (CV). Quand deux sources ne s’accordent pas, les deux versions sont données. Le point doré marque l’endroit où la dernière séance s’est arrêtée ; ce qui suit a déjà été joué par la table de Théodoric, mais reste à venir pour Isidoro.</p>
+  <p>Les dates sont en Calendrier des Vallées (CV). Quand deux sources ne s’accordent pas, les deux versions sont données. Le point doré marque l’endroit où la dernière séance s’est arrêtée ; ce qui suit a déjà été joué par la table de Théodoric, mais reste à venir pour Isidoro. Les périodes anciennes sont repliées : touchez leur titre pour les ouvrir.</p>
+  <p><a class="aller-maintenant" href="#maintenant">Aller au point doré ↓</a></p>
 </div>
 
-<h2 id="les-siecles-d-ankharia">Les siècles d’Ankharia</h2>
+<details class="repli"><summary><h2 id="les-siecles-d-ankharia">Les siècles d’Ankharia</h2></summary><div class="repli__corps">
 <ol class="frise">
   <li><div class="frise__an">vers −2500</div><div class="frise__corps">
     <p>Des Néthérisses fondent Ankharia dans la forêt de Qurth : un avant-poste chargé de fournir ingrédients magiques et chardalyn à un grand laboratoire néthérisien du Shaar. Un temple d’Amaunator et son Mini-Mythallar y font face, de l’autre côté du Scelptar, à un temple de Shar et son puits d’ombres.</p>
@@ -56,8 +59,9 @@
     <p>Mort d’Urth. Son fils Urth le Jeune devient Grand Prêtre de la Nagahydra, la « Reine Sssila ».</p>
     <p class="frise__source">Source : <a href="documents/carnet-urth.html">carnet d’Urth</a></p></div></li>
 </ol>
+</div></details>
 
-<h2 id="avant-la-campagne">Avant la campagne</h2>
+<details class="repli"><summary><h2 id="avant-la-campagne">Avant la campagne</h2></summary><div class="repli__corps">
 <ol class="frise">
   <li><div class="frise__an">1347<small>28 Marpenoth</small></div><div class="frise__corps">
     <p>Elrayck, cadet noble et frère du comte du Clos, tourne le dos à la cour et à Torm pour Tymora. Il harcèle les Bainiens venus de Kzelter.</p>
@@ -122,8 +126,9 @@
     <p>Alcatar part vers le sud avec Faeltar : Grand Shaar, puis forêt de Qurth par le navire de Maelstrom. Il exécute Faeltar et engage le troll Arrk. Le 9 Uktar, Vandor fuit la Loge pour Lunargent.</p>
     <p class="frise__source">Source : <a href="documents/journal-vandor.html">Vandor</a></p></div></li>
 </ol>
+</div></details>
 
-<h2 id="1372-l-annee-de-la-magie-sauvage">1372, l’Année de la Magie Sauvage</h2>
+<details class="repli"><summary><h2 id="1372-l-annee-de-la-magie-sauvage">1372, l’Année de la Magie Sauvage</h2></summary><div class="repli__corps">
 <ol class="frise">
   <li><div class="frise__an">1372<small>4 Ches</small></div><div class="frise__corps">
     <p>Alcatar a invoqué Talos pour ouvrir une bibliothèque néthérisienne interdite sous l’Anauroch. Prix du pacte : la ruine de Saelmur dans l’année. La cité volante de Pénombre réapparaît dans le ciel de l’Anauroch.</p>
@@ -147,6 +152,7 @@
     <p>Isidoro quitte Derlusk avec Lucas. À Ankhapur, ils sauvent le Père Pascal d’un contrat d’assassinat ; sur la route de Saelmur, des mages zhentarim à dos d’hippogriffe attaquent leur convoi.</p>
     <p class="frise__source">Source : <a href="journal/partie-1.html">journal d’Isidoro, partie 1</a></p></div></li>
 </ol>
+</div></details>
 
 <h2 id="1373-l-annee-de-saelmur">1373, l’année de Saelmur</h2>
 <ol class="frise">
@@ -187,8 +193,8 @@
   <li><div class="frise__an">1373<small>25 Ches</small></div><div class="frise__corps">
     <p>Le marchand de la fausse potion est condamné pour dol ; la belladone est remise au père Damino. Le maréchal prépare l’assaut pour rejoindre le bastion du phare et confie à Isidoro et Lucas le repérage d’un bastion ennemi. Théodoric est reparti vers le nord reprendre son fief ; Nour et Roland vont libérer les esclaves d’une mine à l’ouest de Mintar.</p>
     <p class="frise__source">Source : <a href="seances/aventure-4.html#etape-12-le-marechal">aventure 4</a></p></div></li>
-  <li class="frise--maintenant"><div class="frise__an">1373<small>après le 25 Ches (?)</small></div><div class="frise__corps">
-    <p><strong>Nous en sommes ici.</strong> La belladone est sauvée et remise au père Damino, et le journal de Morgus révèle qu’un jeune prêtre d’Amaunator est enfermé à Kzelter. À la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d’Urth et reçu de Nour et Roland l’histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d’eux un repérage discret d’un bastion de l’ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours.</p>
+  <li class="frise--maintenant" id="maintenant"><div class="frise__an">1373<small>après le 25 Ches (?)</small></div><div class="frise__corps">
+    <p><strong>Nous en sommes ici.</strong> La belladone est remise au père Damino. À la Pinte sans Fond, auberge en travaux au sud du Clos, Isidoro et Lucas ont lu les documents laissés par Théodoric, Nour et Roland. Le maréchal attend d’eux le repérage discret d’un bastion de l’ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours ; à Kzelter, un jeune prêtre d’Amaunator attend toujours.</p>
     <p class="frise__source">Source : <a href="seances/aventure-4.html">Aventure 4</a></p></div></li>
   <li class="frise--apres"><div class="frise__an">1373<small>24 – 26 Ches</small></div><div class="frise__corps">
     <p>Jérôme apprend que Théodoric est passé par l’abbaye du Cœur Radieux et sa fontaine des visions. Peter obtient de Teldorn des mages de guerre à hippogriffe pour attaquer l’abbaye à l’aube du 26 Ches. Les documents ne disent pas ce qu’il en advient.</p>
@@ -211,6 +217,6 @@
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="assets/js/site.js?v=8428e877"></script>
+<script src="assets/js/site.js?v=359ce803"></script>
 </body>
 </html>

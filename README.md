@@ -21,7 +21,7 @@ Node 18 ou plus, sans aucune dépendance.
 - `src/contenu/documents/*.md` : documents de campagne, publiés dans `documents/`
 - `src/contenu/pages/*` : pages d'accueil et de référence (chronologie, personnages, lieux, Isidoro, recoupements, règles)
 
-Chaque fichier commence par un en-tête `---` (titre, sous-titre, ordre, résumé…). Dans le texte, trois encadrés sont disponibles :
+Chaque fichier commence par un en-tête `---` (titre, sous-titre, ordre, résumé…). Dans le texte, trois encadrés sont disponibles, et un bloc pour replier une section :
 
 ```
 ::: vision
@@ -35,18 +35,37 @@ Ce que savent les joueurs, pas les personnages.
 ::: note
 Une remarque.
 :::
+
+::: repli
+## Le titre reste visible
+Le reste de la section est replié ; un lien vers la section ou vers un de ses passages la déplie.
+:::
 ```
+
+`::: repli-ouvert` fait la même chose, section dépliée au départ. Les encadrés peuvent s'imbriquer (un `::: hors-jeu` dans un `::: repli`). Dans les pages HTML (carte, chronologie, progression), on écrit directement `<details class="repli"><summary><h2 id="…">…</h2></summary><div class="repli__corps">…</div></details>`. Une section repliée qui contient des fiches, des lieux ou des fils affiche leur nombre près de son titre.
+
+**Lisibilité.** Le site se lit surtout sur téléphone : ce qui sert à chaque séance reste ouvert, le reste (périodes anciennes, comptes passés, index, paliers lointains) se replie. Un nouveau texte long se range dans une section repliée plutôt que de rallonger la page.
 
 ### Après une séance
 
 1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`.
 2. Dans l'en-tête de la séance : `maintenant:` (le lieu) et `maintenant-date:` (la date, par exemple « après le 25 Ches 1373 CV (?) »), et dans l'essentiel un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, le pense-bête et la chronologie en tirent seuls leur « Où nous en sommes » (repères `<!-- maintenant:accueil -->`, `<!-- maintenant:pense-bete -->`, `<!-- maintenant:frise -->`) : c'est la séance la plus récente qui porte `maintenant:` qui compte.
-3. Dans `pages/fils-ouverts.md`, changer le statut des fils (`statut--encours`, `statut--ouvert`, `statut--resolu`) et ajouter les nouveaux.
+3. Dans `pages/prochaine-seance.md`, mettre à jour le pense-bête et les fils : chaque fil est dans sa section (« En cours », « Les fils ouverts », « Les fils résolus ») avec le statut correspondant (`statut--encours`, `statut--ouvert`, `statut--resolu`) ; on le déplace quand il change de statut et on ajoute les nouveaux. L'ancienne page `fils-ouverts.html` renvoie là.
 4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.
 
 ### Liens automatiques vers les fiches
 
-Dans les séances et le journal, la première mention de chaque personnage et de chaque lieu devient un lien vers sa fiche. Les noms viennent de la première colonne des tableaux de `personnages.md` (le nom entier, ses parties séparées par une virgule ou « et », le nom sans titre comme « Père », et le premier mot s'il fait au moins cinq lettres) et des lieux de `carte.html` (sans l'article). Un nom porté par deux fiches n'est pas lié, pas plus que les fiches dont le nom commence par un article ; la liste `NON_LIES` de `src/build.mjs` écarte les autres (aujourd'hui « Isidoro » et « Vaux »). Chaque ligne de personnage reçoit une ancre `#p-…`.
+Dans les séances et le journal, la première mention de chaque personnage et de chaque lieu devient un lien vers sa fiche. Les noms viennent de la première colonne des tableaux de `personnages.md` (le nom entier, ses parties séparées par une virgule ou « et », le nom sans titre comme « Père », et le premier mot s'il fait au moins cinq lettres) et des lieux de `carte.html` (sans l'article). Un nom porté par deux fiches n'est pas lié, pas plus que les fiches dont le nom commence par un article ; la liste `NON_LIES` de `src/build.mjs` écarte les autres (aujourd'hui « Isidoro » et « Vaux »). Chaque fiche de personnage reçoit une ancre `#p-…`. Toucher un nom lié ouvre une bulle d'aperçu (qui c'est, où il en est, ou la description du lieu) ; un second toucher, ou le lien de la bulle, ouvre la fiche. Les aperçus sont générés dans `assets/js/fiches-index.js`.
+
+### Personnages : fiches et camps
+
+`pages/personnages.md` garde ses tableaux « Nom | Qui | Où il en est | Sources » (les liens automatiques en dépendent), mais le site affiche une fiche par ligne : le nom, la première phrase de « Qui », « Où il en est », puis le reste et les sources repliés. Un `<span class="etat etat--mort">` en tête de « Où il en est » grise la fiche et ajoute †. Les sections sont rangées par camp, et chacune est dans un `::: repli`. Sous le titre de section, une ligne seule suivie d'une ligne vide déclare le camp, qui colore le bord des fiches :
+
+```
+<!-- camp: allie -->
+```
+
+Camps possibles : `allie`, `ennemi`, `neutre`, `mixte` (pas de couleur), `histoire` (figures du passé). Un nouveau personnage s'ajoute dans la section de son camp, pas dans une section par aventure.
 
 ### L'écran de jeu
 
@@ -66,13 +85,19 @@ Le site réunit les deux tables de la campagne des Lames de Tymora (celle de Th�
 
 ### Rubriques
 
-Trois rubriques : La campagne (`rubrique: campagne` : les séances des deux tables, le journal, la prochaine séance), Le monde (`rubrique: monde` : personnages, carte et lieux, chronologie, recoupements, documents), Les héros (`rubrique: heros` : Isidoro, sa progression, les règles, les Lames de Tymora). Si un nouveau héros remplace Isidoro, sa fiche s'ajoute aux onglets des héros. Une page choisit sa rubrique avec `rubrique:` dans son en-tête ; les onglets sont définis en haut de `src/build.mjs`. Une page qui a déménagé garde son ancienne adresse avec un en-tête `redirection: nouvelle-page.html` (voir `src/contenu/pages/lieux.html`).
+Trois rubriques : La campagne (`rubrique: campagne` : les séances des deux tables, le journal, la prochaine séance et les fils), Le monde (`rubrique: monde` : personnages, carte et lieux, chronologie, recoupements, documents), Les héros (`rubrique: heros` : Isidoro, sa progression, les règles, les Lames de Tymora). Si un nouveau héros remplace Isidoro, sa fiche s'ajoute aux onglets des héros. Une page choisit sa rubrique avec `rubrique:` dans son en-tête ; les onglets sont définis en haut de `src/build.mjs`. Une page qui a déménagé garde son ancienne adresse avec un en-tête `redirection: nouvelle-page.html` (voir `src/contenu/pages/lieux.html`).
 
 ### Une séance : l'essentiel, le journal, le déroulé
 
 Une page de séance s'affiche en trois niveaux :
 
-1. **L'essentiel**, en tête : le bloc `::: essentiel … :::` du fichier de séance (il peut contenir d'autres encadrés, par exemple `::: vision`). Une à deux pages d'écran : le trajet, ce qui s'est passé, ce que l'on sait désormais, les visions à garder en tête, où l'on s'est arrêté, le bilan.
+1. **L'essentiel**, en tête : le bloc `::: essentiel … :::` du fichier de séance (il peut contenir d'autres encadrés, par exemple `::: vision`). Deux écrans de téléphone au plus, soit 300 à 400 mots, toujours dans cet ordre :
+   - **Ce qui s'est passé** : 5 à 7 puces d'une ligne ou deux, un seul mot en gras par puce (son étiquette) ;
+   - **Ce que l'on sait désormais** : 4 à 6 puces, avec les liens vers les documents ;
+   - un encadré `::: vision` : les visions accomplies et toujours ouvertes, sans titre en gras (l'encadré se présente seul) ;
+   - **Où l'on s'est arrêté** (repris par l'accueil, le pense-bête et la chronologie), puis **Bilan** en une phrase.
+
+   Le trajet, les notes de correction (« Corrigé d'après le compte-rendu du MJ… »), le détail des découvertes et de l'expérience vont dans le déroulé : le trajet dans « Personnages et contexte », les corrections dans « Conventions de lecture », la liste complète des découvertes dans une section « Ce que l'on sait désormais, en détail ». Rien ne se perd : l'essentiel résume, le déroulé garde tout.
 2. **Le journal d'Isidoro** : une carte vers l'entrée de `journal/` qui porte le même `ordre`. Le journal renvoie à son tour vers la séance.
 3. **Le déroulé complet** : tout le reste du fichier, replié. Un lien vers une de ses sections (sommaire, recherche, autre page) le déplie.
 

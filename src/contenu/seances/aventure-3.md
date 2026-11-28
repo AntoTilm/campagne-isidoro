@@ -9,36 +9,28 @@ resume: La nuit de la chute de Saelmur, Isola, le renvoi qui tue, les hommes de 
 ---
 
 ::: essentiel
-**Le trajet** : la maison de Mirel, rue des Tanneurs → les rues vers les docks → l'avenue centrale vers la porte ouest → les ruelles, derrière les lignes ennemies → les remparts et la douve → le camp de réfugiés → le camp de Torm, devant la ville.
-
 **Ce qui s'est passé**
 
-- **Minuit, chez Mirel** : Lucas comprend que le grand crâne vert qui domine la ville naît de quatre faisceaux partis des quatre collines (Détection 17) : grand temple de Torm, bibliothèque d'Oghma, université des mages, temple de Heaume. L'énergie est nécromantique.
-- **Les nécrophages de la cave** : six remontent par la porte de pierre, d'autres suivent. Le renvoi d'Isidoro ne les touche pas ; Lucas leur jette de l'eau bénite, puis ils fuient avec la foule. Lucas y gagne un niveau négatif. **300 XP**.
-- **La garde de Heaume** : en route vers les docks, Isidoro reconnaît dans une troupe de Heaume les **génasi de Radagar**, entrés dans la garde grâce à sa lettre. Une cinquantaine de soldats se changent en **rats-garous**.
-- **Les rats explosifs** : un rat mort-vivant abattu par Lucas explose comme un boulet ; plus d'une centaine d'explosions secouent la ville.
-- **Isola** : ils tuent un nécrophage qui attaquait une fillette. C'était son père. Isidoro prend à son tour un niveau négatif et prend **Isola**, environ six ans, dans ses bras ; c'est Lucas qui la portera et veillera sur elle l'essentiel de la nuit. Ils renoncent à la bibliothèque d'Oghma. **300 XP**.
-- **Le renvoi qui tue** : dans la foule qui fuit, Isidoro renvoie des rats : ils explosent et tuent **onze fuyards**, cinq hommes, cinq femmes et un enfant. Il prie sur leurs corps jusqu'au bout pour qu'ils ne se relèvent pas.
-- **Garrick de Bridgestone** : derrière les lignes ennemies, un cousin Bridgestone passé à Baine fait déguiser ses hommes de **Kzelter** en réfugiés : « Alcatar nous a trahis. »
-- **La sortie** : deux gardes zhentarim abattus, une descente en rappel ratée puis rattrapée par Lucas, la douve traversée à pied, au fond de l'eau, sous les flèches ; Isidoro sort en courant pour attirer les tirs, Lucas s'éclipse avec Isola. Du rempart, Isidoro voit la bibliothèque d'Oghma brûler et croise un instant le regard de l'elfe d'or. **300 XP**.
-- **Le camp** : ils reconnaissent quatre hommes de Garrick parmi les réfugiés et les font arrêter vivants. **200 XP**.
-- **Le 21 Ches** : le père Damino, le seigneur de Trèfleure (?), puis le **maréchal Sébastien de Saint-Lun**. Patrick, un prêtre du camp, leur rend leurs niveaux perdus ; Isidoro passe au **niveau 3**.
+- **Minuit, chez Mirel** : un crâne vert domine Saelmur ; des nécrophages remontent de la cave, insensibles au renvoi.
+- **Les génasi de Radagar**, entrés dans la garde de Heaume grâce à la lettre d'Isidoro, se changent en rats-garous.
+- **Isola** : ils tuent un nécrophage qui attaquait une fillette ; c'était son père. Lucas la portera presque toute la nuit.
+- **Le renvoi qui tue** : des rats renvoyés explosent dans la foule et tuent onze fuyards.
+- **Garrick de Bridgestone**, un cousin passé à Baine, cache ses hommes de Kzelter parmi les réfugiés.
+- **La sortie** par la douve, sous les flèches ; du rempart, Isidoro croise le regard de l'elfe d'or.
+- **Le 21 Ches, au camp** : quatre hommes de Garrick arrêtés, le maréchal Sébastien de Saint-Lun, et le niveau 3.
 
 **Ce que l'on sait désormais**
 
-- Saelmur est tombée : nécrophages, rats morts-vivants explosifs, rats-garous et vampires ailés de l'intérieur, flotte de Mintar (Bainiens et Zhentarim) par les docks. Les temples de Torm et de Heaume et l'université n'existent plus ; la bibliothèque d'Oghma brûle.
-- Les génasi de Radagar étaient des rats-garous.
-- Garrick de Bridgestone commande une centaine d'hommes de Kzelter, cité tenue par **Brixen Sombrespoir**. Leurs ordres : semer le désordre parmi les réfugiés, puis rentrer à Kzelter. Leur tatouage : un poing noir et une rose rouge, avec un chiffre romain.
-- Le maréchal tient Alcatar pour un sous-traitant du seigneur Sombrespoir. Il a promis à **Théodoric de Bridgestone**, cinquième fils de la famille, de lui envoyer ceux qui savent quelque chose d'Alcatar : Théodoric fonde les **Lames de Tymora** à la **Pinte sans Fond**, dans le comté du Clos.
-- Le livre de Mirel parle d'Alcatar : prêtre de Myrkul en 1365, Élu de Velsharoon en 1368, une part de son âme dans le Mini-Mythallar d'Ankharia, dans la forêt de Qurth, et l'attaque de Saelmur préparée dès la fin de 1372. Voir [le livre néthérisien des puits d'ombre](#le-livre-netherisien-et-la-guerre-des-dieux) et son texte intégral, [le carnet d'Urth](../documents/carnet-urth.html).
-- La belladone est toujours dans la cave de Mirel, intacte. Il faut la rapporter avant la prochaine pleine lune.
+- **Saelmur est tombée** : morts-vivants et rats-garous de l'intérieur, flotte de Mintar par les docks. Les temples de Torm et de Heaume et l'université n'existent plus.
+- **Kzelter** : Garrick y commande une centaine d'hommes de Brixen Sombrespoir.
+- **Les Lames de Tymora** : le maréchal envoie à Théodoric de Bridgestone ceux qui savent quelque chose d'Alcatar.
+- **Alcatar**, d'après le livre de Mirel : Élu de Velsharoon en 1368, une part de son âme liée au Mini-Mythallar d'Ankharia ([le livre néthérisien](#le-livre-netherisien-et-la-guerre-des-dieux), [le carnet d'Urth](../documents/carnet-urth.html)).
+- **La belladone** est restée dans la cave de Mirel : à rapporter avant la prochaine pleine lune.
 
 ::: vision
-**Les visions des vasques, après cette nuit** (des futurs possibles, pas des faits)
-
-- **Accomplies** : les morts-vivants jaillis des égouts, les temples de Torm et de Heaume détruits, la bibliothèque d'Oghma en flammes, la marque verte dans le ciel, les troupes de Mintar débarquant par le lac.
-- **Toujours ouvertes** : la forteresse à l'ouest de Mintar et sa falaise ; Lucas frappant à la porte de la Chope sans Fond, qui pourrait être la Pinte sans Fond des Lames de Tymora ; Alcatar prenant la place de Velsharoon ; le père d'Isidoro réconcilié avec un magicien.
-- **Nouvelle image** : en priant sur le rempart, Isidoro voit l'elfe d'or sur les ruines du temple de Torm, un bâton d'onyx à tête de corbeau à la main. Prière exaucée ou souvenir de la vision, il ne sait pas.
+- **Accomplies** : les morts-vivants des égouts, les temples détruits, la bibliothèque d'Oghma en flammes, la marque verte, la flotte de Mintar.
+- **Toujours ouvertes** : la forteresse à l'ouest de Mintar et sa falaise ; Lucas frappant à la porte de la Chope sans Fond, peut-être la Pinte sans Fond des Lames de Tymora ; Alcatar prenant la place de Velsharoon ; le père d'Isidoro réconcilié avec un magicien.
+- **Nouvelle image** : en priant sur le rempart, Isidoro voit l'elfe d'or sur les ruines du temple de Torm, un bâton d'onyx à tête de corbeau à la main.
 :::
 
 **Où l'on s'est arrêté** : 21 Ches 1373 CV, au camp de Torm, devant Saelmur tombée. Soignés par Patrick, Isidoro et Lucas passent au niveau 3. Ils doivent rentrer dans la ville la nuit même, en commando, pour rapporter les tonneaux de belladone de la cave de Mirel ; Isola reste au camp.
@@ -57,6 +49,7 @@ Les noms viennent d'une transcription automatique très bruitée, corrigée avec
 - **Isidoro** (Antoine) : prêtre cloîtré de Lathandre, niveau 2 au début de la séance, niveau 3 à la fin. Domaines Soleil, Force et Connaissance.
 - **Lucas** (François) : roublard, compagnon d'Isidoro. Il se tient pour le garde du corps d'Isidoro, qu'il appelle en riant « le guide moral ».
 - **Le moment** : nuit de pleine lune du 20 Ches 1373 CV. L'attaque de Saelmur vient de commencer.
+- **Le trajet** : la maison de Mirel, rue des Tanneurs → les rues vers les docks → l'avenue centrale vers la porte ouest → les ruelles, derrière les lignes ennemies → les remparts et la douve → le camp de réfugiés → le camp de Torm, devant la ville.
 
 ## Étape 1 — Minuit, chez Mirel
 

@@ -23,7 +23,7 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['fils-ouverts.html', 'Les fils ouverts'], ['prochaine-seance.html', 'Prochaine séance'], ['futur-de-la-campagne.html', 'Le futur'], ['operation-kzelter.html', 'Kzelter']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'Prochaine séance'], ['futur-de-la-campagne.html', 'Le futur'], ['operation-kzelter.html', 'Kzelter']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents']] },
   heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
@@ -117,6 +117,34 @@ const AIDES = {
   note: '',
 };
 
+// « ::: repli » : une section repliée par défaut. Son premier titre reste visible (et garde son ancre) ;
+// un lien vers la section ou vers un de ses passages la déplie (assets/js/site.js).
+function repli(interieur, ouvert = false) {
+  const m = interieur.match(/^\s*(<h([1-4]) id="[^"]+">[\s\S]*?<\/h\2>)/);
+  const titre = m ? m[1] : '<span class="repli__titre">Détails</span>';
+  const corps = m ? interieur.slice(m[0].length) : interieur;
+  return `<details class="repli${m ? ` repli--h${m[2]}` : ''}"${ouvert ? ' open' : ''}><summary>${titre}</summary><div class="repli__corps">${corps}</div></details>`;
+}
+
+// Une section repliée qui contient des fiches de personnages, des lieux ou des fils affiche leur nombre près de son titre.
+function compterReplis(html) {
+  const replis = [], pile = [];
+  for (const m of html.matchAll(/<details\b([^>]*)>|<\/details>/g)) {
+    if (m[0] !== '</details>') pile.push({ debut: m.index, repli: /class="repli\b/.test(m[1] || '') });
+    else { const d = pile.pop(); if (d && d.repli) replis.push({ debut: d.debut, fin: m.index }); }
+  }
+  const ajouts = replis.map(({ debut, fin }) => {
+    const bout = html.slice(debut, fin);
+    const fiches = (bout.match(/<article class="fiche\b/g) || []).length;
+    const lieux = (bout.match(/<b class="lieu__nom">/g) || []).length;
+    const fils = (bout.match(/<li><span class="statut statut--(?:encours|ouvert|resolu)">/g) || []).length;
+    const texte = fiches ? `${fiches} personnage${fiches > 1 ? 's' : ''}` : lieux ? `${lieux} lieu${lieux > 1 ? 'x' : ''}` : fils ? `${fils} fil${fils > 1 ? 's' : ''}` : '';
+    return { pos: debut + bout.indexOf('</summary>'), texte };
+  }).filter((a) => a.texte && a.pos > 0).sort((a, b) => b.pos - a.pos);
+  for (const a of ajouts) html = html.slice(0, a.pos) + `<span class="repli__compte">${a.texte}</span>` + html.slice(a.pos);
+  return html;
+}
+
 function markdown(source, titres, idsPris = new Set(), herite = '') {
   const lignes = source.replace(/\r/g, '').split('\n');
   const out = [];
@@ -134,10 +162,17 @@ function markdown(source, titres, idsPris = new Set(), herite = '') {
       const savoir = m[2] ? lireSavoir(m[2], l) : '';
       const bloc = [];
       i++;
-      while (i < lignes.length && !/^:::\s*$/.test(lignes[i])) bloc.push(lignes[i++]);
+      // Les encadrés peuvent s'imbriquer (un « ::: hors-jeu » dans un « ::: repli ») : on compte les ouvertures.
+      let profondeur = 1;
+      while (i < lignes.length) {
+        if (/^:::\s*[\w-]/.test(lignes[i])) profondeur++;
+        else if (/^:::\s*$/.test(lignes[i]) && --profondeur === 0) break;
+        bloc.push(lignes[i++]);
+      }
       i++;
       const interieur = markdown(bloc.join('\n'), titres, idsPris, savoir || herite);
       if (type === 'bloc') { out.push(`<div class="bloc-savoir"${attrSavoir(savoir)}>${interieur}</div>`); continue; }
+      if (type === 'repli' || type === 'repli-ouvert') { out.push(repli(interieur, type === 'repli-ouvert')); continue; }
       const aide = AIDES[type] ? `<p class="registre__aide">${typo(AIDES[type])}</p>` : '';
       out.push(`<aside class="registre registre--${type}"${attrSavoir(savoir)}><p class="registre__etiquette">${ETIQUETTES[type] || type}</p>${aide}${interieur}</aside>`);
       continue;
@@ -260,6 +295,7 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
 <meta name="description" content="${echapper(description || '')}">
 <link rel="stylesheet" href="${r}assets/css/site.css?v=${V_CSS}">
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="${classe}" data-racine="${r}">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -267,7 +303,8 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
   <div class="bandeau__haut">
     <a class="marque" href="${r}index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <div class="recherche" role="search">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
@@ -475,7 +512,7 @@ function maintenant(type, r = '') {
   if (type === 'frise') {
     const an = (date.match(/\b(1\d{3})\b/) || [])[1] || '';
     const petit = date.replace(/\s*\b1\d{3}\b(\s*CV)?/, '').replace(/\s+/g, ' ').trim();
-    return `<li class="frise--maintenant"><div class="frise__an">${an}<small>${typo(echapper(petit))}</small></div><div class="frise__corps">
+    return `<li class="frise--maintenant" id="maintenant"><div class="frise__an">${an}<small>${typo(echapper(petit))}</small></div><div class="frise__corps">
     <p><strong>Nous en sommes ici.</strong> ${texte}</p>
     <p class="frise__source">Source : <a href="${r}${s.url}">${nomSeance}</a></p></div></li>`;
   }
@@ -569,6 +606,71 @@ function liste(nom) {
   }).join('') + `</ol>`;
 }
 
+// ---------------------------------------------------------------- fiches des personnages
+// Dans personnages.md, chaque ligne des tableaux « Nom | Qui | Où il en est | Sources » devient une fiche :
+// le nom, la première phrase de « Qui », « Où il en est », puis le reste et les sources, repliés.
+// Le camp d'une section se déclare sur une ligne seule sous son titre, suivie d'une ligne vide :
+//   <!-- camp: allie -->   (allie, ennemi, neutre, mixte ou histoire : la couleur du bord des fiches)
+const CAMPS = { allie: 'Allié', ennemi: 'Ennemi', neutre: 'Neutre', mixte: '', histoire: 'Histoire' };
+const apercus = {}; // ancre -> aperçu affiché en bulle quand on touche un nom dans les séances et le journal
+
+// Coupe un fragment HTML après sa première phrase (point suivi d'une majuscule), sans couper un lien ni une balise.
+function premierePhrase(html) {
+  let pos = 0, dansLien = 0;
+  for (const m of html.split(/(<[^>]+>)/)) {
+    if (m.startsWith('<')) {
+      if (/^<a\b/i.test(m)) dansLien++;
+      else if (/^<\/a>/i.test(m)) dansLien = Math.max(0, dansLien - 1);
+    } else if (!dansLien) {
+      const r = /[.!]\s+(?=[A-ZÀ-ÖØ-Þ«])/u.exec(m);
+      if (r) { const coupe = pos + r.index + 1; return [html.slice(0, coupe), html.slice(coupe).trim()]; }
+    }
+    pos += m.length;
+  }
+  return [html, ''];
+}
+const texteCourt = (html, max = 240) => {
+  const t = texteBrut(html);
+  if (t.length <= max) return t;
+  const coupe = t.slice(0, max);
+  const fin = Math.max(coupe.lastIndexOf('. '), coupe.lastIndexOf(' ; '));
+  return (fin > max / 2 ? coupe.slice(0, fin + 1) : coupe.replace(/\s+\S*$/, '')) + ' …';
+};
+
+function fichesPersonnages(html) {
+  const pris = new Set();
+  let section = '', camp = '';
+  return html.replace(/<h2 id="[^"]+">([\s\S]*?)<\/h2>|<!--\s*camp:\s*([\w-]+)\s*-->|<div class="tableau"><table>([\s\S]*?)<\/table><\/div>/g, (tout, titre, nouveau, table) => {
+    if (titre !== undefined) { section = texteBrut(titre); camp = ''; return tout; }
+    if (nouveau !== undefined) {
+      if (!(nouveau in CAMPS)) throw new Error(`personnages.md : camp inconnu « ${nouveau} ». Valeurs possibles : ${Object.keys(CAMPS).join(', ')}.`);
+      camp = nouveau; return '';
+    }
+    if (!/<th[^>]*>Nom<\/th>/.test(table)) return tout;
+    const rangs = [...table.matchAll(/<tr(?:\s[^>]*)?>([\s\S]*?)<\/tr>/g)]
+      .map((r) => [...r[1].matchAll(/<td>([\s\S]*?)<\/td>/g)].map((c) => c[1])).filter((c) => c.length >= 2);
+    const cartes = rangs.map(([nom, qui = '', etat = '', sources = '']) => {
+      const id = idFiche(texteCellule(nom.replace(/&nbsp;/g, ' ')));
+      const ancre = pris.has(id) ? '' : (pris.add(id), ` id="${id}"`);
+      const [tete, reste] = premierePhrase(qui);
+      const mort = /^\s*<span class="etat etat--mort">/.test(etat);
+      if (ancre) apercus[id] = { n: texteBrut(nom), c: [CAMPS[camp], section].filter(Boolean).join(' · '), q: texteCourt(tete), e: texteCourt(etat, 200) };
+      const plus = (reste ? `<p>${reste}</p>` : '') + (sources ? `<p class="fiche__sources"><span class="fiche__label">Sources</span> ${sources}</p>` : '');
+      // Le titre garde la forme <h3 id="…"> sans autre attribut : la recherche découpe la page sur ces titres.
+      return `<article class="fiche${mort ? ' fiche--mort' : ''}"><h3${ancre}>${nom}</h3>` +
+        (tete ? `<p class="fiche__qui">${tete}</p>` : '') +
+        (etat ? `<p class="fiche__etat"><span class="fiche__label">Où il en est</span> ${etat}</p>` : '') +
+        (plus ? `<details class="fiche__plus"><summary>${reste ? 'Plus de détails et sources' : 'Sources'}</summary>${plus}</details>` : '') + `</article>`;
+    });
+    return `<div class="fiches${camp ? ` fiches--${camp}` : ''}">${cartes.join('')}</div>`;
+  });
+}
+
+// Lieux : la description de l'index de la carte, pour la même bulle d'aperçu.
+for (const m of readFileSync(join(CONTENU, 'pages', 'carte.html'), 'utf8').matchAll(/<li id="(l-[\w-]+)"[^>]*>\s*<b class="lieu__nom">([^<]+)<\/b>[\s\S]*?<span class="lieu__desc">([\s\S]*?)<\/span>/g)) {
+  apercus[m[1]] = { n: texteBrut(m[2]), c: 'Lieu', q: texteCourt(m[3], 260), e: '' };
+}
+
 for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/.test(f))) {
   const { meta, corps } = lireEnTete(readFileSync(join(CONTENU, 'pages', f), 'utf8'));
   const sortie = meta.sortie || f.replace(/\.md$/, '.html');
@@ -577,23 +679,16 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     const cible = echapper(meta.redirection);
     ecrire(sortie, `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>${echapper(meta.titre || 'Redirection')}</title>` +
       `<meta name="robots" content="noindex"><link rel="canonical" href="${cible}"><meta http-equiv="refresh" content="0; url=${cible}">` +
-      `<script>location.replace(${JSON.stringify(meta.redirection)} + location.hash);</script></head>` +
+      // L'ancre de l'ancienne adresse (#…) remplace celle de la redirection, s'il y en a une.
+      `<script>location.replace(location.hash ? ${JSON.stringify(meta.redirection.split('#')[0])} + location.hash : ${JSON.stringify(meta.redirection)});</script></head>` +
       `<body><p>Cette page a déménagé : <a href="${cible}">${echapper(meta.titre || meta.redirection)}</a>.</p></body></html>\n`);
     continue;
   }
   const source = f.endsWith('.md') ? markdown(corps, []) : typoHtml(corps);
   let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n))
     .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type));
-  if (sortie === 'personnages.html') {
-    // Chaque ligne de personnage reçoit une ancre, cible des liens automatiques.
-    const pris = new Set();
-    html = html.replace(/<tr><td>([\s\S]*?)<\/td>/g, (tout, cellule) => {
-      const id = idFiche(texteCellule(cellule.replace(/&nbsp;/g, ' ')));
-      if (pris.has(id)) return tout;
-      pris.add(id);
-      return `<tr id="${id}"><td>${cellule}</td>`;
-    });
-  }
+  if (sortie === 'personnages.html') html = fichesPersonnages(html);
+  html = compterReplis(html);
   const entete = meta.titre && meta.entete !== 'non'
     ? enteteDePage({ titre: meta.titre, sousTitre: meta['sous-titre'], r: '' }) : '';
   const corpsPage = meta.cadre === 'non' ? html : `<div class="page">${entete}${html}</div>`;
@@ -641,6 +736,12 @@ if (existsSync(fichierMots)) {
 }
 
 ecrire('assets/js/recherche-index.js', '// Généré par src/build.mjs\nwindow.RECHERCHE = ' + JSON.stringify(recherche) + ';\nwindow.SYNONYMES = ' + JSON.stringify(synonymes) + ';\n');
+// Aperçus des fiches liées automatiquement (bulle au toucher d'un nom dans les séances et le journal).
+{
+  const lies = new Set([...CIBLES.values()].map((h) => h.split('#')[1]));
+  const utiles = Object.fromEntries(Object.entries(apercus).filter(([id]) => lies.has(id)));
+  ecrire('assets/js/fiches-index.js', '// Généré par src/build.mjs\nwindow.FICHES = ' + JSON.stringify(utiles) + ';\n');
+}
 console.log(`Site généré : ${recherche.length} sections indexées.`);
 
 // ------------------------------------------------------------ archive complète

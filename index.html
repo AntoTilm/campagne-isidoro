@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Accueil · Les Lames de Tymora</title>
 <meta name="description" content="Les Lames de Tymora, registre de la campagne D&amp;D 3.5 au Lac de Vapeur : les séances des deux tables, le journal d'Isidoro, les documents, les personnages, les lieux et les règles.">
-<link rel="stylesheet" href="assets/css/site.css?v=c91ba659">
+<link rel="stylesheet" href="assets/css/site.css?v=3ea15559">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="page-index" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -14,7 +15,8 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <div class="recherche" role="search">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
@@ -38,7 +40,7 @@
 <div class="page">
   <h2 id="ou-nous-en-sommes" class="sr">Où nous en sommes</h2>
   <p class="maintenant"><span class="maintenant__date">Où nous en sommes · La Pinte sans Fond, au sud du Clos, après le 25 Ches 1373 CV (?)</span>
-  La belladone est sauvée et remise au père Damino, et le journal de Morgus révèle qu’un jeune prêtre d’Amaunator est enfermé à Kzelter. À la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d’Urth et reçu de Nour et Roland l’histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d’eux un repérage discret d’un bastion de l’ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours. <a class="maintenant__lien" href="seances/aventure-4.html">L’essentiel de la dernière séance →</a></p>
+  La belladone est remise au père Damino. À la Pinte sans Fond, auberge en travaux au sud du Clos, Isidoro et Lucas ont lu les documents laissés par Théodoric, Nour et Roland. Le maréchal attend d’eux le repérage discret d’un bastion de l’ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours ; à Kzelter, un jeune prêtre d’Amaunator attend toujours. <a class="maintenant__lien" href="seances/aventure-4.html">L’essentiel de la dernière séance →</a></p>
 
   <ul class="entrees">
     <li class="entree entree--forte">
@@ -89,6 +91,6 @@
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="assets/js/site.js?v=8428e877"></script>
+<script src="assets/js/site.js?v=359ce803"></script>
 </body>
 </html>

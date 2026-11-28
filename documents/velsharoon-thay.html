@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Velsharoon selon Thay · Les Lames de Tymora</title>
 <meta name="description" content="Velsharoon vu par Thay : un Magicien Rouge renégat qui a défié Szass Tam, volé les carnets de Talos en 1368 et siphonné sa tempête pour devenir dieu, et qui doit depuis sa survie à Azouth et Mystra.">
-<link rel="stylesheet" href="../assets/css/site.css?v=c91ba659">
+<link rel="stylesheet" href="../assets/css/site.css?v=3ea15559">
 <link rel="icon" href="../assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="page-documents" data-racine="../">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -14,7 +15,8 @@
   <div class="bandeau__haut">
     <a class="marque" href="../index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <div class="recherche" role="search">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
@@ -54,6 +56,6 @@
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="../registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="../assets/js/site.js?v=8428e877"></script>
+<script src="../assets/js/site.js?v=359ce803"></script>
 </body>
 </html>

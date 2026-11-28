@@ -97,6 +97,7 @@ Degrés de la fiche du niveau 1, à mettre à jour d'après la fiche du niveau 4
 - **Sur la fiche** : trousse de premiers secours (50 po), symbole sacré en argent (25 po), sacoche à composantes (5 po), sac de couchage, 4 rations, corde de 15 m, 10 torches, briquet, papier, encre et plume ; eau bénite ×2, potion de soins légers ×2, parchemin de sanctuaire ×2 ; 2 po.
 - **Gagné pendant l'aventure 2** : une fronde, la copie de la carte du prêtre de Champ-Doré, le livre néthérisien sur les puits d'ombre, des livres sur les gobelinoïdes et sa part du butin. Le détail suit.
 
+::: repli
 ### Butin et finances de l'aventure 2
 
 Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent à vérifier sur vos feuilles.
@@ -124,7 +125,9 @@ Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent �
 #### Expérience
 
  300 XP pour les orques, puis d'autres gains. À la fin de l'aventure 2, Isidoro était à environ 2 950 XP sur 3 000, à la porte du niveau 3.
+:::
 
+::: repli
 ### Butin et finances de l'aventure 3
 
 - **Expérience** : 300 XP pour les nécrophages de la cave de Mirel, 300 pour le père d'Isola, 300 pour la fuite par les remparts, 200 pour les quatre infiltrés de Kzelter, soit 1 100 XP de rencontres, plus les gains de traits. Niveau 3 à la fin de l'aventure ; vers 5 200 XP selon Antoine, à vérifier sur la fiche.
@@ -133,7 +136,9 @@ Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent �
 - **Gardé** : le livre néthérisien des puits d'ombre, [le carnet d'Urth](documents/carnet-urth.html), un original, et les dix livres de Mirel. Un prêtre du camp les recopie ; Isidoro garde les originaux.
 - **Prêté pour la mission de la belladone** : l'équipement fourni par le camp reste acquis.
 - **Dépensé** : eau bénite, sorts, charges de la baguette de soins.
+:::
 
+::: repli
 ### Butin et finances de l'aventure 4
 
 - **Expérience** : 300 XP pour la maison de Mirel, puis les goules, Morgus et la patrouille bluffée ; des gains de traits (marchandage, procès, consignation des informations) et 250 XP par compte rendu envoyé au MJ. Isidoro a joué la séance au niveau 4 ; montants et total à reporter d'après la fiche.
@@ -141,7 +146,7 @@ Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent �
 - **Le procès** : le marchand rembourse les 250 po des deux potions et paie le double en dédommagement (montant à confirmer).
 - **Gardé** : le journal de Morgus. Reçus à la Pinte sans Fond : le journal de Vandor, la copie du carnet d'Urth, [Velsharoon selon Thay](documents/velsharoon-thay.html) et les trois documents de Mintar.
 - **À recompter** : les charges de la baguette de soins, l'eau bénite et les carreaux.
-
+:::
 
 <div class="galerie">
 <figure><a href="assets/img/fiche-isidoro-p1.jpg"><img src="assets/img/fiche-isidoro-p1.jpg" alt="Fiche d'Isidoro, page 1" loading="lazy"></a><figcaption><b>Page 1</b>Caractéristiques, combat, compétences</figcaption></figure>

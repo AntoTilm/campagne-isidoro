@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Opération Kzelter · Les Lames de Tymora</title>
 <meta name="description" content="Opération Kzelter : ce que l'on sait du bastion, les visions du rappel, le précédent du Miracle de Kzelter, le repérage, les stratagèmes (rappel, souterrains, portes ouvertes de l'intérieur, corruption, Brixen, portail de l'Ombre, siège), trois plans complets, les sorts et les règles utiles.">
-<link rel="stylesheet" href="assets/css/site.css?v=c91ba659">
+<link rel="stylesheet" href="assets/css/site.css?v=3ea15559">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="page-operation-kzelter" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -14,7 +15,8 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
-      <div class="recherche" role="search">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
@@ -24,7 +26,7 @@
   <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html" aria-current="page">La campagne</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html">Les héros</a></li></ul></nav>
 </header>
 <main id="contenu">
-<nav class="onglets" aria-label="La campagne"><ul><li><a href="seances.html">Les séances</a></li><li><a href="journal.html">Le journal</a></li><li><a href="fils-ouverts.html">Les fils ouverts</a></li><li><a href="prochaine-seance.html">Prochaine séance</a></li><li><a href="futur-de-la-campagne.html">Le futur</a></li><li><a href="operation-kzelter.html" aria-current="page">Kzelter</a></li></ul></nav>
+<nav class="onglets" aria-label="La campagne"><ul><li><a href="seances.html">Les séances</a></li><li><a href="journal.html">Le journal</a></li><li><a href="prochaine-seance.html">Prochaine séance</a></li><li><a href="futur-de-la-campagne.html">Le futur</a></li><li><a href="operation-kzelter.html" aria-current="page">Kzelter</a></li></ul></nav>
 <div class="page"><div class="entete"><h1>Opération Kzelter</h1><p class="entete__sous">Tous les moyens de faire tomber le bastion de Brixen Sombrespoir et d’en sortir vivant le jeune prêtre d’Amaunator.</p></div><p class="chapeau">Kzelter a déjà été prise une fois par la ruse : en 1348, Elrayck Bridgestone l’a paralysée en une nuit de tempête avec mille hommes. Les visions d’Isidoro et de Lucas montrent comment recommencer. Voici tout ce qui peut faire tomber le bastion, du plus noble au plus sournois.</p>
 <aside class="registre registre--note"><p class="registre__etiquette">Note</p><p>Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fera après le repérage. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ». Le plan d’ensemble de la campagne est dans <a href="futur-de-la-campagne.html">Le futur de la campagne</a>.</p></aside>
 <p><strong>Sur cette page</strong> : <a href="#en-bref">En bref</a> · <a href="#ce-que-l-on-sait-de-kzelter">Ce que l’on sait</a> · <a href="#ce-que-montrent-les-visions">Les visions</a> · <a href="#le-precedent-le-miracle-de-kzelter-1348">Le Miracle de 1348</a> · <a href="#le-reperage-ce-qu-il-faut-rapporter">Le repérage</a> · <a href="#les-stratagemes">Les stratagèmes</a> · <a href="#trois-plans-complets">Trois plans</a> · <a href="#a-demander-et-a-preparer">À préparer</a> · <a href="#regles-utiles">Règles</a> · <a href="#pour-aller-plus-loin">Pour aller plus loin</a></p>
@@ -93,6 +95,6 @@
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="assets/js/site.js?v=8428e877"></script>
+<script src="assets/js/site.js?v=359ce803"></script>
 </body>
 </html>

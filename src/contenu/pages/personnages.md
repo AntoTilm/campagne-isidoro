@@ -5,9 +5,14 @@ sous-titre: Qui est qui, d'où on le sait, et où il en est.
 description: Les personnages de la campagne d'Isidoro et de l'ancienne table de Théodoric : alliés, famille Bridgestone, Main Noire, Alcatar et ses serviteurs.
 ---
 
-<p class="prose">La colonne « Sources » renvoie aux pages où le personnage apparaît. Les deux tables y sont réunies. Quand l'état d'un personnage change entre Ches et Tarsakh 1373, la date dit de quelle table vient l'information.</p>
+<p class="prose">Les personnages sont rangés par camp. Chaque fiche dit qui c'est et où il en est ; « Plus de détails et sources » déplie le reste. Les deux tables sont réunies : quand l'état d'un personnage change entre Ches et Tarsakh 1373, la date dit de quelle table vient l'information.</p>
 
+<ul class="legende-camps" aria-label="Couleur du bord des fiches"><li class="c-allie">Alliés</li><li class="c-ennemi">Ennemis</li><li class="c-neutre">Ni l'un ni l'autre</li><li class="c-histoire">Figures du passé</li><li>† mort ou détruit</li></ul>
+
+::: repli-ouvert
 ## La compagnie d'Isidoro
+
+<!-- camp: allie -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
@@ -17,8 +22,12 @@ description: Les personnages de la campagne d'Isidoro et de l'ancienne table de 
 ::: hors-jeu
 **L'autre table.** Thôn (Tonon) et David jouent sur la même chronologie. Dans l'ancienne campagne, ils incarnaient des légionnaires venus défendre Saelmur ; ils jouent désormais **Roland et Nour**. Nour vient du temple de Derlusk, comme Isidoro, qui l'a reconnue sur la route ; leur groupe a démasqué les lycanthropes de Saelmur. L'homme indécis de la proue, dans la traversée vers Ankhapur, est le personnage de Thôn. Si c'est Roland, Isidoro ne l'a pas reconnu en le croisant sur la route de l'abbaye : à faire préciser au MJ.
 :::
+:::
 
+::: repli
 ## La famille et les proches d'Isidoro
+
+<!-- camp: allie -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
@@ -30,59 +39,63 @@ description: Les personnages de la campagne d'Isidoro et de l'ancienne table de 
 | Frère Blaise | Jeune prêtre qui a repris le scriptorium d'Ankhapur, débordé. | À Ankhapur. | [Journal 1](journal/partie-1.html) |
 | Père Basile | Nommé dans la fiche comme le contact du scriptorium d'Ankhapur. Le journal dit que l'ami du père d'Isidoro y est mort l'an dernier : à vérifier. | Incertain. | [Fiche](isidoro.html) |
 | Père Pascal | Disciple de Lathandre à Ankhapur, visé par un contrat d'assassinat commandité par un haut représentant de la ville. | Prévenu par Isidoro et Lucas, qui ont tué ses deux tueurs. | [Journal 1](journal/partie-1.html) |
+:::
 
-## Rencontrés pendant l'aventure 2
+::: repli
+## L'abbaye du Cœur Radieux
+
+<!-- camp: allie -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
-| Radagar et ses génasi | Cinq génasi de feu aux cheveux roux, venus d'un village près de « l'Île de Berck » (?), sauvés des orques. Grâce à la lettre de recommandation d'Isidoro, ils sont entrés dans la garde de Heaume. Selon les carnets de Mirel et le journal de Morgus, c'est une meute de rats-garous venue du Bois d'Épines (« la bande de Radagast »), liée à Morgus par un pacte de sang pour répandre la lycanthropie. | <span class="etat etat--ennemi">Rats-garous</span> : changés en rats-garous avec la troupe de Heaume, la nuit du 20 Ches. Hors-jeu : ce sont aussi les lycanthropes affrontés par l'autre table. | [Aventure 2](seances/aventure-2.html#etape-3-l-embuscade-des-orques), [aventure 3](seances/aventure-3.html#etape-3-la-garde-de-heaume), [journal de Morgus](documents/journal-morgus.html) |
-| Tom Martino, Mickellow Beretta | Habitués du Baladin Joyeux, à Ghlinin, cités par le gérant après le vol. Le voleur avait les cheveux bruns courts et un habit bleu. | Non démasqués. | [Aventure 2](seances/aventure-2.html#etape-2-ghlinin-et-le-baladin-joyeux) |
-| Le prêtre de Champ-Doré | Prêtre du temple du village (de Heaume ?), il renseigne Isidoro sur le comté et l'abbaye. | À Champ-Doré. | [Aventure 2](seances/aventure-2.html#etape-5-vers-le-nord-champ-dore-et-le-comte-du-clos) |
 | Père Patricius | Prêtre de Lathandre à l'abbaye du Cœur Radieux, vieille connaissance d'Isidoro, venue du grand temple de Derlusk, un peu plus âgé. | À l'abbaye. | [Aventure 2](seances/aventure-2.html#etape-6-l-abbaye-du-coeur-radieux) |
 | Frère Malachie | Grand prêtre de Tyr, intendant de l'abbaye. | À l'abbaye. | [Aventure 2](seances/aventure-2.html) |
 | Sœur Aurélia | Prêtresse d'Oghma ; aide les pèlerins à préciser leurs visions avec des cartes. | À l'abbaye. | [Aventure 2](seances/aventure-2.html) |
 | Rayana | Prêtresse de Deneir, joueuse de luth, une trentaine d'années, chemise de mailles, lames et luth ; pendentif en forme de harpe, repéré par Isidoro sans qu'il le reconnaisse. | A instruit Lucas (dont un pas de danse) et parlé des Ménestrels. | [Aventure 2](seances/aventure-2.html) |
 | Père Gaspard | Prêtre de Tymora à l'abbaye ; perd aux cartes et s'en réjouit. | À l'abbaye. | [Aventure 2](seances/aventure-2.html) |
-| Père Damino | Prêtre de Lathandre à l'hospice du camp de réfugiés de Saelmur ; a vendu le temple de la ville pour nourrir les pauvres. | Au camp de réfugiés ; son hospice a été ravagé par les rats-garous la nuit de l'attaque. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [aventure 3](seances/aventure-3.html#etape-12-le-pere-damino) |
-| Mirel, le magicien du n°6, rue des Tanneurs | Mirel d'Alvarin, nécromancien de la Sombre Académie de Lunargent, envoyé par Alcatar. Payé par l'or de Brixen Sombrespoir, il a fait entrer Morgus à Saelmur dans un sac sans fond, racheté toute la belladone de la ville et livré des réfugiés endormis à Famaruth (plus de 100 cadavres prévus). | <span class="etat etat--mort">Mort</span>, tué par Lucas. Son journal-contrat est remis au maréchal, son grimoire au camp de Torm ; des nécrophages sont sortis par centaines de sa cave. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6), [aventure 3](seances/aventure-3.html), [ses carnets](documents/carnets-mirel.html) |
-| « Madame Irma » | Vieille servante de Mirel, qui leur a ouvert. | Inconnu. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
-| L'orc de Mirel | Garde lourdement armé, grande hache et symbole zhentarim. | <span class="etat etat--mort">Mort</span> | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
-| Roland et Nour | Aventuriers croisés sur la route de l'abbaye ; Nour, moine du temple de Derlusk, marche pieds nus en plein hiver ; Roland a des visions. Ils ont démasqué les lycanthropes du camp. | Revus sur la grève avant le commando ; partis libérer les esclaves d'une mine à l'ouest de Mintar. Ils ont laissé une copie du carnet d'Urth à la Pinte sans Fond. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve) |
-| Père El Mundo | Bibliothécaire du temple d'Oghma de Saelmur. | À Saelmur. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
-| Famaruth, l'elfe sauvage des égouts | Reçoit les humains livrés par le magicien et les transforme en nécrophages. Vu en vision ; nommé dans le contrat de Mirel. Selon le carnet d'Urth, prêtre elfe sauvage d'Ankharia, l'un des disciples les plus fidèles d'Urth le Jeune, envoyé à Saelmur fin 1372 pour y multiplier les nécrophages. Le mot de Kaelen demandait à Mirel de lui remettre le carnet. Selon les carnets de Mirel : prêtre-serpent converti à Velsharoon, aux bras noircis par la nécrose ; un pli signé « F. » lui ordonnait d'exterminer la famille Corvath la nuit du 20 Ches. | <span class="etat etat--ennemi">Inconnu</span>. La nuit du 24 Ches, Nour et Roland partent le chercher dans les égouts, sous un entrepôt. | [Aventure 3](seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve), [carnet d'Urth](documents/carnet-urth.html#chapitre-6-les-ombres-sur-saelmur), [carnets de Mirel](documents/carnets-mirel.html), [recoupements](recoupements.html) |
+:::
 
-## Rencontrés pendant l'aventure 3
+::: repli
+## Saelmur, le camp et l'alliance
+
+<!-- camp: allie -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
+| Père Damino | Prêtre de Lathandre à l'hospice du camp de réfugiés de Saelmur ; a vendu le temple de la ville pour nourrir les pauvres. | Au camp de réfugiés ; son hospice a été ravagé par les rats-garous la nuit de l'attaque. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [aventure 3](seances/aventure-3.html#etape-12-le-pere-damino) |
 | Isola | Fillette d'environ six ans. Son père, devenu nécrophage, a été tué par Isidoro et Lucas ; le reste de sa famille est mort. Isidoro l'a prise dans ses bras ; Lucas l'a portée et gardée presque toute la nuit, jusque hors de la ville. | Au camp de réfugiés, confiée au père Damino avant la mission de la belladone. | [Aventure 3](seances/aventure-3.html#etape-5-isola), [aventure 4](seances/aventure-4.html#etape-2-les-preparatifs) |
+| Père El Mundo | Bibliothécaire du temple d'Oghma de Saelmur. | À Saelmur. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
 | Sébastien de Saint-Lun | Membre de la famille régnante, maréchal des armées de Torm ; ancien aventurier, 35 à 40 ans, loyal et énergique. Tient Alcatar pour un sous-traitant du seigneur Sombrespoir. | Au camp de Torm, devant Saelmur ; prépare la reprise de la ville. | [Aventure 3](seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal) |
 | Le seigneur de Trèfleure (?) | Baron d'une baronnie voisine qui élève des chevaux. Fait interroger et pendre les infiltrés ; confie la mission de la belladone. | Au camp de Torm. | [Aventure 3](seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal) |
 | Patrick | Prêtre du camp de Torm, sans doute de Torm, de Heaume ou de Tyr. A soigné Isidoro et Lucas et leur a rendu leurs niveaux perdus. | Au camp de Torm. | [Aventure 3](seances/aventure-3.html#etape-14-patrick-le-niveau-3-et-les-achats) |
-| Garrick de Bridgestone | Cousin de la famille Bridgestone passé à Baine, lieutenant des Sombrespoir ; chef d'une centaine d'hommes de Kzelter, tatoués d'un poing et d'une rose rouge. A fait déguiser ses hommes en réfugiés. | <span class="etat etat--ennemi">En fuite</span> parmi les réfugiés, avec un sac plein d'armures ; quatre de ses hommes ont été pendus. Lucas a vu son visage. | [Aventure 3](seances/aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter) |
-| Corvus Corvath | Contrebandier humain qui, selon le carnet d'Urth, a fait passer par le lac les nécrophages de Qurth jusqu'aux bas-fonds de Saelmur, après deux expéditions ratées. Le carnet a été « repris à ses mains », selon le mot de Kaelen. Selon les carnets de Mirel, un pli signé « F. » ordonnait d'exterminer toute la famille Corvath, l'un des siens ayant volé un bien d'Alcatar. | <span class="etat etat--ennemi">Inconnu</span> ; sa famille était traquée par les nécrophages de Famaruth la nuit de l'attaque. | [Aventure 3](seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux), [carnet d'Urth](documents/carnet-urth.html), [carnets de Mirel](documents/carnets-mirel.html) |
-| Kaelen | Signe le mot joint au carnet d'Urth : « Chère Mirel, ce livre a été repris aux mains de Corvus Corvath. Remets cet ouvrage à Famaruth dès que possible. » Un allié de Mirel, donc d'Alcatar. | Inconnu. | [Carnet d'Urth](documents/carnet-urth.html#l-emballage) |
-| La Nagahydra, la « Reine Sssila » | L'« Ombre aux Cinq Têtes », créature des anciens empires reptiliens. Protectrice puis tyran des elfes sauvages de Qurth depuis le pacte de −210 ; rendue folle par le puits d'ombres, elle se dit Élue des Dieux-Serpents et exige des sacrifices. Tuée et momifiée par Alcatar en 1365. | Gardienne momifiée d'Ankharia. | [Carnet d'Urth](documents/carnet-urth.html) |
-| Gaelenath | Elfe sauvage, traducteur des parchemins néthérisiens pour la Nagahydra ; premier auteur du carnet. A découvert que la lumière fait reculer le puits d'ombres. | <span class="etat etat--mort">Mort</span> en 322 CV. | [Carnet d'Urth](documents/carnet-urth.html#partie-i-les-ecrits-de-gaelenath) |
-| Urth le Père | Fils de Gaelenath ; a volé les arts profanes des archimages calishites de Lhesper. En 684, en voulant faire reverdir le Shaar, il vide le Mini-Mythallar et fait déborder le puits d'ombres. | <span class="etat etat--mort">Mort</span> en 1128 CV, rongé de remords. | [Carnet d'Urth](documents/carnet-urth.html#partie-ii-les-ecrits-d-urth-le-pere) |
-| Urth le Jeune | Fils d'Urth, Grand Prêtre d'Ankharia : prêtre de Sseth sous la Nagahydra, puis converti par Alcatar à Myrkul et à Velsharoon. Voulait détruire le puits d'ombres avec des prismes de diamant et la lumière du Mini-Mythallar ; Alcatar s'y est opposé. A clos le carnet en Nightal 1372. | À Ankharia, en 1372. | [Carnet d'Urth](documents/carnet-urth.html#partie-iii-les-ecrits-d-urth-le-jeune) |
+| Sir Gareth | Présenté par le MJ comme « le cousin » (de qui ? à préciser) ; a repris le commandement militaire de l'alliance de Torm, de Tyr et de Heaume après le désastre du phare. Son nom ressemble à celui de Garrick de Bridgestone, l'autre « cousin », passé à Baine : à faire préciser au MJ. | Au camp, devant Saelmur. | [Aventure 4](seances/aventure-4.html#etape-2-les-preparatifs) |
+| Caïus (?) | Membre d'un des commandos de la nuit. | Tient le bastion du phare avec des soldats des docks. | [Aventure 4](seances/aventure-4.html#etape-12-le-marechal) |
+| Roland et Nour | Aventuriers croisés sur la route de l'abbaye ; Nour, moine du temple de Derlusk, marche pieds nus en plein hiver ; Roland a des visions. Ils ont démasqué les lycanthropes du camp. | Revus sur la grève avant le commando ; partis libérer les esclaves d'une mine à l'ouest de Mintar. Ils ont laissé une copie du carnet d'Urth à la Pinte sans Fond. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve) |
+:::
 
+::: repli
+## Le complot de Saelmur
 
-## Rencontrés pendant l'aventure 4
+<!-- camp: ennemi -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
+| Mirel, le magicien du n°6, rue des Tanneurs | Mirel d'Alvarin, nécromancien de la Sombre Académie de Lunargent, envoyé par Alcatar. Payé par l'or de Brixen Sombrespoir, il a fait entrer Morgus à Saelmur dans un sac sans fond, racheté toute la belladone de la ville et livré des réfugiés endormis à Famaruth (plus de 100 cadavres prévus). | <span class="etat etat--mort">Mort</span>, tué par Lucas. Son journal-contrat est remis au maréchal, son grimoire au camp de Torm ; des nécrophages sont sortis par centaines de sa cave. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6), [aventure 3](seances/aventure-3.html), [ses carnets](documents/carnets-mirel.html) |
+| L'orc de Mirel | Garde lourdement armé, grande hache et symbole zhentarim. | <span class="etat etat--mort">Mort</span> | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
+| Famaruth, l'elfe sauvage des égouts | Reçoit les humains livrés par le magicien et les transforme en nécrophages. Vu en vision ; nommé dans le contrat de Mirel. Selon le carnet d'Urth, prêtre elfe sauvage d'Ankharia, l'un des disciples les plus fidèles d'Urth le Jeune, envoyé à Saelmur fin 1372 pour y multiplier les nécrophages. Le mot de Kaelen demandait à Mirel de lui remettre le carnet. Selon les carnets de Mirel : prêtre-serpent converti à Velsharoon, aux bras noircis par la nécrose ; un pli signé « F. » lui ordonnait d'exterminer la famille Corvath la nuit du 20 Ches. | <span class="etat etat--ennemi">Inconnu</span>. La nuit du 24 Ches, Nour et Roland partent le chercher dans les égouts, sous un entrepôt. | [Aventure 3](seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve), [carnet d'Urth](documents/carnet-urth.html#chapitre-6-les-ombres-sur-saelmur), [carnets de Mirel](documents/carnets-mirel.html), [recoupements](recoupements.html) |
 | Morgus | Mohrg sorti du cercueil que Mirel avait apporté du Nord ; faisait le lien entre les nécrophages et Mirel, qui lui livrait des réfugiés endormis (une bonne centaine). Selon son journal : assassin de Bhaal, livré par un traqueur au comte Elrayck Bridgestone et emmuré à Kzelter, relevé en mohrg et devenu prêtre de Cyric. Conseiller occulte de Brixen Sombrespoir, il a corrompu les baguettes d'Alcatar pour retourner les rats contre la flotte de Mintar et scellé un pacte avec les rats-garous de Radagar ; il réclamait des centaines de nécrophages de plus. | <span class="etat etat--mort">Détruit</span> dans la cave de Mirel. | [Aventure 4](seances/aventure-4.html#etape-8-morgus), [son journal](documents/journal-morgus.html) |
-| Le prisonnier de Kzelter | Fils du traqueur qui avait livré Morgus ; orphelin recueilli et élevé par les prêtres d'Amaunator de Derlusk, jeune prêtre et « rat de bibliothèque », selon Morgus. Nom inconnu. | Enlevé sur les routes par les éclaireurs de Brixen, enfermé dans l'ancienne cellule de Morgus, à Kzelter ; Morgus voulait en faire une momie consciente. | [Journal de Morgus](documents/journal-morgus.html) |
-| Le traqueur | Assassin de Bhaal au service des Bridgestone ; a pris Morgus dans les bois de la Minta et l'a livré au comte Elrayck. | <span class="etat etat--mort">Mort</span> de sa belle mort. | [Journal de Morgus](documents/journal-morgus.html) |
-| Taldanik | Mage renégat, ancien compagnon de Morgus dans le Donjon d'Alaster ; lui a fourni les notes d'Alaster sur l'invocation instable. | Inconnu. | [Journal de Morgus](documents/journal-morgus.html) |
+| Radagar et ses génasi | Cinq génasi de feu aux cheveux roux, venus d'un village près de « l'Île de Berck » (?), sauvés des orques. Grâce à la lettre de recommandation d'Isidoro, ils sont entrés dans la garde de Heaume. Selon les carnets de Mirel et le journal de Morgus, c'est une meute de rats-garous venue du Bois d'Épines (« la bande de Radagast »), liée à Morgus par un pacte de sang pour répandre la lycanthropie. | <span class="etat etat--ennemi">Rats-garous</span> : changés en rats-garous avec la troupe de Heaume, la nuit du 20 Ches. Hors-jeu : ce sont aussi les lycanthropes affrontés par l'autre table. | [Aventure 2](seances/aventure-2.html#etape-3-l-embuscade-des-orques), [aventure 3](seances/aventure-3.html#etape-3-la-garde-de-heaume), [journal de Morgus](documents/journal-morgus.html) |
+| Garrick de Bridgestone | Cousin de la famille Bridgestone passé à Baine, lieutenant des Sombrespoir ; chef d'une centaine d'hommes de Kzelter, tatoués d'un poing et d'une rose rouge. A fait déguiser ses hommes en réfugiés. | <span class="etat etat--ennemi">En fuite</span> parmi les réfugiés, avec un sac plein d'armures ; quatre de ses hommes ont été pendus. Lucas a vu son visage. | [Aventure 3](seances/aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter) |
+| Corvus Corvath | Contrebandier humain qui, selon le carnet d'Urth, a fait passer par le lac les nécrophages de Qurth jusqu'aux bas-fonds de Saelmur, après deux expéditions ratées. Le carnet a été « repris à ses mains », selon le mot de Kaelen. Selon les carnets de Mirel, un pli signé « F. » ordonnait d'exterminer toute la famille Corvath, l'un des siens ayant volé un bien d'Alcatar. | <span class="etat etat--ennemi">Inconnu</span> ; sa famille était traquée par les nécrophages de Famaruth la nuit de l'attaque. | [Aventure 3](seances/aventure-3.html#le-livre-netherisien-et-la-guerre-des-dieux), [carnet d'Urth](documents/carnet-urth.html), [carnets de Mirel](documents/carnets-mirel.html) |
+| Kaelen | Signe le mot joint au carnet d'Urth : « Chère Mirel, ce livre a été repris aux mains de Corvus Corvath. Remets cet ouvrage à Famaruth dès que possible. » Un allié de Mirel, donc d'Alcatar. | Inconnu. | [Carnet d'Urth](documents/carnet-urth.html#l-emballage) |
 | « F. » | Lieutenant d'Alcatar infiltré au Zhentarim ; a ordonné l'extermination des Corvath. | Inconnu. | [Carnets de Mirel](documents/carnets-mirel.html) |
-| Sir Gareth | Présenté par le MJ comme « le cousin » (de qui ? à préciser) ; a repris le commandement militaire de l'alliance de Torm, de Tyr et de Heaume après le désastre du phare. Son nom ressemble à celui de Garrick de Bridgestone, l'autre « cousin », passé à Baine : à faire préciser au MJ. | Au camp, devant Saelmur. | [Aventure 4](seances/aventure-4.html#etape-2-les-preparatifs) |
-| Caïus (?) | Membre d'un des commandos de la nuit. | Tient le bastion du phare avec des soldats des docks. | [Aventure 4](seances/aventure-4.html#etape-12-le-marechal) |
-| Le marchand du camp | Seul vendeur d'objets magiques du camp, dans le quartier de Heaume, depuis la destruction de l'université ; a vendu une « chute ralentie » qui fait vomir un disque flottant. | Condamné pour dol : remboursement et dédommagement. | [Aventure 4](seances/aventure-4.html#etape-11-le-proces-du-marchand) |
-| Malakar (?) | Magicien de la génération du père d'Isidoro, vu dans ses visions : une grande discussion, et une compagnie à reformer avec lui. | Inconnu. | [Aventure 4](seances/aventure-4.html) |
+| Taldanik | Mage renégat, ancien compagnon de Morgus dans le Donjon d'Alaster ; lui a fourni les notes d'Alaster sur l'invocation instable. | Inconnu. | [Journal de Morgus](documents/journal-morgus.html) |
+:::
 
+::: repli
 ## La famille Bridgestone
+
+<!-- camp: mixte -->
 
 <figure class="famille" aria-labelledby="legende-famille">
 <svg viewBox="0 0 1150 330" role="img" aria-label="Arbre de la famille Bridgestone">
@@ -124,8 +137,12 @@ description: Les personnages de la campagne d'Isidoro et de l'ancienne table de 
 | Charles | Fils rebelle, en rupture avec la noblesse ; enfui à Saelmur avec une cassette d'or. | Capturé dans les égouts de Saelmur par les Bainiens, puis arraché par des morts-vivants (selon Teldorn). Après le 15 Tarsakh 1373, Ninfaya se réfugie à Bridgestone « sous la protection de Charles ». | [Teldorn](documents/chroniques-teldorn-sombrespoir.html), [le sacrifice de Mintar](seances/sacrifice-de-mintar.html) |
 | Vardak | Maître d'armes d'Elrayck, qui a formé Marius puis Théodoric. | Inconnu. | [Testament](documents/testament-comte-elrayck.html) |
 | Le vieux comte de Bridgestone | Père d'Aurelia ; a financé Elrayck contre ce mariage. | Inconnu. | [Testament](documents/testament-comte-elrayck.html) |
+:::
 
+::: repli
 ## La compagnie de Théodoric, les Lames de Tymora
+
+<!-- camp: allie -->
 
 ::: hors-jeu
 Tout ce groupe appartient à l'ancienne campagne. Dans la chronologie, sa dernière mission (15 Tarsakh 1373) se déroule après l'attaque de Saelmur où se trouve Isidoro.
@@ -139,8 +156,12 @@ Tout ce groupe appartient à l'ancienne campagne. Dans la chronologie, sa derni�
 | Micheline | Aubergiste de la Pinte sans Fond, près du Clos, QG des Lames de Tymora ; elle attend un enfant. | Détient Kismet et le sac de documents de Teldorn. | [Le sacrifice de Mintar](seances/sacrifice-de-mintar.html) |
 | Les légionnaires | Personnages de Thôn et David dans l'ancienne campagne, venus du Chessenta défendre Saelmur. | Voir l'autre table. | [Jérôme](documents/journal-jerome-bridgestone.html) |
 | Kismet | Épée intelligente chaotique bonne, la Lame du Surtaut. | À la Pinte sans Fond depuis le 15 Tarsakh 1373. | [Fiche de Kismet](documents/kismet-lame-du-surtaut.html) |
+:::
 
+::: repli
 ## La Main Noire et Mintar
+
+<!-- camp: ennemi -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
@@ -156,8 +177,12 @@ Tout ce groupe appartient à l'ancienne campagne. Dans la chronologie, sa derni�
 | Andbar | Aubergiste de Rougemélèze sur la Longue Route, agent du Zhentarim ; correspondant de Faeltar. Jérôme écrit « Anbar ». | Inconnu. | [Vandor](documents/journal-vandor.html), [Jérôme](documents/journal-jerome-bridgestone.html) |
 | Capitaine Maelstrom | Pirate de Luskan, maître des contrebandiers du Lac ; son navire, le Briseur de Vagues, transporte Alcatar. | Muet sur Alcatar après Saelmur. | [Vandor](documents/journal-vandor.html), [Teldorn](documents/chroniques-teldorn-sombrespoir.html) |
 | Balagos | Dracosire rouge. | A brûlé Mintar à la chute du bouclier, le 15 Tarsakh 1373. | [Le sacrifice de Mintar](seances/sacrifice-de-mintar.html) |
+:::
 
+::: repli
 ## Alcatar et les siens
+
+<!-- camp: ennemi -->
 
 | Nom | Qui | Où il en est | Sources |
 | --- | --- | --- | --- |
@@ -172,10 +197,42 @@ Tout ce groupe appartient à l'ancienne campagne. Dans la chronologie, sa derni�
 | Kaelen (de Vandor) | Jeune homme de main de Vandor. | <span class="etat etat--mort">Mort</span> d'une flèche empoisonnée orque. | [Vandor](documents/journal-vandor.html) |
 | Lady Isolda | Haute aristocrate de Saelmur, vampirisée par Vandor. | Dans les égouts de Saelmur, à son service. | [Vandor](documents/journal-vandor.html) |
 | Mastro Corvaux | Antiquaire borgne d'Iriaebor, a vendu à Alcatar les routes vers le Grand Shaar. | À Iriaebor. | [Vandor](documents/journal-vandor.html) |
+:::
 
+::: repli
+## Ankharia et le carnet d'Urth
+
+<!-- camp: histoire -->
+
+| Nom | Qui | Où il en est | Sources |
+| --- | --- | --- | --- |
+| La Nagahydra, la « Reine Sssila » | L'« Ombre aux Cinq Têtes », créature des anciens empires reptiliens. Protectrice puis tyran des elfes sauvages de Qurth depuis le pacte de −210 ; rendue folle par le puits d'ombres, elle se dit Élue des Dieux-Serpents et exige des sacrifices. Tuée et momifiée par Alcatar en 1365. | Gardienne momifiée d'Ankharia. | [Carnet d'Urth](documents/carnet-urth.html) |
+| Gaelenath | Elfe sauvage, traducteur des parchemins néthérisiens pour la Nagahydra ; premier auteur du carnet. A découvert que la lumière fait reculer le puits d'ombres. | <span class="etat etat--mort">Mort</span> en 322 CV. | [Carnet d'Urth](documents/carnet-urth.html#partie-i-les-ecrits-de-gaelenath) |
+| Urth le Père | Fils de Gaelenath ; a volé les arts profanes des archimages calishites de Lhesper. En 684, en voulant faire reverdir le Shaar, il vide le Mini-Mythallar et fait déborder le puits d'ombres. | <span class="etat etat--mort">Mort</span> en 1128 CV, rongé de remords. | [Carnet d'Urth](documents/carnet-urth.html#partie-ii-les-ecrits-d-urth-le-pere) |
+| Urth le Jeune | Fils d'Urth, Grand Prêtre d'Ankharia : prêtre de Sseth sous la Nagahydra, puis converti par Alcatar à Myrkul et à Velsharoon. Voulait détruire le puits d'ombres avec des prismes de diamant et la lumière du Mini-Mythallar ; Alcatar s'y est opposé. A clos le carnet en Nightal 1372. | À Ankharia, en 1372. | [Carnet d'Urth](documents/carnet-urth.html#partie-iii-les-ecrits-d-urth-le-jeune) |
+:::
+
+::: repli
+## Autres personnes croisées ou citées
+
+<!-- camp: neutre -->
+
+| Nom | Qui | Où il en est | Sources |
+| --- | --- | --- | --- |
+| Le prisonnier de Kzelter | Fils du traqueur qui avait livré Morgus ; orphelin recueilli et élevé par les prêtres d'Amaunator de Derlusk, jeune prêtre et « rat de bibliothèque », selon Morgus. Nom inconnu. | Enlevé sur les routes par les éclaireurs de Brixen, enfermé dans l'ancienne cellule de Morgus, à Kzelter ; Morgus voulait en faire une momie consciente. | [Journal de Morgus](documents/journal-morgus.html) |
+| Malakar (?) | Magicien de la génération du père d'Isidoro, vu dans ses visions : une grande discussion, et une compagnie à reformer avec lui. | Inconnu. | [Aventure 4](seances/aventure-4.html) |
+| Le marchand du camp | Seul vendeur d'objets magiques du camp, dans le quartier de Heaume, depuis la destruction de l'université ; a vendu une « chute ralentie » qui fait vomir un disque flottant. | Condamné pour dol : remboursement et dédommagement. | [Aventure 4](seances/aventure-4.html#etape-11-le-proces-du-marchand) |
+| « Madame Irma » | Vieille servante de Mirel, qui leur a ouvert. | Inconnu. | [Aventure 2](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6) |
+| Tom Martino, Mickellow Beretta | Habitués du Baladin Joyeux, à Ghlinin, cités par le gérant après le vol. Le voleur avait les cheveux bruns courts et un habit bleu. | Non démasqués. | [Aventure 2](seances/aventure-2.html#etape-2-ghlinin-et-le-baladin-joyeux) |
+| Le prêtre de Champ-Doré | Prêtre du temple du village (de Heaume ?), il renseigne Isidoro sur le comté et l'abbaye. | À Champ-Doré. | [Aventure 2](seances/aventure-2.html#etape-5-vers-le-nord-champ-dore-et-le-comte-du-clos) |
+| Le traqueur | Assassin de Bhaal au service des Bridgestone ; a pris Morgus dans les bois de la Minta et l'a livré au comte Elrayck. | <span class="etat etat--mort">Mort</span> de sa belle mort. | [Journal de Morgus](documents/journal-morgus.html) |
+:::
+
+::: repli
 ## Puissances et figures lointaines
 
 - **Dieux du côté d'Isidoro** : Lathandre, le Seigneur du Matin (qu'Isidoro tient pour Amaunator revenu), Tymora, Milil, Deneir, Oghma, Tyr, Heaume, Torm, Kelemvor.
 - **Dieux de l'ennemi** : Velsharoon, dieu de la nécromancie, dont Alcatar est l'Élu, et selon Thay un ancien Magicien Rouge devenu dieu en 1368 en volant la tempête de Talos ; Myrkul, mort au Temps des Troubles, qu'Alcatar servait avant lui ; Shar, dont un temple fait face à celui d'Amaunator dans la forêt de Qurth ; Talos, avec qui Alcatar a pactisé pour ouvrir la bibliothèque de l'Anauroch et qui exige Saelmur en tribut ; Baine, revenu en 1372, dont se réclament Mintar et Kzelter, et Iyachtu Xvim ; Cyric, que servait Morgus.
 - **Grandes figures** : le prophète Alaundo, dont les écrits sont à Château-Suif ; Manshoon et Sammaster, dont les clones auraient semé la magie sauvage l'an dernier ; Dame Alustriel de Lunargent, qui a légalisé la Sombre Académie et laisse Alcatar circuler ; Szass Tam, zulkir de Thay, ennemi juré de Velsharoon ; Elminster.
 - **Organisations** : les Ménestrels (la harpe) ; le Zhentarim ou Réseau Noir ; le Trône de Fer ; les Magiciens Rouges de Thay ; le culte du Dragon ; l'Église de Bane ; la Main Noire de Baine ; la Sombre Académie de Lunargent ; la Loge de l'Ossement.
+:::
