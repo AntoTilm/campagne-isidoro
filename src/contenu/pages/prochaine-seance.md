@@ -11,12 +11,13 @@ Prochaine séance pas encore fixée.
 
 ## Avant de jouer
 
-- [ ] **Fiche du niveau 4** : photographier la fiche à jour (PV, sorts, compétences) et vérifier l'expérience de l'aventure 4 (maison de Mirel 300 XP, goules, Morgus, patrouille, traits du marchandage, du procès et du scribe).
-- [ ] **Le butin** : 500 po de bijoux de Morgus, dont un objet magique à identifier ; 1 258 po de son coffre ; les 400 po de bijoux de Mirel ; le remboursement des potions et le dédommagement fixés au procès. À partager avec Lucas.
+- [ ] **Fiche du niveau 4** : photographier la fiche à jour (PV, sorts, compétences, don du niveau 3, consommables) et vérifier l'expérience de l'aventure 4 (maison de Mirel 300 XP, goules, Morgus, patrouille, traits du marchandage, du procès et du scribe).
+- [ ] **Le butin** : 500 po de bijoux de Morgus, dont un objet magique à identifier ; 1 258 po de son coffre ; les 400 po de bijoux de Mirel (trouvés à l'aventure 2), mis au pot commun ; le remboursement des potions et le dédommagement fixés au procès. À partager avec Lucas.
 - [ ] **Le compte rendu au MJ** : chaque compte rendu envoyé rapporte 250 XP au trait de scribe.
 - [ ] **Les nouveaux documents** : relire [les carnets de Mirel](documents/carnets-mirel.html), [le journal de Morgus](documents/journal-morgus.html) et [Velsharoon selon Thay](documents/velsharoon-thay.html), puis les documents de Mintar remis par Nour et Roland : [Teldorn](documents/chroniques-teldorn-sombrespoir.html), [Dreadnis et Barthélemy](documents/chroniques-dreadnis-barthelemy.html), [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).
 - [ ] **Les dates** : le MJ place le commando la nuit du 24 Ches ; lui faire préciser le jour d'arrivée à la Pinte sans Fond.
-- [ ] **Sorts pour un repérage** : de quoi passer sans bruit et se cacher ; agrandissement et force de taureau ont déjà sauvé la mission ; le renvoi supérieur du domaine du Soleil, une fois par jour. Les rats explosent toujours quand on les renvoie.
+- [ ] **Questions au MJ** : l'homme de la proue (le personnage de Thôn) est-il Roland ? Sir Gareth, « le cousin » : cousin de qui ? Et Garrick de Bridgestone, le cousin passé à Baine, porte-t-il bien ce nom, si proche ? L'âge de Théodoric (né en 1355 selon le testament, vers 1357 selon Jérôme) ? La pleine lune du 15 Tarsakh, 25 jours seulement après celle du 20 Ches ? Le détail est dans [les recoupements](recoupements.html#contradictions-entre-les-sources).
+- [ ] **Sorts pour un repérage** : de quoi passer sans bruit et se cacher ; agrandissement et force de taureau ont déjà sauvé la mission ; le renvoi suprême du domaine du Soleil, une fois par jour. Les rats explosent toujours quand on les renvoie.
 - [ ] **Le sac sans fond** sent la belladone, et il est plein : penser à le ranger avant d'en avoir besoin.
 
 ## Priorités en jeu

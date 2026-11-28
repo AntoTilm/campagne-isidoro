@@ -4,7 +4,7 @@ sous-titre: La belladone de Saelmur, 24 et 25 Ches de l'an 1373 des Vaux
 ordre: 4
 periode: 24 – 25 Ches 1373 CV, puis la Pinte sans Fond
 aventure: Aventure 4
-resume: Les carnets de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le journal de Morgus, le nom de Faeltar, Velsharoon vu de Thay et les nouvelles du Nord.
+resume: Les carnets de Mirel, Théodoric sur la grève, la nage, la ville morte, les goules, ce qui dormait dans le cercueil, le temple profané, la catapulte, la potion du disque, le procès, et à la Pinte sans Fond, le journal de Morgus, le nom de Faeltar, les documents de Mintar, Velsharoon vu de Thay et les nouvelles du Nord.
 ---
 
 **Prêtre cloîtré d'Amaunator-Lathandre, fils du Père Théodoro de Derlusk**
@@ -21,7 +21,7 @@ Alcatar a choisi Mirel pour préparer Saelmur. À Kzelter, un Sombrespoir lui a 
 
 Le plus terrible n'est pas là. Mirel se croyait du bon côté. Alcatar lui avait dit que Talos exigeait la destruction d'une ville, que les prophéties d'Alaundo désignaient Saelmur, qu'un dragon rouge la brûlerait de toute façon au printemps, et qu'en frappant le premier il laissait aux habitants le temps de fuir. Un mal nécessaire, écrivait Mirel. J'ai pensé à mon père, qui m'a appris que le savoir se mérite et ne s'achète pas. Mirel l'a acheté. Je sais désormais à quel prix, et ce n'est pas lui qui l'a payé.
 
-Il lisait le courrier des autres, et c'est par lui que j'ai compris le livre d'Urth. Il est arrivé chez Mirel deux jours avant l'attaque, avec un pli signé « F. » qui ordonnait à Famaruth d'exterminer une famille marchande de Saelmur, les Corvath, parce que l'un d'eux avait volé Alcatar. Mirel a gardé le livre par vanité, pour le copier avant de le remettre. Sa vanité me l'a laissé. Je porte donc un livre pour lequel une famille entière devait mourir, et je ne sais pas si elle est morte.
+Il lisait le courrier des autres, et c'est par lui que j'ai compris le livre d'Urth. Il est arrivé chez Mirel trois jours avant l'attaque, avec un pli signé « F. » qui ordonnait à Famaruth d'exterminer une famille marchande de Saelmur, les Corvath, parce que l'un d'eux avait volé Alcatar. Mirel a gardé le livre par vanité, pour le copier avant de le remettre. Sa vanité me l'a laissé. Je porte donc un livre pour lequel une famille entière devait mourir, et je ne sais pas si elle est morte.
 
 Ses dernières lignes datent du soir où nous sommes entrés chez lui. Il entendait des pas lourds dans la rue et pensait que c'étaient les derniers réfugiés qu'il avait convoqués. C'étaient peut-être les nôtres.
 
@@ -31,7 +31,7 @@ Nous sommes partis à la nuit tombée, après d'autres. Sur la grève, un homme 
 
 J'ai été heureux, je l'avoue, de constater que la maison de Bridgestone n'avait pas entièrement sombré. Il reste des familles où un seul homme suffit à racheter les autres.
 
-Il y avait aussi Nour, une moine du temple de Derlusk, pieds nus dans le froid comme si l'hiver ne la regardait pas, et Roland, qui a des visions comme moi. Il m'a semblé l'avoir déjà croisée au temple de mon père. Nous nous sommes souhaité bonne chance, et nous sommes partis les derniers.
+Il y avait aussi Nour et Roland, croisés sur la route de l'abbaye : Nour, la sœur de notre temple de Derlusk, toujours pieds nus dans le froid comme si l'hiver ne la regardait pas, et Roland, qui a des visions comme moi. Nous nous sommes souhaité bonne chance, et nous sommes partis les derniers.
 
 ## L'eau
 
@@ -104,6 +104,8 @@ Il nous a dit enfin que les incendies de la nuit avaient dévoré les réserves 
 ## La Pinte sans Fond
 
 La Pinte sans Fond est encore en travaux, et sent la sciure fraîche. Théodoric y avait laissé ce qu'il avait promis : le journal d'un vampire, Vandor, qu'il a presque terrassé. Nour et Roland, eux, y avaient laissé une copie du livre d'Urth, et un autre livre, rapporté de l'enclave thayenne.
+
+Ils y avaient laissé aussi trois pièces venues de Mintar : les chroniques de Teldorn Sombrespoir, de sa main ; celles de deux inquisiteurs de Baine sur les origines d'Alcatar ; et un mandat par lequel Teldorn paie le Trône de Fer pour piller le convoi qui emporte le phylactère d'Alcatar vers Fzoul. Un homme qui fait voler son propre convoi ne croit pas tout ce qu'il écrit. Je les lirai comme on lit un ennemi : lentement, et en notant ce qu'il tait.
 
 J'ai posé la copie à côté de mon original. L'original est un livre magique : son encre ne craint ni le feu, ni l'eau, ni l'acide. Dans la copie, quelqu'un a gratté un nom. Dans l'original, on le lit encore : Faeltar. Or le livre d'Urth fait venir ce Faeltar à Qurth à la fin de l'an passé, et le journal de Vandor le dit exécuté par Alcatar l'année d'avant, sa tête montrée à tous. Un mort qui voyage.
 

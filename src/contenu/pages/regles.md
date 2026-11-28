@@ -51,7 +51,7 @@ Relevés pendant l'aventure 2 ; certains restent à trancher avec le MJ.
 
 | Point | Ce qui a été dit, ce que dit le texte |
 | --- | --- |
-| Renvoi suprême | Selon le texte, une fois par jour, à la place d'un renvoi normal. Le MJ l'a présenté comme le mode par défaut d'Isidoro <span class="statut statut--verifier">à clarifier</span>. Isidoro a 9 tentatives par jour : 3 + 2 (Charisme) + 4 (Emprise sur les morts-vivants). |
+| Renvoi suprême | Selon le texte, une fois par jour, à la place d'un renvoi normal. Le MJ l'a présenté comme le mode par défaut d'Isidoro <span class="statut statut--verifier">à clarifier</span>. Au niveau 4, Isidoro a 10 tentatives par jour : 3 + 3 (Charisme 16) + 4 (Emprise sur les morts-vivants) ; il en avait 9 aux niveaux 1 à 3, avec Charisme 15. |
 | Savoir du prêtre cloîtré | *Arcanes Exhumés* : fonctionne comme le savoir bardique. La seule synergie officielle demande 5 degrés en Connaissances (histoire) ; étendre le bonus à toutes les Connaissances est une décision du MJ. |
 | Pouvoir du domaine de la Force | +niveau de prêtre en Force pendant 1 round seulement, une fois par jour. |
 | Agrandissement | +2 For, −2 Dex, −1 en attaque et en CA ; la masse d'armes lourde passe à 2d6. |

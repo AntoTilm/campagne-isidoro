@@ -24,9 +24,9 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 - **Sur la grève** : avant de partir, ils croisent les autres commandos : **Théodoric de Bridgestone** et **Marius**, puis **Nour** et **Roland**. Théodoric ouvre une charte pour les aventuriers qui veulent s'en prendre à Alcatar et donne rendez-vous à la **Pinte sans Fond**. Isidoro se réjouit que la famille Bridgestone n'ait pas entièrement sombré.
 - **L'eau** : presque nus dans l'eau d'hiver, leurs affaires dans le sac sans fond, ils suivent de loin les patrouilles qui entrent par les docks et s'aident des épaves et d'une barque retournée. Isidoro boit la tasse et manque de se noyer. Les docks sont un cimetière de navires, jonchés de cadavres déchiquetés par les explosions.
 - **Le rat de la maison obscure** : en se changeant dans le noir, ils entendent approcher un rat mort-vivant. Ils l'attirent dehors et Isidoro le renvoie à l'abri : une aile de la maison s'effondre, et ils tirent toutes leurs affaires des décombres. Ils prennent les cottes de mailles de deux Zhentarim morts pour se déguiser.
-- **Les goules** : un tas de cadavres se relève. Le renvoi supérieur d'Isidoro en détruit six d'un coup.
+- **Les goules** : un tas de cadavres se relève. Le renvoi suprême d'Isidoro en détruit six d'un coup.
 - **La maison de Mirel** : dans la cour, deux nécrophages et leurs rats squelettes. Le renvoi les fait exploser et la façade s'effondre ; à l'intérieur, une seconde explosion, et Lucas tire Isidoro en arrière au moment où le bâtiment s'écroule. **300 XP**. Ils percent l'escalier effondré, se cachent pendant qu'une patrouille fouille les décombres, puis descendent.
-- **Morgus** : derrière une porte secrète restée ouverte, le cercueil de Mirel et ce qui en est sorti : un **mohrg**, insensible au renvoi. Combat très dur ; Isidoro résiste de justesse à sa langue paralysante et tombe à 2 points de vie ; Lucas le soigne à la baguette et l'achève. Lucas passe au **niveau 4**. Ils emportent le **journal** du mohrg.
+- **Morgus** : derrière une porte secrète restée ouverte, le cercueil de Mirel et ce qui en est sorti : un **mohrg**, insensible au renvoi. Combat très dur ; Isidoro résiste de justesse à sa langue paralysante et tombe à 2 points de vie ; Lucas le soigne à la baguette, puis achève le mohrg. Lucas passe au **niveau 4**. Ils emportent le **journal** du mohrg.
 - **La belladone** : un tonneau vidé dans le sac sans fond, les deux autres écrasés dans des sacs de toile, sur leur dos.
 - **Le temple de Torm** : profané, sous un étendard ennemi. Isidoro voudrait le consacrer ; Lucas lui rappelle qu'ils sont là pour sauver des vies.
 - **La caserne de Heaume** : devenue le quartier général de l'ennemi, avec trois catapultes. À la relève de la garde, ils passent le mur et volent des uniformes de Baine, que portent les soldats de la caserne. Lucas fait diversion pendant qu'Isidoro, agrandi, sort et arme seul une catapulte. Surpris par deux gardes, ils se font lancer par-dessus les remparts.
@@ -55,9 +55,9 @@ Corrigé d'après le compte-rendu du MJ (« L'Opération Belladone et le Vol Pla
 ::: vision
 **Les visions** (des futurs possibles, pas des faits)
 
-- **Accomplie** : la forteresse de la falaise est celle de Kzelter.
-- **Toujours ouvertes** : une grande discussion avec un certain **Malakar (?)**, un magicien de la génération de son père ; Isidoro reformant le groupe d'aventuriers de son père, de ce magicien et d'un moine ; Alcatar prenant la place de Velsharoon.
-- **Avant l'attaque, depuis le rempart** : Isidoro avait vu de loin l'elfe d'or sur les ruines du temple de Torm, entouré des têtes d'une quinzaine de paladins et de trois prêtres.
+- **Identifiée** : la forteresse de la falaise est celle de Kzelter. La vision elle-même ne s'est pas encore accomplie.
+- **Toujours ouvertes** : la descente en rappel le long de la falaise de Kzelter ; une grande discussion avec un certain **Malakar (?)**, un magicien de la génération de son père ; Isidoro reformant le groupe d'aventuriers de son père, de ce magicien et d'un moine ; Alcatar prenant la place de Velsharoon.
+- **La nuit de la chute, depuis le rempart** : Isidoro avait vu de loin l'elfe d'or sur les ruines du temple de Torm, entouré des têtes d'une quinzaine de paladins et de trois prêtres.
 :::
 
 **Où l'on s'est arrêté** : la belladone est sauvée et remise au père Damino, et le journal de Morgus révèle qu'un jeune prêtre d'Amaunator est enfermé à Kzelter. À la Pinte sans Fond, auberge en travaux à deux ou trois kilomètres au sud du Clos, Isidoro et Lucas ont lu le journal de Vandor, comparé les deux exemplaires du carnet d'Urth et reçu de Nour et Roland l'histoire de Velsharoon écrite à Thay et trois documents de Mintar. Le maréchal attend d'eux un repérage discret d'un bastion de l'ennemi avant le rendez-vous de Bridgestone, dans dix à quinze jours.
@@ -129,7 +129,7 @@ Depuis la maison d'en face, ils attirent le rat dans la rue. Isidoro le renvoie,
 
 ## Étape 6 — Les goules
 
-La ville est sombre et étrangement vide : quelques cris de combat, plus d'explosions, des bruits de lutte dans les égouts. Un tas de cadavres se met à bouger : des **goules**, puis une autre derrière. Lucas se met en défense totale ; Isidoro tente un **renvoi supérieur**. Il en détruit six d'un coup, dont certaines qu'ils n'avaient pas vues.
+La ville est sombre et étrangement vide : quelques cris de combat, plus d'explosions, des bruits de lutte dans les égouts. Un tas de cadavres se met à bouger : des **goules**, puis une autre derrière. Lucas se met en défense totale ; Isidoro tente un **renvoi suprême**. Il en détruit six d'un coup, dont certaines qu'ils n'avaient pas vues.
 
 Isidoro y voit la main du Seigneur du Matin : son renvoi devient enfin efficace.
 
@@ -223,7 +223,8 @@ Renseignements à 18 ; le Sud n'en a que des échos.
 
 ## Butin, finances et suite
 
-- **Trouvé** : 500 po de bijoux sur Morgus (dont un objet magique à identifier), 1 258 po dans son coffre, et les 400 po de bijoux de Mirel, mis au pot commun.
+- **Trouvé** : 500 po de bijoux sur Morgus (dont un objet magique à identifier) et 1 258 po dans son coffre.
+- **Mis au pot commun** : les 400 po de bijoux de Mirel, trouvés à l'aventure 2.
 - **Le procès** : remboursement des 250 po des potions, plus le double en dédommagement (montant à confirmer).
 - **Mise au point** : la fiche de Lucas portait 4 000 po au lieu de 400 po ; c'est corrigé.
 - **La Pinte sans Fond** accepte les offrandes pour sa rénovation.

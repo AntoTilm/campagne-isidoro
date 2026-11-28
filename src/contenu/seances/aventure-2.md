@@ -3,7 +3,7 @@ titre: Aventure 2 — De la route du Clos à l'attaque de Saelmur
 sous-titre: Séance du 26 septembre 2026
 ordre: 2
 campagne: Table d'Isidoro
-periode: Fin d'hiver 1372 – 20 Ches 1373 CV
+periode: Fin d'hiver – 20 Ches 1373 CV
 points: Ghlinin : Lucas volé deux fois au Baladin Joyeux | Embuscade d'orques zhentarim avec les génasi de Radagar ; Isidoro tombe | Abbaye du Cœur Radieux : Patricius, Rayana et le visage d'Alcatar dans les vasques | Sur la route : Roland et Nour ; à Saelmur, le père Damino, puis Mirel tué rue des Tanneurs | Fin : pleine lune, un squelette vert dans le ciel, l'attaque de Saelmur commence
 resume: Ghlinin et le Baladin Joyeux, les orques, l'abbaye du Cœur Radieux et ses visions, Roland et Nour, l'hospice de Saelmur, le magicien Mirel de la rue des Tanneurs et le squelette vert dans le ciel.
 ---
@@ -88,7 +88,7 @@ Au matin, Isidoro et Lucas recueillent des renseignements (jet de 20) et fixent 
 
 **Nouvelles de la guerre (aubergiste)**
 
-- Teldorn Sombre-Espoir tient Mintar depuis quelques années. Ses combattants volants, qui lancent des boules de feu, frappent surtout autour de Saelmur.
+- Teldorn Sombrespoir tient Mintar depuis quelques années. Ses combattants volants, qui lancent des boules de feu, frappent surtout autour de Saelmur.
 - Des patrouilles ennemies s'infiltrent ; une petite cavalerie locale les traque.
 - L'ennemi vient de reprendre le pont de Bridgestone, par où passent ses brigands. Il faut l'éviter.
 - Jusqu'à l'hiver dernier, la région avait l'avantage. Mais Mintar a conclu des pactes qui lui amènent des armées de mercenaires.
@@ -485,7 +485,7 @@ Repères pour relire la séance ; les lieux sans équivalent officiel sont des c
 | Lieu | Description |
 | --- | --- |
 | Saelmur | Cité du Lac de Vapeur, sur quatre collines ; théâtre de l'attaque |
-| Mintar | Cité conquise par Teldorn Sombre-Espoir ; ennemie |
+| Mintar | Cité conquise par Teldorn Sombrespoir ; ennemie |
 | Derlusk | Ville natale d'Isidoro ; grand temple de Lathandre du Lac de Vapeur |
 | Ankhapur | Grande cité du Lac de Vapeur, traversée auparavant |
 | Ghlinin | Cité et comté ; le Baladin Joyeux |

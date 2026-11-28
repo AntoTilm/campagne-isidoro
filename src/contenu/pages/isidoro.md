@@ -13,7 +13,7 @@ description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiq
 | --- | --- |
 | Joueur | Antoine |
 | Race et alignement | Humain, neutre bon |
-| Classe | Prêtre cloîtré (*Arcanes Exhumés* p. 56-57), niveau 3 depuis le 21 Ches 1373 ; vers 5 200 XP selon Antoine (à vérifier sur la fiche) |
+| Classe | Prêtre cloîtré (*Arcanes Exhumés* p. 56-57), niveau 4 depuis l'aventure 4 (niveau 3 le 21 Ches 1373) ; expérience à reporter d'après la fiche |
 | Âge | 24 ans |
 | Origine | Derlusk, Royaumes Frontaliers, rive sud-est du Lac de Vapeur |
 | Divinité | Lathandre, au sein de la Confrérie du Soleil Glorieux, qui tient Lathandre pour Amaunator revenu |
@@ -23,7 +23,7 @@ description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiq
 
 ## La fiche
 
-Les chiffres ci-dessous sont ceux de la fiche papier photographiée, établie au niveau 1. Isidoro est passé au niveau 3 à l'aventure 3 : ils seront mis à jour d'après la photo de la nouvelle fiche.
+Isidoro est niveau 4. Les caractéristiques, le combat, les sauvegardes, les renvois et les sorts ci-dessous sont calculés pour le niveau 4 d'après le build, comme sur [l'écran de jeu](ecran-de-jeu.html), et restent à vérifier sur la fiche papier du niveau 4. Les points de vie, les compétences, le don du niveau 3 et les consommables viennent encore de la fiche du niveau 1, photographiée plus bas : ils seront mis à jour d'après la photo de la nouvelle fiche.
 
 <div class="carac" role="list" aria-label="Caractéristiques">
 <div role="listitem"><abbr title="Force">For</abbr><b>15</b><span>+2</span></div>
@@ -31,7 +31,7 @@ Les chiffres ci-dessous sont ceux de la fiche papier photographiée, établie au
 <div role="listitem"><abbr title="Constitution">Con</abbr><b>15</b><span>+2</span></div>
 <div role="listitem"><abbr title="Intelligence">Int</abbr><b>15</b><span>+2</span></div>
 <div role="listitem"><abbr title="Sagesse">Sag</abbr><b>16</b><span>+3</span></div>
-<div role="listitem"><abbr title="Charisme">Cha</abbr><b>15</b><span>+2</span></div>
+<div role="listitem"><abbr title="Charisme">Cha</abbr><b>16</b><span>+3</span></div>
 </div>
 
 <div class="deux-colonnes">
@@ -41,14 +41,14 @@ Les chiffres ci-dessous sont ceux de la fiche papier photographiée, établie au
 
 | | |
 | --- | --- |
-| Points de vie | 8 |
-| Classe d'armure | 16 (10 + 4 chemise de mailles + 2 Dextérité) |
+| Points de vie | 8 au niveau 1 ; total du niveau 4 à reporter d'après la fiche |
+| Classe d'armure | 16 (10 + 4 chemise de mailles + 2 Dextérité) ; contact 12, pris au dépourvu 14 |
 | Initiative | +2 |
-| Bonus de base à l'attaque | +0 |
-| Réflexes, Vigueur, Volonté | +2, +4, +5 |
-| Masse d'armes lourde | +2, 1d10, critique 19-20/×2 (tel qu'écrit sur la fiche) |
-| Arbalète légère | 46 carreaux notés |
-| Baguette de soins légers | 33 charges notées |
+| Bonus de base à l'attaque | +2 |
+| Réflexes, Vigueur, Volonté | +3, +6, +7 |
+| Masse d'armes lourde | +4, 1d8+2, ×2 (la fiche du niveau 1 portait 1d10, 19-20 : le *Manuel des Joueurs* donne 1d8, ×2) |
+| Arbalète légère | +4, 1d8, 19-20/×2 ; 46 carreaux notés au niveau 1 |
+| Baguette de soins légers | 33 charges notées au niveau 1, à recompter |
 
 </div>
 <div>
@@ -68,7 +68,7 @@ Les chiffres ci-dessous sont ceux de la fiche papier photographiée, établie au
 | Décryptage | 2 |
 | Déplacement silencieux, Détection, Perception auditive, Psychologie | 1 chacune |
 
-Malus d'armure de −2 (−4 en Natation).
+Degrés de la fiche du niveau 1, à mettre à jour d'après la fiche du niveau 4. Malus d'armure de −2 (−4 en Natation).
 
 </div>
 </div>
@@ -78,18 +78,19 @@ Malus d'armure de −2 (−4 en Natation).
 - **Prodige magique** : +1 au DD de tous les sorts. Le MJ applique la version 3.0, qui donne aussi des sorts en bonus.
 - **Emprise sur les morts-vivants** : +4 tentatives de renvoi par jour ; condition d'entrée du Serviteur radieux.
 - **Extension de durée** : double la durée d'un sort, qui coûte un niveau de plus.
+- **Don du niveau 3** : à reporter d'après la fiche (le guide prévoit Sort persistant).
 
 ### Sorts et domaines
 
-- **DD des sorts** : 14 + niveau du sort (Sagesse, Prodige magique). Sorts par jour au niveau 1 : 3 oraisons ; 1 sort de niveau 1, +1 en bonus, +1 de domaine.
+- **DD des sorts** : 14 + niveau du sort (Sagesse, Prodige magique). Sorts par jour au niveau 4 : 5 oraisons ; 3 sorts de niveau 1, +1 en bonus, +1 de domaine ; 2 sorts de niveau 2, +1 en bonus, +1 de domaine.
 - **Oraisons notées** : Détection de la magie, Résistance, Assistance divine.
 - **Niveau 1 notés** : Bénédiction (+1 en attaque et aux sauvegardes contre la terreur, 1 min/niveau, 15 m) ; Bouclier de la foi (+2 CA, 1 min/niveau).
-- **Sort de domaine** : Agrandissement (+1 catégorie de taille, +2 For, allonge, −1 CA, −1 Réflexes, 1 min).
+- **Sorts de domaine** : niveau 1, Agrandissement (+1 catégorie de taille, +2 For, allonge, −1 CA, −1 Réflexes, 1 min/niveau) ; niveau 2, Force de taureau (domaine de la Force).
 - **Sorts bonus notés** : niveau 0, Message ; niveau 1, Effacement, Identification, Serviteur invisible ; niveau 2, Ruse du renard.
-- **Domaine du Soleil** : renvoi suprême, qui détruit les morts-vivants au lieu de les repousser.
-- **Domaine de la Force** : une fois par jour, +niveau de prêtre en Force pendant 1 round.
+- **Domaine du Soleil** : une fois par jour, renvoi suprême, qui détruit les morts-vivants au lieu de les repousser.
+- **Domaine de la Force** : une fois par jour, +niveau de prêtre en Force pendant 1 round (+4 au niveau 4).
 - **Domaine de la Connaissance** : toutes les Connaissances en compétences de classe, +1 niveau de lanceur aux divinations.
-- **Aptitudes de classe** : Savoir (comme le savoir bardique), incantation spontanée, renvoi des morts-vivants (3 + Charisme par jour, +2 avec 5 degrés en Connaissances religion).
+- **Aptitudes de classe** : Savoir (comme le savoir bardique), incantation spontanée, renvoi des morts-vivants (3 + Charisme par jour, plus 4 avec Emprise sur les morts-vivants : 10 au niveau 4 ; +2 au test de renvoi avec 5 degrés en Connaissances religion).
 
 ### Équipement
 
@@ -122,16 +123,24 @@ Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent �
 
 #### Expérience
 
- 300 XP pour les orques, puis d'autres gains. Isidoro est à environ 2 950 XP sur 3 000, à la porte du niveau 3.
+ 300 XP pour les orques, puis d'autres gains. À la fin de l'aventure 2, Isidoro était à environ 2 950 XP sur 3 000, à la porte du niveau 3.
 
 ### Butin et finances de l'aventure 3
 
-- **Expérience** : 300 XP pour les nécrophages de la cave de Mirel, 300 pour le père d'Isola, 300 pour la fuite par les remparts, 200 pour les quatre infiltrés de Kzelter, soit 1 100 XP de rencontres, plus les gains de traits. Niveau 3 ; vers 5 200 XP selon Antoine, à vérifier sur la fiche.
+- **Expérience** : 300 XP pour les nécrophages de la cave de Mirel, 300 pour le père d'Isola, 300 pour la fuite par les remparts, 200 pour les quatre infiltrés de Kzelter, soit 1 100 XP de rencontres, plus les gains de traits. Niveau 3 à la fin de l'aventure ; vers 5 200 XP selon Antoine, à vérifier sur la fiche.
 - **Butin** : sur les deux gardes zhentarim du rempart, quelques dizaines de pièces d'or et d'argent, deux chemises de mailles (100 po pièce) et une arme de maître. Montants et partage à vérifier.
 - **Remis au camp** : le grimoire de Mirel, livre impur qu'Isidoro n'a pas voulu garder ; le journal-contrat de Mirel, au maréchal Sébastien.
 - **Gardé** : le livre néthérisien des puits d'ombre, [le carnet d'Urth](documents/carnet-urth.html), un original, et les dix livres de Mirel. Un prêtre du camp les recopie ; Isidoro garde les originaux.
 - **Prêté pour la mission de la belladone** : l'équipement fourni par le camp reste acquis.
 - **Dépensé** : eau bénite, sorts, charges de la baguette de soins.
+
+### Butin et finances de l'aventure 4
+
+- **Expérience** : 300 XP pour la maison de Mirel, puis les goules, Morgus et la patrouille bluffée ; des gains de traits (marchandage, procès, consignation des informations) et 250 XP par compte rendu envoyé au MJ. Isidoro a joué la séance au niveau 4 ; montants et total à reporter d'après la fiche.
+- **Butin** : 500 po de bijoux sur Morgus, dont un objet magique à identifier, et 1 258 po dans son coffre. Les 400 po de bijoux de Mirel, trouvés à l'aventure 2, ont été mis au pot commun. À partager avec Lucas.
+- **Le procès** : le marchand rembourse les 250 po des deux potions et paie le double en dédommagement (montant à confirmer).
+- **Gardé** : le journal de Morgus. Reçus à la Pinte sans Fond : le journal de Vandor, la copie du carnet d'Urth, [Velsharoon selon Thay](documents/velsharoon-thay.html) et les trois documents de Mintar.
+- **À recompter** : les charges de la baguette de soins, l'eau bénite et les carreaux.
 
 
 <div class="galerie">

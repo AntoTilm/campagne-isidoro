@@ -35,17 +35,13 @@ Nous sommes arrivés au temple de Tymora, où je l'ai invité à entrer avec moi
 
 Nous sommes rentrés après dix heures du soir. Ma mère m'attendait, inquiète, et a remarqué que j'avais bu de la bière — ou du moins, ce qui y ressemblait. J'ai été grondé. Je le note aussi fidèlement que le reste, car ce journal se doit d'être exact en toute chose, même lorsque cela ne me met pas particulièrement à mon avantage.
 
-## Deuxième jour — La traversée du Lac de la Vapeur
+## Deuxième jour — La traversée du Lac de Vapeur
 
 Nous avons embarqué ce matin à Derlusk, cap sur Ankhapur.
 
 Pendant la traversée, j'ai proposé à l'assemblée des passagers une prière commune, afin de porter chance à tous ceux qui voyageaient avec nous et, je l'avoue, de les instruire un peu de la vérité sur Lathandre et sa filiation d'Amaunator. J'en éprouve une fierté que j'espère mesurée : cette prière a rencontré un succès que je n'attendais pas. Les mots me sont venus avec une aisance inhabituelle, et j'ai senti que j'avais su toucher les personnes présentes. Rarement ai-je perçu la faveur de mon dieu aussi clairement.
 
 Plus tard, j'ai remarqué à la proue du bateau un homme à l'air tourmenté, visiblement partagé entre deux chemins — le bien et le mal, à ce qu'il m'a semblé. Je suis allé lui parler. Je lui ai conseillé de suivre son inclination vers le bien, mais, sentant qu'il n'arrivait pas à trancher par lui-même, je lui ai proposé une solution que je crois fidèle à l'enseignement de Tymora : lancer une pièce, et laisser la déesse elle-même désigner sa route. Je ne sais s'il a suivi mon conseil. J'espère que Tymora saura le guider.
-
-::: hors-jeu
-L'homme de la proue est le personnage de Thôn. Pour la table de Thôn et David, le MJ a réécrit cette scène : c'est le personnage de David, et non Isidoro, qui vient lui parler.
-:::
 
 ## Troisième jour — Ankhapur
 

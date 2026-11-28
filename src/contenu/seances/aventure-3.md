@@ -92,7 +92,7 @@ Six nécrophages sortent par la porte de la cave, visibles à travers la fenêtr
 - **300 XP.**
 
 ::: note
-**La règle du renvoi** (*Manuel des Joueurs*, Renvoi des morts-vivants). Le test (1d20 + modificateur de Charisme) fixe les DV maximum affectés : 13 à 15 donnent le niveau du prêtre + 1, soit 3 DV au niveau 2 ; 4 à 6 donnent le niveau − 2. Les dégâts de renvoi (2d6 + niveau + modificateur de Charisme) fixent le total de DV renvoyés. Un prêtre détruit au lieu de renvoyer les morts-vivants dont les DV ne dépassent pas la moitié de son niveau. Le domaine du Soleil accorde une fois par jour le renvoi supérieur : les morts-vivants qui seraient renvoyés sont détruits.
+**La règle du renvoi** (*Manuel des Joueurs*, Renvoi des morts-vivants). Le test (1d20 + modificateur de Charisme) fixe les DV maximum affectés : 13 à 15 donnent le niveau du prêtre + 1, soit 3 DV au niveau 2 ; 4 à 6 donnent le niveau − 2. Les dégâts de renvoi (2d6 + niveau + modificateur de Charisme) fixent le total de DV renvoyés. Un prêtre détruit au lieu de renvoyer les morts-vivants dont les DV ne dépassent pas la moitié de son niveau. Le domaine du Soleil accorde une fois par jour le renvoi suprême : les morts-vivants qui seraient renvoyés sont détruits.
 :::
 
 ## Étape 3 — La garde de Heaume

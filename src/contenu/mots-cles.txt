@@ -127,7 +127,7 @@ Lames de Tymora, compagnie, Théodoric, Marius, Bern, Ninfaya, Micheline, Kismet
 deux tables, ancienne campagne, table de Théodoric, table d'Isidoro, spoiler, divulgâcher, savoir de joueur, qui sait quoi, provenance, point de vue
 
 [prochaine-seance.html#avant-de-jouer]
-préparer, préparation, niveau 3, fiche à jour, photo de la fiche, level up, combien d'XP, 5 200 XP, sorts du soir, discrétion, équipement prêté, sac sans fond, armes d'argent, renvoi, nécrophages, 4 DV, renvoi supérieur, domaine du Soleil, eau bénite, rats explosifs, à faire, checklist, liste
+préparer, préparation, niveau 3, niveau 4, fiche à jour, photo de la fiche, level up, combien d'XP, 5 200 XP, sorts du soir, discrétion, équipement prêté, sac sans fond, armes d'argent, renvoi, nécrophages, 4 DV, renvoi supérieur, domaine du Soleil, eau bénite, rats explosifs, à faire, checklist, liste
 
 [prochaine-seance.html#priorites-en-jeu]
 objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneaux, cave de Mirel, rue des Tanneurs, pleine lune, rats-garous, réfugiés griffés, entrer dans la ville, remparts, nager, armure bruyante, Isola, promesse, onze morts, Garrick, Kzelter, dessin, quête, prisonnier de Kzelter, prêtre d'Amaunator, fils du traqueur, libérer, bastion du maréchal
@@ -159,7 +159,7 @@ pourquoi partir, cauchemars, rêves, visions nocturnes, insomnie, morts-vivants,
 [journal/partie-1.html#premier-jour-la-derniere-nuit-a-derlusk]
 taverne, bière coupée d'eau, bière de table, Lily, serveuse, timide, bas quartiers, misère, temple de Tymora, mère, grondé, soirée
 
-[journal/partie-1.html#deuxieme-jour-la-traversee-du-lac-de-la-vapeur]
+[journal/partie-1.html#deuxieme-jour-la-traversee-du-lac-de-vapeur]
 bateau, traversée, prière commune, prêche, sermon, homme de la proue, pièce lancée, pile ou face, bien et mal
 
 [journal/partie-1.html#troisieme-jour-ankhapur]
