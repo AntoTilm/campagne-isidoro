@@ -150,6 +150,9 @@ métajeu, méta, secret, attention, piège, Théodoric de nom, mort de Théodori
 [journal.html]
 récit, première personne, carnet, chronique d'Isidoro, histoire racontée
 
+[journal/premier-livre.html]
+Premier Livre, livre 1, livre un, chapitre 1, premier chapitre, résumé, récapitulatif, récap, recap, synthèse, abrégé, condensé, version courte, rattraper l'histoire, toute l'histoire, PDF à envoyer, Nour et Roland, autres joueurs
+
 [journal/partie-1.html]
 aventure 1, première aventure, départ, Derlusk, Ankhapur, scriptorium, Père Pascal, assassins, contrat, Lucas, El Tiempo
 
