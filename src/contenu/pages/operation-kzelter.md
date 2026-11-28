@@ -22,7 +22,7 @@ Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fe
 - **Les clés de la porte** : Garrick de Bridgestone et son sac plein d'équipements de Kzelter, des mercenaires qui ne seront plus payés, des prisonniers à armer.
 
 ::: hors-jeu
-Mintar tombe le 15 Tarsakh 1373 à minuit, une nuit de pleine lune, d'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html). Isidoro l'ignore : il sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar.
+Mintar tombe le 15 Tarsakh 1373 à minuit, d'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html), qui parle d'une nuit de pleine lune ; [les recoupements](recoupements.html) notent que ce n'est que 25 jours après la pleine lune du 20 Ches. Isidoro l'ignore : il sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar.
 :::
 
 ## Ce que l'on sait de Kzelter
@@ -187,7 +187,7 @@ Il faut des troupes, des cordes, des pitons, une lanterne sourde, un signal et u
 
 ### Plan B : les revenants de Saelmur
 
-1. Retrouver Garrick parmi les réfugiés, avec son sac.
+1. Retrouver Garrick parmi les réfugiés, avec son sac (après avoir fait confirmer au MJ qu'il n'est pas Sir Gareth).
 2. Le retourner, ou le faire parler sous *zone de vérité* : mot de passe, officiers, ce que font les hommes en rentrant.
 3. À la tombée de la nuit, une compagnie déguisée se présente comme des traînards de Saelmur, Garrick en tête si on l'a retourné.
 4. Sous la porte : la charrette qui bloque la herse, et le signal aux troupes cachées tout près.
@@ -207,7 +207,7 @@ Le risque : Brixen s'enferme au lieu de partir, ou la fausse lettre est démasqu
 ## À demander et à préparer
 
 - **Au maréchal** : combien d'hommes ; les aveux des quatre hommes de Kzelter pris au camp ; un mage pour le portail ; le droit de promettre l'amnistie et la solde ; une diversion le jour venu.
-- **Au MJ** : où est Kzelter, et à combien de jours du Clos ? Est-ce le bastion du maréchal ? Brixen sait-il que Morgus est détruit ? Le prisonnier est-il toujours là ? Où est passé Garrick ?
+- **Au MJ** : où est Kzelter, et à combien de jours du Clos ? Est-ce le bastion du maréchal ? Brixen sait-il que Morgus est détruit ? Le prisonnier est-il toujours là ? Où est passé Garrick, et est-il bien un autre homme que Sir Gareth, qui commande la coalition et porte un nom si proche ?
 - **Le matériel** : cordes de soie, pitons, grappin, lanterne sourde, linge blanc, huile, menottes ; pour les ruses, encre et cire, de quoi faire des tatouages, des uniformes de Kzelter.
 
 ### Les sorts utiles
