@@ -30,8 +30,8 @@ for f in sorted(os.listdir(DET)):
         for t in data.get(couche, []):
             if len(t['pts']) < 2: continue
             n = t.get('niv', niv)
-            # les routes et pistes des comtés n'apparaissent qu'au zoom des comtés
-            if couche in ('routes', 'chemins') and t.get('comte') not in (None, '', 'm1'): n = max(n, 4)
+            # les routes et pistes des comtés n'apparaissent qu'au zoom des comtés (sauf niveau donné dans les sources)
+            if couche in ('routes', 'chemins') and t.get('comte') not in (None, '', 'm1') and 'niv' not in t: n = max(n, 4)
             groupes[couche].append(f'<path class="{classe} n{n}" d="{d_(lisse(t["pts"], ferme), ferme)}"/>')
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" class="carte__traces" viewBox="0 0 1585 1194" width="1585" height="1194" aria-hidden="true">']
 for couche, *_ in COUCHES:

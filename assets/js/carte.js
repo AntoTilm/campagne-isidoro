@@ -208,6 +208,7 @@
       '<h2 class="carte__fiche-titre">' + l.nom + '</h2>' +
       (vo ? '<p class="carte__fiche-vo">VO : <span lang="en">' + vo.textContent + '</span></p>' : '') +
       (desc ? '<p class="carte__fiche-desc">' + desc.innerHTML + '</p>' : '') +
+      (li.dataset.plan ? '<a class="carte__fiche-plan" href="' + li.dataset.plan + '" target="_blank" rel="noopener"><img src="' + li.dataset.plan + '" alt="' + (li.dataset.planTitre || 'Plan') + '" loading="lazy"><span>' + (li.dataset.planTitre || 'Plan') + ' — toucher pour agrandir</span></a>' : '') +
       (liens ? '<p class="carte__fiche-liens">Sources : ' + liens.innerHTML + '</p>' : '');
     fiche.hidden = false;
     if (deplacer) {
