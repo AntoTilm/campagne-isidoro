@@ -2,6 +2,7 @@
 titre: Journal d'Isidoro — Partie 1
 sous-titre: De Derlusk à la route de Saelmur, hiver de l'an 1372 des Vaux
 ordre: 1
+chapitre: 1
 periode: Hiver 1372 CV
 aventure: Aventure 1
 resume: Pourquoi Isidoro part pour l'abbaye du Cœur Radieux, la traversée du Lac de Vapeur, le contrat d'assassinat découvert à Ankhapur et les mages du Zhentarim sur la route de Saelmur.
@@ -15,11 +16,11 @@ resume: Pourquoi Isidoro part pour l'abbaye du Cœur Radieux, la traversée du L
 
 J'inscris ici les événements tels qu'ils se sont produits, et non tels qu'on pourrait vouloir s'en souvenir plus tard.
 
-Depuis quatre années, je ne dors plus vraiment. Depuis l'ascension de Velsharoon, plus précisément : ce magicien mort qui refusait de mourir, une liche, devenu le dieu de la nécromancie. Je note la coïncidence sans prétendre l'expliquer, car il ne m'appartient pas de trancher ce que je ne comprends pas encore. Les visions viennent la nuit : de la chair qui marche, des choses qui n'ont pas de souffle et qui avancent quand même, et derrière elles un visage que je ne parviens jamais à distinguer. Je me réveille avec des noms que je ne connais pas, et je les note. Mon père, le Père Théodoro, a longtemps écouté le récit de mes nuits sans rien dire. Puis il a décidé.
+Depuis quatre années, je ne dors plus vraiment. Depuis l'ascension de Velsharoon, plus précisément : ce magicien qui refusait de mourir, une liche, devenu le dieu de la nécromancie. Je note la coïncidence sans prétendre l'expliquer, car il ne m'appartient pas de trancher ce que je ne comprends pas encore. Les visions viennent la nuit : de la chair qui marche, des choses qui n'ont pas de souffle et qui avancent quand même, et derrière elles un visage que je ne parviens jamais à distinguer. Je me réveille avec des noms que je ne connais pas, et je les note. Mon père, le Père Théodoro, a longtemps écouté le récit de mes nuits sans rien dire. Puis il a décidé.
 
-Il a fondé, avec un moine, le grand temple de Lathandre de Derlusk ; on l'écoute dans toute la région, et moi le premier. Il m'envoie à l'abbaye du Cœur Radieux, de l'autre côté du lac, près du Clos, au nord de la grande cité de Saelmur. On y garde des vasques d'eau sacrée qui montrent les visages possibles de l'avenir. On y lira peut-être ce que mes rêves veulent me dire.
+Il a fondé, avec un moine, le grand temple de Lathandre de Derlusk ; on l'écoute dans toute la région, et moi le premier. Il m'envoie à l'abbaye du Cœur Radieux, de l'autre côté du Lac de Vapeur, près du Clos, un comté au nord de la grande cité de Saelmur. On y garde des vasques d'eau sacrée qui montrent les visages possibles de l'avenir. On y lira peut-être ce que mes rêves veulent me dire.
 
-J'emporte aussi un ouvrage à déposer en chemin, au scriptorium d'Ankhapur : le récit véridique de la lignée d'Amaunator, le soleil de l'ancien Néthéril, dont notre Lathandre procède. Qu'on ne se méprenne pas sur la nature de ce livre : il ne s'agit en aucune façon d'une thèse parmi d'autres. C'est la vérité. Les temps obscurs ont défiguré la mémoire des dieux ; ce texte rétablit ce qui a réellement eu lieu. Je ne laisserai personne, dans ces pages ni ailleurs, écrire que « certains le pensent ». On le sait.
+J'emporte aussi un ouvrage de mon père à déposer en chemin, au scriptorium d'Ankhapur : le récit véridique de la lignée d'Amaunator, le soleil de Néthéril, l'ancien empire des mages, dont notre Lathandre procède. C'est pourquoi je me dis prêtre d'Amaunator-Lathandre. Qu'on ne se méprenne pas sur la nature de ce livre : il ne s'agit en aucune façon d'une thèse parmi d'autres. C'est la vérité. Les temps obscurs ont défiguré la mémoire des dieux ; ce texte rétablit ce qui a réellement eu lieu. Je ne laisserai personne, dans ces pages ni ailleurs, écrire que « certains le pensent ». On le sait.
 
 Antonio, le vieux compagnon de mon père, qui ravitaille notre temple en textes depuis vingt ans, a envoyé son fils m'accompagner. Les deux hommes ont fouillé ensemble les ruines néthérisiennes, avant que mon père ne devienne prêtre ; c'est de ces années qu'il a rapporté la langue de Néthéril, qu'il m'a apprise. Le fils s'appelle Lucas, on le surnomme *El Tiempo*, et c'est un roublard. Nous ne nous connaissions pas avant ces derniers jours. Cela m'intrigue autant que cela m'inquiète un peu.
 
@@ -45,7 +46,7 @@ J'ai proposé aux passagers une prière commune, pour porter chance à tous et, 
 
 Ankhapur m'a saisi avant même que j'y pose le pied : la misère de nos bas quartiers n'était rien auprès de celle-ci. Aux portes du port, on taxait les prêtres dix fois plus que les autres voyageurs, et je n'avais pas de quoi payer. Lucas a trouvé des dockers disposés à nous faire entrer par une autre voie, moins chère et moins légale. Je ne suis pas certain que mon père eût approuvé le procédé ; je constate que la taxe n'était pas plus légitime, et que sans Lucas je serais encore sur le quai.
 
-Le soir, nous avons gagné le scriptorium où je devais remettre le livre de mon père. L'ami de sa jeunesse qui le tenait est mort l'an dernier, et un jeune prêtre débordé, le Frère Blaise, a repris sa charge. L'état des lieux m'a sincèrement troublé : des livres jetés sans ordre, des papiers en piles, rien de classé. Je ne puis tolérer un tel désordre autour d'un savoir aussi précieux. Tout en remettant le livre, je redressais presque malgré moi les piles autour de moi.
+Le soir, nous avons gagné le scriptorium où je devais remettre le livre de mon père. L'ami de sa jeunesse qui tenait le scriptorium est mort l'an dernier, et un jeune prêtre débordé, le Frère Blaise, a repris sa charge. L'état des lieux m'a sincèrement troublé : des livres jetés sans ordre, des papiers en piles, rien de classé. Je ne puis tolérer un tel désordre autour d'un savoir aussi précieux. Tout en remettant le livre, je redressais presque malgré moi les piles autour de moi.
 
 Le Frère Blaise nous a proposé la nuit sur place. C'est en poursuivant mon rangement que je suis tombé sur un document qui n'aurait jamais dû dormir parmi les papiers à traiter : un contrat d'assassinat, commandé par un haut représentant de la ville contre le Père Pascal, un disciple de Lathandre. L'exécution était prévue pour cette nuit même, à minuit.
 
@@ -63,13 +64,13 @@ Nous avons quitté Ankhapur avant l'aube.
 
 ## Cinquième jour — La route de Saelmur
 
-La guerre est plus proche que je ne le croyais. Mintar, le port de la rive nord-ouest, est tombée aux mains de Teldorn Sombrespoir et des fidèles de Baine, le dieu de la tyrannie ; avec leurs alliés du Zhentarim, ce réseau de mages et de mercenaires qui se vend aux pires maîtres, ils battent la campagne. Les réfugiés fuient vers Saelmur, qui tient encore. La route du Clos passe par elle ; nous l'avons prise avec un convoi.
+La guerre est plus proche que je ne le croyais. Mintar, le port de la rive nord-ouest, est tombée aux mains de Teldorn Sombrespoir et des fidèles de Baine, le dieu de la tyrannie ; avec leurs alliés du Zhentarim, ce réseau de mages et de mercenaires qui se vend aux pires maîtres, ils ravagent la région. Les réfugiés fuient vers Saelmur, qui tient encore. La route du Clos passe par elle ; nous l'avons prise à cheval, avec un convoi.
 
 Ils sont venus du ciel : des mages du Zhentarim, montés sur des hippogriffes. Je consigne ce que j'ai vu, car il importe que cela soit écrit quelque part : les flèches de Lucas les atteignaient, et rebondissaient. Quelque chose les protégeait, que ni lui ni moi ne savions percer. Nous n'avons pas gagné ce combat. Nous y avons survécu ; nos chevaux, non.
 
 J'ai soigné ceux qui pouvaient l'être. Ce fut la première fois que mes mains ont servi à cela pour de vrai, hors de l'infirmerie du temple, sur des gens que je ne connaissais pas, dans la poussière d'une route. Je ne saurais dire si j'ai bien fait les gestes. Je sais qu'ils respiraient encore quand nous sommes partis.
 
-Nous avons renoncé à Saelmur et pris à pied, droit vers le nord-ouest, la direction du Clos. L'abbaye du Cœur Radieux nous attend.
+À pied, sans convoi, nous avons renoncé à Saelmur et pris droit vers le nord, la direction du Clos. L'abbaye du Cœur Radieux nous attend.
 
 ---
 

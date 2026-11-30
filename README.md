@@ -48,7 +48,7 @@ Le reste de la section est replié ; un lien vers la section ou vers un de ses p
 
 ### Après une séance
 
-1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`.
+1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`. L'entrée de journal porte aussi `chapitre: N` : sur la page Journal, les entrées d'un chapitre sont repliées sous son Livre (l'entrée qui porte `livre: oui`) ; tant que le chapitre n'a pas de Livre, elles s'affichent dépliées.
 2. Dans l'en-tête de la séance : `maintenant:` (le lieu) et `maintenant-date:` (la date, par exemple « après le 25 Ches 1373 CV (?) »), et dans l'essentiel un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, le pense-bête et la chronologie en tirent seuls leur « Où nous en sommes » (repères `<!-- maintenant:accueil -->`, `<!-- maintenant:pense-bete -->`, `<!-- maintenant:frise -->`) : c'est la séance la plus récente qui porte `maintenant:` qui compte.
 3. Dans `pages/prochaine-seance.md`, mettre à jour le pense-bête et les fils : chaque fil est dans sa section (« En cours », « Les fils ouverts », « Les fils résolus ») avec le statut correspondant (`statut--encours`, `statut--ouvert`, `statut--resolu`) ; on le déplace quand il change de statut et on ajoute les nouveaux. L'ancienne page `fils-ouverts.html` renvoie là.
 4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.

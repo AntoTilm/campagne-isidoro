@@ -593,8 +593,38 @@ function listeSeances() {
   }).join('') + `</ol>`;
 }
 
+// Journal : chaque chapitre de la campagne se referme sur un Livre (« livre: oui »), qui sert d'entrée au chapitre ;
+// ses entrées (même « chapitre: N ») sont repliées dessous. Un chapitre sans Livre (en cours) les montre dépliées.
+function elementJournal(it) {
+  const m = it.meta;
+  const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(d)}</span>`).join('');
+  const etiquette = m.campagne || m.aventure || '';
+  return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
+    (etiquette ? `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` : '') +
+    `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>` +
+    (details ? `<p class="registre-liste__details">${details}</p>` : '');
+}
+function listeJournal() {
+  const chapitres = new Map();
+  for (const it of collections.journal) {
+    const c = String(it.meta.chapitre || '');
+    if (!chapitres.has(c)) chapitres.set(c, []);
+    chapitres.get(c).push(it);
+  }
+  return `<ol class="registre-liste registre-liste--chapitres">` + [...chapitres.values()].map((items) => {
+    const livre = items.find((it) => /^(oui|true)$/i.test(String(it.meta.livre || '')));
+    const entrees = items.filter((it) => it !== livre);
+    const sous = `<ol class="registre-liste registre-liste--sous">${entrees.map((it) => elementJournal(it) + '</li>').join('')}</ol>`;
+    if (!livre) return `<li class="registre-chapitre"><span class="registre-liste__titre">Chapitre en cours</span>${sous}</li>`;
+    const n = entrees.length;
+    return elementJournal(livre).replace('<li', '<li class="registre-chapitre"') +
+      `<details class="registre-chapitre__detail"><summary>Le détail, aventure par aventure (${n} journa${n > 1 ? 'ux' : 'l'})</summary>${sous}</details></li>`;
+  }).join('') + `</ol>`;
+}
+
 function liste(nom) {
   if (nom === 'seances') return listeSeances();
+  if (nom === 'journal') return listeJournal();
   return `<ol class="registre-liste">` + collections[nom].map((it) => {
     const m = it.meta;
     const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(d)}</span>`).join('');
