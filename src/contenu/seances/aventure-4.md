@@ -120,7 +120,7 @@ Torches allumées, ils descendent. Les trois tonneaux sont là. Au fond, une por
 
 Derrière : un bureau couvert de notes, le cercueil, et ce qui en est sorti. Un cadavre squelettique dont la cage thoracique grouille de vermine, la langue longue et griffue : un **mohrg**, le cadavre animé d'un meurtrier mort sans pénitence. Isidoro sent que sa foi ne suffira pas à le renvoyer : le mohrg est insensible au renvoi.
 
-Le combat est très dur. Isidoro se bat en expertise du combat avec sa masse à capsule d'eau bénite ; il résiste de justesse à la langue paralysante (Vigueur 23), encaisse des coups de griffe à une douzaine de points et tombe à **2 points de vie**. Lucas le soigne à la baguette, frappe dans le dos et achève la créature.
+Le combat est très dur. Isidoro se bat en expertise du combat avec sa masse à capsule d'eau bénite ; il résiste de justesse à la langue paralysante (Vigueur 23), encaisse des coups de griffe à une douzaine de points et tombe à **2 points de vie**. Tout au long du combat, Isidoro se soigne lui-même avec sa baguette ; Lucas frappe dans le dos et achève la créature.
 
 **Le journal de Morgus** : le mohrg s'appelait **Morgus**. Ses feuillets, emportés de la cave, sont retranscrits dans [le journal de Morgus](../documents/journal-morgus.html). Il faisait le lien entre les nécrophages et Mirel, qui lui livrait des réfugiés endormis : quatre ici, cinq là, une bonne centaine au total, et il en réclamait des centaines de plus. Meurtrier de Bhaal emmuré à Kzelter, devenu prêtre de Cyric, il trahissait à la fois Alcatar et Baine.
 
@@ -134,7 +134,7 @@ La belladone : un tonneau vidé dans le sac sans fond, les deux autres écrasés
 
 ## Étape 9 — Le temple de Torm et la caserne de Heaume
 
-- **Une seconde patrouille** les arrête. Isidoro bluffe : attaqués par des rats, le reste du groupe tué, ils brûlaient des maisons. La patrouille les laisse.
+- **Une seconde patrouille** les arrête. Lucas bluffe, seul, Isidoro se taisant : attaqués par des rats, le reste du groupe tué, ils brûlaient des maisons. La patrouille les laisse.
 - **Le temple de Torm** : un lieu de bien entièrement profané, un étendard ennemi au-dessus. Isidoro voudrait consacrer le lieu ; Lucas lui rappelle qu'ils sont là pour sauver des vies, et il renonce.
 - **La caserne de Heaume** est devenue le quartier général de l'ennemi : un camp d'environ 500 personnes, des ateliers, des lumières, des patrouilles régulières. Trois catapultes sont rangées sur le côté de la cour, désarmées.
 - **Le plan** : franchir le muret, sortir une catapulte, la tourner vers les remparts, l'armer et se faire lancer. Profitant de la relève de la garde, ils escaladent le mur et volent des uniformes : à la caserne, on porte les couleurs de Baine, pas celles du Zhentarim. Lucas tombe de l'autre côté du mur quand la corde lâche. Isidoro, agrandi à trois mètres et servi par son domaine de la Force, sort et arme seul la catapulte, pendant que Lucas fait diversion : un pari, dit-il, sur la force de son compagnon.

@@ -244,7 +244,7 @@ nager, noyade, eau d'hiver, sac sans fond, barque retournée, docks, cimetière 
 ville vide, goules, renvoi, six goules, poussière, digne, besoin, maison de Mirel, nécrophages, rats, effondrement, poutre, Lucas sauve
 
 [journal/aventure-4.html#ce-qui-dormait-dans-le-cercueil]
-cave, tonneaux, porte secrète, bureau, cercueil, mohrg, meurtrier, Morgus, combat, mourir, Lucas soigne, vivants livrés, centaine, sacs de farine, nécrophages, colporteurs
+cave, tonneaux, porte secrète, bureau, cercueil, mohrg, meurtrier, Morgus, combat, mourir, Isidoro se soigne, baguette, vivants livrés, centaine, sacs de farine, nécrophages, colporteurs
 
 [journal/aventure-4.html#le-temple-de-torm]
 patrouille, mensonge, histoire inventée, temple de Torm, profané, étendard, consacrer, sauver des vies, pas des murs
