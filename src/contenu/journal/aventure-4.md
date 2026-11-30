@@ -22,7 +22,7 @@ Nour, la sœur de notre temple, et son compagnon Roland étaient là aussi. Nous
 
 ## L'eau
 
-Je ne sais pas nager. Je le savais en entrant dans l'eau d'hiver, presque nu, nos affaires dans le sac sans fond que le camp nous avait prêté. À mi-chemin, j'ai bu, j'ai voulu remonter et je n'ai pas pu. Je ne sais toujours pas ce qui m'a rendu l'air. J'ai fini accroché à une barque retournée, que Lucas a poussée jusqu'aux docks, et je n'ai pas eu honte de ma prière.
+Je ne sais pas nager. Je le savais en entrant dans l'eau d'hiver, presque nu, nos affaires dans le sac sans fond que le camp nous avait donné. À mi-chemin, j'ai bu la tasse et j'ai coulé ; j'ai voulu remonter et je n'ai pas pu. Je ne sais toujours pas ce qui m'a rendu l'air. J'ai fini accroché à une barque retournée, que Lucas a poussée entre les débris jusqu'aux docks.
 
 Les docks de Saelmur sont un cimetière de navires : des mâts sortent de l'eau comme des arbres morts, et sur les quais gisent les morts de toutes les bannières. Nous avons pris les cottes de mailles de deux soldats du Zhentarim tués. J'ai caché le soleil de Lathandre contre mon bras, sous la maille de l'ennemi. Je ne m'étais jamais déguisé. Lucas, lui, avait l'air d'être né sous cette livrée.
 
@@ -30,13 +30,13 @@ Les docks de Saelmur sont un cimetière de navires : des mâts sortent de l'eau 
 
 La ville est vide, et c'est pire. Au détour d'une ruelle, un tas de cadavres s'est mis à bouger : des goules, ces morts qui se repaissent des morts. J'ai levé mon symbole, et ce ne fut pas comme la nuit de l'attaque. La lumière est venue d'un coup, plus forte que je ne l'avais jamais sentie, et six d'entre elles se sont défaites en poussière. J'ai compris que le Seigneur du Matin ne m'avait pas abandonné quand ma lumière échouait : il attendait que j'en sois digne, ou que j'en aie besoin. Je ne sais pas lequel des deux. Je l'en ai remercié dans la ruelle même.
 
-Chez Mirel, ma lumière a fait sauter d'autres morts et les rats qui couraient à leurs pieds, et la maison s'est effondrée sur nous. Lucas m'a tiré en arrière au moment où une poutre allait me prendre. Je lui dois la vie pour la deuxième fois en quatre nuits, après le rempart, et il ne m'a pas laissé le remercier.
+Derrière la maison de Mirel, deux nécrophages nous attendaient, des squelettes de rats à leurs pieds. J'ai levé mon symbole, et ma lumière les a fait sauter, les morts comme les rats. Mais l'explosion a ébranlé la maison de Mirel elle-même : sa façade, haute d'une dizaine de mètres, s'est effondrée sur nous dans un nuage de poussière. Lucas m'a tiré en arrière au moment où une poutre allait me prendre. Je lui dois la vie pour la deuxième fois en quatre nuits, après le rempart, et il ne m'a pas laissé le remercier.
 
 ## Ce qui dormait dans le cercueil
 
 Il a fallu nous frayer un chemin dans les gravats de l'escalier ; la cave, elle, avait tenu, et les trois tonneaux de belladone étaient là. Mais au fond, une porte que nous n'avions pas vue la première fois était ouverte. Derrière, il y avait un bureau couvert de notes, un cercueil, et ce qui en était sorti : un mohrg, le cadavre d'un meurtrier mort sans pénitence, que sa propre haine a relevé. J'ai su tout de suite que ma foi ne suffirait pas à le chasser.
 
-Je ne raconterai pas tout le combat. À la fin, je ne tenais plus debout que par habitude, et c'est encore Lucas qui m'a soigné, puis qui l'a abattu. Je me suis vu mourir dans la cave d'un mort, au milieu des herbes que j'étais venu chercher. Je ne l'ai pas trouvé si terrible. Ce qui me fait peur, c'est ce que nous avons lu ensuite.
+Je ne raconterai pas tout le combat. À la fin, je ne tenais plus debout que par habitude, et je n'ai cessé de me soigner moi-même, à ma propre baguette, jusqu'à ce que Lucas l'abatte. Je me suis vu mourir dans la cave d'un mort, au milieu des herbes que j'étais venu chercher. Je ne l'ai pas trouvé si terrible. Ce qui me fait peur, c'est ce que nous avons lu ensuite.
 
 Il s'appelait Morgus. C'est par lui que passaient les vivants que Mirel livrait aux égouts, avant que Famaruth n'en fasse des morts : quatre ici, cinq là, notés comme on note des sacs de farine. Bien plus que les cinquante des comptes de Mirel : une centaine, peut-être. Les nécrophages qui sont montés de cette cave la nuit de l'attaque avaient été des hommes. Je les ai repoussés sans savoir qui ils étaient. Je ne le saurai jamais.
 
@@ -44,13 +44,13 @@ Nous avons remonté l'escalier avec la belladone sur le dos, comme deux colporte
 
 ## Le temple de Torm
 
-Une patrouille nous a arrêtés, et j'ai menti. Je l'écris parce qu'il faut l'écrire : moi qui tiens la vérité pour la première des lois, j'ai inventé une histoire entière, et elle a été crue. Je ne sais pas si le Seigneur du Matin me le pardonne ; je sais qu'il voulait que cette belladone arrive.
+Une patrouille nous a arrêtés. Je n'ai pas ouvert la bouche : c'est Lucas qui a parlé, et il parle mieux que moi. Des rats nous avaient attaqués, le reste de notre groupe était mort, nous brûlions les maisons : ils l'ont cru, et nous ont laissés passer. Je me suis tu. Je dirais pourtant, quelques heures plus tard, devant la justice du camp, que se taire devant une affirmation fausse, c'est mentir. Je ne sais pas si le Seigneur du Matin me le pardonne ; je sais qu'il voulait que cette belladone arrive.
 
-Puis nous avons longé le grand temple de Torm, profané de fond en comble, un étendard de l'ennemi au-dessus de la porte. J'aurais voulu m'arrêter, consacrer ne serait-ce qu'une pierre. Lucas m'a pris le bras : nous étions là pour sauver des vies, pas pour soigner des murs. Il avait raison. Je l'ai suivi, et ce temple me suit encore.
+Puis nous avons longé le grand temple de Torm, profané de fond en comble, un étendard de l'ennemi au-dessus de la porte. J'aurais voulu m'arrêter, consacrer ne serait-ce qu'une pierre. Lucas m'a pris le bras : nous étions là pour sauver des vies, pas pour soigner des murs. Il avait raison. Je l'ai suivi, mais la vision de ce temple me suit encore.
 
 ## La catapulte
 
-Les portes étaient gardées. Notre plan, je l'écris tel quel pour que la postérité en juge : entrer dans la caserne de Heaume, devenue le quartier général de l'ennemi, y prendre une catapulte, la tourner vers les remparts, l'armer et nous faire lancer par-dessus. Grandi par un sort jusqu'à trois mètres, j'ai armé la catapulte seul, pendant que Lucas racontait aux gardes qu'il avait parié sur la force de son camarade. Nous avons sauté dans la cuillère, et la nuit nous a pris.
+Les portes étaient gardées. Notre plan, je l'écris tel quel pour que la postérité en juge : entrer dans la caserne de Heaume, devenue le quartier général de l'ennemi, y prendre une catapulte, la tourner vers les remparts, l'armer et nous faire lancer par-dessus. Un sort m'a fait grandir jusqu'à près de trois mètres, et ma prière au Seigneur du Matin a décuplé ma force : j'ai sorti la catapulte et je l'ai armée seul. Pendant ce temps, Lucas racontait aux gardes qu'il avait parié avec son camarade que celui-ci y arriverait sans aide, et ils regardaient le pari plutôt que nous. Nous avons sauté dans la cuillère, et la nuit nous a pris.
 
 En l'air, nous avons bu les potions du marchand. Ce n'était pas une chute ralentie. Elles nous ont fait vomir, l'un et l'autre, et un disque magique est apparu sous nous, flottant dans l'air, plus large qu'une table, qui nous a déposés tout doucement de l'autre côté de la douve. Je n'ai jamais rien vu de plus ridicule, ni de plus miraculeux.
 
@@ -62,7 +62,7 @@ Au matin, la belladone était à l'hospice du père Damino. Le sac sans fond en 
 
 ## Le maréchal
 
-Le maréchal nous a convoqués dans la matinée. Il ne croit plus pouvoir reprendre Saelmur. Il veut étrangler Mintar autrement : en reprenant Bridgestone, la ville-pont par où passe sa route du nord. Théodoric, ressorti de la ville cette même nuit, est déjà parti reconquérir ce fief, qui est celui de sa famille ; Nour et Roland, libérer les esclaves d'une mine à l'ouest de Mintar. À nous, il a demandé d'aller reconnaître un bastion de l'ennemi, et de savoir s'il s'y trouve des esclaves ou des civils à sauver avant que les soldats n'y entrent. Si Bridgestone est reprise, nous y retrouverons les autres dans dix à quinze jours. Lucas lui a rappelé que la vie d'aventurier coûte cher. J'ai répondu que sauver des gens nous suffisait, et je le pense. Je pense aussi que Lucas n'a pas tout à fait tort.
+Le maréchal nous a convoqués dans la matinée. Il ne croit plus pouvoir reprendre Saelmur. Il veut étrangler Mintar autrement : en reprenant Bridgestone, la ville-pont par où passe sa route du nord. Théodoric, ressorti de la ville cette même nuit, est déjà parti reconquérir ce fief, qui est celui de sa famille ; Nour et Roland, libérer les esclaves d'une mine à l'ouest de Mintar. À nous, il a demandé d'aller reconnaître une citadelle tenue par le Zhentarim, un bastion de moins d'un millier d'hommes, et de savoir s'il s'y trouve des esclaves ou des civils à sauver avant que les soldats n'y entrent. Si Bridgestone est reprise, nous y retrouverons les autres dans dix à quinze jours. Lucas, lui, a tenté de lui soutirer un peu d'or, en lui rappelant que la vie d'aventurier coûte cher. J'ai répondu que sauver des gens nous suffisait, et je le pense. Je pense aussi que Lucas n'a pas tout à fait tort.
 
 ## À la Pinte sans Fond
 
