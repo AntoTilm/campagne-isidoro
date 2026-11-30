@@ -97,7 +97,7 @@ Il me reste un espoir, que je tiens du carnet de Qurth. Sous les arbres de cette
 
 ## Ce qui nous attend
 
-Nous partons reconnaître, pour le maréchal, un bastion de l'ennemi, et savoir s'il s'y trouve des prisonniers à sauver avant l'assaut. Je ne sais pas encore si ce bastion est Kzelter. Lucas est sûr que la forteresse de la falaise, que nous avons vue l'un et l'autre dans l'eau de l'abbaye, portait les étendards de Kzelter : c'est derrière ses murs qu'un jeune frère attend. Si Bridgestone est reprise, le maréchal nous y attend dans dix à quinze jours.
+Nous partons reconnaître, pour le maréchal, une citadelle tenue par le Zhentarim, et savoir s'il s'y trouve des prisonniers à sauver avant l'assaut. Je ne sais pas encore si cette citadelle est Kzelter. Lucas est sûr que la forteresse de la falaise, que nous avons vue l'un et l'autre dans l'eau de l'abbaye, portait les étendards de Kzelter : c'est derrière ses murs qu'un jeune frère attend. Si Bridgestone est reprise, le maréchal nous y attend dans dix à quinze jours.
 
 Une autre image de l'abbaye ne me quitte pas. J'y ai vu mon père face à un magicien de sa génération, dans une tour isolée, et les deux hommes finissaient par se serrer la main, grâce à moi. Je ne sais pas qui est cet homme. Je devine qu'ils se sont connus jeunes, et qu'ils se sont brouillés depuis. Il faudra que je le trouve et que je parle longuement avec lui. Je voudrais savoir qui était mon père quand il avait mon âge.
 
