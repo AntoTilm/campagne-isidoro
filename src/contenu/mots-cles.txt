@@ -157,103 +157,109 @@ Premier Livre, livre 1, livre un, chapitre 1, premier chapitre, résumé, récap
 aventure 1, première aventure, départ, Derlusk, Ankhapur, scriptorium, Père Pascal, assassins, contrat, Lucas, El Tiempo
 
 [journal/partie-1.html#preambule-pourquoi-l-on-m-envoie-loin-de-chez-moi]
-pourquoi partir, cauchemars, rêves, visions nocturnes, insomnie, morts-vivants, père Théodoro, livre d'Amaunator, lignée, Temps Sombres, Antonio, Lucas El Tiempo, roublard
+pourquoi partir, cauchemars, rêves, visions nocturnes, insomnie, morts-vivants, Velsharoon, liche, dieu de la nécromancie, visage, noms notés, père Théodoro, grand temple, abbaye du Cœur Radieux, vasques, avenir, livre d'Amaunator, lignée, Néthéril, temps obscurs, Temps Sombres, Antonio, fouilles, ruines néthérisiennes, néthérisien, Lucas El Tiempo, roublard
 
 [journal/partie-1.html#premier-jour-la-derniere-nuit-a-derlusk]
-taverne, bière coupée d'eau, bière de table, Lily, serveuse, timide, bas quartiers, misère, temple de Tymora, mère, grondé, soirée
+taverne, bière coupée d'eau, bière de table, Lily, serveuse, timide, bas quartiers, misère, Ville Lumière, temple de Tymora, Dame de la Chance, mère, grondé, soirée
 
 [journal/partie-1.html#deuxieme-jour-la-traversee-du-lac-de-vapeur]
-bateau, traversée, prière commune, prêche, sermon, homme de la proue, pièce lancée, pile ou face, bien et mal
+bateau, traversée, prière commune, prêche, sermon, homme de la proue, pièce lancée, pile ou face, bien et mal, Tymora
 
 [journal/partie-1.html#troisieme-jour-ankhapur]
-douane, taxe d'entrée, 50 po, dockers, contrebande, entrée clandestine, scriptorium, Frère Blaise, désordre, rangement, contrat d'assassinat, Père Pascal, minuit
+douane, taxe d'entrée, taxe des prêtres, dockers, entrée clandestine, scriptorium, Frère Blaise, désordre, rangement, contrat d'assassinat, Père Pascal, minuit
 
 [journal/partie-1.html#quatrieme-jour-la-nuit-du-sauvetage-et-la-fuite]
-sauvetage, embuscade, deux tueurs, assassins, bénédiction, combat, fuite, rempart, corde, escalade, chute, rivière, nager
+sauvetage, embuscade, deux tueurs, assassins, bénédiction, combat, fuite, rempart, tour abandonnée, corde, escalade, chute
 
 [journal/partie-1.html#cinquieme-jour-la-route-de-saelmur]
-convoi, mages, hippogriffes, flèches qui rebondissent, protection magique, soins, blessés, route du Clos
+guerre, Mintar, Teldorn Sombrespoir, Baine, tyrannie, réfugiés, convoi, mages, hippogriffes, flèches qui rebondissent, protection magique, soins, blessés, chevaux perdus, route du Clos
 
 [journal/aventure-2.html#sur-la-route-du-clos]
-auberge, chevaux morts, viande de cheval, aubergiste, nouvelles de la guerre, prime, récompense, péage, taxe, livres et rues
-
-[journal/aventure-2.html#sur-la-route-du-clos]
-casino, jeu, roulette, cartes, poker, blackjack, portier, caniche, vol, voleur, bourse, piège, appât, deux bières, gérant, habit bleu
+à pied, chevaux morts, livres et rues, Ghlinin, auberge de jeu, casino, jeu, gagner, vol, voleur, piège
 
 [journal/aventure-2.html#de-la-charge-et-de-ce-qu-il-en-coute]
-orques, embuscade, charge, tombé, inconscient, potion, Radagar, Pierrot, génasi, voyageurs, fronde, Pierre magique, récit du combat, attestation, mauvaise route, ouest
+orques, symbole du Zhentarim, embuscade, charge, tombé, inconscient, potion, Radagar, génasi de feu, voyageurs, récit du combat, exactitude, légende, attestation, copie signée, recommandation, garde de Heaume, mauvaise route
 
 [journal/aventure-2.html#du-nom-de-mon-pere]
-primes, têtes, marché, vente, offre et demande, marchand, histoire de Mintar, réputation, nom du père, fierté, lettre aux confrères, don, laissez-passer, dispute, querelle, fâché, réconciliation, coincé, tu fabules
-
-[journal/aventure-2.html#du-nom-de-mon-pere]
-patrouille, soldats, arrière-ban, orientation, comté du Clos, plaines, cochons, grange, paille, temple, cellule, prêtre de Champ-Doré, comte, pont, sang et foi, révolte des esclaves, carte, abreuvoir, savon
+Fort Corner, réputation, nom du père, fierté, missionnaires, écouté pas obéi, Champ-Doré, prêtre de Champ-Doré, Bridgestone, ville-pont, frontière, comte du Clos, sang et foi, Baine, révolte des esclaves, souterrains, Antonio
 
 [journal/aventure-2.html#l-abbaye-du-coeur-radieux-a-la-maison]
-abbaye, laver les pieds, ruisseau, sandales, autels, Milil, théâtre, Patricius, ami d'enfance, prière, larme, mère, libre arbitre, mort venue du ciel, Alaundo, Château-Suif, Rayana, musicienne, pendentif, harpe, Gaspard, Tymora, cartes, office
+abbaye, tous les dieux, Alaundo, prophéties, à la maison, encens, bougies, prière, larme, mère, Patricius, libre arbitre, plusieurs avenirs, Milil, théâtre, Rayana, Deneir, pendentif, harpe
 
 [journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau]
-vision, vasque, eau, avenir, futur, Alcatar, elfe d'or, nécrophages, vampires, égouts, magicien, elfe sauvage, temples qui sautent, bibliothèque qui brûle, marque verte, mourir, bras perdu, tombe le héros, perdition, falaise, rappel, aubergiste, père et magicien, marteau, harpe, Velsharoon, nouveau dieu, enfants
+vision, vasque, eau, souffle retenu, avenir, futur, Alcatar, elfe d'or, morts affamés, égouts, magicien, atelier, elfe sauvage, Famaruth, temples qui sautent, Torm, Heaume, bibliothèque d'Oghma, bibliothèque qui brûle, marque verte, armée de Mintar, mourir, bras perdu, âme, falaise, forteresse, rappel, corde, tour isolée, père et magicien, poignée de main, marteau, harpe, Velsharoon, nouveau dieu, enfants, livre brûlé
 
 [journal/aventure-2.html#ce-que-j-ai-vu-dans-l-eau]
-gueule de bois, visions partagées, peur des morts-vivants, devoir, destinée, Ménestrels, harpe, eau bénite, Encensoir, petit martinet, morgenstern, rations purifiées
+vision de Lucas, rue des Tanneurs, n° 6, squelettes, sentier caché, Chope sans Fond, peur des morts-vivants, devoir, destinée, Ménestrels, confrérie secrète, harpe
 
 [journal/aventure-2.html#saelmur-l-hospice-du-pere-damino]
-arrivée à Saelmur, collines, remparts, réfugiés, camp, bidonville, Tyr, hospice, soupe, rations, Damino, Damien, temple vendu, choqué, charité, pirates, disparitions, maladie, fièvre, crachat, sang, guérison, foulard, lycanthropes, moniale, belladone
+Nour, Roland, sœur de Derlusk, pieds nus, seconde aube, arrivée à Saelmur, quatre collines, remparts, réfugiés, camp, hospice, soupe, Damino, temple vendu, choqué, charité, fièvre, lycanthropes, belladone, stock racheté, magicien
 
 [journal/aventure-2.html#la-rue-des-tanneurs]
-loi martiale, guerre de l'ombre, temple d'Oghma, cadastre, archives, n°6, numéro 6, maison, Ménestrels, potions de poison, liches, demi-liche, phylactère, déguisement, mendiant, cas de conscience, Madame Irma, servante, squelettes, renvoi, brute, hache, notes, comptes, contrat, livre néthérisien, puits d'ombre, cave, fers, sang, or, butin, Mirel, orc, Famaruth, belladone, tonneaux, El Mundo, pleine lune
+n° 6, numéro 6, maison, Mirel, magicien, cas de conscience, vision comme preuve, messagers de l'elfe, squelettes, armoires, renvoi, premier renvoi, comptes, réfugiés livrés, endormis, cinquantaine, cent, Famaruth, livre néthérisien, cachet, cave, fers, sang, tonneaux, herbes séchées, or, prix de cinquante vies
 
-[journal/aventure-2.html#la-nuit-du-squelette-vert]
-squelette vert, crâne vert, ciel vert, explosions, attaque, début de l'attaque, rats, fin de séance, cliffhanger
-
-[journal/aventure-3.html#les-quatre-lumieres]
-bibliothèque d'Oghma, bûcher, livres, quatre faisceaux, quatre collines, crâne vert, temple de Torm, temple de Heaume, université des mages, porte de pierre, cave, foule, chemise de nuit, voix des docks, flotte de Mintar, guide moral
+[journal/aventure-2.html#la-nuit-du-crane-vert]
+crâne vert, squelette vert, ciel vert, lumière verte, pleine lune, 20 Ches, explosions, attaque, début de l'attaque, égouts, cliffhanger
 
 [journal/aventure-3.html#les-quatre-lumieres]
-nécrophages, six, fenêtre, symbole, renvoi raté, eau bénite, niveau négatif, fuite
+chute de Saelmur, crâne vert, quatre faisceaux, quatre collines, temple de Torm, temple de Heaume, université des mages, bibliothèque d'Oghma, flotte de Mintar, voix des docks, fuir, vies avant les livres, garde du corps, exception pour un enfant, guide moral
+
+[journal/aventure-3.html#les-quatre-lumieres]
+porte de pierre, cave, nécrophages, renvoi raté, pas encore assez grand, fuite, foule
 
 [journal/aventure-3.html#la-garde-de-heaume]
-génasi, Radagar, lettre de recommandation, garde de Heaume, rats-garous, argent, culpabilité, document exact, mensonge
+génasi, Radagar, visages roux, lettre de recommandation, garde de Heaume, rats-garous, cinquantaine, culpabilité, document exact, mensonge, tout y était exact
 
 [journal/aventure-3.html#isola]
-rat explosif, squelette de rat, cent explosions, petite fille, père, nécrophage, vous avez tué mon papa, niveau négatif, Isola, six ans, renoncer à la bibliothèque, choix, Oghma
+rats explosifs, squelettes de rats, foudre, centaines, petite fille, père, nécrophage, vous avez tué mon papa, lumière arrachée, Isola, six ans, renoncer à la bibliothèque, choix, Oghma
 
 [journal/aventure-3.html#onze]
-renvoi, rats, explosion, onze morts, cinq hommes, cinq femmes, un enfant, foule, porte ouest, culpabilité, responsabilité, prière des morts, ce n'était pas Lui
-
-[seances/aventure-3.html#etape-7-la-debacle]
-débâcle, retraite, soldats de Torm, Heaume, Tyriens, phare, Bainiens, Zhentarim, pauvre fou, vampires ailés
+porte de l'ouest, renvoi, rats, explosion, onze morts, cinq hommes, cinq femmes, un enfant, foule, culpabilité, responsabilité, prière des morts, visages, sans noms
 
 [journal/aventure-3.html#bridgestone]
-Kzelter, blason, Sombrespoir, Bridgestone, Miracle, déguisement, paysans, réfugiés, Alcatar nous a trahis, trahison
+derrière les lignes, place, Kzelter, poing noir, rose rouge, blason, Sombrespoir, cousin, Bridgestone, sang et foi, Baine, déguisement, paysans, réfugiés, Alcatar nous a trahis, trahison
 
 [journal/aventure-3.html#le-rempart]
-gardes zhentarim, tonneau, promesse, bibliothèque en feu, temples disparus, profanation, tache d'huile, dernière lumière, prière, elfe d'or, bâton d'onyx, corbeau, regard, descente en rappel, corde, mains brûlées, douve, nager, vase, apnée, flèche, roseaux
+rempart, bibliothèque en feu, temples disparus, vision accomplie, dernière lumière, prière, elfe d'or, Alcatar, bâton d'onyx, corbeau, regard, descente, Isola sur le dos, douve, ne sait pas nager, vase, apnée, flèches, flèche dans le dos, souffle retenu
 
 [journal/aventure-3.html#le-camp]
-infiltrés, quatre, garde, vivants, foule, rue de la Biscotte, adresse, cadastre, petite sœur, père absent, étendards zhentarim
+camp des réfugiés, infiltrés, quatre, pris vivants, hommes de Kzelter, Garrick de Bridgestone, cousin, jugés, gibets, Isola endormie, petite sœur
 
-[seances/aventure-3.html#etape-12-le-pere-damino]
-père Damino, rats-garous, hospice, doute, faiblesse, Alcatar, elfes d'or, île, haute magie elfique, raz-de-marée, elfe sauvage
-
-[journal/aventure-3.html#le-camp]
-maréchal, Sébastien de Saint-Lun, seigneur de Trèfleure, prisonniers pendus, gibets, Garrick, journal de Mirel, grimoire, copies, belladone, pleine lune, mission, Théodoric de Bridgestone, Lames de Tymora, Pinte sans Fond, Chope sans Fond, Isola, cuisines, Patrick, soins, niveau 3
+[journal/aventure-3.html#le-marechal]
+lycanthropie, griffés, réfugiés changés, belladone, tonneaux, herbes séchées, pleine lune, maréchal, Sébastien de Saint-Lun, armée de Torm, mission, retour dans Saelmur, Théodoric de Bridgestone, plus jeune fils, Lames de Tymora, Pinte sans Fond, Chope sans Fond, Isola, cuisines, prière, soins, davantage qu'hier
 
 [journal/aventure-3.html#le-livre]
-livre néthérisien, carnet d'Urth, Kaelen, Corvus Corvath, Famaruth, dieux, Temps des Troubles, Myrkul, Cyric, le Fou, Kelemvor, Minuit, Mystra, Baine, Talos, vassal, Azuth, Savras, Velsharoon, demi-dieu, écoles de magie, Shar, Toile d'ombre, entre plusieurs chaises, Élu, passé effacé, réécrire l'histoire, marché, Pénombre, Karsus, cités volantes, Urth, prismes, lumière
+livre néthérisien, carnet d'Urth, trois générations, elfes, forêt de Qurth, Derlusk, Néthéril, avant-poste, temple d'Amaunator, cristal, temple de Shar, puits d'ombre, ombre contre lumière, Myrkul, Temps des Troubles, Velsharoon, Élu, passé effacé, réécrire l'histoire, Urth, âme dans le cristal, liche, phylactère, Talos, Anauroch, bibliothèque, Kaelen, cachet, courrier d'autrui, Famaruth
 
 [journal/aventure-4.html]
 journal, quatrième fragment, belladone, Mirel, Morgus, catapulte, procès, Pinte sans Fond
 
-[journal/aventure-4.html#ce-que-croyait-mirel]
-Mirel, Lunargent, Sombre Académie, Alustriel, Talos, prophétie, dragon rouge, mal nécessaire, Corvath, pli signé F, livre d'Urth, pas lourds
+[journal/aventure-4.html#sur-la-greve]
+retour dans Saelmur, quatre nuits, belladone, griffés, pleine lune, à la nage, docks, Isola confiée, Damino, marchand de potions, chute ralentie, formule qui marche à tous les coups, grève, Théodoric de Bridgestone, Marius, charte, Pinte sans Fond, destin, Nour, Roland
+
+[journal/aventure-4.html#l-eau]
+nager, noyade, eau d'hiver, sac sans fond, barque retournée, docks, cimetière de navires, cottes de mailles, Zhentarim, déguisement, livrée
+
+[journal/aventure-4.html#les-goules]
+ville vide, goules, renvoi, six goules, poussière, digne, besoin, maison de Mirel, nécrophages, rats, effondrement, poutre, Lucas sauve
+
+[journal/aventure-4.html#ce-qui-dormait-dans-le-cercueil]
+cave, tonneaux, porte secrète, bureau, cercueil, mohrg, meurtrier, Morgus, combat, mourir, Lucas soigne, vivants livrés, centaine, sacs de farine, nécrophages, colporteurs
+
+[journal/aventure-4.html#le-temple-de-torm]
+patrouille, mensonge, histoire inventée, temple de Torm, profané, étendard, consacrer, sauver des vies, pas des murs
 
 [journal/aventure-4.html#la-catapulte]
-caserne de Heaume, uniformes de Baine, livrée, déguisement, catapulte, agrandissement, disque, potion
+portes gardées, caserne de Heaume, quartier général, catapulte, agrandissement, trois mètres, pari, cuillère, potion, chute ralentie, vomir, disque, ridicule, miraculeux
+
+[journal/aventure-4.html#le-proces]
+marchand, trois heures du matin, mensonge par omission, justice du camp, procès, coupable, hospice, odeur de belladone
+
+[journal/aventure-4.html#le-marechal]
+maréchal, Saelmur abandonnée, étrangler Mintar, Bridgestone, route du nord, Théodoric, fief, Nour, Roland, mine, esclaves, bastion, reconnaissance, civils, dix à quinze jours, vie d'aventurier, coûte cher
 
 [journal/aventure-4.html#a-la-pinte-sans-fond]
-Morgus, Bhaal, traqueur, Elrayck, emmuré, Cyric, Brixen, baguettes corrompues, lettre, prêtre idiot, Radagar, prisonnier, Kzelter, Amaunator, Derlusk, momie
+Pinte sans Fond, sciure, documents, carnets de Mirel, bon côté, Talos, ville rasée, prophéties, Alaundo, dragon rouge, mal nécessaire, bibliothèque de l'Anauroch, prix, savoir acheté, journal de Morgus, assassin, emmuré, Kzelter, comte de Bridgestone, Cyric, dieu du mensonge, rats retournés, flotte de Mintar, tombeau, lettre, prêtre idiot, Radagar, pardon, commencement, prisonnier, traqueur, jeune frère, orphelin, Amaunator, Derlusk, rat de bibliothèque, momie, falaise, étendards, compagnie du père, magicien, moine
 
 [documents/velsharoon-thay.html]
 Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
