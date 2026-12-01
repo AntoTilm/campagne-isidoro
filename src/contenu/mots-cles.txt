@@ -595,52 +595,58 @@ chute de Saelmur, comte du Clos se soumet, attaque de l'abbaye, 26 Ches, assaut 
 # ============================================================ prochaine séance : recoupements
 
 [recoupements.html]
-hypothèses, théories, croisements, analyse, ce qu'on peut deviner, spéculations, indices
-
-[recoupements.html#les-rats-des-egouts]
-rats explosifs, rats morts-vivants, poussière d'onyx, baguettes d'explosion nécrotique, explosions, égouts, vampires, rats-garous
-
-[recoupements.html#la-fievre-et-les-lycanthropes]
-fièvre, maladie, fièvre des marais, rats-garous, lycanthropes, belladone, génasi, Radagar, Pierrot, plan d'Alcatar
-
-[recoupements.html#deux-reseaux-dans-les-egouts]
-égouts, deux groupes, réseaux, elfe sauvage, magicien, Vandor, nécrophages
-
-[recoupements.html#les-temples-qui-tombent]
-temple de Torm, grand prêtre décapité, mages-lames, temples de Tyr, bibliothèque d'Oghma, destruction
-
-[recoupements.html#la-marque-verte-et-la-flotte]
-squelette vert, crâne vert, marque verte, flotte de Mintar, docks, débarquement, chaos, Bainiens
-
-[recoupements.html#charles-bridgestone-a-saelmur]
-Charles, Bridgestone, égouts, capturé, cassette d'or
-
-[recoupements.html#l-abbaye-menacee]
-attaque de l'abbaye, incendie, Peter, Jérôme, hippogriffes, 26 Ches, danger, Patricius, fontaine des visions
+hypothèses, théories, croisements, analyse, ce qu'on peut deviner, spéculations, indices, suite, pistes
 
 [recoupements.html#la-forteresse-sur-la-falaise]
-forteresse, falaise, rappel, tour, sentier caché, Kzelter, bastions, chapelle de Mintar
+forteresse, falaise, rappel, tour, sentier caché, Kzelter, bastions, citadelle, Zhentarim, repérage, maréchal
 
-[recoupements.html#l-aubergiste-aux-livres]
-aubergiste, Micheline, Pinte sans Fond, Chope sans Fond, livres, documents, tombe, le héros, Théodoric mort
+[recoupements.html#la-rancune-des-bainiens]
+Bainiens, trahison, flotte de Mintar, rats retournés, Morgus, sabotage, Taldanik, Alaster, baguettes corrompues, alliance brisée
 
-[recoupements.html#les-phylacteres-d-alcatar]
-phylactère, plusieurs phylactères, Élysia, Anauroch, convoi, Fzoul, Trône de Fer, Thay, Localisation suprême, détruire la liche, comment tuer Alcatar
+[recoupements.html#charles-et-le-rendez-vous-de-bridgestone]
+Charles, Bridgestone, rendez-vous, Ninfaya, comte du Clos, neveux, traîtres, Peter, Jérôme
+
+[recoupements.html#l-abbaye-menacee]
+attaque de l'abbaye, incendie, Peter, hippogriffes, 26 Ches, Patricius, Rayana, fontaine des visions, nouvelles de l'abbaye
 
 [recoupements.html#un-dieu-en-devenir]
-divinité, devenir un dieu, apothéose, Velsharoon, Talos, Baine, ambition
+divinité, devenir un dieu, apothéose, Velsharoon, Myrkul, Cyric, source de pouvoir, sorts divins, étincelle divine, ambition
 
-[recoupements.html#la-harpe]
-harpe, Ménestrels, collier, Alustriel, alliés, méfiance
+[recoupements.html#la-dette-de-talos]
+Talos, dette, délai, un an jour pour jour, Kelemvor, juge des âmes, créance, âme d'Alcatar
 
 [recoupements.html#se-cacher-des-divinations]
-scrutation, divination, puits d'ombre, livre néthérisien, se cacher, retrouver Alcatar, Pénombre
+scrutation, divination, puits d'ombre, livre néthérisien, se cacher, retrouver Alcatar, Albatar, ne pas dire son nom, sac sans fond
 
-[recoupements.html#bridgestone-et-le-pere-d-isidoro]
-père d'Isidoro, Théodoro, révolte des esclaves, comte du Clos, neveux, traîtres, Peter, Jérôme
+[recoupements.html#les-phylacteres-d-alcatar]
+phylactère, plusieurs phylactères, Élysia, Monts Néther, Anauroch, convoi, Ankhapur, Château-Zhentil, Fzoul, Trône de Fer, Thay, portails de l'ombre, Karsus, livre de Memnon, Localisation suprême, détruire la liche, comment tuer Alcatar
+
+[recoupements.html#rougemeleze-kaelen-et-faeltar]
+Rougemélèze, Andbar, Kaelen, Faeltar, F., clone, Zhentarim, Réseau Noir, mot du carnet
+
+[recoupements.html#alustriel-et-les-menestrels]
+harpe, Ménestrels, collier, Alustriel, Lunargent, Khelben, schisme, Éternelle-Rencontre, elfes d'or, Evereska, alliés, méfiance
+
+[recoupements.html#le-mythallar-d-ankharia]
+Mini-Mythallar, cristal, Ankharia, Qurth, puits d'ombres, lumière, prismes, Urth le Jeune, autorisation de Derlusk
+
+[recoupements.html#la-statuette-d-urth]
+statuette, focalisateur divin, Urth le Jeune, parler au temple, leurre, Nour, Roland
+
+[recoupements.html#trois-puits-trois-mythallars]
+trois puits, mythallars, Shaar, Anauroch, Pénombre, phaerimm, reverdir, équilibre, balance, Urth le Père, Shar, plan de l'Ombre
+
+[recoupements.html#famaruth-et-les-corvath]
+Famaruth, Corvus Corvath, Corvath, pendus, malédiction de Qurth, Communication avec les morts, carnet volé
+
+[recoupements.html#arrk-et-innarlith]
+Arrk, troll, Innarlith, coup d'État, cyricistes, Cyric, Nagahydra
+
+[recoupements.html#malakar-et-la-compagnie-du-pere]
+Malakar, magicien, tour isolée, père d'Isidoro, Théodoro, compagnie du père, moine, révolte des esclaves, accord de Théodoric, Malakor
 
 [recoupements.html#contradictions-entre-les-sources]
-contradictions, incohérences, erreurs de dates, versions différentes, sources, Année des Dragons Regardants, Fureur du Dragon
+contradictions, incohérences, erreurs de dates, versions différentes, sources, questions au MJ, date du conseil, âge de Théodoric
 
 
 # ============================================================ Isidoro : fiche, progression, règles

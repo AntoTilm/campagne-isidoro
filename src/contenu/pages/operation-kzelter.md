@@ -22,7 +22,7 @@ Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fe
 - **Les clés de la porte** : Garrick de Bridgestone et son sac plein d'équipements de Kzelter, des mercenaires qui ne seront plus payés, des prisonniers à armer.
 
 ::: hors-jeu
-Mintar tombe le 15 Tarsakh 1373 à minuit, d'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html), qui parle d'une nuit de pleine lune ; [les recoupements](recoupements.html) notent que ce n'est que 25 jours après la pleine lune du 20 Ches. Isidoro l'ignore : il sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar.
+Mintar tombe le 15 Tarsakh 1373 à minuit, d'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html), qui parle d'une nuit de pleine lune. Isidoro l'ignore : il sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar.
 :::
 
 ## Ce que l'on sait de Kzelter

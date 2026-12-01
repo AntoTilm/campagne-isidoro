@@ -154,7 +154,7 @@ Renseignements 19, puis Connaissances (religion) 24.
 
 ## Recoupements avec l'histoire
 
-Ce qui a été entendu ce soir, face à ce que disent les documents. La ligne « Supposé » est une hypothèse, pas un fait ; le détail des recoupements plus anciens est sur la page [Recoupements](../recoupements.html).
+Ce qui a été entendu ce soir, face à ce que disent les documents. La ligne « Supposé » est une hypothèse, pas un fait ; la page [Recoupements](../recoupements.html) les range par piste, avec ceux qui comptent encore pour la suite.
 
 - **Alcatar, source de son propre pouvoir.** Barthélemy : après la mort de Myrkul, Alcatar « maniait le divin comme s'il en était le propriétaire », sans symbole ni signe religieux ([chroniques](../documents/chroniques-dreadnis-barthelemy.html)). Carnet d'Urth : « si la Trame restait sourde, nous devions prier par l'intermédiaire d'Alcatar lui-même », et les elfes lui élèvent une statue ([carnet](../documents/carnet-urth.html#chapitre-3-le-dogme-du-residu-et-la-momification)). **Supposé.** Depuis 1358 au moins, il accorde lui-même des sorts à ses fidèles : pour Ankharia, il tient déjà lieu de dieu.
 - **La statuette et Urth le Jeune.** Urth voulait détruire le puits d'ombres avec des prismes ; Alcatar l'en a empêché. **Supposé.** La statuette est un canal direct vers un homme qui ne partageait pas ses vues : peut-être le meilleur atout de Nour et Roland pour Ankharia. Mais un canal qui parle peut aussi écouter.
@@ -166,7 +166,7 @@ Ce qui a été entendu ce soir, face à ce que disent les documents. La ligne «
 - **Le livre de Memnon.** Karsus a réparti deux âmes entre trois livres ; Alcatar a appris sous l'Anauroch à répartir la sienne entre plusieurs réceptacles. **Supposé.** Il marche dans les pas de Karsus, et c'est peut-être pour cela qu'il traquait les trois livres.
 - **Malakar.** À l'abbaye, Isidoro a vu son père et un magicien de sa génération se serrer la main dans une tour isolée, puis lui-même reformer le groupe de son père, de ce magicien et d'un moine. **Supposé.** Ce magicien est Malakar, et Nour est moine. À ne pas confondre avec Malakor, le vampire que servaient Vandor et Élysia, détruit par Alcatar en 1360.
 - **« Albatar ».** Alcatar se dérobe aux divinations, et le livre des puits d'ombre traite de ce qui masque la scrutation. Hors de nos livres, *Deities and Demigods* (3.0) prête aux dieux le pouvoir de percevoir les lieux où l'on prononce leur nom. **Supposé.** La précaution n'a de sens que si Alcatar a déjà une étincelle divine, ce que la statuette suggère.
-- **Les dates.** Si le conseil a bien lieu vers le 22 Tarsakh, les documents de Mintar sont arrivés à la Pinte sans Fond avec Kismet, le 15 Tarsakh ; la contradiction notée sur la page Recoupements tombe.
+- **Les dates.** Si le conseil a bien lieu vers le 22 Tarsakh, les documents de Mintar sont arrivés à la Pinte sans Fond avec Kismet, le 15 Tarsakh ; la contradiction sur leur date d'arrivée tombe.
 
 ## Questions pour le MJ
 

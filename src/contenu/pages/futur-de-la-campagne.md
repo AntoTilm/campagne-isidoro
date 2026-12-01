@@ -88,7 +88,7 @@ Une vision montre Isidoro reformant la compagnie de son père, avec un magicien 
 
 ::: hors-jeu
 - **Mintar** : la chute de Teldorn et l'incendie de la ville, le 15 Tarsakh, viennent de la table de Théodoric. En jeu, Isidoro sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar ([aventure 4](seances/aventure-4.html#etape-12-le-marechal)). On prépare donc un plan « si l'opération de Théodoric réussit ».
-- **Le dragon** : les prophéties d'Alaundo annoncent un wyrm rouge au printemps ([recoupements](recoupements.html)), et Lucas comme Roland ont des visions. Ce sont des raisons légitimes de s'y préparer.
+- **Le dragon** : les prophéties d'Alaundo annoncent un wyrm rouge au printemps ([carnets de Mirel](documents/carnets-mirel.html)), et Lucas comme Roland ont des visions. Ce sont des raisons légitimes de s'y préparer.
 - **Les documents à venir** : la soumission du comte du Clos, l'attaque de l'abbaye le 26 Ches, les nains Fireblade et le Noyau de Jacinthe viennent de documents qu'Isidoro n'a pas encore.
 :::
 
