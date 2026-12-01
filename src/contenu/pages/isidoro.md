@@ -13,7 +13,7 @@ description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiq
 | --- | --- |
 | Joueur | Antoine |
 | Race et alignement | Humain, neutre bon |
-| Classe | Prêtre cloîtré (*Arcanes Exhumés* p. 56-57), niveau 4 depuis l'aventure 4 (niveau 3 le 21 Ches 1373) ; expérience à reporter d'après la fiche |
+| Classe | Prêtre cloîtré (*Arcanes Exhumés* p. 56-57), niveau 4 depuis l'aventure 4 (niveau 3 le 21 Ches 1373) ; total d'expérience illisible sur la photo de la fiche, niveau 5 à 10 000 XP |
 | Âge | 24 ans |
 | Origine | Derlusk, Royaumes Frontaliers, rive sud-est du Lac de Vapeur |
 | Divinité | Lathandre, au sein de la Confrérie du Soleil Glorieux, qui tient Lathandre pour Amaunator revenu |
@@ -23,7 +23,7 @@ description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiq
 
 ## La fiche
 
-Isidoro est niveau 4. Les caractéristiques, le combat, les sauvegardes, les renvois et les sorts ci-dessous sont calculés pour le niveau 4 d'après le build, comme sur [l'écran de jeu](ecran-de-jeu.html), et restent à vérifier sur la fiche papier du niveau 4. Les points de vie, les compétences, le don du niveau 3 et les consommables viennent encore de la fiche du niveau 1, photographiée plus bas : ils seront mis à jour d'après la photo de la nouvelle fiche.
+Isidoro est niveau 4. La fiche ci-dessous suit les photos de la fiche papier du niveau 4, prises le 1er décembre 2026 et reproduites plus bas ; les chiffres peu lisibles portent un (?). Les points de vie et le total d'expérience sont illisibles sur les photos, et la page des aptitudes est floue. Les sauvegardes de la fiche ne s'accordent pas avec le build ni avec [l'écran de jeu](ecran-de-jeu.html) : à vérifier sur le papier.
 
 <div class="carac" role="list" aria-label="Caractéristiques">
 <div role="listitem"><abbr title="Force">For</abbr><b>15</b><span>+2</span></div>
@@ -41,14 +41,15 @@ Isidoro est niveau 4. Les caractéristiques, le combat, les sauvegardes, les ren
 
 | | |
 | --- | --- |
-| Points de vie | 8 au niveau 1 ; total du niveau 4 à reporter d'après la fiche |
+| Points de vie | 8 au niveau 1 ; total du niveau 4 illisible sur la photo de la fiche |
 | Classe d'armure | 16 (10 + 4 chemise de mailles + 2 Dextérité) ; contact 12, pris au dépourvu 14 |
 | Initiative | +2 |
-| Bonus de base à l'attaque | +2 |
-| Réflexes, Vigueur, Volonté | +3, +6, +7 |
-| Masse d'armes lourde | +4, 1d8+2, ×2 (la fiche du niveau 1 portait 1d10, 19-20 : le *Manuel des Joueurs* donne 1d8, ×2) |
-| Arbalète légère | +4, 1d8, 19-20/×2 ; 46 carreaux notés au niveau 1 |
-| Baguette de soins légers | 33 charges notées au niveau 1, à recompter |
+| Bonus de base à l'attaque | +2 ; lutte +4 |
+| Réflexes, Vigueur, Volonté | +3, +6, +7 d'après le build. La fiche du niveau 4 porte +4, +8, +9 : un +1 « magique » sur les trois (l'anneau de Morgus ?), et des modificateurs de Constitution et de Sagesse notés 3 et 4 au lieu de 2 et 3. À vérifier |
+| Masse d'armes lourde | fiche du niveau 4 : +5 (+7), 1d10+3, 19-20/×2 (?), à deux mains ; le *Manuel des Joueurs* donne 1d8, ×2, et +3 aux dégâts à deux mains |
+| Arbalète légère | +4, 1d8, 19-20/×2 ; 40 carreaux (?) sur la fiche du niveau 4 |
+| Fronde | +4, 1d4 + Force |
+| Baguette de soins légers | 33 charges sur la fiche du niveau 4 |
 
 </div>
 <div>
@@ -57,18 +58,20 @@ Isidoro est niveau 4. Les caractéristiques, le combat, les sauvegardes, les ren
 
 | Compétence | Degrés |
 | --- | --- |
-| Concentration | 4 |
-| Connaissances (religion) | 4 |
-| Connaissances (mystères) | 4 |
+| Concentration | 7 |
+| Connaissances (religion) | 7 |
+| Connaissances (mystères) | 7 (?) |
+| Connaissances (histoire) | 5 |
 | Connaissances (plans) | 2 |
-| Connaissances (histoire) | 2 |
-| Diplomatie | 4 |
-| Premiers secours | 4, +2 divers |
-| Art de la magie | 2 |
+| Connaissances (cinquième, intitulé illisible) | 2 (?) |
+| Diplomatie | 5 |
+| Premiers secours | 5, +2 divers (trousse) |
+| Art de la magie | 5, +2 divers |
 | Décryptage | 2 |
-| Déplacement silencieux, Détection, Perception auditive, Psychologie | 1 chacune |
+| Déplacement silencieux, Détection (?), Discrétion | 2 chacune |
+| Escalade, Intimidation, Perception auditive, Psychologie | 1 chacune |
 
-Degrés de la fiche du niveau 1, à mettre à jour d'après la fiche du niveau 4. Malus d'armure de −2 (−4 en Natation).
+Degrés lus sur la fiche du niveau 4. Malus d'armure de −2 (−4 en Natation) ; +2 en Escalade avec le matériel d'escalade. Pour le Serviteur radieux : Premiers secours 5 degrés, acquis ; Connaissances (religion) 9 degrés, 7 aujourd'hui.
 
 </div>
 </div>
@@ -78,13 +81,14 @@ Degrés de la fiche du niveau 1, à mettre à jour d'après la fiche du niveau 4
 - **Prodige magique** : +1 au DD de tous les sorts. Le MJ applique la version 3.0, qui donne aussi des sorts en bonus.
 - **Emprise sur les morts-vivants** : +4 tentatives de renvoi par jour ; condition d'entrée du Serviteur radieux.
 - **Extension de durée** : double la durée d'un sort, qui coûte un niveau de plus.
-- **Don du niveau 3** : à reporter d'après la fiche (le guide prévoit Sort persistant).
+- **Sort persistant** (don du niveau 3, *Codex Profane* p. 83) : un sort de portée personnelle ou fixe dure 24 heures, au prix de six niveaux de plus ; la Métamagie divine, prévue au build, le rendra utilisable.
 
 ### Sorts et domaines
 
 - **DD des sorts** : 14 + niveau du sort (Sagesse, Prodige magique). Sorts par jour au niveau 4 : 5 oraisons ; 3 sorts de niveau 1, +1 en bonus, +1 de domaine ; 2 sorts de niveau 2, +1 en bonus, +1 de domaine.
 - **Oraisons notées** : Détection de la magie, Résistance, Assistance divine.
-- **Niveau 1 notés** : Bénédiction (+1 en attaque et aux sauvegardes contre la terreur, 1 min/niveau, 15 m) ; Bouclier de la foi (+2 CA, 1 min/niveau).
+- **Niveau 1 notés** : Bénédiction (+1 en attaque et aux sauvegardes contre la terreur, 1 min/niveau, 15 m) ; Bouclier de la foi (+2 CA, 1 min/niveau) ; Protection contre le Mal ; Injonction ; Pierre magique.
+- **Niveau 2 notés** : Force de taureau ; Immobilisation de personne ; Alignement indétectable ; Consécration.
 - **Sorts de domaine** : niveau 1, Agrandissement (+1 catégorie de taille, +2 For, allonge, −1 CA, −1 Réflexes, 1 min/niveau) ; niveau 2, Force de taureau (domaine de la Force).
 - **Sorts bonus notés** : niveau 0, Message ; niveau 1, Effacement, Identification, Serviteur invisible ; niveau 2, Ruse du renard.
 - **Domaine du Soleil** : une fois par jour, renvoi suprême, qui détruit les morts-vivants au lieu de les repousser.
@@ -94,7 +98,8 @@ Degrés de la fiche du niveau 1, à mettre à jour d'après la fiche du niveau 4
 
 ### Équipement
 
-- **Sur la fiche** : trousse de premiers secours (50 po), symbole sacré en argent (25 po), sacoche à composantes (5 po), sac de couchage, 4 rations, corde de 15 m, 10 torches, briquet, papier, encre et plume ; eau bénite ×2, potion de soins légers ×2, parchemin de sanctuaire ×2 ; 2 po.
+- **Sur la fiche du niveau 4** : trousse de premiers secours (50 po), symbole sacré en argent (25 po), sacoche à composantes (5 po) ; l'anneau magique de Morgus ; le livre néthérisien des puits d'ombre, le contrat d'Alcatar, le livre de sorts de Mirel (?) ; des bijoux (400 po, plus 500 po) ; sac de couchage, corde de 15 m, 10 torches, briquet, papier, encre et plume, savon, chandelle, matériel d'escalade, 5 sacs (1 m³), 3 feux grégeois ; eau bénite ×2 et en flasques ×10 (?), potion de soins légers ×1, parchemin de sanctuaire ×2, protection contre le Mal ×1.
+- **Argent sur la fiche du niveau 4** : 2 800 po (la suite du calcul est effacée), 100 pa, 106 pc.
 - **Gagné pendant l'aventure 2** : une fronde, la copie de la carte du prêtre de Champ-Doré, le livre néthérisien sur les puits d'ombre, des livres sur les gobelinoïdes et sa part du butin. Le détail suit.
 
 ::: repli
@@ -149,11 +154,22 @@ Les gains se partagent entre Isidoro et Lucas ; les montants par tête restent �
 :::
 
 <div class="galerie">
-<figure><a href="assets/img/fiche-isidoro-p1.jpg"><img src="assets/img/fiche-isidoro-p1.jpg" alt="Fiche d'Isidoro, page 1" loading="lazy"></a><figcaption><b>Page 1</b>Caractéristiques, combat, compétences</figcaption></figure>
-<figure><a href="assets/img/fiche-isidoro-p2.jpg"><img src="assets/img/fiche-isidoro-p2.jpg" alt="Fiche d'Isidoro, page 2" loading="lazy"></a><figcaption><b>Page 2</b>Dons, sorts et notes</figcaption></figure>
-<figure><a href="assets/img/fiche-isidoro-p3.jpg"><img src="assets/img/fiche-isidoro-p3.jpg" alt="Fiche d'Isidoro, page 3" loading="lazy"></a><figcaption><b>Page 3</b>Équipement, langues, richesses</figcaption></figure>
-<figure><a href="assets/img/fiche-isidoro-p4.jpg"><img src="assets/img/fiche-isidoro-p4.jpg" alt="Fiche d'Isidoro, page 4" loading="lazy"></a><figcaption><b>Page 4</b>Armure, domaines, aptitudes</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-n4-p1.jpg"><img src="assets/img/fiche-isidoro-n4-p1.jpg" alt="Fiche d'Isidoro au niveau 4, page 1" loading="lazy"></a><figcaption><b>Page 1</b>Caractéristiques, combat, compétences</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-n4-p2.jpg"><img src="assets/img/fiche-isidoro-n4-p2.jpg" alt="Fiche d'Isidoro au niveau 4, page 2" loading="lazy"></a><figcaption><b>Page 2</b>Dons, sorts et notes</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-n4-p3.jpg"><img src="assets/img/fiche-isidoro-n4-p3.jpg" alt="Fiche d'Isidoro au niveau 4, page 3" loading="lazy"></a><figcaption><b>Page 3</b>Équipement, langues, richesses</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-n4-p4.jpg"><img src="assets/img/fiche-isidoro-n4-p4.jpg" alt="Fiche d'Isidoro au niveau 4, page 4" loading="lazy"></a><figcaption><b>Page 4</b>Armure, domaines, aptitudes (photo floue)</figcaption></figure>
 </div>
+
+::: repli
+### La fiche du niveau 1
+
+<div class="galerie">
+<figure><a href="assets/img/fiche-isidoro-p1.jpg"><img src="assets/img/fiche-isidoro-p1.jpg" alt="Fiche d'Isidoro au niveau 1, page 1" loading="lazy"></a><figcaption><b>Page 1</b>Caractéristiques, combat, compétences</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-p2.jpg"><img src="assets/img/fiche-isidoro-p2.jpg" alt="Fiche d'Isidoro au niveau 1, page 2" loading="lazy"></a><figcaption><b>Page 2</b>Dons, sorts et notes</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-p3.jpg"><img src="assets/img/fiche-isidoro-p3.jpg" alt="Fiche d'Isidoro au niveau 1, page 3" loading="lazy"></a><figcaption><b>Page 3</b>Équipement, langues, richesses</figcaption></figure>
+<figure><a href="assets/img/fiche-isidoro-p4.jpg"><img src="assets/img/fiche-isidoro-p4.jpg" alt="Fiche d'Isidoro au niveau 1, page 4" loading="lazy"></a><figcaption><b>Page 4</b>Armure, domaines, aptitudes</figcaption></figure>
+</div>
+:::
 
 ## La foi
 

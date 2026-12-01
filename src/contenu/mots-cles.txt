@@ -22,12 +22,12 @@
 = Lathandre, Lathander, Seigneur du Matin
 = Amaunator, Amaunatore
 = Velsharoon, Velsharon, Velsharun, Velcharoun, Velsharoun
-= Alcatar, Alkatar, Alcattar
+= Alcatar, Alkatar, Alcattar, Albatar, Al-Qatar
 = Teldorn, Teldor
 = Sombrespoir, Sombre-Espoir, Sombre Espoir, Darkhope
 = Baine, Bane
 = Heaume, Helm
-= Kelemvor, Kelemvore
+= Kelemvor, Kelemvore, Calembaure, Calemort
 = Mintar, Minthar
 = Bridgestone, Bridgestones, Pont de Fer
 = Elrayck, Elrayick, Elrayk, Elrick
@@ -74,7 +74,7 @@
 = Rayana, Marika
 = Isoline, Isolyne
 = Kismet, Lame du Surtaut
-= Kzelter, Kelton, Felton, Keltum, Kelter
+= Kzelter, Kelton, Felton, Keltum, Kelter, Kessler
 = Garrick, Garric, Garrik, Garry, Garrigue
 = Trèfleure, Trefleure, Trèfle-Feuille, Trefle feuille, Très-Feu-Vert
 = Sébastien, Sebastien, Sébastiano, Sebastiano
@@ -83,8 +83,14 @@
 = rats-garous, rat-garou, raggarou, ragarou, ragaru, wererats
 = Famaruth, Faramuth, Faramut, Faramute, Pharamut
 = Mirel, Mireille, Mirelle
-= Qurth, Kurse, Curse, Kurth
+= Qurth, Kurse, Curse, Kurth, Kurtz, Kursk
 = Arrk, Arc, Ark
+= Innarlith, Inarlith, Innarlit, Inerte
+= Memnon, Même non, Mémnon
+= Calim, Kalim, Calimer
+= Karsus, Carsus
+= phaerimm, phaerims, faerimm, feuilles rimes
+= Elminster, Elmister
 = mythal, mythale, mitala
 = Pénombre, Penombre, Shade, Thultanthar
 = Néthéril, Netheril, Nétheris, néthérisien, netherese
@@ -261,6 +267,30 @@ maréchal, Saelmur abandonnée, étrangler Mintar, Bridgestone, route du nord, T
 [journal/aventure-4.html#a-la-pinte-sans-fond]
 Pinte sans Fond, sciure, documents, carnets de Mirel, bon côté, Talos, ville rasée, prophéties, Alaundo, dragon rouge, mal nécessaire, bibliothèque de l'Anauroch, prix, savoir acheté, journal de Morgus, assassin, emmuré, Kzelter, comte de Bridgestone, Cyric, dieu du mensonge, rats retournés, flotte de Mintar, tombeau, lettre, prêtre idiot, Radagar, pardon, commencement, prisonnier, traqueur, jeune frère, orphelin, Amaunator, Derlusk, rat de bibliothèque, momie, falaise, étendards, compagnie du père, magicien, moine
 
+[journal/aventure-5.html]
+aventure 5, cinquième fragment, deuxième livre, chapitre 2, conseil, Lames de Tymora, quatre à une table, partage
+
+[journal/aventure-5.html#quatre-a-une-table]
+Théodoric mort, sacrifice, Kismet, papiers de Teldorn, tombe, le héros, dragon, Mintar, prophétie qui se trompe d'adresse, barde, Derlusk, méfiance des bardes
+
+[journal/aventure-5.html#la-lumiere-et-l-ombre]
+Nour, illumination, lumière, Roland, ombre, repentance, rédemption, démon, vision de Roland, Albatar, le bâtard, ne pas dire son nom, registre
+
+[journal/aventure-5.html#une-statuette]
+statuette, voix, focalisateur divin, Urth le Jeune, temple d'Ankharia, seuls les dieux accordent des sorts, Myrkul, Cyric, dix ans, Barthélemy, propriétaire du divin, prier par Alcatar, dieu déjà
+
+[journal/aventure-5.html#la-foret-interdite]
+forêt de Qurth, interdite, loi, permission, malédiction calishite, Corvus Corvath, pendus, procès, Derlusk, nécrophages, malédiction réveillée
+
+[journal/aventure-5.html#trois-ames-au-moins]
+phylactères, trois, convoi, Élysia, Monts Néther, cristal, portails de Teldorn, Talos, tempête, Kelemvor, juge des morts
+
+[journal/aventure-5.html#les-nouvelles-du-nord]
+Pénombre, phaerimm, Karsus, elfes d'or, Éternelle-Rencontre, Evereska, Alustriel, présent sacré, Elminster disparu, reverdir l'Anauroch, balance, Urth le Père, puits d'ombres
+
+[journal/aventure-5.html#le-partage]
+Innarlith, Arrk, troll, coup d'État, cyricistes, nord, convoi, Ankhapur, Trône de Fer, Alustriel, Malakar, ami du père, moine, mère inquiète, Kzelter, promesse
+
 [documents/velsharoon-thay.html]
 Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
 
@@ -404,6 +434,45 @@ nouvelles, rumeurs, Pénombre, phaerimm, Evereska, Anauroch, elfes d'or, Éterne
 
 [seances/aventure-4.html#notes-hors-jeu]
 inversion temporelle, autres tables, XP du scribe, carte murale, nuit du 24, Vandor, Famaruth
+
+[seances/aventure-5.html#l-essentiel]
+conseil, brainstorming, réunion, quatre personnages, deux tables, qui fait quoi, partage des missions, Nour, Roland, statuette, Innarlith, convoi, Qurth, Corvus Corvath, nouvelles du Nord, 1er décembre, 22 Tarsakh
+
+[seances/aventure-5.html#etape-1-a-la-pinte-sans-fond]
+barde, Derlusk, Ankhapur, soldats de Bridgestone, carte, dons, offrandes, orphelins, 300 po
+
+[seances/aventure-5.html#etape-2-jauger-les-compagnons]
+Psychologie, aura, Nour, illumination, divin, Roland, aura sombre, mauvais, chaotique, repentance, rédemption, vision de Roland, détection de la magie, baguettes, bandoulière, deux baguettes, double boule de feu, charte
+
+[seances/aventure-5.html#etape-3-les-recits-echanges]
+livre de Memnon, Calim, Memnon, djinn, éfrit, Calimshan, Calimport, Karsus, phaerimm, trois livres, âmes, aventuriers, Famaruth, Albatar, le bâtard, nom, divination
+
+[seances/aventure-5.html#etape-4-deux-missions-et-un-convoi]
+deux missions, Innarlith, troll, Arrk, Qurth, Alustriel, Élue de Mystra, Lunargent, Ménestrels, convoi, phylactère, Château-Zhentil, Kismet, sacrifice de Théodoric
+
+[seances/aventure-5.html#etape-5-qurth-corvus-corvath-et-innarlith]
+Ankharia, forêt interdite, autorités de Derlusk, la loi c'est la loi, autorisation, malédiction, Corvus Corvath, équipage pendu, procès, ours-hiboux, Innarlith, coup d'État, assassinats, cyricistes, Cyric
+
+[seances/aventure-5.html#etape-6-les-phylacteres]
+phylactères, trois, Élysia, Monts Néther, Mini-Mythallar, Shaar, Anauroch, leurre, portails de l'ombre, faire sauter le réseau, Faeltar, Rougemélèze, Andbar, Trône de Fer, Ankhapur, 16 Tarsakh, dragon
+
+[seances/aventure-5.html#etape-7-la-statuette]
+statuette, statuette d'elfe, voix, focalisateur divin, identification, Urth le Jeune, temple d'Ankharia, sac sans fond, divination, essence, Alcatar, pas Velsharoon
+
+[seances/aventure-5.html#etape-8-kelemvor-talos-et-la-question-du-mj]
+Kelemvor, jugement des âmes, clergé, détruire les phylactères, Talos, créance, Myrkul, Cyric, Velsharoon, Temps des Troubles, 1358, 1368, sorts sans dieu, mythallar, objet de puissance ultime, documents falsifiés, devenir dieu
+
+[seances/aventure-5.html#etape-9-le-partage]
+partage, sud, nord, Innarlith, Arrk, Qurth, Shaar, Kzelter, convoi, Ankhapur, Rougemélèze, Alustriel, petits bateaux, tortues-dragons, places fortes, réseau de communication, enclave thayenne, Malakar, mère
+
+[seances/aventure-5.html#les-nouvelles-du-nord]
+Ménestrels, schisme, Khelben, Bâton-Noir, guerre du Nord, Pénombre, phaerimm, prison, climat, glaciers, pluie, elfes d'or, Éternelle-Rencontre, Evereska, Cormanthor, Haute-Forêt, Elminster disparu, magie de l'ombre, Shar, équilibre, îles des pirates, enfants de Bhaal, géants de feu, Saradush
+
+[seances/aventure-5.html#recoupements-avec-l-histoire]
+recoupements, hypothèses, Alcatar dieu, Barthélemy, propriétaire du divin, balance, Urth le Père, 684, Alustriel, Éternelle-Rencontre, Corvath, Arrk, Talos, délai, Karsus, Malakor, Albatar, Deities and Demigods, dates
+
+[seances/aventure-5.html#notes-hors-jeu]
+grand éclair, volcan, entité, portail, ancien personnage, Alcatar joueur, Marius, corps de Théodoric, build de Lucas, prochaine séance, 13 décembre, 19 décembre
 
 [seances/sacrifice-de-mintar.html]
 Rogue One, opération, commando, assaut, citadelle, mort de Théodoric, mort de Teldorn, fin de la table, dernière séance, Tarsakh
