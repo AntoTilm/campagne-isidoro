@@ -8,6 +8,10 @@ description: Le futur de la campagne des Lames de Tymora : le calendrier des pro
 <p class="chapeau">Un plan de joueur pour les six prochains mois de jeu, bâti sur les documents de la campagne. Il changera à chaque séance : le MJ et les dés ont le dernier mot.</p>
 
 ::: note
+**Après l'aventure 6** : Kzelter est faite et le jeune frère délivré ; le maréchal est mort et son armée dispersée ; Mintar a brûlé. Le plan décidé à la table : d'abord Malakar, pour réconcilier la compagnie du père d'Isidoro contre Balagos ; puis le convoi, en frappant le Trône de Fer juste après son attaque ; enfin les Monts Néther, par un portail. Voir [l'aventure 6](seances/aventure-6.html#etape-14-la-suite) et [le pense-bête](prochaine-seance.html).
+:::
+
+::: note
 Les délais sont comptés depuis le 26 Ches 1373, au lendemain de l'aventure 4, jours de fête compris. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ».
 :::
 

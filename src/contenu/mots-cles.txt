@@ -17,7 +17,7 @@
 = Oghma, Ogma
 = Zhentarim, Zentarim, Zontarim, Zhents, Santarim, Intarim, Réseau Noir
 = Derlusk, Derdus, Derlus
-= Ankhapur, Akampour, Ankapour
+= Ankhapur, Akampour, Ankapour, en capture, Capueur
 = Saelmur, Selmur, Saëlmur
 = Lathandre, Lathander, Seigneur du Matin
 = Amaunator, Amaunatore
@@ -33,7 +33,7 @@
 = Elrayck, Elrayick, Elrayk, Elrick
 = Pinte sans Fond, Chope sans Fond
 = Ménestrels, Menestrels, Harpers
-= Trône de Fer, Trone de fer, Iron Throne
+= Trône de Fer, Trone de fer, Iron Throne, banque de fer
 = Magiciens Rouges, Red Wizards
 = Faerûn, Faerun, Féerune, Férune, Féérune, Ferune
 = tyrannœil, tyrannoeil, tyranoïde, tyranoide, beholder
@@ -74,10 +74,10 @@
 = Rayana, Marika
 = Isoline, Isolyne
 = Kismet, Lame du Surtaut
-= Kzelter, Kelton, Felton, Keltum, Kelter, Kessler
+= Kzelter, Kelton, Felton, Keltum, Kelter, Kessler, Kesler, Keslaine, Xelfer
 = Garrick, Garric, Garrik, Garry, Garrigue
 = Trèfleure, Trefleure, Trèfle-Feuille, Trefle feuille, Très-Feu-Vert
-= Sébastien, Sebastien, Sébastiano, Sebastiano
+= Sébastien, Sebastien, Sébastiano, Sebastiano, Sébastien Noé
 = Saint-Lun, Saint Lun, Saintlun
 = Isola, Isolla, Isolà
 = rats-garous, rat-garou, raggarou, ragarou, ragaru, wererats
@@ -85,7 +85,7 @@
 = Mirel, Mireille, Mirelle
 = Qurth, Kurse, Curse, Kurth, Kurtz, Kursk
 = Arrk, Arc, Ark
-= Innarlith, Inarlith, Innarlit, Inerte
+= Innarlith, Inarlith, Innarlit, Inerte, Inertie, Arlitz, Arlyse
 = Memnon, Même non, Mémnon
 = Calim, Kalim, Calimer
 = Karsus, Carsus
@@ -113,6 +113,21 @@
 = Bhaal, Baal
 = Thay, thayen, thayenne, taïen, taïenne
 = chute ralentie, feuille morte, feather fall
+= pattes d'araignée, pattes d araignee, pas d'araignée, pâte d'araignée, spider climb
+= invisibilité, invisibilite, invisibility
+= Arnroc, Arnrock, Anrock, âne rock
+= Saradush, Sarados, Saradouche
+= Halruaa, Halruaan, Halruan
+= Janol, Jamilo, Djamilo, Pinch
+= Lissa, Lisa
+= Khelben, Kelben, Bâton-Noir, Baton-Noir, Blackstaff
+= Chevalière Rouge, Chevaliere Rouge, cavalière rouge, Red Knight
+= Longue Mort, mort longue, Long Death
+= Monts Néther, Monts Nether, Monts Nethères, monétaires, Nether Mountains
+= Anauroch, la norock, Norock
+= Vaasie, Vaasa, Vasie
+= adamantium, adamantine, adamantite
+= Torm, Thor, tormite, tormites
 
 
 # ============================================================ accueil, prochaine séance
@@ -290,6 +305,36 @@ Pénombre, phaerimm, Karsus, elfes d'or, Éternelle-Rencontre, Evereska, Alustri
 
 [journal/aventure-5.html#le-partage]
 Innarlith, Arrk, troll, coup d'État, cyricistes, nord, convoi, Ankhapur, Trône de Fer, Alustriel, Malakar, ami du père, moine, mère inquiète, Kzelter, promesse
+
+[journal/aventure-6.html]
+aventure 6, sixième fragment, chapitre 2, Kzelter, nuit de Kzelter, jeune frère, prisonnier délivré, mort du maréchal, Malakar
+
+[journal/aventure-6.html#avant-la-falaise]
+Kzelter, Brixen, prisonnier, jeune frère, promesse, visions, falaise, homme à la rose, armure noire, Garrick, vieux maître d'armes, 1348, Miracle de Kzelter, zones de magie, Magiciens Rouges, enclave thayenne, fioles, Thay, armée de Torm, maréchal, conseil de guerre, Bridgestone, même jour
+
+[journal/aventure-6.html#la-route-de-l-ouest]
+collines, Lucas homme des bois, mousse, fougères, gibier, bénédicité, pain, embuscade, Zhentarim, rose noire, message caché, tas de pierres
+
+[journal/aventure-6.html#la-bergerie]
+bergerie, ogres, Lucas à terre, marmite, invisibilité, baguette de soins, chemise de mailles, fenêtre, fuite
+
+[journal/aventure-6.html#la-nuit-de-kzelter]
+bataille, flèches enflammées, boules de feu, bête ailée, falaise, nuées de magie, plaie dans la Trame, sentinelles, toit, tuiles, silence, corps de garde, crochetage, galeries, rails, wagonnets, réfectoire, cellules, morts, porte de fer
+
+[journal/aventure-6.html#le-jeune-frere]
+jeune frère, aveugle, torturé, épreuve, symbole, bibliothèques de Derlusk, foyer, prières du matin, encordés, corniche
+
+[journal/aventure-6.html#ce-que-la-nuit-a-coute]
+drapeau du Zhentarim, armée taillée en pièces, Sébastien de Saint-Lun mort, message, Théodoric, Mintar brûlée, Balagos, baronnies, réfugiés, abbaye détruite, novices, Patricius, vasques, Mintar, révolte, deux ans, Pinte sans Fond, église, Amaunator, Micheline, écrits
+
+[journal/aventure-6.html#le-ciel-d-arnroc]
+Arnroc, volcan, explosion, lumière, trois comètes, dieu, livre de Memnon, Karsus, trois livres
+
+[journal/aventure-6.html#vingt-jours-plus-tard]
+convoi, Ankhapur, roi bâtard, père mort-vivant, Lissa, Khelben Bâton-Noir, Chevalière Rouge, Trône de Fer chassé, temple de Lathandre, Eauprofonde, soleil de midi
+
+[journal/aventure-6.html#la-route]
+Malakar, archimage, compagnie du père, père de Lucas, maître du temple, dragon, Balagos, réconcilier, mot de passe, pleine lune, tyrannœils, convoi, Trône de Fer, Monts Néther, Élysia, portail, trois réceptacles
 
 [documents/velsharoon-thay.html]
 Velsharoon, Thay, Szass Tam, Magicien Rouge, Talos, tempête, dette, Azouth, Mystra, pamphlet
@@ -473,6 +518,72 @@ recoupements, hypothèses, Alcatar dieu, Barthélemy, propriétaire du divin, ba
 
 [seances/aventure-5.html#notes-hors-jeu]
 grand éclair, volcan, entité, portail, ancien personnage, Alcatar joueur, Marius, corps de Théodoric, build de Lucas, prochaine séance, 13 décembre, 19 décembre
+
+[seances/aventure-6.html#l-essentiel]
+Kzelter, mission, infiltration, jeune frère, prisonnier, délivré, embuscade, maréchal mort, Sébastien de Saint-Lun, ogres, enclave thayenne, Arnroc, Malakar, 13 décembre, 15 Tarsakh, Mirtul
+
+[seances/aventure-6.html#conventions-de-lecture]
+date, 15 Tarsakh, avant le conseil, horloge avancée, même date, deux tables, noms, transcription, en capture, Arlitz, Kessler, Sarados, l'Algérien, banque de fer, Jamilo
+
+[seances/aventure-6.html#ankhapur]
+roi mort-vivant, réincarnation, fils bâtard, Lissa, Janol, Jamilo, conseil des marchands, noblesse taxée, roi absent, esclavage, bibliothèque brûlée, premiers démêlés
+
+[seances/aventure-6.html#innarlith]
+canal, Suez, 150 km, deux mers, esclaves, coup d'État, drakes noirs, demi-dragons, Magicien Rouge, enclave thayenne, 1367, suzerain inconnu, église de Cyric, portails, téléportation, Monastère de la Longue Mort, moines, Myrkul, Cyric, guerre commerciale
+
+[seances/aventure-6.html#sous-le-lac]
+volcan, mille ans, tremblements de terre, souterrains, galeries, effondrements, nains d'or, Grande Faille, poudre explosive, arquebuses, pistolets
+
+[seances/aventure-6.html#kzelter-saradush-et-les-enfants-de-bhaal]
+ancien empire calishite, passes, convois, Saradush, Téthyr, géants de feu, siège, Bhaal, enfants de Bhaal, Temps des Troubles, Highlander, Cyric, prêtresse, Trône de Bhaal, Baldur's Gate
+
+[seances/aventure-6.html#halruaa]
+Halruaa, Néthérisses, navires volants, Shaar, montagnes, objets d'aventuriers
+
+[seances/aventure-6.html#etape-2-les-visions-de-kzelter]
+visions, Intelligence 17, falaise, rappel, magie sauvage, feuille morte, corde, remparts, révolte, armée, homme à la rose, armure noire, Garrick, cousin, ogres, bergerie
+
+[seances/aventure-6.html#etape-3-le-vieux-maitre-d-armes]
+vieux maître d'armes, Miracle de Kzelter, 1348, feuille morte, sauter, sentinelles, esclaves, mine de fer, casernes, magicien, Kismet, zones de magie, 100 mètres d'escalade, pitons, colle, plan des lieux, anciens donjons, Vardak
+
+[seances/aventure-6.html#etape-4-le-plan]
+plan, pattes d'araignée, toit, tuiles, silence, détection du Bien, crochetage, invisibilité, patrouille, injonction, augure, discrétion, mot de passe, Malakar, tyrannœils, pleine lune
+
+[seances/aventure-6.html#etape-5-l-enclave-thayenne]
+achats, enclave thayenne, Magiciens Rouges, potions, pattes d'araignée, invisibilité, baguette de silence, disque de portail silencieux, soins légers, protection contre le Mal, corde de 50 m, Diplomatie 24, 4 080 po, anneau de Morgus vendu, 1 250 po, livre de Mirel, corde de boyaux de troll, charme-personne, Utilisation d'objets magiques
+
+[seances/aventure-6.html#etape-6-l-armee-de-torm-et-le-conseil-de-guerre]
+armée de Torm, Tyr, Heaume, 3 000 hommes, Bridgestone, conseil de guerre, jour J, Théodoric, Marius, Nour, Roland, mine, esclaves tués, signaux, quatre jours, cartes, 200 po
+
+[seances/aventure-6.html#etape-7-la-route-de-l-ouest]
+collines, grotte, gibier, Survie, bénédicité, miroir, fil de pêche, fougères, embuscade, Zhentarim, rose noire, déguisement, message, cairn, église, nuées, défilé, plateau
+
+[seances/aventure-6.html#etape-8-la-bergerie-des-ogres]
+ogres, bergerie, attaque sournoise, Lucas à −8, invisibilité, 50 % de chances, baguette de soins, marmite, Évasion, chemise de mailles, fenêtre, Acrobaties
+
+[seances/aventure-6.html#etape-9-la-nuit-de-kzelter]
+bataille, cors, flèches enflammées, boules de feu, bête volante, descente, détection de la magie, nuées, remparts, torches, toit, tuiles, silence, corps de garde, crochetage, galeries, rails, wagonnets, carrefour, réfectoire, cachots, morts, porte de fer
+
+[seances/aventure-6.html#etape-10-le-jeune-frere]
+jeune frère, Michael, nom à choisir, aveugle, torturé, baguette de soins, Force, Dextérité, Constitution, épreuve, symbole, sortie, encordés, Escalade, falaise, corniche
+
+[seances/aventure-6.html#etape-11-le-retour]
+drapeau du Zhentarim, embuscade, armée dispersée, Sébastien de Saint-Lun mort, troupes de Tyr, mission de la mine réussie, Mintar détruite, autre ville, statu quo, baronnies, réfugiés, Arnroc, explosion, comètes
+
+[seances/aventure-6.html#etape-12-le-jeune-frere-et-la-pinte-sans-fond]
+deux ans de cachot, révolte de Mintar, marchands de vin, Théodoric, Marius, grands projets, temple de Derlusk, Pinte sans Fond, église de Lathandre, novices, abbaye détruite, vraie foi, Amaunator, Mirel, Micheline, écrits
+
+[seances/aventure-6.html#etape-13-vingt-jours-plus-tard]
+vingt jours, Mirtul, roi Janol revenu, Khelben Bâton-Noir, Chevalière Rouge, commandos, Trône de Fer chassé, conseil des marchands, 50 000 habitants, temple de Lathandre, version d'Eauprofonde, Lissa, guerre commerciale, phaerimm, convoi
+
+[seances/aventure-6.html#etape-14-la-suite]
+suite, phylactère, adamantium, volcan, Trône de Fer, surpayer, 20 000 po, mandat, attaque du convoi, Malakar, dragon, Balagos, compagnie du père, archimage, miracles, Monts Néther, portail, Pénombre, une année pour quatre, mythallar, phylactères, sept, îles, Maelstrom, Luskan, Calimshan, Karsus, carte, aimants, portails, langues, damarien, chondathan, halruaan
+
+[seances/aventure-6.html#regles-vues-a-la-table]
+règles, invisibilité, camouflage, silence, durée, round par niveau, pattes d'araignée, Utilisation d'objets magiques, parchemin, baguette, DD 20, prix des potions, prix des baguettes
+
+[seances/aventure-6.html#notes-hors-jeu]
+expiation, alignement, Roland, Corvath, autre table, ferme brûlée, boule de feu, réfugiés, Micheline, baronnie, barde, gazette, mage-lame, ancienne campagne, Alcatar allié, portail, dix succès, Garrick, arbre de la famille, lore officiel, King Pinch, Pinch, Manferic, Melissan, Yaga-Shura, build de Lucas, mystificateur profane, maître des masques, Création de parchemins, troisième table, 19 décembre
 
 [seances/sacrifice-de-mintar.html]
 Rogue One, opération, commando, assaut, citadelle, mort de Théodoric, mort de Teldorn, fin de la table, dernière séance, Tarsakh

@@ -8,6 +8,10 @@ description: Opération Kzelter : ce que l'on sait du bastion, les visions du ra
 <p class="chapeau">Kzelter a déjà été prise une fois par la ruse : en 1348, Elrayck Bridgestone l'a paralysée en une nuit de tempête avec mille hommes. Les visions d'Isidoro et de Lucas montrent comment recommencer. Voici tout ce qui peut faire tomber le bastion, du plus noble au plus sournois.</p>
 
 ::: note
+**Joué le 13 décembre 2026.** L'opération a eu lieu la nuit du 15 Tarsakh 1373. Isidoro et Lucas sont descendus de la falaise en *pattes d'araignée*, sont entrés par le toit du corps de garde sous *silence* et ont délivré le jeune frère, sans combat dans la forteresse : la garnison était partie tendre l'embuscade où le maréchal est mort, et Kzelter n'a pas été attaquée. Tout est dans [l'aventure 6](seances/aventure-6.html#etape-9-la-nuit-de-kzelter). Le reste de la page sert désormais pour un éventuel retour à Kzelter.
+:::
+
+::: note
 Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fera après le repérage. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ». Le plan d'ensemble de la campagne est dans [Le futur de la campagne](futur-de-la-campagne.html).
 :::
 
@@ -15,6 +19,7 @@ Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fe
 
 ## En bref
 
+- **Ce qui a été joué** : la descente en *pattes d'araignée* plutôt qu'à la corde, l'entrée par le toit, le jeune frère délivré ; voir [l'aventure 6](seances/aventure-6.html#etape-4-le-plan).
 - **Le plan retenu (13 décembre 2026)** : pas d'assaut. Isidoro et Lucas descendent seuls la falaise, font la reconnaissance pour le maréchal, sortent le jeune prêtre et repartent par où ils sont venus. La prise de la forteresse reste l'affaire du maréchal : voir [le plan retenu](#le-plan-retenu-une-descente-un-prisonnier). Les stratagèmes et les trois plans plus bas servent à cet assaut, plus tard.
 - **La voie des visions** : un sentier caché au-dessus de la forteresse, une descente en rappel jusqu'à une tour, un signal, et les troupes envahissent la plateforme. On l'appuie d'une fausse attaque devant la grande porte, comme Randolph à Édimbourg en 1314.
 - **Une pierre, trois coups** : les sous-sols réunissent le prisonnier, le portail de l'Ombre vers Mintar et sans doute les ateliers des baguettes. Qui tient les sous-sols tient la forteresse.
