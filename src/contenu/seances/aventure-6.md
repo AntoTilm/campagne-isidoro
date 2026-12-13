@@ -241,7 +241,6 @@ Le MJ avance l'horloge d'une vingtaine de jours, peut-être davantage, jusqu'à 
 - **Les îles** : selon David, Alcatar, revenant de terres lointaines, se serait arrêté dans une île du nord, où il aurait rencontré le capitaine Maelstrom et serait resté des années ; Maelstrom lui servirait de taxi. Quand il quitte le Lac de Vapeur, Maelstrom passerait par Porte-Calim (?) et remonterait jusqu'à Luskan, ville de pirates. Isidoro n'est pas convaincu.
 - **Une hypothèse de David** : Alcatar placerait un phylactère en chaque lieu qui a marqué son existence, comme la forêt de Qurth ou Saelmur. Pure supposition, aucun écrit.
 - **Le Calimshan** : Karsus y a beaucoup cherché les âmes de Calim et Memnon ; Alcatar s'en est renseigné à Qurth et a suivi les trois livres, pour tirer de la puissance divine comme Karsus, qui prit le manteau de la déesse de la magie le temps de quelques rounds et la tua en brisant la Trame ([le codex de Memnon](../documents/codex-memnon.html)).
-
 - **À recouper** : la méthode d'Alcatar et sa manie du sept, réceptacle par réceptacle, sont rassemblées dans [Combien de phylactères ?](../recoupements.html#combien-de-phylacteres) (supposé).
 
 ### La carte et les langues
