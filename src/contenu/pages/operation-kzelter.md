@@ -11,10 +11,11 @@ description: Opération Kzelter : ce que l'on sait du bastion, les visions du ra
 Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fera après le repérage. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ». Le plan d'ensemble de la campagne est dans [Le futur de la campagne](futur-de-la-campagne.html).
 :::
 
-**Sur cette page** : [En bref](#en-bref) · [Ce que l'on sait](#ce-que-l-on-sait-de-kzelter) · [Les visions](#ce-que-montrent-les-visions) · [Le Miracle de 1348](#le-precedent-le-miracle-de-kzelter-1348) · [Le repérage](#le-reperage-ce-qu-il-faut-rapporter) · [Les stratagèmes](#les-stratagemes) · [Trois plans](#trois-plans-complets) · [À préparer](#a-demander-et-a-preparer) · [Règles](#regles-utiles) · [Pour aller plus loin](#pour-aller-plus-loin)
+**Sur cette page** : [En bref](#en-bref) · [Le plan retenu](#le-plan-retenu-une-descente-un-prisonnier) · [Ce que l'on sait](#ce-que-l-on-sait-de-kzelter) · [Les visions](#ce-que-montrent-les-visions) · [Le Miracle de 1348](#le-precedent-le-miracle-de-kzelter-1348) · [Le repérage](#le-reperage-ce-qu-il-faut-rapporter) · [Les stratagèmes](#les-stratagemes) · [Trois plans](#trois-plans-complets) · [À préparer](#a-demander-et-a-preparer) · [Règles](#regles-utiles) · [Pour aller plus loin](#pour-aller-plus-loin)
 
 ## En bref
 
+- **Le plan retenu (13 décembre 2026)** : pas d'assaut. Isidoro et Lucas descendent seuls la falaise, font la reconnaissance pour le maréchal, sortent le jeune prêtre et repartent par où ils sont venus. La prise de la forteresse reste l'affaire du maréchal : voir [le plan retenu](#le-plan-retenu-une-descente-un-prisonnier). Les stratagèmes et les trois plans plus bas servent à cet assaut, plus tard.
 - **La voie des visions** : un sentier caché au-dessus de la forteresse, une descente en rappel jusqu'à une tour, un signal, et les troupes envahissent la plateforme. On l'appuie d'une fausse attaque devant la grande porte, comme Randolph à Édimbourg en 1314.
 - **Une pierre, trois coups** : les sous-sols réunissent le prisonnier, le portail de l'Ombre vers Mintar et sans doute les ateliers des baguettes. Qui tient les sous-sols tient la forteresse.
 - **Le bon moment** : la nuit où Mintar tombe, Kzelter perd son suzerain, et peut-être son portail. C'est l'heure de frapper.
@@ -23,6 +24,101 @@ Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fe
 
 ::: hors-jeu
 Mintar tombe le 15 Tarsakh 1373 à minuit, d'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html), qui parle d'une nuit de pleine lune. Isidoro l'ignore : il sait seulement, par le maréchal, que Théodoric et Marius veulent à terme une opération contre Mintar.
+:::
+
+## Le plan retenu : une descente, un prisonnier
+
+<p class="chapeau">Préparé avec Claude le 13 décembre 2026, avant la séance. Une seule descente, Isidoro et Lucas seuls, sans assaut synchronisé : moins de risques, et moins de choses à jouer.</p>
+
+::: note
+C'est un plan de joueur, à adapter aux plans de la forteresse que le MJ ou le maréchal fourniront. Les prix et les règles cités viennent du *Manuel des Joueurs* et du *Guide du Maître* (SRD 3.5), sans vérification dans les livres en VF.
+:::
+
+### Les objectifs
+
+1. **Pour le maréchal** : savoir s'il y a des prisonniers à sauver avant l'assaut. Rapporter combien ils sont, où se trouvent les cellules, comment y accéder, et l'effectif de la garnison.
+2. **Pour Isidoro** : sortir le jeune frère d'Amaunator de l'ancienne cellule de Morgus.
+3. **Pour la route du nord** : des renseignements sur [Scyllua Sombrespoir](personnages.html#p-scyllua-sombrespoir), la **nièce** de Teldorn, Haute Capitaine de Château-Zhentil, là même où va le convoi du phylactère, et sur le portail de l'Ombre.
+4. **Avant de partir** : demander au maréchal les plans de Kzelter, ceux de l'époque où la place était aux forces du bien, et y chercher d'abord les cachots.
+
+### Qui garde la forteresse
+
+Surtout des vivants : les soldats de Brixen, des fidèles de Baine, le Zhentarim. Rien ne dit que Kzelter grouille de morts-vivants ; s'il en reste, ce sera autour de l'ancienne cellule de Morgus. D'où un seul parchemin d'*invisibilité pour les morts-vivants*, en réserve. Si l'on est repérés, on se bat.
+
+### La descente
+
+1. **Isidoro descend le premier** sur une corde à nœuds, contre la paroi : Escalade DD 0. En faisant 10, il ne peut pas tomber, comme il est tombé à Ankhapur.
+2. **Lucas remonte la corde à nœuds**, puis l'attache de nouveau avec un **nœud largable** (Maîtrise des cordes), et une ficelle fine qui pend jusqu'en bas.
+3. **Lucas descend le dernier.** En bas, il tire la ficelle : le nœud se défait et la corde tombe. Rien ne reste au sommet. S'il rate son nœud, lui seul risque la chute, et c'est le meilleur grimpeur des deux.
+
+### Le déguisement
+
+- On n'a pas l'équipement des hommes de Kzelter : il est dans le sac de [Garrick](personnages.html#p-garrick-de-bridgestone), qui s'est enfui. On a en revanche les cottes de mailles de deux Zhentarim tués sur les docks et les uniformes de Baine volés à la caserne de Saelmur ([aventure 4](seances/aventure-4.html)).
+- Dans une garnison, tout le monde se connaît : deux inconnus aux couleurs de Kzelter se font repérer, alors que deux Zhentarim inconnus peuvent passer pour des renforts ou des rescapés de Saelmur.
+- La couverture ne vaut que de loin. Si quelqu'un leur parle, **Lucas répond, Isidoro se tait** : il ne sait pas mentir.
+- Le soleil de Lathandre est caché sous la maille, et Isidoro lance *alignement indétectable* avant d'entrer, au cas où un prêtre de Baine lirait son aura.
+
+### Entrer et trouver les cellules
+
+- **Trois chemins**, selon le plan : les toits et le chemin de ronde, au rythme des gardes ; une ouverture dans la muraille, que Lucas crochète ou élargit ; ou **par le bas**, latrines, égouts ou citerne. Le bas est sale, mais il mène souvent droit aux sous-sols, là où sont les cachots.
+- **Suivre la nourriture** : quelqu'un descend forcément de l'eau et des repas aux prisonniers. Lucas file le geôlier, et l'on sait où sont les cellules et combien il y a de prisonniers.
+- **Un garde isolé** : *immobilisation de personne*, puis Isidoro l'interroge (*injonction*, Intimidation).
+- **Dans les couloirs** : *détection du Bien*. Le jeune frère est un prêtre bon : dans une forteresse de Baine, son aura sera sans doute la seule. Le sort traverse une porte, pas 30 cm de pierre : on balaie les cellules une par une. *Augure* aide à choisir entre deux couloirs.
+
+### La cellule murée
+
+1. **Un trou de la taille d'une main d'abord**, en grattant le mortier au burin.
+2. **Regarder par le trou** avec *détection des morts-vivants* et *détection du Bien*. Une momie, ou rien de bon : on rebouche et on s'en va. Morgus voulait faire du prisonnier une momie consciente.
+3. **Un mot glissé**, en néthérisse, avec une petite lumière : il est dans le noir depuis des semaines, et un garde du Zhentarim ne le lira pas.
+4. **Agrandir le trou** au pic, au burin et au pied-de-biche, l'eau bénite à portée de main.
+5. **Reboucher derrière soi**, même grossièrement : une cellule vide qu'on découvre, c'est l'alerte.
+
+::: note
+*Silence* ne dure qu'un round par niveau : 4 rounds pour Isidoro, 8 avec Extension de durée. Il ne couvre pas plusieurs minutes de travail sur un mur. On le garde pour le moment le plus bruyant, quand on fait sauter les pierres. Isidoro se tient hors de la zone pour pouvoir lancer ses sorts.
+:::
+
+### Aider l'assaut du maréchal sans se trahir
+
+Règle d'or : **rien de visible avant le jour de l'assaut**. Un sabotage découvert met la place en alerte et fait déplacer les prisonniers.
+
+- **Copier plutôt que voler** : registres, tours de garde, ordres, lettres. Isidoro a du papier, de l'encre et une plume, et Décryptage si c'est chiffré. Une lettre copiée ne manque à personne.
+- **Le cabinet de Brixen** est la cible la plus précieuse : sa correspondance avec Teldorn, avec Château-Zhentil et Scyllua, et tout ce qui touche au convoi.
+- **Le portail de l'Ombre** : le trouver dans les souterrains, voir s'il fonctionne encore depuis la mort de Teldorn, et ce qui le garde. Pas de sabotage : c'est sans doute l'endroit le mieux gardé, et des renforts peuvent en sortir.
+- **Repérer pour l'armée** : les effectifs, l'armurerie, les réserves, les poternes, les engins sur les remparts.
+- **Si l'on veut en faire plus** : Lucas peut truquer le treuil de la herse pour qu'il lâche plus tard (Désamorçage/sabotage), prendre l'empreinte d'une clé de poterne dans la cire d'une chandelle (au MJ d'en juger), et marquer discrètement le chemin de la falaise pour un commando du maréchal. On peut aussi prévenir les autres prisonniers d'un mot glissé, sans les libérer.
+
+### La sortie avec le jeune frère
+
+- Il sera trop faible pour courir : soins (baguette, potion), couverture, vêtements, cape.
+- *Sanctuaire* sur lui : Isidoro en a deux parchemins.
+- **Lucas remonte le premier** (paroi garnie de pitons, DD 15), avec *force de taureau* et *agrandissement* sur lui, et hisse le frère assis dans une boucle de corde. Isidoro reste en bas avec lui jusqu'au bout et monte le dernier, sur la corde à nœuds.
+
+### Le matériel
+
+| Pour | Quoi | Prix |
+| --- | --- | --- |
+| La falaise | 2 cordes de soie de 15 m, une à nouer, ficelle fine, grappin, pitons | 20 po env. |
+| La discrétion | Chemise de mailles en mithral, sous l'uniforme de Baine : malus d'armure à 0 en Escalade, Discrétion et Déplacement silencieux | 1 100 po |
+| L'urgence | Potion d'invisibilité | 300 po |
+| Les morts-vivants | 1 parchemin d'*invisibilité pour les morts-vivants*, en réserve | 25 po |
+| Le noir | Lanterne sourde ; potion de vision dans le noir pour Lucas, qui passe devant | 312 po |
+| La cellule | Pic ou masse, burin, pied-de-biche ; outils de cambrioleur de maître pour Lucas, s'il n'en a pas | 100 po env. |
+| Le jeune frère | Potion de soins légers, couverture, vêtements, cape | 55 po env. |
+| Déjà dans le sac | Matériel d'escalade, eau bénite, 3 feux grégeois, 2 parchemins de *sanctuaire*, papier, encre, plume, chandelle, uniformes | — |
+
+### Les sorts à préparer
+
+*Alignement indétectable*, *détection du Bien*, *détection des morts-vivants*, *silence*, *force de taureau*, *agrandissement* (domaine), *immobilisation de personne*, *assistance divine*, *ruse du renard* (pour les tests de Fouille et de Désamorçage de Lucas).
+
+::: repli
+### La variante écartée : l'assaut synchronisé
+
+Isidoro et Lucas entrent la nuit d'avant et profitent de la pagaille de l'assaut pour libérer les prisonniers et sortir vers les lignes. Écartée pour l'instant : trop de choses peuvent mal tourner et la séance s'allonge. Si on y revient, il faut :
+
+- **un signal** convenu avec le maréchal (une lumière au sommet de la falaise, ou l'aube à heure fixe), puisqu'une fois dedans on ne peut plus lui faire de rapport ; ou une version « assurance », où il n'attaque que si le signal de détresse s'allume ;
+- **être devant les cellules avant l'assaut** : à la première alerte, des gardes peuvent exécuter les prisonniers ;
+- **un brassard aux couleurs de Torm**, pour que les soldats du maréchal ne tirent pas sur deux hommes en uniforme ennemi ;
+- **sortir vers les lignes**, pas par la falaise, Lucas ouvrant une poterne si possible.
 :::
 
 ## Ce que l'on sait de Kzelter

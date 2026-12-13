@@ -23,6 +23,7 @@ Le plan à plus long terme (les alliés, les bastions de Teldorn, le phylactère
 
 ## Avant de jouer
 
+- [ ] **Le plan de Kzelter** : une seule descente, sans assaut ; relire [le plan retenu](operation-kzelter.html#le-plan-retenu-une-descente-un-prisonnier), demander au maréchal les plans de la forteresse, faire les achats avec Lucas (cordes, mithral, potions) et préparer les sorts.
 - [ ] **Fiche du niveau 4** : photographiée le 1er décembre et reportée sur [la fiche](isidoro.html). Restent à vérifier les points de vie et l'expérience (illisibles sur la photo), les sauvegardes (+8 et +9 sur la fiche, +7 et +8 attendus) et les dégâts de la masse d'armes (1d10 ou 1d8 ?), et à rephotographier la page des aptitudes, floue.
 - [ ] **[Le livre de Memnon](documents/codex-memnon.html)** : le recevoir de Nour et Roland, et le lire avant Kzelter.
 - [ ] **La statuette d'Alcatar** : ne parler de rien d'important devant elle ; savoir qui la garde.
