@@ -810,5 +810,8 @@ journal de Morgus, registre d'os et de sang, mohrg, Bhaal, traqueur, Elrayck, em
 [documents/velsharoon-thay.html]
 Velsharoon, Thay, Magicien Rouge, Szass Tam, zulkir, Vaelin, Eltabbar, Tharch de la Nécromancie, Imaskar, Féérune, Mer de Lune, Talos, tempête, phylactère d'onyx, Demi-Plan de l'Ombre, Azouth, Mystra, enclave thayenne, Nour, Roland
 
+[documents/codex-memnon.html]
+codex de Memnon, livre de Memnon, codex, Calim, Memnon, djinn, éfrit, génies, titans, Plan élémentaire de l'Air, Plan élémentaire du Feu, Keltormir, Shanatar Profond, Outreterre, Terre des Lions, Calimport, Cité du Souffle, Empire de Calim, Memnonnar, Bastion du Brasier, Ère de l'Incinération, sylphes, méphites, salamandres, hystrix, Désert de Calim, Scellement d'Ébène, Haute Magie elfe, Karsus, Siphon, livres du Siphon, trois livres, trois tomes, phylactères-livres, Actabar, Vallée des Rois, Anauroch, forteresse de pierre noire, Qurth, phaerimm, Mystryl, Mystra, chute de Néthéril, cités volantes, Toril, Alaundo, Château-Suif, prophétie, Fureur des Dragons, Lac de Vapeur, Famaruth, Prêtre-Serpent, notes marginales, Nour, traduction, Zhentarim, Saelmur, 20 Ches, nécrophages, reliques, Encre de Sang, encre pourpre, grimoire, retour du Titan, Trame d'Ombre, chardalyn, Mythallar, Ankharia, Alcatar Livre-Gris, −8000, −7800, −6500, −6100
+
 [carte.html]
 carte, carte interactive, map, carte du monde, plan, géographie, Royaumes Oubliés, Forgotten Realms, où se trouve
