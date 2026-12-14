@@ -24,7 +24,7 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
   campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'Prochaine séance'], ['futur-de-la-campagne.html', 'Le futur'], ['operation-kzelter.html', 'Kzelter']] },
-  monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents']] },
+  monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
   heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
 

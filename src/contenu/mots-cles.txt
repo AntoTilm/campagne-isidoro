@@ -929,3 +929,6 @@ codex de Memnon, livre de Memnon, codex, Calim, Memnon, djinn, éfrit, génies, 
 
 [carte.html]
 carte, carte interactive, map, carte du monde, plan, géographie, Royaumes Oubliés, Forgotten Realms, où se trouve
+
+[bibliotheque.html]
+romans, livres, bibliothèque, Royaumes Oubliés, Forgotten Realms, novels, lore, Temps des Troubles, Time of Troubles, Avatar, Ménestrels, Harpers, Ombre-Terre, Reine Araignée, War of the Spider Queen, Elaine Cunningham, Scott Ciencin
