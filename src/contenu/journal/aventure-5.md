@@ -76,7 +76,7 @@ Le magicien de ma vision a enfin un nom : Malakar. On le dit mauvais ; on le dit
 
 Lucas m'a rappelé ce soir qu'il ne devait m'accompagner que jusqu'à l'abbaye, et que nous étions censés rentrer ensuite ; une mère, à Derlusk, va s'inquiéter. Il y en a deux.
 
-Avant le nord, il y a Kzelter. Le jeune frère de notre ordre y prie toujours dans le noir, dans la cellule de Morgus, et rien de ce que j'ai appris ce soir ne change ma promesse.
+Kzelter est déjà derrière nous. La nuit où Mintar brûla, nous avons tiré du noir le jeune frère de notre ordre, et ma promesse est tenue ; il a trouvé refuge ici, sous ce toit. Ce soir, je n'en ai rien écrit. J'en ferai le récit à part, quand je saurai compter ce que cette nuit a coûté.
 
 ---
 
