@@ -42,6 +42,7 @@ Lien fort d'abord, puis lien moyen.
 
 
 
+
 *Shadowdale (The Avatar Trilogy, 1)* · Scott Ciencin · cycle : Avatar
 
 **Où et quand** : Cormyr, Arabel, Tilverton, Valombre ; 1358 CV.
@@ -58,6 +59,8 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°2 — Avatar II — Tantras
+**[Lire la fiche complète →](bibliotheque/ro-002-tantras.html)**
+
 
 *Tantras (The Avatar Trilogy, 2)* · Scott Ciencin · cycle : Avatar
 
@@ -109,6 +112,8 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°41 — Séquence des Harpistes II — L'ombre de l'elfe
+**[Lire la fiche complète →](bibliotheque/ro-041-lombre-de-lelfe.html)**
+
 
 *Elfshadow (The Harpers, 2)* · Elaine Cunningham · cycle : Arilyn et Danilo (1)
 
