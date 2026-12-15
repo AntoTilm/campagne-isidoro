@@ -11,6 +11,20 @@ description: Table des matières des romans des Royaumes Oubliés (Avatar, Méne
 Les résumés sont indicatifs. L'index des noms est établi automatiquement : il recense les noms propres cités au moins quatre fois dans un livre, avec les numéros de chapitre (voir la liste des chapitres de chaque fiche). Quelques mots ordinaires à majuscule peuvent s'y glisser.
 :::
 
+## Les fiches complètes
+
+Pour chaque roman lu en entier : l'intrigue avec ses révélations, les personnages, les lieux, les factions et les dieux, la chronologie par rapport à 1373 CV, et ce qui peut servir au Lac de Vapeur. Les fiches arrivent au fil des lectures.
+
+### Les plus utiles à la campagne
+
+Lien fort d'abord, puis lien moyen.
+
+<!-- liste:bibliothequecampagne -->
+
+### Toutes les fiches, par série
+
+<!-- liste:bibliotheque -->
+
 ## Par intérêt pour la campagne
 
 - **Le Temps des Troubles et les dieux d'aujourd'hui** : [Avatar I](#n-1-avatar-i-valombre) et [Avatar II](#n-2-avatar-ii-tantras) (Cyric, Kelemvor, Mystra, Baine, Lathandre).
@@ -23,6 +37,10 @@ Les résumés sont indicatifs. L'index des noms est établi automatiquement : il
 
 ::: repli
 ## n°1 — Avatar I — Valombre
+**[Lire la fiche complète →](bibliotheque/ro-001-valombre.html)**
+
+
+
 
 *Shadowdale (The Avatar Trilogy, 1)* · Scott Ciencin · cycle : Avatar
 

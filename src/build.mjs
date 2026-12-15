@@ -32,6 +32,7 @@ const COLLECTIONS = {
   seances: { titre: 'Séances', index: 'seances.html', rubrique: 'campagne' },
   journal: { titre: 'Journal', index: 'journal.html', rubrique: 'campagne' },
   documents: { titre: 'Documents', index: 'documents.html', rubrique: 'monde' },
+  bibliotheque: { titre: 'Romans', index: 'bibliotheque.html', rubrique: 'monde' },
 };
 
 // ---------------------------------------------------------------- savoir (ancien filtre « point de vue »)
@@ -347,6 +348,13 @@ function ficheProvenance(meta, r) {
   return `<aside class="provenance" aria-label="Fiche de provenance"><p class="provenance__titre">Fiche de provenance</p><dl>${dl}${original}</dl></aside>`;
 }
 
+// Bibliothèque des Royaumes : la fiche du livre (série, auteur, époque…) dans la colonne de côté.
+function ficheLivre(meta) {
+  const champs = [['serie', 'Série'], ['tome', 'Tome'], ['auteur', 'Auteur'], ['titre-vo', 'Titre original'], ['ordre', 'N° de la collection'], ['periode', 'Époque'], ['regions', 'Régions'], ['lien-campagne', 'Lien avec la campagne']];
+  const dl = champs.filter(([k]) => meta[k] !== undefined && String(meta[k]).trim()).map(([k, l]) => `<dt>${l}</dt><dd>${enLigne(String(meta[k]))}</dd>`).join('');
+  return `<aside class="provenance" aria-label="Fiche du livre"><p class="provenance__titre">Le livre</p><dl>${dl}</dl></aside>`;
+}
+
 // ---------------------------------------------------------------- génération
 
 // La recherche respecte le point de vue : chaque morceau étiqueté est indexé à part, avec son savoir.
@@ -550,7 +558,7 @@ for (const [nom, items] of Object.entries(collections)) {
       contenu = lierFiches(blocEss + allers + deroule, r);
     } else {
       contenu = markdown(it.corps, titres, idsPris);
-      if (nom === 'journal') contenu = lierFiches(contenu, r);
+      if (nom === 'journal' || nom === 'bibliotheque') contenu = lierFiches(contenu, r);
       if (nom === 'journal') {
         const seance = partenaire('seances', it.meta.ordre);
         if (seance) tete = `<a class="retour-seance" href="../${seance.url}">← L’essentiel de la séance</a>`;
@@ -558,7 +566,7 @@ for (const [nom, items] of Object.entries(collections)) {
     }
     const prec = items[k - 1], suiv = items[k + 1];
     const suite = `<nav class="suite" aria-label="Pages voisines">${prec ? `<a class="suite__prec" href="${prec.nom}.html"><span>Précédent</span>${echapper(prec.meta.titre)}</a>` : '<span></span>'}${suiv ? `<a class="suite__suiv" href="${suiv.nom}.html"><span>Suivant</span>${echapper(suiv.meta.titre)}</a>` : ''}</nav>`;
-    const cote = (nom === 'documents' ? ficheProvenance(it.meta, r) : '') + sommaire(titres);
+    const cote = (nom === 'documents' ? ficheProvenance(it.meta, r) : nom === 'bibliotheque' ? ficheLivre(it.meta) : '') + sommaire(titres);
     const lienPdf = nom !== 'documents' && it.meta.pdf ? `<p class="original"><a href="${r}assets/pdf/${it.meta.pdf}">Ouvrir le document d'origine (PDF)</a></p>` : '';
     const corps = `<article class="lecture lecture--${nom}">
 ${enteteDePage({ rubrique: col.titre, rubriqueHref: col.index, titre: it.meta.titre, sousTitre: it.meta['sous-titre'], r })}
@@ -622,7 +630,38 @@ function listeJournal() {
   }).join('') + `</ol>`;
 }
 
+// Bibliothèque : une section repliée par série (dans l'ordre de la collection), et la liste des livres liés à la campagne.
+function elementLivre(it) {
+  const m = it.meta;
+  const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(String(d))}</span>`).join('');
+  const lien = String(m['lien-campagne'] || '').trim().toLowerCase();
+  const etiquette = `n° ${m.ordre}` + (lien === 'fort' || lien === 'moyen' ? ` · lien ${lien} avec la campagne` : '');
+  return `<li><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
+    `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` +
+    `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>` +
+    (details ? `<p class="registre-liste__details">${details}</p>` : '') + `</li>`;
+}
+function listeBibliotheque() {
+  const series = new Map();
+  for (const it of collections.bibliotheque) {
+    const s = String(it.meta.serie || '').trim() || 'Romans isolés';
+    if (!series.has(s)) series.set(s, []);
+    series.get(s).push(it);
+  }
+  return [...series.entries()].map(([s, items]) => {
+    const n = items.length;
+    return `<details class="repli repli--h3"><summary><h3 id="serie-${slug(s)}">${typo(echapper(s))}</h3><span class="repli__compte">${n} livre${n > 1 ? 's' : ''}</span></summary><div class="repli__corps"><ol class="registre-liste registre-liste--livres">${items.map(elementLivre).join('')}</ol></div></details>`;
+  }).join('');
+}
+function listeBibliothequeCampagne() {
+  const lien = (it) => String(it.meta['lien-campagne'] || '').trim().toLowerCase();
+  const forts = [...collections.bibliotheque.filter((it) => lien(it) === 'fort'), ...collections.bibliotheque.filter((it) => lien(it) === 'moyen')];
+  return forts.length ? `<ol class="registre-liste registre-liste--livres">${forts.map(elementLivre).join('')}</ol>` : '<p>Les fiches sont en cours de rédaction.</p>';
+}
+
 function liste(nom) {
+  if (nom === 'bibliotheque') return listeBibliotheque();
+  if (nom === 'bibliothequecampagne') return listeBibliothequeCampagne();
   if (nom === 'seances') return listeSeances();
   if (nom === 'journal') return listeJournal();
   return `<ol class="registre-liste">` + collections[nom].map((it) => {

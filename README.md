@@ -19,6 +19,7 @@ Node 18 ou plus, sans aucune dépendance.
 - `src/contenu/seances/*.md` : séances (l'essentiel, puis le déroulé complet), publiées dans `seances/`
 - `src/contenu/journal/*.md` : journal d'Isidoro, publié dans `journal/`
 - `src/contenu/documents/*.md` : documents de campagne, publiés dans `documents/`
+- `src/contenu/bibliotheque/*.md` : fiches complètes des romans des Royaumes Oubliés (`ro-042-magie-rouge.md`), publiées dans `bibliotheque/`. En-tête : `titre`, `sous-titre`, `ordre` (n° de la collection), `serie`, `tome`, `auteur`, `titre-vo`, `periode`, `regions`, `resume`, `lien-campagne` (`fort`, `moyen` ou `faible`). La page `bibliotheque.html` (onglet Romans) les liste par série (`<!-- liste:bibliotheque -->`) et met en tête celles qui touchent la campagne (`<!-- liste:bibliothequecampagne -->`).
 - `src/contenu/pages/*` : pages d'accueil et de référence (chronologie, personnages, lieux, Isidoro, recoupements, règles)
 
 Chaque fichier commence par un en-tête `---` (titre, sous-titre, ordre, résumé…). Dans le texte, trois encadrés sont disponibles, et un bloc pour replier une section :
