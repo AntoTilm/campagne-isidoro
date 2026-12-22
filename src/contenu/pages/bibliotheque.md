@@ -313,6 +313,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°78 — La guerre de la Reine Araignée I — La cité des Araignées
+**[Lire la fiche complète →](bibliotheque/ro-078-la-cite-des-araignees.html)**
 
 *Dissolution (War of the Spider Queen, 1)* · Richard Lee Byers · cycle : La guerre de la Reine Araignée
 
@@ -330,6 +331,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°80 — La guerre de la Reine Araignée III — Condamnation
+**[Lire la fiche complète →](bibliotheque/ro-080-condamnation.html)**
 
 *Condemnation (War of the Spider Queen, 3)* · Richard Baker · cycle : La guerre de la Reine Araignée
 
@@ -347,6 +349,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°83 — La guerre de la Reine Araignée V — Annihilation
+**[Lire la fiche complète →](bibliotheque/ro-083-annihilation.html)**
 
 *Annihilation (War of the Spider Queen, 5)* · Philip Athans · cycle : La guerre de la Reine Araignée
 
