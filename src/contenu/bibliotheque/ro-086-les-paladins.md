@@ -1,10 +1,10 @@
 ---
 titre: Les Paladins
-sous-titre: Double diamant, tome II — auteur non indiqué
+sous-titre: Double diamant, tome II — James M. Ward & David Wise
 ordre: 86
 serie: Double diamant
 tome: II
-auteur: 
+auteur: James M. Ward & David Wise
 titre-vo: The Paladins
 periode: Peu après les noces d'eleint racontées au tome I (année en CV non donnée dans le roman)
 regions: Eauprofonde, Port-au-Crâne, Montprofont, Abysses

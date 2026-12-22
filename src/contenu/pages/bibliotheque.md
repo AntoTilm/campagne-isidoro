@@ -5,15 +5,15 @@ sous-titre: Les romans des Royaumes Oubliés d'Antoine : de quoi parle chacun, e
 description: Table des matières des romans des Royaumes Oubliés (Avatar, Ménestrels, Ombre-Terre, Chant de l'épée, Reine Araignée…) et index des personnages, lieux et dieux par livre et par chapitre.
 ---
 
-<p class="prose">Vingt romans de la collection « Les Royaumes Oubliés » (Fleuve Noir puis Milady). Ce sont des sources de <em>lore</em>, pas des règles : ils situent les dieux, les cités et les factions, mais ne remplacent ni les livres de règles ni ce que décide le MJ. Le texte intégral des romans n'est pas publié ici ; Antoine a les livres.</p>
+<p class="prose">117 romans de la collection « Les Royaumes Oubliés » (Fleuve Noir puis Milady), chacun avec sa fiche complète. Ce sont des sources de <em>lore</em>, pas des règles : ils situent les dieux, les cités et les factions, mais ne remplacent ni les livres de règles ni ce que décide le MJ. Le texte intégral des romans n'est pas publié ici ; Antoine a les livres.</p>
 
 ::: note
-Les résumés sont indicatifs. L'index des noms est établi automatiquement : il recense les noms propres cités au moins quatre fois dans un livre, avec les numéros de chapitre (voir la liste des chapitres de chaque fiche). Quelques mots ordinaires à majuscule peuvent s'y glisser.
+Les résumés sont indicatifs. La section « Les livres » et l'index des noms, en bas de page, ne couvrent que vingt d'entre eux ; pour les autres, passez par les fiches ou par la recherche (touche /). L'index est établi automatiquement : il recense les noms propres cités au moins quatre fois dans un livre, avec les numéros de chapitre (voir la liste des chapitres de chaque fiche). Quelques mots ordinaires à majuscule peuvent s'y glisser.
 :::
 
 ## Les fiches complètes
 
-Pour chaque roman lu en entier : l'intrigue avec ses révélations, les personnages, les lieux, les factions et les dieux, la chronologie par rapport à 1373 CV, et ce qui peut servir au Lac de Vapeur. Les fiches arrivent au fil des lectures.
+Pour chaque roman lu en entier : l'intrigue avec ses révélations, les personnages, les lieux, les factions et les dieux, la chronologie par rapport à 1373 CV, et ce qui peut servir au Lac de Vapeur.
 
 ### Les plus utiles à la campagne
 

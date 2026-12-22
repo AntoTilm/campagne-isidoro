@@ -1,10 +1,10 @@
 ---
 titre: Les Mercenaires
-sous-titre: Double diamant, tome III — auteur non indiqué
+sous-titre: Double diamant, tome III — Ed Greenwood
 ordre: 87
 serie: Double diamant
 tome: III
-auteur: 
+auteur: Ed Greenwood
 titre-vo: The Mercenaries
 periode: Date non donnée dans le roman (l'histoire suit l'enlèvement d'Eidola)
 regions: Tharkar, Côte Ultime, Grande Mer, Ulgarth, abords du Dœgan

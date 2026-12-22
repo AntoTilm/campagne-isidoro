@@ -1,10 +1,10 @@
 ---
 titre: Le Rapt
-sous-titre: Double diamant, tome I — auteur non indiqué
+sous-titre: Double diamant, tome I — J. Robert King
 ordre: 85
 serie: Double diamant
 tome: I
-auteur: 
+auteur: J. Robert King
 titre-vo: The Abduction
 periode: Du 17 au 18 eleint, « année de l'Obsédant » (année en CV non donnée dans le roman)
 regions: Eauprofonde (Waterdeep)
