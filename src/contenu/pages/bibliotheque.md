@@ -78,6 +78,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°38 — Le monde d'Ombre-Terre I — La fille du sorcier drow
+**[Lire la fiche complète →](bibliotheque/ro-038-la-fille-du-sorcier-drow.html)**
 
 *Daughter of the Drow (Starlight & Shadows, 1)* · Elaine Cunningham · cycle : Ombre-Terre (Liriel Baenre)
 
@@ -131,6 +132,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°45 — Éternelle-Rencontre — Le berceau des elfes
+**[Lire la fiche complète →](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html)**
 
 *Evermeet: Island of the Elves* · Elaine Cunningham · cycle : Hors cycle (encadré par Danilo Thann)
 
@@ -148,6 +150,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°46 — Les Ménestrels I — Les frères de la nuit
+**[Lire la fiche complète →](bibliotheque/ro-046-les-freres-de-la-nuit.html)**
 
 *The Night Parade (The Harpers)* · Scott Ciencin · cycle : Les Ménestrels
 
@@ -165,6 +168,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°50 — Les Ménestrels IV — Les soldats de glace
+**[Lire la fiche complète →](bibliotheque/ro-050-les-soldats-de-glace.html)**
 
 *Soldiers of Ice (The Harpers)* · David Cook · cycle : Les Ménestrels
 
@@ -182,6 +186,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°51 — Les Ménestrels V — La chanson de l'elfe
+**[Lire la fiche complète →](bibliotheque/ro-051-la-chanson-de-l-elfe.html)**
 
 *Elfsong (The Harpers)* · Elaine Cunningham · cycle : Arilyn et Danilo (2)
 
@@ -199,6 +204,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°55 — Le chant de l'épée I — Les larmes d'acier
+**[Lire la fiche complète →](bibliotheque/ro-055-les-larmes-d-acier.html)**
 
 *Silver Shadows* · Elaine Cunningham · cycle : Arilyn et Danilo (3)
 
@@ -234,6 +240,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°57 — Le chant de l'épée III — Le prix des rêves
+**[Lire la fiche complète →](bibliotheque/ro-057-le-prix-des-reves.html)**
 
 *The Dream Spheres* · Elaine Cunningham · cycle : Arilyn et Danilo (5)
 
