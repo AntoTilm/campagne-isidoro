@@ -28,7 +28,7 @@ Tristan, saisi d'une ardeur étrange, part seul avec ses chiens. Un loup gris qu
 
 Les héros passent sous la mer par les tunnels secrets des nains, suivis en cachette par Baatlrap. La barde Tavish tente d'arracher la hache, mais Hyath l'assomme. Le groupe est jeté dans une fosse. Tristan s'en échappe grâce à un sort de lévitation de Keane. Robyn, devenue l'avatar de la Déesse Mère, attaque Grond sous la forme d'un faucon, puis s'enfonce comme une flèche de pierre dans sa nuque. La terre tremble. Au lieu de le détruire, elle lui parle et lui montre que les dieux envahisseurs le manipulent pour ruiner son propre monde.
 
-Le dénouement est coûteux. Brigit meurt sous les coups d'un troll. Tristan tue Baatlrap, après que Thurgol a obligé celui-ci à jeter son épée. Grond écrase les trolls restants, arrache la hache à Deirdre et la réduit en poussière. La princesse lance un sort de destruction contre ses parents ; Alicia la transperce et la tue. Keane reconnaît enfin en Hyath l'assassin du patriarche et le désintègre.
+Le dénouement est coûteux. Brigit meurt sous les coups d'un troll. Tristan tue Baatlrap, après que Thurgol a obligé celui-ci à jeter son épée. Grond écrase les trolls restants, arrache la hache à Deirdre et la réduit en poussière. Deirdre lance alors un sort de destruction contre les siens ; Alicia la transperce et la tue. Keane reconnaît enfin en Hyath l'assassin du patriarche et le désintègre.
 
 Les firbolgs obtiennent de s'établir sur Oman. Robyn renonce à la cour pour retourner au Loch Myr, et Tristan la suit. Alicia, qui a choisi Keane plutôt que Brandon, est appelée à régner. La Déesse Mère garde les Sélénæ.
 

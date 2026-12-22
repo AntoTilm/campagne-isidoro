@@ -22,7 +22,7 @@ Dans les souterrains des Marches d'Argent, des drows de la Maison Xorlarrin capt
 
 En surface, les Compagnons se retrouvent au Valbise, au Cairn de Kelvin. Catti-Brie, prêtresse de Mailikki, affirme que gobelins et orques sont mauvais par nature. Cette idée ébranle Drizzt, qui avait cru à la paix conclue jadis avec le roi orque Obould. Bruenor, lui, veut réparer ce traité par les armes. Le groupe gagne Longueselle, chez les magiciens Harpell, pour apprendre à capturer l'âme de Gaspard. En chemin, la liche Âmdébon, qui poursuivait Régis, attaque. Catti-Brie l'enferme dans un saphir rouge servant de phylactère.
 
-Pendant ce temps, Tiago Baenre, qui chasse Drizzt depuis des années, frappe Port Llast. Il capture Entreri et Dahlia. Effron, le fils de Dahlia, tombe au combat, comme semble le faire le moine Afafrenfere. L'illithid brise l'esprit de Dahlia et en tire que Drizzt est au Valbise. Tiago et Ravel Xorlarrin attaquent alors les nains du Cairn de Kelvin. Leur chef Stokely est tué et les survivants sont réduits en esclavage. Leur proie est déjà partie.
+Pendant ce temps, Tiago Baenre, qui chasse Drizzt depuis des années, frappe Port Llast. Il capture Entreri et Dahlia. Effron, le fils de Dahlia, semble périr sous leurs yeux, mais il s'échappe sous forme spectrale ; le moine Afafrenfere, lui, feint la mort. L'illithid brise l'esprit de Dahlia et en tire que Drizzt est au Valbise. Tiago et Ravel Xorlarrin attaquent alors les nains du Cairn de Kelvin. Leur chef Stokely est tué et les survivants sont réduits en esclavage. Leur proie est déjà partie.
 
 Dans Gontelgrime, Gaspard lutte contre la soif de sang mais accepte de guider son ancien roi. Drizzt décide de sauver aussi Entreri, son vieil ennemi. La bataille de la Grande Forge oppose les Compagnons et des vampires drows à la garnison. Entreri s'évade et combat dos à dos avec Drizzt. Wulfgar brise l'échine du drider Yerrininae. Gaspard perd ensuite toute retenue. Catti-Brie l'emprisonne dans le cor magique de Wulfgar, qui se fêle, afin qu'un grand prêtre lui offre le repos.
 
@@ -50,6 +50,7 @@ L'épilogue renverse la victoire. Methil retire Dahlia vivante des décombres. L
 | Tos'un Armgo et Doum'wielle | Drow et sa fille sang-mêlé | Repris par Menzoberranzan ; Tos'un doit mener la guerre. |
 | Ambregris (Ambre Lagrise O'Masse) | Prêtresse naine | Réduite en esclavage, libérée. |
 | Afafrenfere | Moine | Feint la mort, survit, repart vers son monastère. |
+| Effron | Sorcier tieffelin, fils de Dahlia | Cru mort au raid de Port Llast, il survit et veut retrouver sa mère. |
 
 ## Lieux
 - **Menzoberranzan** (Outreterre) : cité drow dominée par la Maison Baenre ; fête de la Fondation le 20 Ches.
@@ -65,7 +66,7 @@ L'épilogue renverse la victoire. Methil retire Dahlia vivante des décombres. L
 - **Lolth** : la Reine Araignée veut la magie profane et le cœur de Drizzt. Ses yochlols transmettent ses ordres.
 - **Mailikki, Mystra, dieux nains (Moradin, Clangeddin, Dumathoïn)** : adversaires ou obstacles de la Reine Araignée.
 - **Maisons drows** : Baenre domine ; Xorlarrin fonde sa colonie ; Barrison Del'Armgo rivalise ; Do'Urden est relevée de force.
-- **Bregan D'aerthe** : mercenaires de Jarlaxle, avec l'illithid Kimmuriel pour allié psionique.
+- **Bregan D'aerthe** : mercenaires codirigés par Jarlaxle et par Kimmuriel, un drow psionique allié aux illithids.
 - **Harpell** : famille de magiciens alliée ; le vieux Kipper prête l'anneau et la gemme destinés au vampire.
 - **Aiguille de Kozah** : bâton de Dahlia, qui emmagasine la foudre et se divise en bâtons articulés.
 - **Cor de Wulfgar** : appelle des guerriers spectraux du Repos du Guerrier une fois par semaine ; Catti-Brie y enferme Gaspard.

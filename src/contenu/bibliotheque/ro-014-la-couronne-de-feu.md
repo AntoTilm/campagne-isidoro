@@ -46,7 +46,7 @@ Shandril et Narm entrent chez les Ménestrels. Manshoun, lui, sort d'une crypte 
 | Sarhthor | Archimage zhentil, agent secret des Ménestrels | Se sacrifie pour donner à Shandril la couronne de feu. |
 | Tessaril Hiver | Haute dame de Soirétoile, magicienne | Héberge le groupe, garde la Maison Cachée, est blessée à la Citadelle. |
 | Elminster de Valombre | Archimage, Élu de Mystra | Protège de loin, bat Manshoun, affaiblit la liche et en sort grièvement brûlé. |
-| Orage Main d'Argent | Ménestrelle de Valombre, Élue | Accompagne Elminster, efface des sorts de Manshoun, aide à ressusciter Narm. |
+| Orage Main d'Argent (Oragie Maindargent au tome I) | Ménestrelle de Valombre, Élue | Accompagne Elminster, efface des sorts de Manshoun, aide à ressusciter Narm. |
 | Torm et Rathan Thentraver | Voleur et prêtre de Tymora, chevaliers de Myth Drannor | Brouillent les pistes, combattent le Malaugrym. Torm l'achève. |
 | Gathlarue | Sorcière zhentille déguisée en homme | Lance gargouilles et soldats, meurt écrasée sous les rochers. |
 | Belarla et Oelaerone | Courtisanes et Ménestrelles de la Citadelle | Cachent et escortent Shandril. Survivent aux combats. |
@@ -81,7 +81,7 @@ Shandril et Narm entrent chez les Ménestrels. Manshoun, lui, sort d'une crypte 
 
 ## Chronologie
 
-- Année non donnée dans le roman. Le récit suit de près la fuite de Valombre et se situe avant le Temps des Troubles (vers 1357 CV, hors du roman, à confirmer).
+- Année non donnée dans le roman. Le récit suit de près la fuite de Valombre et se situe avant le Temps des Troubles (vers 1357 CV, hors du roman, à confirmer ; la date de 1356 avancée pour le tome I est tout aussi incertaine).
 - Début : massacre de Thundarlun.
 - Quelques jours : forêt d'Hullack, Tethgard, le Wiverne Capricieux.
 - Ensuite : Rocterres, mort de Delg, première mort de Manshoun.

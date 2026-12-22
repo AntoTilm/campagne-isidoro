@@ -80,7 +80,7 @@ Malice propose à Drizzt le poste de maître d'armes. Il refuse, maudit la Reine
 - Année de la chute de la Maison DeVir (vers 1297 CV, hors du roman, à confirmer) : naissance de Drizzt.
 - Dix ans plus tard : fin de son éducation auprès de Vierna ; il devient prince page.
 - À seize ans : il commence sa formation avec Zaknafein.
-- Les dix années suivantes, environ : Académie, puis patrouilles.
+- À dix-neuf ans environ : entrée à l'Académie, où les guerriers passent dix ans ; puis patrouilles.
 - Vers la trentaine (vers 1328 CV, hors du roman, à confirmer) : raid à la surface, mort de Zaknafein, exil.
 - **Par rapport à 1373 CV** : le livre se passe plusieurs décennies avant la campagne. Selon le canon publié, Drizzt est toujours vivant en 1373 et vit à la surface, dans le Nord (hors du roman, à confirmer). Zaknafein, Masoj et Alton meurent dans ce tome. Le sort des Maisons Do'Urden et Hun'ett n'est pas tranché ici.
 

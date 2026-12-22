@@ -14,7 +14,7 @@ lien-campagne: faible
 
 ## En bref
 
-L'éperon de wiverne, relique qui protège la lignée des d'Éperon de Wiverne (Wyvernspur), a disparu de la crypte familiale. Giogioni, dandy un peu moqué de la famille, part à sa recherche avec la petite femme Olive Samovar et la magicienne Féline. Tous trois se heurtent à Flattery, sorcier entouré de morts-vivants, qui a jadis tué le père du héros. L'histoire est une enquête familiale et comique, qui tourne à la guerre magique au printemps de l'année des Ombres.
+L'éperon de wiverne, relique qui protège la lignée des d'Éperon de Wiverne (Wyvernspur), a disparu de la crypte familiale. Giogioni, dandy un peu moqué de la famille, part à sa recherche avec la halfeline Olive Samovar et la magicienne Féline. Tous trois se heurtent à Flattery, sorcier entouré de morts-vivants, qui a jadis tué le père du héros. L'histoire est une enquête familiale et comique, qui tourne à la guerre magique au printemps de l'année des Ombres.
 
 ## L'intrigue
 
@@ -35,7 +35,7 @@ Dans la forteresse, Dorath accepte enfin son don, devient wiverne et sauve l'enf
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
 | Giogioni d'Éperon de Wiverne (Wyvernspur) | Noble de 23 ans, bon escrimeur, favori de la Gardienne | Héros. Apprend à devenir wiverne et vainc Flattery. |
-| Olive Samovar (Ruskettle) | Petite femme, barde, voleuse, porte l'insigne des Ménestrels | Changée en ânesse, puis enquêtrice. Veut venger Jade. |
+| Olive Samovar (Ruskettle) | Halfeline, barde, voleuse, porte l'insigne des Ménestrels | Changée en ânesse, puis enquêtrice. Veut venger Jade. |
 | Féline (Cat) | Magicienne amnésique, sosie d'Alias, épouse de Flattery | Trahit son mari, s'allie à Giogi, devient apprentie de Drone. |
 | Flattery | Sorcier, maître de morts-vivants, créé par Trouveur | Tue Jade et Cole, enlève Ambre. Meurt au combat aérien. |
 | Drone | Vieux sorcier de la famille | Feint la mort pour agir en secret. Survit. |

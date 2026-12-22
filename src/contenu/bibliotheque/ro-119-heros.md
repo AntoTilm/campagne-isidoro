@@ -13,7 +13,7 @@ lien-campagne: faible
 ---
 
 ## En bref
-En 1486 CV, Drizzt Do'Urden ne sait plus distinguer le réel de l'illusion et menace ceux qu'il aime. Pendant que ses amis cherchent à le sauver, ses anciens compagnons Wulfgar et Régis sont mêlés au sort de Concettina, reine de Damarie menacée de mort faute d'héritier. Un collier vendu par des marchandes drows libère dans ce royaume Malcanthet, la reine des succubes. Les deux fils se rejoignent dans les galeries des monts Galènes, puis devant Lolth elle-même.
+Revenu de Menzoberranzan, Drizzt Do'Urden ne sait plus distinguer le réel de l'illusion et menace ceux qu'il aime. Pendant que ses amis cherchent à le sauver, ses anciens compagnons Wulfgar et Régis sont mêlés au sort de Concettina, reine de Damarie menacée de mort faute d'héritier. Un collier vendu par des marchandes drows libère dans ce royaume Malcanthet, la reine des succubes. Les deux fils se rejoignent dans les galeries des monts Galènes, puis devant Lolth elle-même.
 
 ## L'intrigue
 Après sa victoire sur Démogorgon à Menzoberranzan, Drizzt souffre de la peste abyssale. Il se croit le jouet d'un dieu et doute de tout ce qu'il voit. À Gontelgrime, une suggestion placée à distance par la jeune prêtresse Yvonnel Baenre le persuade que sa femme Catti-Brie est un démon. Il lui entaille la gorge, puis s'arrête de justesse. Ni les prêtres, ni l'archimage Gromph, ni le psion Kimmuriel ne savent le guérir. Jarlaxle consulte les dragonnes de cuivre Tazmikella et Ilnezhara, qui suggèrent une autre voie : la discipline des moines de l'ordre de la Rose jaune.
@@ -77,10 +77,11 @@ Le roi Yarin veut encore faire juger Concettina, Wulfgar et Ivan. Il est retrouv
 ## Chronologie
 - Printemps 1486 CV, année des Parchemins des Montagnes Nétheres : Wulfgar et Régis font route vers l'est.
 - 15 Nuiteuse 1486 : Gromph fait venir Démogorgon à Menzoberranzan (rappel des tomes précédents).
-- Été 1486 puis mois suivants : mission en Damarie, maladie de Drizzt, crise de Helgabal.
+- Hiver 1486-1487 : Wulfgar et Régis, retardés, hivernent à Prespur avant de gagner Delthuntle.
+- 1487 : maladie de Drizzt après la chute de Démogorgon ; à l'été, mission en Damarie et crise de Helgabal (le calendrier du roman est serré et peu cohérent).
 - Début d'été 1487, année des Seigneurs des Runes Triomphants : fête à Gontelgrime.
 - Hiver, à la veille de l'année du Renouveau Delzoun (1488 CV, hors du roman, à confirmer) : dernier journal de Drizzt.
-- **Par rapport à 1373 CV** : le livre se passe plus d'un siècle après la campagne. La reine Concettina, le roi Yarin, Yvonnel et la tour relevée appartiennent à l'avenir. Entreri et Kane ont un passé bien plus ancien ; le roman rappelle que Kane a combattu près du roi Gareth Tueurdedragons (Dragonsbane) au siècle précédent. En 1373, les Compagnons du Hall vivent encore leur première existence (hors du roman, à confirmer). Démogorgon n'a pas encore subi la défaite de 1486.
+- **Par rapport à 1373 CV** : le livre se passe plus d'un siècle après la campagne. La reine Concettina, le roi Yarin, Yvonnel et la tour relevée appartiennent à l'avenir. Entreri et Kane ont un passé bien plus ancien ; le roman rappelle que Kane a combattu près du roi Gareth Tueurdedragons (Dragonsbane) au siècle précédent. En 1373, les Compagnons du Hall vivent encore leur première existence (hors du roman, à confirmer). Démogorgon n'a pas encore subi la défaite de 1487.
 
 ## Pour la campagne
 - Le lien est faible. Le roman ne touche ni le Lac de Vapeur, ni le Shaar, ni Halruaa. Ni Lathandre, ni Velsharoon, ni les ennemis des héros n'y jouent de rôle.

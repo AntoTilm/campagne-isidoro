@@ -30,7 +30,7 @@ Le mercenaire Jarlaxle apprend la défaite par Ambre. Il fait surgir une tour dr
 
 Le noble drow Tiago Baenre traque toujours Drizzt. Les six fuient donc au Valbise. Le rôdeur y retrouve la paix, puis entend parler d'une forêt magique habitée par une femme aux cheveux auburn et un halfelin : peut-être Catti-Brie et Régis, disparus depuis un siècle. Une nuit, la forêt apparaît et les endort. Ils se réveillent en 1484. Entre-temps, le balor Errtu a ravagé Bryn Shander en cherchant Drizzt, et Tiago l'a vaincu. Cette fois, le démon avait été invoqué à Luskan par un magicien dupé. La ville honore Tiago comme un héros et rejette le drow.
 
-Drizzt choisit de rester au Valbise et rompt avec Dahlia : il aime toujours Catti-Brie. Folle de chagrin, Dahlia le force à se battre, lui brise une jambe et le blesse à la tête. Entreri l'arrête. Drizzt se retrouve seul, sans savoir comment, au sommet du Cairn de Kelvin, contre Guenhwyvar. Il entend le chant de sa déesse, voit Catti-Brie et se laisse aller. Ses compagnons ne le retrouvent pas et quittent la région. Le livre ne tranche pas sur son sort.
+Drizzt choisit de rester au Valbise et rompt avec Dahlia : il aime toujours Catti-Brie. Folle de chagrin, Dahlia le force à se battre, le blesse à la tête et le fait chuter d'un rocher, où il se brise la jambe. Entreri l'arrête. Drizzt se retrouve seul, sans savoir comment, au sommet du Cairn de Kelvin, contre Guenhwyvar. Il entend le chant de sa déesse, voit Catti-Brie et se laisse aller. Ses compagnons ne le retrouvent pas et quittent la région. Le livre ne tranche pas sur son sort.
 
 ## Personnages
 | Nom | Qui | Dans ce livre |
@@ -72,7 +72,7 @@ Drizzt choisit de rester au Valbise et rompt avec Dahlia : il aime toujours Catt
 - **Maison Xorlarrin** : elle bâtit à Gontelgrime une cité sœur de Menzoberranzan et lie son sort à celui des Baenre.
 - **Mailikki et Lolth** : laquelle Drizzt sert-il sans le savoir ? La question agite Draygo, Jarlaxle et les autres. Le roman ne répond pas.
 - **Thay** : ses forces près de Padhiver sont dispersées, son Anneau de Terreur est affaibli. Il reste la liche folle Valindra Manteaudombre.
-- **Mort-vivants** : un guerroyeur nain devenu vampire attend volontairement l'aube pour mourir dignement. Un seigneur des crânes mène goules et nécrophages.
+- **Morts-vivants** : un guerroyeur nain devenu vampire attend volontairement l'aube pour mourir dignement. Un seigneur des crânes mène goules et nécrophages.
 - **Magie notable** : le lien posé sur Guenhwyvar, la tour repliée en un petit cube, le trou portable, la pétrification, le sommeil d'Iruladoon.
 
 ## Chronologie

@@ -26,7 +26,7 @@ Talos s'allie à Malar. Ensemble, ils envoient le Dévoreur à Synnoria. Le mons
 
 Le prince nordique Brandon les emmène à bord de la Princesse des Sélénæ. Un marin, Luge, envoûté par l'avatar, sème sans le savoir des clochettes magiques qui guident l'ennemi. Le navire repousse l'abordage des sahuagins et des trolls de mer, franchit les cyclones qui ceignent l'île elfique, déjoue un dragon-tortue et s'échoue chez des elfes hostiles. La reine Amlaruil reçoit Robyn et Alicia. Elle leur prête le Heaume de Zulae, qui permet à un vaisseau de naviguer sous l'océan, et laisse réparer la coque.
 
-Pendant ce temps, Tristan, amputé et drogué, cesse de boire la potion qui efface sa mémoire. Il retrouve son nom, explore les boyaux inondés de sa prison et libère Marqillor, prince des hommes-sirènes de Val Profond. Les siens le conduisent jusqu'à la salle du trône de Kyrasti, où l'avatar, devenu un calmar géant, massacre Sythissal, roi des sahuagins, pour prix de son échec.
+Pendant ce temps, Tristan, amputé et drogué, cesse de boire la potion qui efface sa mémoire. Il retrouve son nom, explore les boyaux inondés de sa prison et libère Marqillor, prince des hommes-sirènes de Val Profond. Les guerriers de celui-ci le conduisent jusqu'à la salle du trône de Kyrasti, où l'avatar, devenu un calmar géant, massacre Sythissal, roi des sahuagins, pour prix de son échec.
 
 L'expédition détruit une plate-forme de guerre ennemie, plonge, puis brise la voûte du palais. Robyn combat le calmar sous la forme d'un grand épaulard et Tristan est hissé à bord. La coque cède, l'air manque, l'ennemi encercle le navire. Les guerriers de Val Profond arrivent à temps. Hanrald, blessé en faisant diversion, et Brigit sont recueillis.
 
@@ -62,14 +62,14 @@ Talos livre alors à Deirdre le vrai nom de son ancien maître. Elle se télépo
 - **Synnoria** (Gwynneth) : vallée elfique cachée par des illusions, qui font prendre une vallée courbe pour une ligne droite. Capitale Chrysalis, lac Crystaloch, palais Argen-Tellirynd, vieux de trois mille ans et gravement endommagé.
 - **Eternelle-Rencontre** (Evermeet) : dernier refuge des elfes, interdit aux humains. Une ceinture de cyclones magiques, des monstres marins, des récifs surgis de nulle part et des elfes de mer la défendent. La reine a un palais d'été aérien, qu'elle peut déplacer.
 - **Belintholme** (sud d'Eternelle-Rencontre) : presqu'île près de laquelle un canal secret permet de sortir sans franchir les cyclones par l'est.
-- **Royaume de Corail** (Mer Inviolée) : domaine des trolls de mer, qui dominent les sahuagins et réduisent en esclavage des hommes-sirènes et des dauphins. Champs de varech et tours de coquillages.
+- **Royaume de Corail** (Mer Inviolée) : domaine des trolls de mer, alliés aux sahuagins ; des hommes-sirènes et des dauphins y sont réduits en esclavage. Champs de varech et tours de coquillages.
 - **Kyrasti** : sa capitale, à cinq cents pieds de profondeur. Des cellules à bulle d'air gardent les prisonniers ; le haut de la salle du trône reste au sec.
 - **Val Profond** : royaume des hommes-sirènes, proche de Kyrasti.
 
 ## Factions, dieux et magie
 
 - **Talos** (l'Orageux, le Destructeur) : agit par avatar et par séduction. Il cherche un allié après un échec, place un objet entre les mains d'une jeune ambitieuse et patiente pour la posséder.
-- **Malar** (la Bête, le Seigneur des Ossements) : dieu des monstres, obsédé par le massacre des elfes. Son Dévoreur, Iytak-Ortheel, n'a aux yeux de Deirdre que des incarnations destructibles : son essence reste dans les plans inférieurs.
+- **Malar** (la Bête, le Seigneur des Ossements) : dieu des monstres, obsédé par le massacre des elfes. Deirdre pense qu'on ne peut détruire que les incarnations de son Dévoreur, Iytak-Ortheel : sa véritable essence reste hors d'atteinte, dans un autre plan.
 - **La Déesse Mère** : divinité des Sélénæ, revenue depuis peu. Elle avertit Robyn, lève les vents et soutient ses métamorphoses.
 - **Panthéon elfique** : Corellon Larethian et Solonar Thelandira sont invoqués à Chrysalis.
 - **Fey-Alamtine et Triangle Alamtine** : portail de Synnoria vers Eternelle-Rencontre, activé par un triangle de platine à toile d'argent. Le dernier passant doit veiller à ce que rien ne le suive. Toucher le Triangle peut mettre un ennemi sur la piste.

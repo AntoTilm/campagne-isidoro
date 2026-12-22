@@ -34,7 +34,7 @@ Un receleur doppelganger conduit le groupe au repaire des Invisibles. En chemin,
 
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
-| Miltiades | Paladin de Tyr, né il y a plus de six siècles à Phlan, rendu à la vie il y a cinq ans | Mène la traque, affronte la liche, survit |
+| Miltiades | Paladin de Tyr de Phlan, né il y a plus de six siècles, rendu à la vie il y a cinq ans | Mène la traque, affronte la liche, survit |
 | Belgin | Pirate d'Edenval, barde caché, porteur d'une harpe | Pisteur ; guéri ; porte le coup décisif |
 | Bagouze | Nain pirate | Poignardé par Jacob, revient et le tue |
 | Eidola | Doppelganger aux multiples formes | Finit prisonnière de sa propre gemme |

@@ -30,7 +30,7 @@ Tzigone enregistre ensuite une rencontre nocturne entre Kiva et la reine, qui li
 
 Au marais, Kiva sacrifie l'ondine pour s'approprier son essence et une émeraude où souffrent une centaine d'âmes, puis tue les elfes qui l'avaient suivie. Dans le Nath, Matteo cherche à fermer la porte et doit affronter Andris. Dhamari entrouvre le voile des Unseelie. Tzigone l'entraîne de l'autre côté et provoque une explosion qui scelle à la fois ce voile et la porte. Elle disparaît avec lui. Andris se rend, persuadé que Kiva est morte. Elle a en fait atteint Akhlaur à temps et l'a ramené.
 
-La bataille contre le Mulhorand se gagne à coups de prodiges : une armée de champignons-soldats, des géants élémentaires, un roc de feu imaginé par Matteo. Akhlaur s'en mêle pour se divertir et relève des squelettes. Le royaume attribue ces exploits à Zalathorn et célèbre aussi Procopio. Matteo devient conseiller du roi. Zalathorn lui révèle alors que la reine Béatrix est Keturah, la mère de Tzigone, qui l'ignore elle-même. Matteo a vingt jours pour prouver son innocence. Akhlaur et Kiva sont libres.
+La bataille contre le Mulhorand se gagne à coups de prodiges : une armée de champignons-soldats, des géants élémentaires, un roc de feu imaginé par Matteo. Akhlaur s'en mêle pour se divertir et relève des squelettes. Le royaume attribue ces exploits à Zalathorn et célèbre aussi Procopio. Matteo devient conseiller du roi. Zalathorn lui révèle alors que la reine Béatrix est Keturah, la mère de Tzigone, qui l'ignore elle-même. Matteo a vingt jours pour prouver l'innocence de la reine. Akhlaur et Kiva sont libres.
 
 ## Personnages
 
@@ -43,7 +43,7 @@ La bataille contre le Mulhorand se gagne à coups de prodiges : une armée de ch
 | Andris | Jordain au corps translucide, sang elfe | Sert Kiva, affronte Matteo, se rend. Enfermé. |
 | Zalathorn | Roi-sorcier devin, au pouvoir depuis des générations | Lié à la Cabale et au Cœur d'Halruaa. Passe pour le héros de la guerre. |
 | Béatrix (Keturah) | Reine sans mémoire, au visage magiquement refait | Accusée de trahison, emprisonnée. |
-| Basel Indoulur | Invocateur, membre du Conseil, maire d'Halar | Ami d'enfance de Keturah, protecteur de Tzigone. Veut la ramener. Laisse entendre qu'il est le père de Matteo. |
+| Basel Indoulur | Invocateur, membre du Conseil, maire d'Halar | Ami d'enfance de Keturah, protecteur de Tzigone. Veut la ramener. |
 | Dhamari Exchelsor | Sorcier riche et médiocre, ex-mari de Keturah | Traître patient. Entraîné chez les Unseelie par Tzigone. |
 | Procopio Septus | Devin, seigneur-maire d'Halarahh | Organise en secret l'invasion, puis la repousse et en tire la gloire. |
 | Iago | Jordain, maître de bataille | Ami de Matteo, ancien captif des Crinties. Ne pardonne pas à Tzigone. |

@@ -8,7 +8,7 @@ auteur: Douglas Niles
 titre-vo: Prophet of Moonshae
 periode: année non donnée dans le roman, vingt ans après la guerre du Coureur des Ténèbres (vers 1365 CV, hors du roman, à confirmer)
 regions: Îles Sélénæ (Moonshae), Alaron, Callidyrr, Bellecime, Gnarhelm, Gwynneth, Griroc, Mer des Sélénæ
-resume: Aux Sélénæ, le dieu Talos sème la tempête et la guerre pour achever la Déesse Mère ; la princesse Alicia Kendrick découvre une Source de Lune encore vivante et doit la défendre contre un complot et un dracoliche.
+resume: Aux Sélénæ, le dieu Talos sème la tempête et la guerre pour achever la Déesse Mère ; la princesse Alicia Kendrick ranime une Source de Lune tenue pour morte et doit la défendre contre un complot, tandis qu'un dracoliche ravage la mer.
 lien-campagne: faible
 ---
 

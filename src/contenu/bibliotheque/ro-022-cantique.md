@@ -50,7 +50,7 @@ Le doyen confie à Cadderly une quête d'un an : comprendre cette malédiction. 
 | Arcite et Cléo | Druides venus étudier un traité sur les mousses | Changés en animaux, ils reviennent à eux après la crise. |
 | Mullivy | Jardinier de la Bibliothèque depuis quarante ans | Torturé, tué, animé en zombie, puis démembré. |
 | Khalif | Prince changé en momie à partir de cendres gardées dans une flasque | Garde l'autel, se retourne contre son maître, brûle dans le brasero. |
-| Histra | Prêtresse de Sunie de passage, vend ses sorts | Livre à la débauche pendant la crise. |
+| Histra | Prêtresse de Sunie de passage, vend ses sorts | Se livre à la débauche pendant la crise. |
 | Vicero Belago | Alchimiste | Fournit l'Huile de Fort Assaut. Absent pendant la crise. |
 | Dorigène | Magicienne de Château-Trinité | Sert Aballister et surveille les Plans Inférieurs. |
 | Ragnor | Demi-ogre, chef des guerriers de la confrérie | Prépare l'invasion de Shilmista. |

@@ -24,7 +24,7 @@ Dans les Marches d'Argent, la guerre contre les orques s'achève. Bruenor tourne
 
 Les nains reprennent les premiers niveaux. Sur le Trône des dieux nains, chacun prête allégeance. Ils découvrent un ancien portail alimenté par le primordial, qui pourrait un jour relier les forteresses. Pendant ce temps, Tiago Baenre, obsédé par la tête de Drizzt, rôde avec Doum'wielle, une demi-drow qu'il maltraite et qui porte l'épée maléfique Khazid'hea. Leur duel avec Drizzt tourne au drame : Doum'wielle brise le cimeterre Scintillante et le rôdeur tombe, mortellement atteint en apparence. Gromph survient, renvoie Tiago chez lui et abandonne la jeune femme dans la neige des montagnes.
 
-Quenthel envoie au secours des Xorlarrin une armée de démons menée par la marilith nommée Marilith et par Nalfeshnie. La contre-attaque est terrible : bataille au précipice, au lac souterrain, puis dans les mines. Connerad est tué. Drizzt survit, mais reste inconscient. Bruenor, assis sur le trône, conçoit alors un assaut massif, avec des cordes, des portails et des nuées de feuilles enchantées. Emerus y reçoit une blessure fatale. Drizzt revient au combat avec la panthère Guenhwyvar. Il abat la Marilith avec l'aide de Bruenor et de Catti-Brie, ce qui la bannit pour un siècle. Les drows désertent et les démons s'entre-déchirent.
+Quenthel envoie au secours des Xorlarrin une armée de démons menée par deux démons majeurs qui portent le nom de leur espèce, Marilith et Nalfeshnie. La contre-attaque est terrible : bataille au précipice, au lac souterrain, puis dans les mines. Connerad est tué. Drizzt survit, mais reste inconscient. Bruenor, assis sur le trône, conçoit alors un assaut massif, avec des cordes, des portails et des nuées de feuilles enchantées. Emerus y reçoit une blessure fatale. Drizzt revient au combat avec la panthère Guenhwyvar. Il abat la Marilith avec l'aide de Bruenor et de Catti-Brie, ce qui la bannit pour un siècle. Les drows désertent et les démons s'entre-déchirent.
 
 La matriarche Zeerith Xorlarrin est restée exprès, après un arrangement secret avec le mercenaire Jarlaxle. Elle montre trois prisonniers qu'on croyait perdus : deux Harpell et le nain Stokely Torrent d'Argent. Elle les échange contre son départ et promet cent ans de paix.
 
@@ -80,7 +80,7 @@ Le 15 nuiteuse, Bruenor proclame Connerad premier roi de Gontelgrime, à titre p
 - 1370 CV : Bruenor annonce à Mirabar la mort du roi Gandalug (souvenir).
 - Fin 1485 CV : Dagnabbet devient reine de Castelmithral.
 - Début 1486 CV : les rois se réunissent à Felbarr ; départ au premier jour du printemps.
-- Flammerige à éléasis 1486 : passage par Longueselle, arrivée à Padhiver, début de la reconquête.
+- Flammerige à Éléasis 1486 : passage par Longueselle, arrivée à Padhiver, début de la reconquête.
 - 15 nuiteuse 1486 (année des Parchemins des Montagnes Nétheres) : Gontelgrime est reprise, Démogorgon arrive en Outreterre.
 - **Par rapport à 1373 CV** : le roman se passe environ 113 ans après la campagne. Rien de ce qu'il raconte n'est encore arrivé. En 1373, la forteresse n'est pas reconquise, et le Faerzress n’est pas percé. Les drows et les personnages à longue vie existent déjà (hors du roman, à confirmer pour leur situation en 1373).
 

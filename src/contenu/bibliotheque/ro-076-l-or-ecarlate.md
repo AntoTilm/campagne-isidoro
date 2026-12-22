@@ -37,7 +37,7 @@ Le 10 kythorn, elle se réveille guérie par Szass Tam lui-même. Le liche a aus
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
 | Thazienne « Tazi » Uskevren | Humaine, voleuse, noble de Selgaunt, 24 ans | Esclave, puis générale improvisée. Tue Eltab d'un coup de dague. Guérie, elle quitte la Citadelle. |
-| Justikar Sangpierre | Duergar des Montagnes d'Orsraun, forgeron, télépathe | Cherche son frère. Allié bourru, il sauve Tazi deux fois et repart avec les os d'Adnama. |
+| Justikar Sangpierre | Duergar des Montagnes d'Orsraun, forgeron, télépathe | Cherche son frère. Allié bourru, il sauve Tazi à plusieurs reprises et repart avec les os d'Adnama. |
 | Szass Tam | Liche, Zulkir de Nécromancie | Hôte du conseil, puis allié forcé de Tazi. La guérit. Reste au pouvoir. |
 | Naglatha | Sorcière Rouge secrète (illusion, divination), alias La Flamme Noire | Chef des activités étrangères. Cause la catastrophe et s'échappe. |
 | Eltab | Seigneur tanar'ri, roi démon | Caché dans Pyras, se libère, puis retombe dans le volcan. |
@@ -48,10 +48,10 @@ Le 10 kythorn, elle se réveille guérie par Szass Tam lui-même. Le liche a aus
 | Azhir Kren | Tharchion de Gauros, générale | Veut envahir les Rashemen. Gravement brûlée pendant la bataille. |
 | Nevron | Zulkir de Conjuration, collectionneur de sorts démoniaques | Aide Szass Tam à reconstituer le sort. |
 | Lauzoril | Zulkir blond | Rival d'Aznar Thrul, met Azhir à l'abri. |
-| Aznar Thrul | Zulkir chauve | Querelleur, abandonne le liche à sa tâche. |
+| Aznar Thrul | Zulkir aux yeux noirs | Querelleur, abandonne le liche à sa tâche. |
 | Dmitra Flass | Tharchion, Première Princesse du Thay | Brûlée au visage ; Tazi éteint les flammes. |
 | Zaphyll et Lallara Mediocros | Zulkirs alliées de Szass Tam | Zaphyll perd l'amulette qui cachait son grand âge ; elles quittent la salle. |
-| Cale et Steorf | L'ancien serviteur mentor de Tazi ; un apprenti mage | Absents, présents dans ses souvenirs. Steorf lui a offert un pendentif d'améthyste. |
+| Cale et Steorf | L'ancien serviteur mentor de Tazi ; un apprenti mage | Absents, présents dans ses souvenirs. Steorf lui a passé au cou un éclat d'améthyste, souvenir de Calimport. |
 
 ## Lieux
 

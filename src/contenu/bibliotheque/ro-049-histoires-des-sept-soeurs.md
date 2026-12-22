@@ -75,7 +75,7 @@ La Simbule incendie la demeure, au prix de la vie de deux servantes, puis part e
 - **Mystra et le feu d'argent** : il soigne, détruit et protège les Élus, qui résistent aussi aux poisons. Plusieurs sœurs peuvent sentir la magie.
 - **Eilistraee** : ses prêtresses pratiquent le culte par la danse et se méfient des humains.
 - **Ménestrels** : présents partout, avec leur broche, leurs agents doubles et leurs commandos.
-- **Zhentarim** : recrute dans toutes les couches de la société ; Manshoon et Fzoul s'y opposent.
+- **Zhentarim** : recrute dans toutes les couches de la société ; des tensions opposent Manshoon à Fzoul.
 - **Sorciers Rouges** : arrogants et divisés, chacun espionne ses confrères.
 - **Magetableaux d'Halruaa** : plaques de pouvoir qu'un Sorcier Rouge convoite ; une seule réunion de ces pièces vaudrait plusieurs archimages.
 - **Objets et substances** : anneau de magie morte, arme anti-magie qui empêche de faire parler un cadavre, saisha (drogue paralysante), mrildeen (onguent qui lève la paralysie par zones).
@@ -98,7 +98,7 @@ La Simbule incendie la demeure, au prix de la vie de deux servantes, puis part e
 - **Thay** : un cercle de Sorciers Rouges à moitié décapité laisse des places à prendre, des tours vides et des apprentis en fuite.
 - **Halruaa** : les magetableaux peuvent motiver une expédition thayenne dans le sud.
 - **Morts-vivants** : peu présents. Le livre signale un alhoon (liche flagelleur mental) installé dans la cité drow abandonnée de Telnarquel, excellente idée de donjon. Syluné montre aussi une forme d'au-delà qui n'est pas tout à fait la non-vie.
-- **Contre la liche** : l'arme anti-magie qui interdit d'interroger un mort et le sort de protection contre la dissipation (Bouclier d'Azouth, cité sous le nom de Bouclier d'Azuth) sont des outils à prêter aux ennemis ou aux héros.
+- **Contre la liche** : l'arme anti-magie qui interdit d'interroger un mort et le sort de protection contre la dissipation (le Bouclier d'Azuth, employé par Colombe) sont des outils à prêter aux ennemis ou aux héros.
 - **PNJ prêts à l'emploi** : Elaith, allié intéressé ; Thone, assassin romancier repenti ; Mrilla Malsander, bourgeoise manipulable.
 
 ::: hors-jeu

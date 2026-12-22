@@ -82,7 +82,7 @@ La ville est sauvée mais affaiblie, et sa faiblesse n'est plus un secret. Triel
 ## Chronologie
 
 - Bien avant le récit : Syrzan est banni d'Oryndoll ; il repère la cabale des mâles une quarantaine d'années avant les faits.
-- Quelques dizaines avant le début : Lolth cesse de répondre ; les caravanes de Ched Nasad disparaissent peu à peu.
+- Quelques dizaines de jours avant le début : Lolth cesse de répondre ; les caravanes de Ched Nasad disparaissent peu à peu.
 - 1372 CV : enquête de Pharaun, attentats contre Quenthel, mutinerie au temple.
 - Quelques jours plus tard : l'Appel, la révolte des esclaves, l'incendie puis l'orage souterrain.
 - Peu après : destruction de Syrzan et décision d'envoyer une expédition à Ched Nasad.

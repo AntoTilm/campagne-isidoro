@@ -94,7 +94,7 @@ Calihye, déchirée à l'idée de perdre Entreri, tente de le poignarder au lit.
 
 ## Pour la campagne
 
-- Le lien est **faible**. Aucun lieu, héros ou ennemi de la campagne n'apparaît. La Vaasie est loin, et Memnon reste à l'écart de la rive nord du lac de Vapeur, bien qu'au sud-ouest de la région.
+- Le lien est **faible**. Aucun lieu, héros ou ennemi de la campagne n'apparaît. La Vaasie est loin, et Memnon, au sud-ouest de la région, reste à l'écart de la rive nord du lac de Vapeur.
 - **Phylactères cachés** : l'idée d'un grimoire qui fait naître une liche ou une dracoliche peut enrichir la traque des phylactères d'Alcatar. Un joyau en forme de crâne donne aussi prise sur la créature.
 - **Indulgences** : un clergé qui vend aux pauvres un raccourci hors du Plan de Fugue fait un excellent dilemme pour Isidoro. La déesse est bonne, ses serviteurs ne le sont pas.
 - **Ibrandul** : hors du roman (à confirmer), Shar aurait usurpé ce dieu. Des prêtres « reconvertis » dans un temple respectable peuvent cacher un culte de l'ombre.

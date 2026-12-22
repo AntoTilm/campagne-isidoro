@@ -6,7 +6,7 @@ serie: Les chevaliers de Myth Drannor
 tome: I
 auteur: Ed Greenwood
 titre-vo: Swords of Eveningstar
-periode: Année de l'Éperon, à partir de la fin de Tarsakh (1346 CV, hors du roman, à confirmer)
+periode: Année de l'Éperon, à partir de la fin de Tarsakh (1348 CV, hors du roman, à confirmer)
 regions: Cormyr (Espar, forêt royale, Soirétoile, Arabel, Suzail), Cornes des Tempêtes, Eauprofonde
 resume: Des jeunes gens d'Espar obtiennent une charte d'aventuriers après avoir sauvé le roi Azoun IV, puis se trouvent pris entre les espions du Zhentarim, des nobles comploteurs et des magiciens rivaux jusqu'à devenir les Chevaliers de Myth Drannor.
 lien-campagne: moyen
@@ -90,7 +90,7 @@ En chemin, Horaundoon lance contre Florin un serpent ailé chargé de vers. Le V
 - Ensuite : charte, voyage vers Soirétoile, première descente dans les Catacombes.
 - Quelques jours plus tard : les vers d'esprit circulent ; passage à Arabel, mort de Martess, mort de Jalassa.
 - Enfin : Crypte des murmures, tour de Bâton Noir, adoubement, mort de Narantha.
-- **Par rapport à 1373 CV** : le roman donne le nom de l'année, pas son chiffre ; l'Année de l'Éperon est 1346 CV (hors du roman, à confirmer), soit vingt-sept ans avant la campagne. En 1373, Azoun IV est mort et le Cormyr n'est plus tel qu'on le voit ici (hors du roman, à confirmer). Le sort ultérieur des héros et des mages zhents n'est pas dans ce tome.
+- **Par rapport à 1373 CV** : le roman donne le nom de l'année, pas son chiffre ; l'Année de l'Éperon est 1348 CV (hors du roman, à confirmer), soit vingt-cinq ans avant la campagne. En 1373, Azoun IV est mort et le Cormyr n'est plus tel qu'on le voit ici (hors du roman, à confirmer). Le sort ultérieur des héros et des mages zhents n'est pas dans ce tome.
 
 ## Pour la campagne
 

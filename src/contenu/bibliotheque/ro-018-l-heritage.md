@@ -56,7 +56,7 @@ Drizzt rejoint sa sœur. Croyant ses amis morts, il se bat avec une fureur froid
 
 ## Lieux
 
-- **Castelmithral** (nord) : royaume nain reconquis. Ville haute, ville souterraine en gradins, pont du Défilé de Garumn, porte est sur la Surbrin, porte ouest sur la vallée du Gardien. Environ deux mille cinq cents nains du clan, renforcés par des guerriers d'Adbar.
+- **Castelmithral** (nord) : royaume nain reconquis. Ville haute, ville souterraine en gradins, pont du Défilé de Garumn, porte est sur la Surbrin, porte ouest sur la vallée du Gardien. Environ deux mille cinq cents nains du clan, dont près de deux mille venus d'Adbar.
 - **Nouveaux tunnels à l'ouest** : riches en mithral, fermés par une porte de pierre barrée (signal : trois coups, puis deux). Ils communiquent avec l'Outreterre.
 - **Calmepierre** : village des barbares de Wulfgar, partenaire commercial des nains.
 - **Lunargent** et **Nesmé** : voisins conviés au mariage ; Nesmé avait mal reçu Drizzt autrefois.

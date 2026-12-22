@@ -18,7 +18,7 @@ Lolth ne répond plus à ses prêtresses, et Menzoberranzan subit un siège. Une
 
 ## L'intrigue
 
-Aveugle depuis son exil, Gromph se greffe les yeux d'un jeune prisonnier de la Maison Agrach Dyrr. La cité est encerclée par les nains gris et les tanarukks du cambion Kaanyr Vhok. Dyrr, liche millénaire qui dirige en sous-main la Maison rebelle, veut régner sur la ville. Son allié est Nimor Imphraezl, assassin des Jaezred Chaulssin.
+Aveugle depuis son exil, Gromph se greffe les yeux d'un jeune prisonnier de la Maison Agrach Dyrr. La cité est encerclée par les nains gris et les tanarukks du cambion Kaanyr Vhok. Dyrr, liche très ancienne qui dirige en sous-main la Maison rebelle, veut régner sur la ville. Son allié est Nimor Imphraezl, assassin des Jaezred Chaulssin.
 
 Sur le lac des Ombres, le sorcier Pharaun Mizzrym nourrit de démons mineurs un vaisseau du chaos, sorte de navire vivant fait d'os. Son capitaine enchaîné, un démon-rat, appelle ses congénères à deux reprises pour massacrer les drows. Ces attaques échouent et Jeggred, le neveu mi-démon de Quenthel, finit par le tuer. L'alu-démone Aliisza, amante de Vhok mais attirée par Pharaun, lui apprend à se lier au navire et à le piloter. Quenthel, elle, s'effondre : rongée par la peur, elle avoue avoir été tuée jadis, puis renvoyée à la vie par Lolth après dix ans passés auprès d’elle.
 

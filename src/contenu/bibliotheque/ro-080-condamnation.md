@@ -84,7 +84,7 @@ Tzirik prépare un autre portail et retient les drows. Pharaun, caché, envoie u
 
 - Repère : quelques mois après le début du silence de Lolth, et juste après la chute de Ched Nasad.
 - Début d'hiver : passage dans les forêts du Nord, puis recherche des Jaelre.
-- Après environ une dizaine : visite de Myth Drannor, réponse de Vhaeraun, défaite des Piliers du Chagrin.
+- Après environ une dizaine de jours : visite de Myth Drannor, réponse de Vhaeraun, défaite des Piliers du Chagrin.
 - Quelques jours plus tard : voyage astral de près de deux jours, combat des dieux, retour au bastion.
 - Année : non donnée dans le roman ; vers 1372 CV (hors du roman, à confirmer).
 - **Par rapport à 1373 CV** : les événements précèdent de peu la campagne (hors du roman, à confirmer). Le roman s'arrête sur une guerre en cours, avec Gromph prisonnier et Lolth muette. Les tomes suivants dénouent ces fils. D'après le canon publié, Lolth a retrouvé sa voix avant ou vers 1373, Vhaeraun et Selvetarm ne meurent que plus tard, et les elfes reprennent Myth Drannor en 1374 (hors du roman, à confirmer). À vérifier dans les tomes IV à VI avant d'en parler à la table.

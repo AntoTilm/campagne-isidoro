@@ -72,7 +72,7 @@ Trandon veut détruire l'artefact. Garkim, à qui l'empereur a légué une part 
 ## Chronologie
 
 - Avant le livre : enlèvement d'Eidola lors des noces de Piergeiron ; morts d'Able et Harloon à Montprofont.
-- Pendant le livre : environ une journée et demie sous le palais et dans Eldrinpar.
+- Pendant le livre : la traversée sous le palais, puis les combats dans Eldrinpar.
 - Date : année non donnée dans le roman.
 - **Par rapport à 1373 CV** : le roman ne permet pas de dater l'écart avec précision. À sa clôture, Aetheric est mort, et Garkim et Ingrar tiennent ensemble le factice au Doegan.
 

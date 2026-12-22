@@ -20,7 +20,7 @@ Troisième volet des aventures de Drizzt autour de Padhiver, le roman se déroul
 
 Padhiver panse ses plaies, dix ans après l'éruption qui l'a ravagée. Les Thayens de Sylora Salm sont vaincus, mais les Shadovars d'Alegni occupent la ville. Effron, un jeune sorcier contrefait, engage des chasseurs de primes de la guilde Cavus Dun pour tuer Drizzt et capturer Dahlia. L'embuscade échoue. Une naine du groupe, Ambregris, protège même discrètement les proies. De son côté, Arunika, une diablesse qui se fait passer pour une habitante de la ville, pousse les citoyens à la révolte pour s'y assurer une place dominante.
 
-Le trio passe par les égouts, où un jeune aboleth tente de l'asservir. Au lever du jour, il attaque Alegni sur son pont. Le seigneur de guerre les attendait : l'épée retourne Entreri contre Drizzt, qui est blessé. Le rôdeur abandonne alors ses lames et rappelle à l'assassin qui il a été. Entreri brise l'emprise mentale de l'arme, Dahlia la fait voler dans la rivière, et la panthère Guenhwyvar suit Alegni mourant jusqu'au plan de l'Ombre. La ville se soulève et chasse les Nétherisses. Drizzt repêche l'épée. La détruire tuera sans doute Entreri, qu'elle maintient en vie depuis des décennies, mais l'assassin le réclame. Seule la créature de feu prisonnière sous Gontelgrime semble assez puissante.
+Le trio passe par les égouts, où un jeune aboleth tente de l'asservir. Au lever du jour, il attaque Alegni sur son pont. Le seigneur de guerre les attendait : l'épée retourne Entreri contre Drizzt, qui est blessé. Le rôdeur abandonne alors ses lames et rappelle à l'assassin qui il a été. Entreri brise l'emprise mentale de l'arme, Dahlia la fait voler dans la rivière, et la panthère Guenhwyvar suit Alegni mourant jusqu'au plan de l'Ombre. La ville se soulève et chasse les Nétherisses. Drizzt repêche l'épée. La détruire tuera sans doute Entreri, qu'elle maintient en vie depuis des décennies, mais l'assassin réclame lui-même cette destruction. Seule la créature de feu prisonnière sous Gontelgrime semble assez puissante.
 
 En route, l'épée attise la jalousie de Drizzt envers Entreri et Dahlia, liés par des blessures d'enfance comparables. Pendant ce temps, Alegni a survécu et le vieux mage nétherisse Draygo Quick le renvoie chercher l'arme. Draygo détient aussi Guenhwyvar dans une minuscule cage. Une magicienne la propose à Drizzt en échange de l'épée. Il refuse, car ce serait rendre Entreri à la servitude.
 
@@ -28,7 +28,7 @@ Sous terre, les Xorlarrin du jeune mage Ravel ont rallumé les forges antiques g
 
 Au bord du puits, Ambregris change ouvertement de camp et précipite dans l'abîme son propre chef. Dahlia tue Alegni. Effron appelle alors le mort « père » et Dahlia « mère » : il est l'enfant né du viol qu'elle a subi, et qu'elle avait jeté du haut d'une falaise. Drizzt lance l'épée dans la fournaise. Entreri attend la mort, mais elle ne vient pas. Il est libre, et peut-être redevenu simplement mortel.
 
-Les cinq survivants, avec le moine Afafrenfere rallié de force, gagnent la salle du trône. Effron jure de se venger de sa mère. Guenhwyvar reste prisonnière. Dans l'épilogue, Gaspard Pointepique, le fidèle nain de Bruenor, sort de sa tombe sans respirer, les canines allongées. Le balor Errtu, ancien ennemi de Drizzt, sera bientôt libre de se venger. Enfin, les drows devinent que leur prétendu mercenaire était Drizzt Do'Urden, dont la tête vaut une fortune à Menzoberranzan.
+Les cinq survivants, dont le moine Afafrenfere, rallié de force, gagnent la salle du trône. Effron jure de se venger de sa mère. Guenhwyvar reste prisonnière. Dans l'épilogue, Gaspard Pointepique, le fidèle nain de Bruenor, sort de sa tombe sans respirer, les canines allongées. Le balor Errtu, ancien ennemi de Drizzt, sera bientôt libre de se venger. Enfin, les drows devinent que leur prétendu mercenaire était Drizzt Do'Urden, dont la tête vaut une fortune à Menzoberranzan.
 
 ## Personnages
 
@@ -50,7 +50,7 @@ Les cinq survivants, avec le moine Afafrenfere rallié de force, gagnent la sall
 | Gol'fanin | Vieux forgeron drow | Forge Berceuse et Toile d'Araignée, devine l'identité de Drizzt. |
 | Jelvus Grinch | Chef des colons de Padhiver | Mène le soulèvement contre les Shadovars. |
 | Glorfathel | Mage elfe de Cavus Dun | Jeté dans le puits primordial par Ambregris. |
-| Gaspard Pointepique | Nain guerrier, nain d'écu de Bruenor | Sort de son tombeau en mort-vivant. |
+| Gaspard Pointepique | Nain guerroyeur, fidèle garde du corps de Bruenor | Sort de son tombeau en mort-vivant. |
 
 ## Lieux
 

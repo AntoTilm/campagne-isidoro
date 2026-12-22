@@ -83,7 +83,7 @@ Tarl lance le Marteau de Tyr dans la Fontaine, qui disparaît. L'arme revient à
 ## Chronologie
 
 - Mille ans avant le récit : Zarl assiège Turell ; Miltiades le tue dans son sommeil, est exécuté, et la ville est rasée.
-- Trois siècles avant : des dragons ravagent Phlan.
+- Trois siècles avant : des dragons ravagent Phlan (le tome I situait cette destruction une cinquantaine d'années plus tôt).
 - Quatorze ans avant : une expérience sur l'eau d'une Fontaine rajeunit Evaine, qui avait 78 ans.
 - Dix ans avant : Ren, Shal et Tarl libèrent la Fontaine de Lumière et tuent son dragon.
 - Au printemps : Phlan disparaît ; cinq semaines plus tard, Ren arrive sur les lieux.

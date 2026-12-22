@@ -50,7 +50,7 @@ Le clan s'enferme dans sa forteresse. Obould tient désormais le pays, de l'Épi
 | Pikel et Ivan Larmoire | Frères nains, druide et artisan | Construisent l'arme de Nanfoodle. Pikel perd un bras. |
 | Urlgen Trois-Poings | Fils d'Obould | Jaloux de son père, tué par Innovindil. |
 | Gerti Orelsfii | Géante du givre | Alliée d'Obould de plus en plus rétive, soumise à la fin. |
-| Arganth Grrogne | Chaman orque fanatique | Fait d'Obould un dieu vivant ; capturé puis exécuté par Innovindil. |
+| Arganth Grrogne | Chaman orque fanatique | Fait d'Obould un dieu vivant ; capturé par Drizzt, exécuté par Innovindil. |
 | Kaer'lic Suun Wett | Prêtresse drow de Lolth | Croit Drizzt favorisé par sa déesse et l'évite. Part avec les trolls. |
 | Tos'un Armgo | Guerrier drow de Menzoberranzan | Accompagne Kaer'lic et Proffit. |
 | Donnia Soldou et Ad'non Kareese | Drows renégats | Tués par Drizzt. Donnia se disait à tort fidèle d'Eilistraée. |

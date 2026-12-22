@@ -30,7 +30,7 @@ Le secours est un leurre. Derrière le village se dresse une tour de cristal, co
 
 Entreri se rue alors sur lui en criant, pour se faire tuer. Mais Kimmuriel vient de poser sur lui une barrière qui emmagasine le coup. Par réflexe, l'assassin renvoie cette force dans la poitrine de Drizzt, qui s'effondre. Entreri est traîné dehors, furieux de cette victoire volée. Sur ordre de Jarlaxle, Rai-guy soigne en secret le mourant. Le mercenaire explique qu'il a estimé Zaknafein, le père de Drizzt. Il laisse repartir les quatre amis, mais garde Crenshinibon.
 
-La tour disparaît avec les drows. Libérés de l'artefact, les compagnons partent au hasard, sans aller encore chercher Wulfgar. Entreri, persuadé d'avoir tué Drizzt, retrouve son aplomb. Il se rend auprès de son vieil ami Dondon, captif et déchu, et ressort la dague ensanglantée. À Luskan, Wulfgar règne sur la rue avec le bandit Morik le Rogue et boit toujours autant.
+La tour disparaît avec les drows. Libérés de l'artefact, les compagnons partent au hasard, sans aller encore chercher Wulfgar. Entreri, persuadé d'avoir tué Drizzt, retrouve son aplomb. Il se rend auprès de son vieil ami Dondon, captif et déchu, le tue et ressort la dague ensanglantée. À Luskan, Wulfgar règne sur la rue avec le bandit Morik le Rogue et boit toujours autant.
 
 ## Personnages
 
@@ -41,7 +41,7 @@ La tour disparaît avec les drows. Libérés de l'artefact, les compagnons parte
 | Wulfgar | Barbare du Valbise, porteur de Crocs de l'égide | Quitte ses amis, devient videur ivrogne à Luskan. |
 | Jarlaxle | Mercenaire drow, chef de Bregan D'aerthe | Organise tout, s'empare de Crenshinibon, épargne Drizzt. |
 | Catti-Brie | Humaine, fille adoptive de Bruenor, archère | Frappée par Wulfgar. Son amour pour Drizzt est désormais partagé. |
-| Bruenor Marteaudeguerre | Roi nain revenu au Valbise | Accompagne la quête. |
+| Bruenor Marteaudeguerre | Nain, ancien roi de Castelmithral, revenu au Valbise | Accompagne la quête. |
 | Régis | Halfelin, porteur d'un rubis hypnotique | Tenté par l'Éclat, transpercé d'une lance, guéri. |
 | Kimmuriel Oblodra | Drow psioniste | Portes dimensionnelles, barrière cinétique, recrute Morik. |
 | Rai-guy Bondalek | Prêtre-sorcier drow, fidèle de Lolth | Invoque un diablotin, imite, soigne Régis puis Drizzt. |

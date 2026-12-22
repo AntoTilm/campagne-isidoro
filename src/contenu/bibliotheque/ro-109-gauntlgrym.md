@@ -18,7 +18,7 @@ Bruenor Marteaudeguerre simule sa mort et part avec Drizzt Do'Urden à la recher
 
 ## L'intrigue
 
-En 1409 CV, Bruenor règne encore à Castelmithral, mais il a perdu ses deux enfants adoptifs. Avec la complicité de quelques proches, il met en scène son empoisonnement, laisse la couronne à Banak Lenclume et s'éclipse pour chercher Gontelgrime. Pendant des décennies, lui et Drizzt fouillent les grottes du Nord sans succès. Drizzt, meurtri par la perte de ses amis, se bat avec une rage de plus en plus sombre.
+En 1409 CV, Bruenor règne encore à Castelmithral, mais ses deux enfants adoptifs sont loin : Catti-Brie a été emportée par le fléau magique et Wulfgar est reparti au Valbise. Avec la complicité de quelques proches, il met en scène son empoisonnement, laisse la couronne à Banak Lenclume et s'éclipse pour chercher Gontelgrime. Pendant des décennies, lui et Drizzt fouillent les grottes du Nord sans succès. Drizzt, meurtri par la perte de ses amis, se bat avec une rage de plus en plus sombre.
 
 En 1451, Dahlia sert Szass Tam, qui veut dresser des Anneaux de Terreur, vastes cercles de mort. Enfant, elle a subi la violence du tieffelin Herzgo Alegni, chef shadovar au service de Nétheril. Devenue une combattante redoutable, elle comprend que la chute de la Tour des Arcanes de Luskan a affaibli une ancienne magie. Elle recrute le drow Jarlaxle et le nain Athrogate. Avec le vampire Dor'crae et la liche Valindra, elle suit les racines creuses de la tour jusqu'à Gontelgrime.
 
@@ -28,7 +28,7 @@ Vers 1462, l'Anneau grandit, nourri par les morts du volcan et des combats contr
 
 Sylora envoie Dahlia empêcher toute expédition. Mais celle-ci saisit la porte de sortie que Jarlaxle lui offre : une bague qui projette son image, lui permet de simuler sa capture et de déserter. Bruenor, Drizzt, Jarlaxle, Athrogate et Dahlia repartent ensemble. Sur le trône de Gontelgrime, Bruenor revit par les yeux d'un roi oublié le pacte conclu entre les nains et les magiciens de la tour. Il y apprend où poser les coupes et reçoit la force de ses dieux.
 
-Les poursuivants sont nombreux : salamandres au service de la bête, fanatiques ashmadaï, et Valindra, qui fait apparaître un diantrefosse. Des nains du Valbise et de Mirabar, guidés par les fantômes, arrivent en renfort, avec eux le vieux guerroyeur Gaspard Pointepique. Bruenor terrasse le démon, au prix de blessures mortelles. Gaspard l'aide à rejoindre le levier, puis Dor'crae tue le guerroyeur. Dahlia blesse le vampire, qui est anéanti par le retour des eaux. La cage est refermée.
+Les poursuivants sont nombreux : salamandres au service de la bête, fanatiques ashmadaï, et Valindra, qui fait apparaître un diantrefosse. Des nains du Valbise et de Mirabar, guidés par les fantômes, arrivent en renfort, avec eux le vieux guerroyeur Gaspard Pointepique. Bruenor terrasse le démon, au prix de blessures mortelles. Dor'crae égorge Gaspard, qui trouve pourtant la force d'aider son roi à actionner le levier avant d'expirer. Dahlia blesse le vampire, qui est anéanti par le retour des eaux. La cage est refermée.
 
 Bruenor meurt apaisé et repose à Gontelgrime auprès de Gaspard. Il s'éveille dans une forêt printanière où l'attendent Régis, Wulfgar et Catti-Brie. Jarlaxle et Athrogate, que tous croient perdus, ont survécu dans une bulle magique. Drizzt, désormais seul, accepte de suivre Dahlia pour aller tuer Sylora.
 

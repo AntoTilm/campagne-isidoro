@@ -94,7 +94,7 @@ Une fontaine surgie de la mer y dépose la couronne des Sélénæ. Finellen, vie
 
 ## Pour la campagne
 
-- Le lien est faible. Les Sélénæ sont loin du Lac de Vapeur. Ni Alcatar, ni Velsharoon, ni Lathandre, ni l'Ombre n'apparaissent. Les seuls ponts sont l’armée de morts-vivants, un mage de Thay et des assassins formés au Calimshan.
+- Le lien est faible. Les Sélénæ sont loin du Lac de Vapeur. Ni Alcatar, ni Velsharoon, ni Lathandre, ni l'Ombre n'apparaissent. Les seuls ponts sont l'armée de morts-vivants, un mage de Thay et des assassins formés au Calimshan.
 - **Le cœur de Kazgoroth** fait un bon modèle d'artefact nécromantique : une petite pierre tiède qui corrompt son porteur et multiplie les morts animés. Il peut inspirer un phylactère ou un instrument d'Alcatar.
 - **La terre qui meurt** sous les pas de l'armée morte aide à pister une horde : arbres gelés, eaux puantes, poissons flottants, animaux en fuite.
 - **Alexei** donne un PNJ d'allié douteux : magicien de Thay mutilé, avide de vengeance, qui aide les héros tant que cela le sert.

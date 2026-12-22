@@ -61,7 +61,7 @@ Jarlaxle les attend plus loin. Il reprend le masque, rend à Drizzt le pendentif
 - **Lunargent** (vallée de la Rauvin) : cité tolérante d'Alustriel, avec son pont de Lune.
 - **Bosquet de Montolio** (surface) : ancienne demeure du rôdeur aveugle, veillée par une licorne.
 - **Blingdenpierre** (Outreterre, à environ 70 km à l'ouest de Menzoberranzan) : cité des svirfnebelins, avec avant-postes, maisons de pierre brute et invocateurs d'élémentaires.
-- **Menzoberranzan** (Outreterre) : cité drow d'environ vingt mille habitants. On y voit l'horloge de Narbondel, le gouffre de Griffe-Gorge et le plateau des nobles, Qu'ellarz'orl.
+- **Menzoberranzan** (Outreterre) : cité drow qui compte quelque vingt mille combattants aguerris. On y voit l'horloge de Narbondel, le gouffre de Griffe-Gorge et le plateau des nobles, Qu'ellarz'orl.
 - **Tier Breche** : l'Académie, avec Melee-Magthere (guerriers), Sorcere (mages) et Arach-Tinilith (prêtresses).
 - **Donigarten** : lac à l'est de la cité, avec l'île des rothés, où des esclaves gardent le bétail.
 - **Domaine Baenre** : clôture en toile d'araignée, grande chapelle à dôme, minotaures de garde, cachots et passerelles entre les stalactites.

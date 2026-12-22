@@ -37,7 +37,7 @@ Les zombies retournent à la mer. Klosk n'est pas vraiment détruit : le Cercle 
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
 | Haarn ChêneBrillant | Demi-elfe, druide de Silvanus, Enclave d'Émeraude | Tue FourrurePierre, découvre la ville, vainc Klosk. Survit. |
-| Druz Talimsir | Humaine, mercenaire née à Suzail, vétérane de la guerre sérôsienne | Accompagne Haarn, tue Allis. Devient son amante. |
+| Druz Talimsir | Humaine, mercenaire qui a grandi à Suzail, vétérane de la guerre sérôsienne | Accompagne Haarn, tue Allis. Devient son amante. |
 | Borran Klosk | Mohrg, ancien mage guerrier et meurtrier exécuté, champion de Malar | Libéré, lève une armée de noyés. Décapité et enfermé, non anéanti. |
 | Allis | Araignée-garou, servante de Malar | Guide Klosk pour le compte de nécromanciens. Meurt. |
 | Grand-Pied | Grand ours brun, compagnon de Haarn | Combat à ses côtés. Pétrifié et tenu pour mort, il se relève. |

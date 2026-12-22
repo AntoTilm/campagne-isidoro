@@ -8,7 +8,7 @@ auteur: Elaine Cunningham
 titre-vo: Tangled Webs
 periode: après le Temps des Troubles et l'invasion tuigane, année non donnée dans le roman (1361 CV, hors du roman, à confirmer)
 regions: Port-au-Crâne, côte des Épées, mer des Glaces Mouvantes, îles Sélénæ, Ruathym, Luskan, Ascarle et les Roches Pourpres, Menzoberranzan
-resume: La sorcière drow Liriel Baenre et le berseker rashemi Fyodor gagnent l'île de Ruathym pour y graver une rune, et découvrent un complot sous-marin qui mêle Luskan, la Société Kraken et une prêtresse drow revancharde.
+resume: La sorcière drow Liriel Baenre et le berserker rashemi Fyodor gagnent l'île de Ruathym pour y graver une rune, et découvrent un complot sous-marin qui mêle Luskan, la Société Kraken et une prêtresse drow revancharde.
 lien-campagne: faible
 ---
 
@@ -28,7 +28,7 @@ Ruathym va mal. Des pêcheurs se noient, des enfants disparaissent, et Thorfinn,
 
 Elle grave sa rune sur un chêne sacré, avec Fyodor devenu son amant. Les cauchemars du guerrier cessent, mais le contrôle de ses fureurs passe désormais à Liriel. Pendant ce temps, à Holgerstead, Fyodor s'est changé en ours et a sauvé le village. Le traître est Dagmar, fille du chamane. Sa jumelle Ygraine, que tous croient morte, est otage à Ascarle. Dagmar a tué son fiancé, drogué la bière et semé des algues noyeuses. Elle espère aussi régner sur l'île conquise. Son contact, Sittl, est un malenti : un sahuagin né sous l'apparence d'un elfe. Ibn, le second hargneux de Hrolf, que Liriel soupçonnait, devient son allié.
 
-Vestress propose à Liriel le gouvernement de Ruathym si elle ouvre un portail à ses troupes. La Drow détruit l'esprit mort-vivant qui le gardait et fait passer les elfes des mers et les tritons, qui libèrent les esclaves. Un avatar à sa propre image expédie Shakti dans les Abysses, et Vestress reste paralysée. Ygraine étrangle Sittl. Liriel fait exploser Iskor, l'esprit des eaux, puis ferme le portail. En mer, les guerriers de Ruathym retrouvent le don de se changer en loups. Dagmar, vaincue, se poignarde. Rethnor s'enfuit à la nage.
+Vestress propose à Liriel le gouvernement de Ruathym si elle ouvre un portail à ses troupes. Avec l'aide de Lloth, la Drow précipite dans les Abysses l'esprit mort-vivant qui le gardait et fait passer les elfes des mers et les tritons, qui libèrent les esclaves. Un avatar à sa propre image expédie Shakti dans les Abysses, et Vestress reste paralysée. Ygraine étrangle Sittl. Liriel fait exploser Iskor, l'esprit des eaux, puis ferme le portail. En mer, les guerriers de Ruathym retrouvent le don de se changer en loups. Dagmar, vaincue, se poignarde. Rethnor s'enfuit à la nage.
 
 Lloth, à travers sa prêtresse, veut maintenant la mort de Fyodor. Celui-ci quitte son corps sous la forme d'un corbeau pour l'arracher à la déesse. Liriel rompt son pacte et jette son médaillon. Elle rappelle l'âme de Fyodor avec l'amulette et une danse où brille la lumière d'Eilistraee. Le couple, délivré de toute contrainte, repart vers Eau Profonde puis Rashemen, avec la tapisserie de l'illithide à défaire.
 
@@ -37,7 +37,7 @@ Lloth, à travers sa prêtresse, veut maintenant la mort de Fyodor. Celui-ci qui
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
 | Liriel Baenre | Drow, sorcière, novice de Lloth | Grave sa rune, devient prêtresse de Lloth puis la renie. Repart avec Fyodor. |
-| Fyodor de Rashemen | Humain, guerrier berseker, don de double vue | Devient métamorphe et chef intérimaire de Holgerstead. Meurt presque, revient. |
+| Fyodor de Rashemen | Humain, guerrier berserker, don de double vue | Devient métamorphe et chef intérimaire de Holgerstead. Meurt presque, revient. |
 | Hrolf l'insoumis | Capitaine pirate de Ruathym | Père de substitution de Liriel. Meurt noyé. |
 | Xzorsh | Elfe aquatique, patrouilleur | Protège Hrolf, rêve d'apprendre la magie. Mène l'assaut sur Ascarle. |
 | Sittl | Malenti au service d'Ascarle | Passe pour le frère d'armes de Xzorsh. Étranglé par Ygraine. |
@@ -71,7 +71,7 @@ Lloth, à travers sa prêtresse, veut maintenant la mort de Fyodor. Celui-ci qui
 
 ## Factions, dieux et magie
 
-- **Société Kraken** : réseau d'espions et d'assassins qui vend, vole et fabrique de l'information. Il emploie un doppleganger et un faussaire. Son emblème est un poulpe. Au-dessus de la régente existent de « véritables maîtres ».
+- **Société Kraken** : réseau d'espions et d'assassins qui vend, vole et fabrique de l'information. Il emploie un doppelganger et un faussaire. Son emblème est un poulpe. Au-dessus de la régente existent de « véritables maîtres ».
 - **Lloth (Lolth)** : répond aux prières désespérées et se paie en sang. Ses prêtresses doivent renoncer à tout attachement.
 - **Eilistraee** : la Vierge Noire, honorée par la danse et le chant. Sa faveur argente la chevelure de Liriel.
 - **Vhaeraun** : dieu des voleurs, rival caché de Lloth. Il offre à Shakti une coupe de clairevision.
@@ -95,7 +95,7 @@ Lloth, à travers sa prêtresse, veut maintenant la mort de Fyodor. Celui-ci qui
 ## Pour la campagne
 
 - Le lien est faible. Le roman ne touche ni le Lac de Vapeur, ni Lathandre, Velsharoon ou Alcatar. Les morts-vivants n'y font que des apparitions.
-- La Société Kraken fournit un modèle pour le Trône de Fer ou le Zhentarim : lettres modifiées en route, messager remplacé par un doppleganger, fausses preuves pour déclencher une guerre entre deux cités. Saelmur, Mintar ou Innarlith s'y prêtent bien.
+- La Société Kraken fournit un modèle pour le Trône de Fer ou le Zhentarim : lettres modifiées en route, messager remplacé par un doppelganger, fausses preuves pour déclencher une guerre entre deux cités. Saelmur, Mintar ou Innarlith s'y prêtent bien.
 - La tapisserie d'âmes peut inspirer un réceptacle d'Alcatar ou un sanctuaire de Velsharoon. Vestress envisage d'ailleurs d'y enfermer Liriel en liche captive. Isidoro aurait à libérer les prisonniers avant de détruire l'ouvrage.
 - L'esprit hurleur drow d'Inthar fait un bon gardien de portail. Le roman le juge très difficile à repousser sans un prêtre puissant ou un sort adapté.
 - Idées de scénario : un raid précédé d'une bière droguée ; un otage qui force un proche à trahir ; un allié aquatique qui est en fait un malenti, utile sur le Lac de Vapeur.

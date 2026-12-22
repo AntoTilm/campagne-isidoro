@@ -24,7 +24,7 @@ Sans Nom, qui s'appelle en fait Trouveur d'Éperon de Wiverne, s'évade avec Oli
 
 De son côté, Breck traque Grypht pour venger Kyre, qu'il aimait. Alias l'accompagne avec Chair-à-dragon. Zhara, épouse d'Akabar et prêtresse de Tymora, les suit en secret. Elle est l'un des douze clones d'Alias créés par le démon Phactis, ce qu'Alias supporte très mal. La vérité sur Kyre finit par s'imposer. Alias découvre aussi qu'elle possède le « Chant de l'Âme » saurial : ses transes reflètent ce que ressent tout le peuple esclave. C'est pour cela que ses chansons tournaient depuis le printemps à la mort et à la pourriture.
 
-Les compagnons délivrent Trouveur et Olive, puis gagnent la Vallée Perdue, près de l'Anauroch. Trois cents saurials y achèvent le corps de Moandre, une colline de végétaux en décomposition. Le froid endort les saurials sans les tuer et abîme les lianes du dieu. L'éclat de glace enchantée enfermé dans la Pierre pourrait donc tout changer. Trouveur refuse de la détruire. Sommé par Alias de tout dire, il avoue un vieux mensonge : Flattery n'était pas un échec. Le barde l'avait battu, la créature avait tué un apprenti et blessé une apprentie, et il avait maquillé l'affaire.
+Les compagnons délivrent Trouveur et Olive, puis gagnent la Vallée Perdue, près de l'Anauroch. Trois cents saurials y achèvent le corps de Moandre, une colline de végétaux en décomposition. Le froid endort les saurials sans les tuer et abîme les lianes du dieu. L'éclat de glace enchantée enfermé dans la Pierre pourrait donc tout changer. Trouveur refuse de la détruire. Sommé par Alias de tout dire, il avoue un vieux mensonge : Flattery n'était pas un échec. Le barde avait maltraité sa créature, qui avait fini par tuer un apprenti et blessé une apprentie, et il avait maquillé l'affaire.
 
 Chair-à-dragon tombe dans le piège de Coral, son ancienne aimée, devenue la grande prêtresse de Moandre. Ses amis le libèrent et incendient la vallée pour pousser les esclaves vers des sorts de glace. On découvre que la « graine » dont le dieu a besoin se cache dans le sang d'Akabar. Coral l'en extrait et le mage est englouti. Le paladin doit la décapiter pour sauver Alias. Le dieu s'anime et se met en marche.
 
@@ -78,7 +78,7 @@ Moandre a cessé d'exister. Elminster revient avec les apprentis de Grypht, et l
 ## Chronologie
 
 - Environ 200 ans avant le roman : affaire Flattery, procès et exil de Sans Nom.
-- L'année précédente : Akabar et ses compagnons détruisent un corps de Moandre près de Port-Ponant ; Phactis est tué.
+- Environ deux ans plus tôt : Akabar et ses compagnons détruisent un corps de Moandre près de Port-Ponant ; Phactis est tué.
 - L'été précédent : les dieux foulent les Royaumes, des sorts défaillent.
 - Au printemps : Alias se met à chanter des Chants de l'Âme ; Akabar commence à rêver.
 - Pendant le roman (quelques jours) : procès, fuites, Vallée Perdue, mort de Moandre.

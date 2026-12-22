@@ -6,7 +6,7 @@ serie: La légende de Drizzt
 tome: V
 auteur: R. A. Salvatore
 titre-vo: Streams of Silver
-periode: Un printemps et un été, année non donnée dans le roman (vers 1356 CV, hors du roman, à confirmer)
+periode: Un printemps et un été, année non donnée dans le roman (vers 1357 CV, hors du roman, à confirmer)
 regions: Valbise, Luskan, Longueselle, Nesme, landes Éternelles, Lunargent, fort du Héraut, Castelmithral, plan des Ombres
 resume: Le nain Bruenor part avec Drizzt, Wulfgar et Régis à la recherche de Castelmithral, la patrie perdue de son clan, tandis que l'assassin Entreri et des mages de Luskan les traquent jusqu'aux forges tenues par un dragon des ombres.
 lien-campagne: faible
@@ -65,7 +65,7 @@ Entreri trahit alors Drizzt. Il enlève Régis, s'empare du rubis et de la figur
 - **Vallée du Gardien** : canyon planté de monolithes plus anciens que les nains, avec un escalier invisible taillé dans la falaise et la porte secrète des mines.
 - **Castelmithral (Mithral Hall)** : un niveau supérieur labyrinthique et piégé, avec deux séries de dix portes à barre, la Salle de Dumathoïn, les salles des Assemblées. Plus bas, la cité taillée en gradins autour d'un gouffre et ses forges.
 - **Défilé de Garumn** : canyon souterrain franchi par un pont que les duergars peuvent faire tomber, rebaptisé Ravin d'Ombreflet.
-- **Citadelle d'Adbar et Sundabar** : bastion nain du roi Harbromm et ville où vit un ami nain d'Alustriel, Helm.
+- **Citadelle d'Adbar et Sundabar** : bastion nain du roi Harbromm et ville que dirige Helm, dit l'Ami-des-Nains.
 
 ## Factions, dieux et magie
 
@@ -85,11 +85,11 @@ Entreri trahit alors Drizzt. Il enlève Régis, s'empare du rubis et de la figur
 ## Chronologie
 
 - Environ deux siècles avant le récit : Ombreflet, passé du plan des Ombres par un portail ouvert à force de creuser trop profond, chasse le clan Marteaudeguerre avec les duergars. Le roi Garumn et son fils Bangor meurent.
-- L'hiver précédent : Akar Kessell et son armée de gobelins sont vaincus aux Dix-Cités.
+- L'année précédente, avant l'hiver : Akar Kessell et son armée de monstres sont vaincus aux Dix-Cités.
 - Au printemps : départ des compagnons ; Entreri arrive à Bryn Shander.
 - Vers le milieu de l'été : fort du Héraut, puis Castelmithral et mort du dragon.
 - Au printemps suivant (projet) : reconquête des salles par le clan et ses alliés.
-- **Par rapport à 1373 CV** : le roman ne donne aucune année ; il se déroule vers 1356 CV (hors du roman, à confirmer), soit plus de quinze ans avant la campagne et avant le Temps des Troubles. En 1373, Bruenor n'est pas mort : il a repris Castelmithral et y règne (hors du roman, à confirmer). Ombreflet a été détruit. Alustriel n'est plus à la tête de la seule Lunargent mais d'une alliance du Nord (hors du roman, à confirmer).
+- **Par rapport à 1373 CV** : le roman ne donne aucune année ; il se déroule vers 1357 CV, au printemps qui suit le tome IV (hors du roman, à confirmer), soit une quinzaine d'années avant la campagne et avant le Temps des Troubles. En 1373, Bruenor n'est pas mort : il a repris Castelmithral et y règne (hors du roman, à confirmer). Ombreflet a été détruit. Alustriel n'est plus à la tête de la seule Lunargent mais d'une alliance du Nord (hors du roman, à confirmer).
 
 ## Pour la campagne
 

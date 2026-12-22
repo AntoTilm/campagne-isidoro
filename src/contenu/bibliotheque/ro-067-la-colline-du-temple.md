@@ -28,7 +28,7 @@ Le Culte évacue le paquet de nuit et tombe dans une embuscade des hommes de Xil
 
 Azlar, sa main recousue par nécromancie, offre à Corin une fiole qui peut ranimer son amie, avec une carte des tunnels menant à Xiliath. La carte est un piège : le mage veut se servir de lui comme appât. Fendel, ancien cambrioleur, connaît un second réseau creusé sous le premier. Il donne à Corin la prothèse achevée et une seconde épée. Après des pièges et un monstre aux cent bouches, ils atteignent la grotte des victimes. Azlar y perce son propre passage, Graal accourt et la bataille devient générale. Corin verse la fiole sur la statue et Lhasha revient à la vie.
 
-Xiliath se montre alors : c'est un tyrannœil. Il disperse les combattants, anéantit la Méduse libérée et tue Azlar. Séparé de ses amis dans les tunnels, Corin affronte Graal une dernière fois. L'épée maudite se brise sur la prothèse, et la voûte s'effondre sur l'orog. Corin, rongé par la malédiction, est mourant. Le grand prêtre de Gond ne peut rien. Fendel, ancien Ménestrel, implore Vaerana Hawklyn. Elle fait lever le contrat des Masques sur Lhasha, à condition que celle-ci ne vole plus jamais. Deux inconnus arrivés par un portail sauvent Corin.
+Xiliath se montre alors : c'est un tyrannœil. Il disperse les combattants, anéantit la Méduse libérée et tue Azlar. Séparé de ses amis dans les tunnels, Corin affronte Graal une dernière fois. L'épée maudite se brise sur la prothèse, et la voûte s'effondre sur l'orog. Corin, rongé par la malédiction, est mourant. Le grand Artificier de Gond ne peut rien. Fendel, ancien Ménestrel, implore Vaerana Hawklyn. Elle fait lever le contrat des Masques sur Lhasha, à condition que celle-ci ne vole plus jamais. Deux inconnus arrivés par un portail sauvent Corin.
 
 Environ deux mois plus tard, Corin et Lhasha ont refondé les Boucliers Blancs. La compagnie protège les biens de riches clients et prospère. Fendel sait que ce succès doit beaucoup aux recommandations discrètes de Vaerana.
 
@@ -85,7 +85,7 @@ Environ deux mois plus tard, Corin et Lhasha ont refondé les Boucliers Blancs. 
 - Alturiak 1372 CV : rencontre de Corin et Lhasha à la foire.
 - Une dizaine de jours plus tard : Azlar est signalé à Elversult.
 - Environ un mois après la rencontre : tueurs des Masques, casse de l'entrepôt, embuscade, bataille souterraine.
-- Près de deux mois après la rencontre : les nouveaux Boucliers Blancs sont en activité.
+- Près de deux mois après la remise de la prothèse : les nouveaux Boucliers Blancs sont en activité.
 - **Par rapport à 1373 CV** : les faits précèdent la campagne d'environ un an. Yanseldara et Vaerana Hawklyn tiennent Elversult. Corin, Lhasha et Fendel sont vivants. Azlar et la Méduse sont détruits. Le roman ne dit pas ce que devient Xiliath.
 
 ## Pour la campagne

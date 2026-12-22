@@ -87,7 +87,7 @@ Au printemps, un jeune messager Ménestrel la retrouve. Oragie Maindargent sugg�
 
 - Lien faible : l'action se déroule très loin du Lac de Vapeur, sans liche, mort-vivant, Ombre ni ennemi de la campagne. Lathandre et Amaunator sont absents.
 - La pierre-clé est une bonne accroche : un ennemi qui la retrouve parmi les artefacts de Jazrac peut rouvrir la faille. Le sceau n'a jamais reçu ses derniers sorts.
-- La faille élémentaire et son sceau à cinq gemmes peuvent servir de modèle pour une intrigue autour des titans Calim et Memnon.
+- La faille élémentale et son sceau à cinq gemmes peuvent servir de modèle pour une intrigue autour des titans Calim et Memnon.
 - Vilheim offre un miroir à Isidoro : un prêtre-guerrier pour qui le silence de son dieu fut aussi une libération.
 - Tymora, chère aux Lames de Tymora, est très présente ; la chance y répond au geste le plus désespéré.
 - Krocte est un PNJ réutilisable : chamane sans tribu, rusé, lié par sa parole. Martine peut servir de contact Ménestrel, du côté de Mulmaster.

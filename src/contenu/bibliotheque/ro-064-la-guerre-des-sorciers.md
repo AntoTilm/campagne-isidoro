@@ -48,7 +48,7 @@ Zalathorn brise alors une petite gemme rouge, premier essai du pacte qui le liai
 | Dhamari Exchelsor | Sorcier médiocre, faiseur de philtres | Ancien époux forcé de Keturah, empoisonneur. Tué. |
 | Procopio Septus | Devin, maire d'Halarahh | Prétendant au trône, compromis avec Kiva. Poignardé par elle. |
 | Themo | Jordain libéré de ses vœux, colosse | Aide à reprendre la milice au palais. |
-| Iago | Jordain | Écartelé par le laraken à Nath. |
+| Iago | Jordain | Écartelé par le laraken dans le Nath. |
 | Rhodea Flammecrin | Sorcière de guerre, championne du roi | Meurt dans l'incendie de la salle des monnaies. Sa fille Thalia est assassinée par Dhamari. |
 | Sinestra Belajoon | Ancienne servante de Keturah, amie de Tzigone | Tuée par un sort de silence, que Tzigone attribue à Dhamari. |
 | Uriah Belajoon | Vieux sorcier, veuf de Sinestra | Manipulé, meurt en voulant tuer Basel. |

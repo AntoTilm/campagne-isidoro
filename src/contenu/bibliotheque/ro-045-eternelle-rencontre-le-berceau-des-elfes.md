@@ -91,7 +91,7 @@ En Arvandor, Amlaruil retrouve Zaor et Ilyrana. Elle piège Lloth et Malar en le
 - 1367-1368 CV : Danilo recueille les témoignages.
 - 1369 CV : Kymil s'évade, Lamruil part à sa recherche.
 - 1371 CV : invasion de l'île et retour d'Amlaruil.
-- **Par rapport à 1373 CV** : le livre s'achève environ deux ans avant la campagne. Amlaruil règne sur une île affaiblie. Zaor et Ilyrana sont en Arvandor. Lamruil et Maura sont destinés à un royaume secret du grand nord. Le roman ne dit pas la fin de Kymil. Khelben et Laeral sont vivants, et Danilo Thann étudie à Sylverymoon fin 1371.
+- **Par rapport à 1373 CV** : le livre s'achève environ deux ans avant la campagne. Amlaruil règne sur une île affaiblie. Zaor et Ilyrana sont en Arvandor. Lamruil et Maura sont destinés à un royaume secret du grand nord. Le roman ne dit pas la fin de Kymil. Khelben et Laeral sont vivants, et Danilo Thann étudie à Silverymoon fin 1371.
 
 ## Pour la campagne
 

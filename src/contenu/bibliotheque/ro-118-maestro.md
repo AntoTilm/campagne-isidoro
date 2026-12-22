@@ -46,7 +46,7 @@ Yvonnel veut pourtant briser son héros. Elle le met au supplice et exige qu'il 
 | Quenthel Baenre | Mère matrone | Matrone de façade, soumise à Yvonnel |
 | Tiago Baenre Do'Urden | Maître d'armes | Porte Vidrinath et Orbbcress ; tué par Drizzt |
 | K'yorl Odran | Psionique de la maison disparue Oblodra | Outil d'Yvonnel, meurt face au démon |
-| Kimmuriel Oblodra | Psionique, lieutenant de Jarlaxle | Vit auprès des illithids et aide à la fin |
+| Kimmuriel Oblodra | Psionique, codirigeant de Bregan D'aerthe avec Jarlaxle | Vit auprès des illithids et aide à la fin |
 | Zhindia Melarn | Matrone fanatique | Crée des driders, complote, échappe à Drizzt |
 | Kiriy Xorlarrin | Prêtresse ambitieuse | Veut Do'Urden ; décapitée par Entreri |
 | Saribel Do'Urden | Épouse de Tiago | Convoite elle aussi la direction de la maison |
@@ -75,7 +75,7 @@ Yvonnel veut pourtant briser son héros. Elle le met au supplice et exige qu'il 
 - **Primordial** : être du feu retenu par des élémentaires de l'eau. Il a jadis fait « pousser » la tour des Arcanes.
 - **Psioniques et illithids** : l'esprit collectif des flagelleurs mentaux peut retenir une énergie immense.
 - **Bijoux-phylactères** : les Melarn y enferment l'essence de démons vaincus. Les Hunzrin doivent les vendre aux nobles de la surface pour corrompre leurs pensées.
-- **Griffe de Charon** : épée à lame rouge qui commande les morts-vivants liés à elle et soutient la vie d'Entreri.
+- **Griffe de Charon** : épée à lame rouge douée de volonté, à laquelle la longue vie d'Entreri serait liée.
 - **Taulmaril** : l'arc de Drizzt, désormais caché dans une boucle de ceinture.
 - **Vidrinath et Orbbcress** : épée et bouclier de Tiago, pris ensuite par Drizzt.
 - **Bregan D'aerthe** : compagnie mercenaire drow de Jarlaxle.
@@ -83,7 +83,7 @@ Yvonnel veut pourtant briser son héros. Elle le met au supplice et exige qu'il 
 ## Chronologie
 
 - Peu avant le récit : Gromph invoque Démogorgon ; le Faerzress se brise.
-- Hiver 1487 CV : la dépouille de Pwent rentre à Gontelgrime ; le chantier de Luskan s'organise.
+- Hiver 1487 CV : la dépouille de Gaspard Pointepique rentre à Gontelgrime ; le chantier de Luskan s'organise.
 - Ensuite : expédition à Menzoberranzan, combats chez les Melarn et les Do'Urden, mort de Tiago.
 - Fin : chute de Démogorgon, libération des prisonniers ; environ dix jours plus tard, Gromph attend le retour de Jarlaxle à Luskan.
 - **Par rapport à 1373 CV** : le roman se passe 114 ans après la campagne. Il évoque la mort de Mystra, la Fracture et la chute de Pénombre, qui sont donc à venir pour les héros. En 1373, la tour des Arcanes est encore debout et Gromph sert d'archimage à Menzoberranzan (hors du roman, à confirmer).

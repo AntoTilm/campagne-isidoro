@@ -6,7 +6,7 @@ serie: Les héros de Phlan
 tome: I
 auteur: James M. Ward et Jane Cooper Hong
 titre-vo: Pool of Radiance
-periode: année non donnée dans le roman ; vers 1357 CV, avant le Temps des Troubles (hors du roman, à confirmer)
+periode: année non donnée dans le roman ; avant le Temps des Troubles, vers 1357 CV selon le canon publié ou vers 1340 CV d'après les durées des tomes II et III (hors du roman, à confirmer)
 regions: Phlan, Mer de Lune, fleuve Stojanow, île de l'Épine, Cormyr
 resume: Une magicienne, un prêtre de Tyr et un ranger-voleur aident à reconquérir Phlan en ruine, et remontent jusqu'au Seigneur des Ruines, une entité voleuse de corps qui tire sa puissance d'une fontaine corrompue.
 lien-campagne: faible
@@ -86,7 +86,7 @@ Tyranthraxus s'empare aussitôt de Cadorna, plonge dans la Fontaine, en absorbe 
 - Un an avant : Tempête est assassinée à Eauprofonde.
 - Début du récit : mort de Denlor et de Ranthor, massacre des prêtres de Tyr au cimetière.
 - Trois semaines plus tard environ : retour à Valhingen, puis chute du dragon.
-- **Par rapport à 1373 CV** : le roman ne donne aucune année. S'il se situe vers 1357 CV (hors du roman, à confirmer), il précède la campagne d'environ seize ans. Tyr est toujours le dieu invoqué par ses prêtres à Phlan. Tyranthraxus n'est pas détruit. La suite de la trilogie peut avoir changé le sort de la ville et des héros : ce tome n'en dit rien.
+- **Par rapport à 1373 CV** : le roman ne donne aucune année. S'il se situe vers 1357 CV (hors du roman, à confirmer), il précède la campagne d'environ seize ans. Cette date s'accorde mal avec la suite : le tome II se passe dix ans plus tard, et le tome III vingt-deux ans après le II et treize ans après le Temps des Troubles, ce qui placerait ce tome vers 1340 CV. Au MJ de trancher. Tyr est toujours le dieu invoqué par ses prêtres à Phlan. Tyranthraxus n'est pas détruit. La suite de la trilogie peut avoir changé le sort de la ville et des héros : ce tome n'en dit rien.
 
 ## Pour la campagne
 

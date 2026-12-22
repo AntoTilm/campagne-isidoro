@@ -73,7 +73,7 @@ Wulfgar retourne en secret à Luskan demander pardon à Arumn, à Josi et à Del
 - **Pierre de magie morte** : relique du Temps des Troubles, qui dissipe la magie autour d'elle. Glissée dans une poche, elle déjoue les protections d'un garde du corps.
 - **Poison magique** : préparation qullane sur une griffe de chat. Elle résiste aux sorts et aux antidotes ; seuls des soins répétés de nombreux prêtres en viennent à bout.
 - **Crocs de l'égide** : marteau de guerre forgé par Bruenor, qui revient à l'appel de son porteur, sauf s'il est trop loin.
-- **Errtu** : démon qui a tenu Wulfgar captif six ans dans les Abysses. Ses succubes ont engendré des démons avec sa semence.
+- **Errtu** : démon qui a tenu Wulfgar captif des années dans les Abysses. Ses succubes ont engendré des démons avec sa semence.
 - **Bregan D'aerthe** : compagnie de mercenaires drows de Jarlaxle, qui veut un représentant à Luskan.
 
 ## Chronologie

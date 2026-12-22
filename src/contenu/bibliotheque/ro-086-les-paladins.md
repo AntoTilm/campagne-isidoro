@@ -36,7 +36,7 @@ Au moment de passer, Aleena annonce qu'elle reste. Elle charge Noph, désormais 
 
 | Nom | Qui | Dans ce livre |
 | --- | --- | --- |
-| Noph (Kastonoph) Nesher | Jeune noble, porteur puis quêteur | Apprend la guerre et le deuil, sauve ses compagnons par ses provocations, passe le portail. |
+| Noph (Kastonoph) Nesher | Jeune noble, porteur puis compagnon de quête | Apprend la guerre et le deuil, sauve ses compagnons par ses provocations, passe le portail. |
 | Miltiades | Paladin de Tyr de Phlan, né il y a plus d'un millénaire, ancien mort-vivant | Chef rigide de la quête, époux de la magicienne Evaine. Part pour le Plein Est. |
 | Kern | Paladin de Tyr aux cheveux roux, anti-magique | Porte le pendentif, enthousiaste et impulsif. Part pour le Plein Est. |
 | Aleena Paladinstar | Magicienne, fille de Piergeiron | Guide la troupe sous la montagne, puis reste et détruit le portail. |

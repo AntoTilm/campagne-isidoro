@@ -40,7 +40,7 @@ Asmodée s'apprête à tuer la magicienne. Sur l'ordre de Mystra, Halaster le fr
 | Asmodée | Seigneur de Nessus, maître des Enfers | Lâche ses armées, puis oublie sa vengeance. |
 | Mirt | Ancien mercenaire « le Loup », usurier, Seigneur caché d'Eauprofonde | Héros de plusieurs souvenirs ; va chercher Halaster. |
 | Asper | Fille adoptive de Mirt, bretteuse | Enquête avec lui sur le tueur masqué et tente de le retenir de partir. |
-| Oragie Maindargent | Barde de Valombre, Ménestrel, Sœur | Cherche Elminster en 1358 ; transpercée par le tueur, sauvée par lui. |
+| Oragie Maindargent | Barde de Valombre, Ménestrel, Sœur | Cherche Elminster en 1358 ; transpercée par le tueur masqué, sauvée par Elminster. |
 | Syluné | Spectre, sœur d'Oragie | Aide aux recherches dans les souvenirs. |
 | Khelben Arunsun et Laeral | Seigneur mage d'Eauprofonde et sa compagne | Sentent la détresse de la magie ; Khelben combat à la fin. |
 | Vangerdahast | Magicien royal du Cormyr, ancien élève d'Elminster | Entrevoit le supplice de son maître ; appelé en Aglarond au dénouement. |

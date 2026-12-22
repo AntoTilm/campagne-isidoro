@@ -42,7 +42,7 @@ Jarlaxle brûle le livre et y trouve un second joyau, en forme de crâne de drag
 | Olgerkhan | Demi-orque, guerrier de Palischuk | Partage le mal d'Arrayan par l'anneau. Survit, jambe brisée. |
 | Ellery Tueurdedragons | Commandante héliotrope, parente du roi Gareth, à la hache | Liée en secret à la Citadelle, pas encore paladine. Meurt de la dague d'Entreri. |
 | Canthan Dolittle | Sorcier de la Citadelle des Assassins | Convoite le livre et le château. Tué par Entreri. |
-| Athrogate | Nain, maître de deux fléaux à boule magiques, bavard en rimes | Homme de la Citadelle, puis allié du duo. Survit. |
+| Athrogate | Nain, maître de deux morgensterns magiques, bavard en rimes | Homme de la Citadelle, puis allié du duo. Survit. |
 | Mariabronne le Vagabond | Rôdeur légendaire de Vaasie | Guide l'expédition, meurt dans le donjon. |
 | Pratcus Poilraide | Nain, prêtre de Moradin | Soigneur de la troupe, meurt transpercé par un piège. |
 | Calihye | Demi-elfe balafrée, chasseuse de primes | Perd sa compagne Parissus, avertit Entreri de la menace de Knellict, devient son amante. |
