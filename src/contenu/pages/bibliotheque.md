@@ -96,6 +96,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°39 — Le monde d'Ombre-Terre II — L'étreinte de l'araignée
+**[Lire la fiche complète →](bibliotheque/ro-039-l-etreinte-de-l-araignee.html)**
 
 *Tangled Webs (Starlight & Shadows, 2)* · Elaine Cunningham · cycle : Ombre-Terre (Liriel Baenre)
 
@@ -258,6 +259,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°66 — Séquence des cités I — Le nid des corbeaux
+**[Lire la fiche complète →](bibliotheque/ro-066-le-nid-des-corbeaux.html)**
 
 *The City of Ravens* · Richard Baker · cycle : Séquence des cités
 
@@ -275,6 +277,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°74 — La séquence des forbans I — Le bâton d'albâtre
+**[Lire la fiche complète →](bibliotheque/ro-074-le-baton-d-albatre.html)**
 
 *The Alabaster Staff (Rogues)* · Edward Bolme · cycle : Les forbans
 
@@ -292,6 +295,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°75 — La séquence des forbans II — Le Bouquet Noir
+**[Lire la fiche complète →](bibliotheque/ro-075-le-bouquet-noir.html)**
 
 *The Black Bouquet (Rogues)* · Richard Lee Byers · cycle : Les forbans
 
