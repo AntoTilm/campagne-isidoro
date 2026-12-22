@@ -216,6 +216,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°56 — Le chant de l'épée II — Le sang des ménestrels
+**[Lire la fiche complète →](bibliotheque/ro-056-le-sang-des-menestrels.html)**
 
 *Thornhold* · Elaine Cunningham · cycle : Arilyn et Danilo (4)
 
