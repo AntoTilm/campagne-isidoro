@@ -364,6 +364,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°91 — Double diamant VII — Alliances
+**[Lire la fiche complète →](bibliotheque/ro-091-alliances.html)**
 
 *Double Diamond Triangle Saga (7)* · David Cook et Peter Archer · cycle : Double diamant
 
@@ -381,6 +382,7 @@ Lien fort d'abord, puis lien moyen.
 
 ::: repli
 ## n°92 — Double diamant VIII — Trahisons
+**[Lire la fiche complète →](bibliotheque/ro-092-trahisons.html)**
 
 *Double Diamond Triangle Saga (8)* · Richard Baker · cycle : Double diamant
 
