@@ -13,10 +13,10 @@
     Object.keys(D.livres).map(function (c) { return [c, D.livres[c][0]]; }));
   var USAGES = Object.keys(D.usages);
   // Étiquettes « famille:clé », les mêmes que dans le reste du site
-  var FAMILLES = { ecole: 'École', branche: 'Branche', registre: 'Registre', domaine: 'Domaine', type: 'Type d’objet', emplacement: 'Emplacement', bonus: 'Bonus' };
+  var FAMILLES = { ecole: 'École', branche: 'Branche', registre: 'Registre', domaine: 'Domaine', type: 'Type d’objet', emplacement: 'Emplacement', bonus: 'Bonus', creature: 'Contre ou avec', intrigue: 'Intrigue', objet: 'Déjà dans l’histoire' };
   var ACCENTS = { necromancie: 'Nécromancie', evocation: 'Évocation', creation: 'Création', guerison: 'Guérison', teleportation: 'Téléportation', chimere: 'Chimère', electricite: 'Électricité', lumiere: 'Lumière', obscurite: 'Obscurité',
     vegetaux: 'Végétaux', propriete: 'Propriété d’arme ou d’armure', baton: 'Bâton', fleche: 'Flèche', tete: 'Tête', epaules: 'Épaules', saintete: 'Sainteté', resistance: 'Résistance', alteration: 'Altération', inne: 'Inné',
-    'armure-naturelle': 'Armure naturelle', merveilleux: 'Objet merveilleux' };
+    'armure-naturelle': 'Armure naturelle', 'mort-vivant': 'Morts-vivants', demon: 'Démons et diables', golem: 'Golems et créatures artificielles', tyrannoeil: 'Tyrannœil', phylacteres: 'Phylactères', 'eau-benite': 'Eau bénite', 'baguette-de-silence': 'Baguette de silence', 'baguette-de-soins': 'Baguette de soins',  merveilleux: 'Objet merveilleux' };
   function intitule(e) { var v = e.split(':')[1]; return ACCENTS[v] || (v.charAt(0).toUpperCase() + v.slice(1)).replace(/-/g, ' '); }
   var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'etiquette', 'idees', 'signets'];
   var etat = lire(), ouverts = {};
