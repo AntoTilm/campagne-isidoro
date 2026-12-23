@@ -1,6 +1,7 @@
 // Catalogue des objets et des sorts (La campagne → Objets et sorts).
 // Données : assets/js/catalogue-donnees.js, généré par src/build.mjs depuis src/contenu/catalogue/.
 // L'adresse garde les filtres : catalogue.html#mission=infiltration&max=500&genre=potion
+// Chaque entrée a son adresse (catalogue.html#fiche=invisibilite~MdJ) ; les signets sont gardés dans le navigateur.
 (function () {
   'use strict';
   var hote = document.getElementById('catalogue'), D = window.CATALOGUE;
@@ -11,7 +12,7 @@
   var LIVRES = [['', 'Tous les livres'], ['base', 'MdJ et GdM seulement'], ['35', 'Livres 3.5']].concat(
     Object.keys(D.livres).map(function (c) { return [c, D.livres[c][0]]; }));
   var USAGES = Object.keys(D.usages);
-  var CLES = ['mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'idees'];
+  var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'idees', 'signets'];
   var etat = lire(), ouverts = {};
 
   function lire() {
@@ -39,7 +40,12 @@
     return { sorte: 'sort', nom: s[0], niveaux: s[1], livre: s[2], page: s[3], usages: s[4], effet: s[5], nls: s[6], parchemin: s[7], divin: s[8], baguette: s[9], potion: s[10], comp: s[11],
       pretre: n ? +n[1] : null, niveau: Math.min.apply(null, s[1].match(/\d/g).map(Number)) };
   }));
+  var PAR_ID = {};
+  function clef(s) { return plat(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
   TOUT.forEach(function (x) {
+    var base = clef(x.nom) + '~' + x.livre, id = base, i = 2;
+    while (PAR_ID[id]) id = base + '-' + i++;
+    PAR_ID[x.id = id] = x;
     x.cherche = plat([x.nom, x.effet, x.niveaux || '', x.usages.map(function (u) { return D.usages[u]; }).join(' ')].join(' '));
     x.titre = plat(x.nom);
   });
@@ -51,8 +57,43 @@
     if (etat.genre === 'prepare') return x.comp || 0;
     return x.parchemin;
   }
+  // Signets : la liste des entrées gardées, propre à ce navigateur
+  var SIGNETS = {};
+  try { JSON.parse(localStorage.getItem('catalogue-signets') || '[]').forEach(function (i) { SIGNETS[i] = 1; }); } catch (err) { /* stockage indisponible */ }
+  function marquer(x) {
+    if (SIGNETS[x.id]) delete SIGNETS[x.id]; else SIGNETS[x.id] = 1;
+    try { localStorage.setItem('catalogue-signets', JSON.stringify(Object.keys(SIGNETS))); } catch (err) { /* stockage indisponible */ }
+  }
+
+  // Liens entre entrées : versions voisines d'un même nom, et sorts cités par un objet ou un autre sort
+  function racine(x) { return x.titre.replace(/ (i{1,3}|iv|v|vi{1,3}|ix)$/, '').replace(/ (de groupe|supreme|superieure?|mineure?|majeure?|partielle|renforcee)\b/g, '').trim(); }
+  var liens = null;
+  function relier() {
+    if (liens) return;
+    liens = { familles: {}, cite: {}, citePar: {} };
+    var sorts = {}, motifs = [];
+    TOUT.forEach(function (x) {
+      (liens.familles[racine(x)] = liens.familles[racine(x)] || []).push(x);
+      if (x.sorte === 'sort' && x.titre.length > 6 && !sorts[x.titre]) { sorts[x.titre] = x; motifs.push(x.titre); }
+    });
+    motifs.sort(function (a, b) { return b.length - a.length; });
+    var re = new RegExp('(^|[^a-z0-9])(' + motifs.map(function (m) { return m.replace(/[.*+?^${}()|[\]\\\/]/g, '\\$&'); }).join('|') + ')(?=$|[^a-z0-9])', 'g');
+    TOUT.forEach(function (x) {
+      var texte = plat((x.sorte === 'objet' ? x.nom + ' ; ' : '') + x.effet), m, vus = {};
+      re.lastIndex = 0;
+      while ((m = re.exec(texte))) {
+        var cible = sorts[m[2]];
+        if (cible === x || vus[cible.id]) continue;
+        vus[cible.id] = 1;
+        (liens.cite[x.id] = liens.cite[x.id] || []).push(cible);
+        (liens.citePar[cible.id] = liens.citePar[cible.id] || []).push(x);
+      }
+    });
+  }
+
   function garde(x) {
     var g = etat.genre;
+    if (etat.signets && !SIGNETS[x.id]) return false;
     if (g === 'objet' && x.sorte !== 'objet') return false;
     if (g && g !== 'objet') {
       if (x.sorte === 'objet') { if (g === 'prepare' || !new RegExp('^' + (g === 'potion' ? '(potion|huile|elixir|philtre|serum|onguent|baume)' : g)).test(x.titre)) return false; }
@@ -66,7 +107,7 @@
     }
     if (etat.idees && x.usages.indexOf('idee') < 0) return false;
     if (etat.usage) { if (x.usages.indexOf(etat.usage) < 0) return false; }
-    else if (x.usages.indexOf('mal') >= 0 && !etat.q && !etat.livre) return false;   // refusé par Lathandre : seulement si on le cherche
+    else if (x.usages.indexOf('mal') >= 0 && !etat.q && !etat.livre && !etat.signets) return false;   // refusé par Lathandre : seulement si on le cherche
     if (etat.q) { var mots = plat(etat.q).split(/\s+/).filter(Boolean); if (!mots.every(function (m) { return x.cherche.indexOf(m) >= 0; })) return false; }
     return true;
   }
@@ -81,7 +122,7 @@
 
   function carte(x) {
     var li = el('li', 'catalogue__entree'), tete = el('p', 'catalogue__tete');
-    tete.appendChild(el('b', 'catalogue__nom', x.nom));
+    var nom = el('a', 'catalogue__nom', x.nom); nom.href = '#fiche=' + encodeURIComponent(x.id); tete.appendChild(nom);
     if (x.sorte === 'objet') tete.appendChild(el('span', 'catalogue__prix', x.prix !== null ? po(x.prix) : x.texte.replace('bonus', 'propriété')));
     else tete.appendChild(el('span', 'catalogue__niveau', x.niveaux));
     li.appendChild(tete);
@@ -105,6 +146,12 @@
     if (x.usages.indexOf('idee') >= 0) bas.appendChild(el('span', 'catalogue__idee', 'On y pense moins'));
     if (x.usages.indexOf('mal') >= 0) bas.appendChild(el('span', 'catalogue__mal', 'Contraire à Lathandre'));
     li.appendChild(bas);
+    var pied = el('p', 'catalogue__etiquettes');
+    x.usages.forEach(function (u) { if (u === 'idee' || u === 'mal') return; var a = el('a', '', D.usages[u]); a.href = '#usage=' + u; pied.appendChild(a); });
+    var sg = el('button', 'catalogue__signet'); sg.type = 'button';
+    var dire = function () { sg.textContent = SIGNETS[x.id] ? '★ Gardé' : '☆ Garder'; sg.setAttribute('aria-pressed', String(!!SIGNETS[x.id])); };
+    sg.addEventListener('click', function () { marquer(x); dire(); }); dire(); pied.appendChild(sg);
+    li.appendChild(pied);
     return li;
   }
   function liste(l, cle, pas) {
@@ -119,11 +166,43 @@
     return frag;
   }
 
+  function voisins(titre, l, cle) {
+    if (!l || !l.length) return;
+    var s = el('section', 'catalogue__besoin'); s.dataset.cle = cle; s.appendChild(el('h2', '', titre));
+    s.appendChild(liste(l, cle, PAR_BESOIN)); resultats.appendChild(s);
+  }
+  function fiche(x) {
+    relier();
+    var retour = el('p'), a = el('a', '', '← Tout le catalogue'); a.href = '#'; retour.appendChild(a); resultats.appendChild(retour);
+    var ul = el('ul', 'catalogue__liste catalogue__liste--fiche'); ul.appendChild(carte(x)); resultats.appendChild(ul);
+    var utiles = Object.keys(D.missions).filter(function (m) { return D.missions[m].besoins.some(function (b) { return b[1].some(function (u) { return x.usages.indexOf(u) >= 0; }); }); });
+    if (utiles.length) {
+      var p = el('p', 'catalogue__etiquettes'); p.appendChild(el('span', '', 'Sert pour : '));
+      utiles.forEach(function (m) { var l = el('a', '', D.missions[m].nom); l.href = '#mission=' + m; p.appendChild(l); });
+      resultats.appendChild(p);
+    }
+    var vus = {}; vus[x.id] = 1;
+    var neufs = function (l) { return (l || []).filter(function (y) { if (vus[y.id]) return false; vus[y.id] = 1; return true; }); };
+    voisins('Autres versions', neufs(liens.familles[racine(x)]), 'v');
+    voisins(x.sorte === 'sort' ? 'Sorts liés' : 'Sorts qu’il reproduit ou cite', neufs(liens.cite[x.id]), 'c');
+    voisins(x.sorte === 'sort' ? 'Objets et sorts qui le citent' : 'Cité par', neufs(liens.citePar[x.id]), 'p');
+    // Même usage principal, les plus proches par le nombre d'usages partagés puis par le prix
+    var u = x.usages.filter(function (k) { return k !== 'idee' && k !== 'mal'; })[0], prix = function (y) { var v = y.sorte === 'objet' ? y.prix : y.parchemin; return v || 0; };
+    var score = function (y) { return y.usages.filter(function (k) { return x.usages.indexOf(k) >= 0; }).length; };
+    if (u) voisins('Dans le même genre', neufs(TOUT.filter(function (y) { return y.sorte === x.sorte && y.usages[0] === u && y.usages.indexOf('mal') < 0; })
+      .sort(function (b, c) { return score(c) - score(b) || Math.abs(prix(b) - prix(x)) - Math.abs(prix(c) - prix(x)) || b.nom.localeCompare(c.nom, 'fr'); }).slice(0, 24)), 'g');
+  }
+
   function rendre() {
     ecrire();
     puces.forEach(function (p) { p.b.setAttribute('aria-pressed', String((etat.mission || '') === p.id)); });
     genres.forEach(function (p) { p.b.setAttribute('aria-pressed', String((etat.genre || '') === p.id)); });
+    signets.setAttribute('aria-pressed', String(!!etat.signets));
     resultats.textContent = '';
+    var seule = etat.fiche && PAR_ID[etat.fiche];
+    [].forEach.call(hote.children, function (n) { if (n !== resultats) n.hidden = !!seule; });
+    if (seule) { fiche(seule); return; }
+    delete etat.fiche;
     var trouves = TOUT.filter(garde), total = 0;
     if (etat.mission) {
       var besoins = D.missions[etat.mission].besoins, tas = besoins.map(function () { return []; });
@@ -155,7 +234,7 @@
       total = trouves.length; trouves.sort(tri);
       var s = el('div'); s.dataset.cle = 'l'; s.appendChild(liste(trouves, 'l', PAR_LISTE)); resultats.appendChild(s);
     }
-    compte.textContent = total ? total + (total > 1 ? ' entrées' : ' entrée') : 'Rien ne correspond : enlevez un filtre ou essayez un autre mot.';
+    compte.textContent = !total && etat.signets ? 'Aucun signet ici : touchez « ☆ Garder » sous une entrée.' : total ? total + (total > 1 ? ' entrées' : ' entrée') : 'Rien ne correspond : enlevez un filtre ou essayez un autre mot.';
     effacer.hidden = !CLES.some(function (k) { return etat[k]; });
   }
   function regler(k, v) { if (v) etat[k] = v; else delete etat[k]; ouverts = {}; rendre(); }
@@ -188,12 +267,15 @@
   var q = champ('Chercher', el('input')), attente; q.type = 'search'; q.placeholder = 'silence, corde, vampire…'; champs.q = q;
   q.addEventListener('input', function () { clearTimeout(attente); attente = setTimeout(function () { regler('q', q.value.trim()); }, 180); });
   choix('Prix', 'max', PRIX);
-  choix('Niveau de sort', 'niveau', [['', 'Tous'], ['1', '0 et 1'], ['2', '2 au plus'], ['3', '3 au plus'], ['4', '4 au plus']]);
+  choix('Niveau de sort', 'niveau', [['', 'Tous'], ['1', '0 et 1'], ['2', '2 au plus'], ['3', '3 au plus'], ['4', '4 au plus'], ['5', '5 au plus'], ['6', '6 au plus'], ['7', '7 au plus'], ['8', '8 au plus'], ['9', '9 au plus']]);
   choix('Usage', 'usage', [['', 'Tous les usages']].concat(USAGES.filter(function (u) { return u !== 'idee'; }).map(function (u) { return [u, D.usages[u]]; }).sort(function (a, b) { return a[1].localeCompare(b[1], 'fr'); })));
   choix('Livre', 'livre', LIVRES);
   var li = el('label', 'catalogue__case'), idees = el('input'); idees.type = 'checkbox'; li.appendChild(idees); li.appendChild(document.createTextNode('Seulement ce à quoi on pense moins'));
   idees.addEventListener('change', function () { regler('idees', idees.checked ? '1' : ''); }); filtres.appendChild(li);
   hote.appendChild(filtres);
+
+  var signets = el('button', 'ecran__bouton ecran__bouton--discret catalogue__mes-signets', '★ Mes signets'); signets.type = 'button';
+  signets.addEventListener('click', function () { regler('signets', etat.signets ? '' : '1'); }); hote.appendChild(signets);
 
   var barre = el('div', 'catalogue__barre'), compte = el('p', 'catalogue__compte'), effacer = el('button', 'ecran__bouton ecran__bouton--discret', 'Tout effacer');
   compte.setAttribute('role', 'status'); effacer.type = 'button';
@@ -202,6 +284,8 @@
   var resultats = el('div', 'catalogue__resultats'); hote.appendChild(resultats);
 
   function remplir() { Object.keys(champs).forEach(function (k) { champs[k].value = etat[k] || ''; }); idees.checked = !!etat.idees; }
-  window.addEventListener('hashchange', function () { if (/=/.test(location.hash) || !location.hash) { etat = lire(); ouverts = {}; remplir(); rendre(); } });
+  window.addEventListener('hashchange', function () {
+    if (/=/.test(location.hash) || !location.hash || location.hash === '#') { etat = lire(); ouverts = {}; remplir(); rendre(); hote.scrollIntoView({ block: 'start' }); }
+  });
   remplir(); rendre();
 })();

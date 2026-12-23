@@ -100,7 +100,7 @@ Communication à distance	Prê 4, Ens/Mag 5	MdJ	214	communication	message de 25 
 Don des langues	Prê 4, Ens/Mag 3, Bard 2	MdJ	235	social,info	niveau 3 pour le prêtre cloîtré (AE 57)	5	375	700	11250	750	
 Liberté de mouvement	Prê 4, Bard 4	MdJ	252	fuite,eau	rien ne t'entrave : toile, lutte, paralysie, eau	7	700	700	21000		
 Neutralisation du poison	Prê 4, Bard 4, Dru 3	MdJ	266	poison	élimine le poison et protège, 10 min/niveau	5	375	700	11250	750	
-Protection contre la mort	Prê 4	MdJ	276	protection,anti-mort-vivant	immunité aux effets de mort et à l'énergie négative	7	700	700	21000		
+Protection contre la mort	Prê 4, Dru 5	MdJ	276	protection,anti-mort-vivant	immunité aux effets de mort et à l'énergie négative	7	700	700	21000		
 Puissance divine	Prê 4	MdJ	277	force,degats	BBA de guerrier, +6 en Force, 1 pv temporaire par niveau	7	700	700	21000		
 Restauration	Prê 4	MdJ	284	soins	rend niveaux et caractéristiques perdus (100 po)	7	800	800	26000		100
 Renvoi	Prê 4, Ens/Mag 5	MdJ	282	anti-fielon	renvoie un Extérieur dans son plan	7	700	700	21000		
@@ -228,7 +228,7 @@ Vigueur mineure de groupe	Prê 3	CpA	236	soins	1 pv par round à toute l'équipe
 Visage divin mineur	Prê 3	CpA	236	renvoi,social	+4 en Charisme, résistance 10 à une énergie	5	375	375	11250		
 Vision aveugle	Prê 3	CpA	237	vision,detection	vision aveugle à 9 m	5	375	375	11250	750	
 Arme tueuse de morts-vivants	Prê 4	CpA	15	anti-mort-vivant,degats	l'arme devient tueuse de morts-vivants : +2 et +2d6	7	700	700	21000		
-Panacée	Prê 4	CpA	167	soins	guérit la plupart des maux	7	700	700	21000		
+Panacée	Prê 4, Dru 5	CpA	167	soins	guérit la plupart des maux	7	700	700	21000		
 Résistance suprême	Prê 4	CpA	200	saves	+3 aux sauvegardes	7	700	700	21000		
 Retardement de la mort	Prê 4	CpA	200	protection	le protégé ne meurt pas de ses blessures tant que dure le sort	7	700	700	21000		
 Test de résistance à la magie	Prê 4	CpA	221	anti-mage,anti-dragon	+10 contre la résistance à la magie	7	700	700	21000		
@@ -258,7 +258,7 @@ Changement d'arme	Ens/Mag 2	CpA	44	cache	l'arme touchée change de forme	3	150		
 Lien télépathique mineur	Ens/Mag 3, Prê 3	CpA	127	communication,discretion	parler par la pensée avec un allié, 10 min/niveau	5	375	375	11250	?	
 Signe de scellement	Ens/Mag 3	CpA	207	pieges,protection	ferme une porte ou un coffre, et blesse qui force	5	375		11250	?	
 Toile de ronces	Prê 3	CD	145	controle,degats	enchevêtre et blesse (page = liste des sorts)	5	375	375	11250		
-Dévastation	Prê 3	CD	145	controle	la cible est sans défense (page = liste des sorts)	5	375	375	11250		
+Dévastation	Prê 3, Ens/Mag 5	CD	145	controle	la cible est sans défense (page = liste des sorts)	5	375	375	11250		
 Compétence divine	Prê 1	MF	75	acces,social,idee	+10 à une compétence, connue ou non (page = liste ; à comparer à la version 3.5 si elle existe)	1	25	25	750		
 Compréhension d'objet	Prê 3	MF	75	pieges,acces,idee	Désamorçage/sabotage inné, ou +10	5	375	375	11250		
 Remède modéré	Prê 3	MF	75	soins	2 pv par round	5	375	375	11250		
@@ -357,13 +357,13 @@ Soins intensifs	Prê 4	MdJ	289	soins,anti-mort-vivant	4d8 +1/niveau	7	700	700	21
 Transfert de sorts	Prê 4	MdJ	298	sorts,idee	prête tes sorts à un compagnon : Lucas lance ses propres soins	7	700	700	21000		
 Vermine géante	Prê 4, Dru 4	MdJ	300	invocation	agrandit des insectes	7	700	700	21000		
 Globe d'invulnérabilité partielle	Ens/Mag 4	MdJ	245	anti-mage,protection	bloque les sorts de niveau 3 ou moins	7	700		21000		
-Peau de pierre	Ens/Mag 4	MdJ	270	protection	RD 10/adamantium	7	950		33500		250
+Peau de pierre	Ens/Mag 4, Dru 5	MdJ	270	protection	RD 10/adamantium	7	950		33500		250
 Piège à feu	Ens/Mag 4, Dru 2	MdJ	271	pieges	objet qui explose à l'ouverture, 1d4 +1/niveau	3	175		5750		25
 Détection de la scrutation	Ens/Mag 4, Bard 4	MdJ	229	contre-divination,detection	sait si on l'espionne et d'où ; offert au prêtre cloîtré (AE 57)	7	700		21000		
 Localisation de créature	Ens/Mag 4, Bard 4	MdJ	252	info,detection	direction d'une créature connue	7	700		21000		
 Bouclier de feu	Ens/Mag 4	MdJ	206	protection,degats	brûle qui te frappe, protège du feu ou du froid	7	700		21000		
 Cri	Ens/Mag 4, Bard 4	MdJ	225	degats	5d6 de son, assourdit, casse le cristal	7	700		21000		
-Mur de feu	Ens/Mag 4	MdJ	263	controle,degats,anti-mort-vivant	dégâts doublés sur les morts-vivants	7	700		21000		
+Mur de feu	Ens/Mag 4, Dru 5	MdJ	263	controle,degats,anti-mort-vivant	dégâts doublés sur les morts-vivants	7	700		21000		
 Mur de glace	Ens/Mag 4	MdJ	264	controle,fuite,protection	bouche un passage ou enferme	7	700		21000		
 Sphère d'isolement d'Otiluke	Ens/Mag 4	MdJ	291	controle,protection	bulle de force autour d'un ennemi ou d'un allié	7	700		21000		
 Tempête de grêle	Ens/Mag 4, Dru 4	MdJ	296	degats	5d6 sans jet de sauvegarde	7	700		21000		
@@ -382,8 +382,8 @@ Mémorisation de Rary	Ens/Mag 4	MdJ	257	sorts	sorts supplémentaires, magicien s
 Métamorphose	Ens/Mag 4	MdJ	259	deguisement,vol,force	change la forme d'un sujet volontaire	7	700		21000		
 Rapetissement de groupe	Ens/Mag 4	MdJ	279	discretion,acces	réduit plusieurs humanoïdes	7	700		21000		
 Zone de silence	Bard 4	MdJ	303	silence,contre-divination,idee	vos conversations ne sortent pas de la zone	10	1000		30000		
-Immobilisation de monstre	Bard 4	MdJ	249	controle	immobilise toute créature vivante	10	1000		30000		
-Domination	Bard 4	MdJ	234	controle,charme	contrôle un humanoïde	10	1000		30000		
+Immobilisation de monstre	Bard 4, Ens/Mag 5	MdJ	249	controle	immobilise toute créature vivante	9	1125				
+Domination	Bard 4, Ens/Mag 5	MdJ	234	controle,charme	contrôle un humanoïde	9	1125				
 Communication avec les plantes	Dru 3, Bard 4	MdJ	214	info	interroger une plante sur qui est passé	5	375		11250		
 Apaisement des animaux	Dru 1	MdJ	200	charme,idee	calme 2d4 + niveau DV d'animaux : chiens, chevaux	1	25		750		
 Baie nourricière	Dru 1	MdJ	203	survie,soins	2d4 baies : 1 pv et un repas chacune	1	25		750		
@@ -624,7 +624,7 @@ Ténèbres tranchantes	Prê 3	CpA	221	mal,degats	rayon de ténèbres 1d8 par 2 n
 Grâce tellurique	Ens/Mag 3, Dru 2	CpA	112	protection	terre et pierre ne blessent qu'en non létal	3	150		4500	300	
 Renvoi des projectiles	Ens/Mag 3	CpA	198	protection	les flèches repartent	5	375		11250		
 Téléportation anticipée	Ens/Mag 3	CpA	221	contre-divination,protection	retarde d'un round qui se téléporte près de toi	5	375		11250		
-Analyse de portail	Ens/Mag 3	CpA	12	info,detection	trouve un portail et dit où il mène	5	375		11250		
+Analyse de portail	Ens/Mag 3, Bard 3	CpA	12	info,detection	trouve un portail et dit où il mène	5	375		11250		
 Malchance	Ens/Mag 3	CpA	140	controle	la cible garde ses pires jets	5	375		11250		
 Avidité	Ens/Mag 3	CpA	25	controle,distraction,idee	la cible convoite un objet : l'attirer ailleurs	5	375		11250		
 Rayon de vertige	Ens/Mag 3	CpA	193	controle	une seule action par round	5	375		11250		
@@ -697,16 +697,16 @@ Déclamation	Prê 4	CpA	67	force	bonus à la CA, aux attaques et aux sauvegardes
 Hôpital astral	Prê 4	CpA	117	soins,survie	demi-plan où l'on guérit vite	7	725	725	22250		25
 Hypothermie	Prê 4, Dru 3	CpA	119	degats	1d6 de froid par niveau et fatigue	5	375	700	11250		
 Main du fidèle	Prê 4	CpA	138	protection,controle	zone qui étourdit ceux d'une autre foi	7	700	700	21000		
-Manifestation forcée	Prê 4	CpA	141	anti-mort-vivant,anti-fielon,idee	force un fantôme éthéré à apparaître	7	700	700	21000		
-Mur de sable	Prê 4, Ens/Mag 4	CpA	149	controle,fuite	bloque tirs et passage	7	700	700	21000		
+Manifestation forcée	Prê 4, Ens/Mag 6	CpA	141	anti-mort-vivant,anti-fielon,idee	force un fantôme éthéré à apparaître	7	700	700	21000		
+Mur de sable	Prê 4, Ens/Mag 4, Dru 5	CpA	149	controle,fuite	bloque tirs et passage	7	700	700	21000		
 Mur du Bien, du Chaos ou de la Loi	Prê 4, Ens/Mag 4	CpA	149	protection,anti-fielon	bloque les créatures d'alignement opposé	7	700	700	21000		
 Os de fer	Prê 4, Ens/Mag 4	CpA	165	mal	mort-vivant : +6 d'armure naturelle	7	700	700	21000		
 Protection contre la vie	Prê 4	CpA	181	mal	mort-vivant immunisé aux soins et à l'énergie positive	7	700	700	21000		
-Résistance aux énergies destructives à retardement	Prê 4	CpA	199	protection,idee	se déclenche seule au premier dégât d'énergie	7	700	700	21000		
+Résistance aux énergies destructives à retardement	Prê 4, Ens/Mag 5	CpA	199	protection,idee	se déclenche seule au premier dégât d'énergie	7	700	700	21000		
 Retour macabre	Prê 4	CpA	201	info,idee	ramène un mort à la vie quelques minutes : le temps d'un aveu ou d'un dernier combat	7	700	700	21000		
 Rudoiement	Prê 4	CpA	201	degats	blesse ceux d'un autre alignement par la voix	7	700	700	21000		
 Souffle d'ombre	Prê 4	CpA	210	degats	contre les natifs du plan de l'Ombre	7	700	700	21000		
-Tolérance planaire	Prê 4	CpA	224	survie	vivre longtemps sur un plan hostile	7	700	700	21000		
+Tolérance planaire	Prê 4, Ens/Mag 5	CpA	224	survie	vivre longtemps sur un plan hostile	7	700	700	21000		
 Transformation infernale mineure	Prê 4	CpA	221	mal	devient un diable barbu	7	700	700	21000		
 Transformation sacrée mineure	Prê 4	CpA	223	force,vol	tu deviens protectar : ailes et pouvoirs	7	700	700	21000		
 Vision aveugle suprême	Prê 4	CpA	237	vision,detection	vision aveugle à 18 m	7	700	700	21000		
@@ -810,7 +810,7 @@ Passerelle sonique	Bard 2, Prê 3, Ens/Mag 3	GPM	70	acces,mobilite,fuite,idee	po
 Résistance accrue	Prê 2, Ens/Mag 2, Bard 2, Dru 2	GPM	71	saves,idee	+3 à toutes les sauvegardes d'un allié : à lancer le matin	3	150	150	4500	300	
 Tapis flottant	Dru 2	GPM	72	eau	garde un objet ou une personne à flot	3	150		4500	300	
 Geyser terreux	Prê 4, Ens/Mag 4	GPM	68	degats	7d6 de roche et de feu	7	700	700	21000		
-Souffle éthéré	Prê 4	MdP	40	anti-mort-vivant	cyclone qui touche ce qui est dans le plan Éthéré	7	700	700	21000		
+Souffle éthéré	Prê 4, Ens/Mag 5	MdP	40	anti-mort-vivant	cyclone qui touche ce qui est dans le plan Éthéré	7	700	700	21000		
 Alarme améliorée	Ens/Mag 3, Bard 3	MdP	33	detection,survie	alarme sur un portail magique	5	375		11250		
 Fortissimo	Bard 2	OL	92	distraction,idee	double le volume d'un son	4	200		6000	400	
 Bruit de fond	Bard 1	OL	90	charme,discretion	cache la musique magique du barde	1	25		750		
@@ -861,3 +861,558 @@ Bâton tonnant	Ens/Mag 2	IO	48	degats	bâton de force	3	150		4500
 Boule de neige	Ens/Mag 1	IO	49	degats	sphère de froid au contact ou à lancer	1	25		750		
 Abolition des ombres	Ens/Mag 3	IO	47	anti-mort-vivant,lumiere	dissipe les ombres d'une zone et gêne les créatures de l'Ombre	5	375		11250		
 Vision dans le noir exceptionnelle	Ens/Mag 4, Rôd 4	IO	53	vision	voir dans le noir sans limite de portée	7	700		21000		
+Allié majeur d'outreplan	Prê 6	MdJ	198	invocation	un Extérieur de 12 DV rend un service	11	1650	1650			
+Allié suprême d'outreplan	Prê 8	MdJ	198	invocation	un Extérieur de 18 DV rend un service	15	3000	3000			
+Animation d'objets	Prê 6, Bard 6	MdJ	198	distraction,invocation	les objets attaquent tes adversaires	11	1650	1650			
+Animation des plantes	Dru 7	MdJ	199	invocation,controle	les plantes s'animent et se battent	13	2275				
+Annihilation de mort-vivant	Ens/Mag 6	MdJ	199	anti-mort-vivant,degats	détruit 1d4 DV de morts-vivants par niveau	11	2150				500
+Annulation d'enchantement	Prê 5, Ens/Mag 5, Bard 4, Pal 4	MdJ	199	soins,protection	libère des enchantements, malédictions et pétrifications	9	1125	1125			
+Appel de la tempête	Dru 5	MdJ	200	degats	comme appel de la foudre, éclairs de 5d6	9	1125				
+Arme destructrice	Prê 5	MdJ	200	anti-mort-vivant,degats	l'arme de corps à corps détruit les morts-vivants touchés	9	1125	1125			
+Bannissement	Prê 6, Ens/Mag 7	MdJ	204	anti-fielon,controle	renvoie dans leur plan 2 DV d'extraplanaires par niveau	11	1650	1650			
+Barrière de lames	Prê 6	MdJ	204	degats,controle	mur ou anneau de lames, 1d6 par niveau	11	1650	1650			
+Bâton à sort	Dru 6	MdJ	204	sorts	stocke un sort dans un bâton	11	1650				
+Bâton sylvanien	Dru 7	MdJ	204	invocation	ton bâton devient un sylvanien	13	2275				
+Blasphème	Prê 7	MdJ	205	mal,degats,controle	tue, paralyse ou affaiblit les non-mauvais	13	2275	2275			
+Blessure légère de groupe	Prê 5	MdJ	205	degats,mal	1d8 +1 par niveau à de nombreuses créatures	9	1125	1125			
+Blessure modérée de groupe	Prê 6	MdJ	205	degats,mal	2d8 +1 par niveau à de nombreuses créatures	11	1650	1650			
+Blessure importante de groupe	Prê 7	MdJ	205	degats,mal	3d8 +1 par niveau à de nombreuses créatures	13	2275	2275			
+Blessure critique de groupe	Prê 8	MdJ	205	degats,mal	4d8 +1 par niveau à de nombreuses créatures	15	3000	3000			
+Bois de fer	Dru 6	MdJ	205	artisanat,armure	un objet de bois devient aussi dur que le fer	11	1650				
+Bouclier de la Loi	Prê 8	MdJ	206	protection,saves	+4 à la CA et aux sauvegardes, RM 25 contre le Chaos	15	3000	3000			
+Aura sacrée	Prê 8	MdJ	203	protection,saves,anti-fielon	+4 à la CA et aux sauvegardes, RM 25 contre le Mal	15	3000	3000			
+Aura maudite	Prê 8	MdJ	202	protection,saves,mal	+4 à la CA et aux sauvegardes, RM 25 contre le Bien	15	3000	3000			
+Manteau du Chaos	Prê 8	MdJ	256	protection,saves	+4 à la CA et aux sauvegardes, RM 25 contre la Loi	15	3000	3000			
+Capture d'âme	Prê 9, Ens/Mag 9	MdJ	209	controle,mal	retient l'âme d'un mort pour empêcher sa résurrection	17	3825	3825			
+Champ de force	Prê 7, Ens/Mag 6	MdJ	210	protection	personne ne peut t'approcher	11	1650	2275			
+Changement de plan	Prê 5, Ens/Mag 7	MdJ	211	transport,fuite	emmène jusqu'à huit personnes sur un autre plan	9	1125	1125			
+Chêne animé	Dru 6	MdJ	211	invocation	un chêne devient sylvanien	11	1650				
+Colonne de feu	Prê 5, Dru 4	MdJ	214	degats	feu divin, 1d6 par niveau	7	700	1125	21000		
+Communion	Prê 5	MdJ	214	info	le dieu répond par oui ou non, une question par niveau	9	1625	1625			500
+Communion avec la nature	Dru 5	MdJ	215	info,survie	connaître les environs, 1,5 km par niveau	9	1125				
+Contrôle des plantes	Dru 8	MdJ	217	controle	commande des créatures végétales	15	3000				
+Contrôle des vents	Dru 5	MdJ	217	controle	change la direction et la force du vent	9	1125				
+Contrôle du climat	Prê 7, Dru 7, Ens/Mag 7	MdJ	218	survie,controle	modifie le climat local	13	2275	2275			
+Convocation d'alliés naturels V	Dru 5	MdJ	218	invocation	créatures qui combattent pour toi	9	1125				
+Convocation d'alliés naturels VI	Dru 6	MdJ	219	invocation	créatures qui combattent pour toi	11	1650				
+Convocation d'alliés naturels VII	Dru 7	MdJ	219	invocation	créatures qui combattent pour toi	13	2275				
+Convocation d'alliés naturels VIII	Dru 8	MdJ	219	invocation	créatures qui combattent pour toi	15	3000				
+Convocation d'alliés naturels IX	Dru 9	MdJ	219	invocation	créatures qui combattent pour toi	17	3825				
+Convocation de monstres V	Prê 5, Ens/Mag 5, Bard 5	MdJ	222	invocation	créatures qui combattent pour toi	9	1125	1125			
+Convocation de monstres VI	Prê 6, Ens/Mag 6, Bard 6	MdJ	222	invocation	créatures qui combattent pour toi	11	1650	1650			
+Convocation de monstres VII	Prê 7, Ens/Mag 7	MdJ	222	invocation	créatures qui combattent pour toi	13	2275	2275			
+Convocation de monstres VIII	Prê 8, Ens/Mag 8	MdJ	222	invocation	créatures qui combattent pour toi	15	3000	3000			
+Convocation de monstres IX	Prê 9, Ens/Mag 9	MdJ	222	invocation	créatures qui combattent pour toi	17	3825	3825			
+Coquille antivie	Prê 6, Dru 6	MdJ	222	protection,controle	tient les vivants à 3 m	11	1650	1650			
+Création de mort-vivant	Prê 6, Ens/Mag 7	MdJ	224	mal,invocation	crée goule, blême, momie ou mohrg	11	1650	1650			
+Création de mort-vivant dominant	Prê 8, Ens/Mag 8	MdJ	224	mal,invocation	crée ombre, âme-en-peine, spectre ou dévoreur	15	3000	3000			
+Croissance animale	Dru 5, Ens/Mag 5	MdJ	225	force	double la taille d'animaux	9	1125				
+Cyclone	Dru 8	MdJ	226	degats,controle	soulève les petites créatures et blesse	15	3000				
+Décret	Prê 7	MdJ	226	controle,degats	tue, paralyse ou ralentit les non-loyaux	13	2275	2275			
+Destruction	Prê 7	MdJ	228	degats,anti-mort-vivant	tue la cible et détruit son corps	13	2275	2275			
+Dissipation suprême	Prê 6, Dru 6, Ens/Mag 6, Bard 5	MdJ	234	anti-mage	dissipation de la magie jusqu'à +20	11	1650	1650			
+Doigt de mort	Dru 8, Ens/Mag 7	MdJ	234	degats,mal	tue la cible	13	2275				
+Éloignement du bois	Dru 6	MdJ	236	controle,protection	repousse les objets en bois	11	1650				
+Éloignement du métal et de la pierre	Dru 8	MdJ	236	controle,protection	repousse le métal et la pierre	15	3000				
+Éveil	Dru 5	MdJ	239	social	rend un animal ou un arbre intelligent	9	1125				
+Exécution	Prê 5	MdJ	240	degats,mal	attaque de contact qui tue	9	1125	1125			
+Explosion de lumière	Dru 8, Ens/Mag 8	MdJ	240	lumiere,degats,anti-mort-vivant	aveugle à 3 m et 6d6 de dégâts	15	3000				
+Festin des héros	Prê 6, Bard 6	MdJ	241	survie,saves,soins	un repas qui nourrit et donne des bonus au combat	11	1650	1650			
+Fléau d'insectes	Prê 5, Dru 5	MdJ	242	degats,invocation	nuée de criquets	9	1125	1125			
+Force du colosse	Prê 5	MdJ	243	force	grandit et gagne des bonus au combat	9	1125	1125			
+Forme éthérée	Prê 7, Ens/Mag 7	MdJ	243	fuite,mobilite,acces	passe sur le plan Éthéré un round par niveau	13	2275	2275			
+Germes de feu	Dru 6	MdJ	244	degats,pieges	glands et baies deviennent projectiles ou bombes	11	1650				
+Glissement de terrain	Dru 6, Ens/Mag 6	MdJ	244	controle	creuse tranchées ou collines	11	1650				
+Glyphe de garde suprême	Prê 6	MdJ	245	pieges	glyphe contenant un sort du 6e niveau ou 10d8 de dégâts	11	1650	1650			
+Grand tertre	Dru 9	MdJ	246	invocation	appelle 1d4+2 tertres errants	17	3825				
+Guérison suprême	Prê 6, Dru 7	MdJ	247	soins	10 pv par niveau, maladies et troubles mentaux	11	1650	1650			
+Guérison suprême de groupe	Prê 9	MdJ	247	soins	guérison suprême sur plusieurs sujets	17	3825	3825			
+Implosion	Prê 9	MdJ	249	degats	tue une créature par round	17	3825	3825			
+Injonction suprême	Prê 5	MdJ	250	controle	injonction sur un sujet par niveau	9	1125	1125			
+Interdiction	Prê 6	MdJ	250	protection,anti-fielon	bloque les déplacements planaires dans un lieu	11	3150	3150			1500
+Inversion de la gravité	Dru 8, Ens/Mag 7	MdJ	250	controle	objets et créatures tombent vers le haut	13	2275				
+Marque de la justice	Prê 5	MdJ	257	controle,social	une condition qui déclenche une malédiction	9	1125	1125			
+Métamorphose animale	Dru 8	MdJ	259	deguisement,mobilite	un allié par niveau prend la forme d'un animal	15	3000				
+Miracle	Prê 9	MdJ	260	idee	le dieu intercède	17	3825	3825			
+Mise à mal	Prê 6	MdJ	260	degats,mal	10 points de dégâts par niveau	11	1650	1650			
+Mort rampante	Dru 7	MdJ	262	degats,invocation	nuée de mille-pattes qui tue sur son passage	13	2275				
+Mot de rappel	Prê 6, Dru 8	MdJ	262	transport,fuite	te ramène à un endroit choisi d'avance	11	1650	1650			
+Mur d'épines	Dru 5	MdJ	263	controle	épines qui blessent qui veut passer	9	1125				
+Mur de pierre	Prê 5, Dru 6, Ens/Mag 5	MdJ	264	controle,acces,artisanat	mur que l'on peut façonner	9	1125	1125			
+Nuée d'élémentaires	Dru 9	MdJ	267	invocation	appelle plusieurs élémentaires	17	3825				
+Orientation	Prê 6, Dru 6, Bard 6	MdJ	268	info,survie	indique comment se rendre à l'endroit choisi	11	1650	1650			
+Parole du Chaos	Prê 7	MdJ	269	controle,degats	tue, rend confus ou étourdit les non-chaotiques	13	2275	2275			
+Parole sacrée	Prê 7	MdJ	269	controle,degats,anti-fielon	tue, paralyse ou aveugle les non-bons	13	2275	2275			
+Passage dans l'éther	Prê 9, Ens/Mag 9	MdJ	269	fuite,transport	emmène plusieurs créatures sur le plan Éthéré	17	3825	3825			
+Pénitence	Prê 5, Dru 5	MdJ	270	social,soins	permet au sujet d'expier ses fautes	9	1125	1125			
+Pierres commères	Dru 6	MdJ	272	info,detection	parler avec la pierre : qui est passé, ce qui est caché	11	1650				
+Portail	Prê 9, Ens/Mag 9	MdJ	272	transport,invocation	relie deux plans ou appelle une entité	17	3825	3825			
+Projection astrale	Prê 9, Ens/Mag 9	MdJ	275	transport	emmène le groupe dans le plan Astral	17	4830	4830			1005
+Quête	Prê 6, Bard 6, Ens/Mag 6	MdJ	278	controle,social	impose une mission à n'importe quelle créature	11	1650	1650			
+Rappel à la vie	Prê 5	MdJ	279	soins	ramène un mort depuis un jour par niveau au plus	9	6125	6125			5000
+Rayon de soleil	Dru 7	MdJ	280	lumiere,degats,anti-mort-vivant	aveugle et inflige 4d6	13	2275				
+Refuge	Prê 7, Ens/Mag 9	MdJ	281	fuite,transport	un objet ramène son porteur jusqu'à toi	13	2275	2275			
+Régénération	Prê 7, Dru 9	MdJ	281	soins	fait repousser les membres, rend 4d8 pv	13	2275	2275			
+Rejet du Mal	Prê 5	MdJ	282	protection,anti-fielon	+4 contre les attaques des créatures mauvaises	9	1125	1125			
+Résistance à la magie	Prê 5	MdJ	283	protection,anti-mage	RM 12 +1 par niveau	9	1125	1125			
+Restauration suprême	Prê 7	MdJ	284	soins	rend tous les niveaux et points de caractéristique	13	4775	4775			2500
+Résurrection	Prê 7	MdJ	284	soins	ramène un mort à la vie	13	12275	12275			10000
+Résurrection suprême	Prê 9	MdJ	285	soins	ramène un mort, même sans le corps	17	28825	28825			25000
+Sanctification	Prê 5, Dru 5	MdJ	285	protection,anti-mort-vivant	rend un site sacré	9	2125	2125			1000
+Sanctification maléfique	Prê 5, Dru 5	MdJ	286	mal	rend un site maudit	9	2125	2125			1000
+Scrutation suprême	Prê 7, Dru 7, Ens/Mag 7, Bard 6	MdJ	287	info,detection	scrutation plus rapide et plus longue	13	2275	2275			
+Soins légers de groupe	Prê 5, Dru 6, Bard 5	MdJ	289	soins	1d8 pv +1 par niveau à plusieurs	9	1125	1125			
+Soins modérés de groupe	Prê 6, Dru 7, Bard 6	MdJ	289	soins	2d8 pv +1 par niveau à plusieurs	11	1650	1650			
+Soins importants de groupe	Prê 7	MdJ	289	soins	3d8 pv +1 par niveau à plusieurs	13	2275	2275			
+Soins intensifs de groupe	Prê 8, Dru 9	MdJ	289	soins	4d8 pv +1 par niveau à plusieurs	15	3000	3000			
+Symbole de douleur	Prê 5, Ens/Mag 5	MdJ	293	pieges	rune qui inflige de terribles douleurs	9	2125	2125			1000
+Symbole de sommeil	Prê 5, Ens/Mag 5	MdJ	294	pieges,controle	rune qui endort profondément les créatures proches	9	2125	2125			1000
+Symbole de terreur	Prê 6, Ens/Mag 6	MdJ	294	pieges,peur	rune qui panique les créatures proches	11	2650	2650			1000
+Symbole de persuasion	Prê 6, Ens/Mag 6	MdJ	294	pieges,charme	rune qui charme les créatures proches	11	6650	6650			5000
+Symbole d'étourdissement	Prê 7, Ens/Mag 7	MdJ	293	pieges,controle	rune qui étourdit les créatures proches	13	7275	7275			5000
+Symbole de faiblesse	Prê 7, Ens/Mag 7	MdJ	293	pieges	rune qui affaiblit les créatures proches	13	7275	7275			5000
+Symbole d'aliénation mentale	Prê 8, Ens/Mag 8	MdJ	292	pieges,controle	rune qui rend fou	15	8000	8000			5000
+Symbole de mort	Prê 8, Ens/Mag 8	MdJ	293	pieges,degats	rune qui tue les créatures proches	15	8000	8000			5000
+Tempête de feu	Prê 8, Dru 7	MdJ	296	degats	1d6 de feu par niveau	13	2275	3000			
+Tempête vengeresse	Prê 9, Dru 9	MdJ	296	degats,controle	acide, éclairs et grêle	17	3825	3825			
+Transmutation de la boue en pierre	Dru 5, Ens/Mag 5	MdJ	298	artisanat,controle	fige la boue en pierre	9	1125				
+Transmutation de la pierre en boue	Dru 5, Ens/Mag 5	MdJ	298	acces,pieges	change la pierre en boue	9	1125				
+Transmutation du métal en bois	Dru 7	MdJ	299	controle,anti-golem	change en bois tout métal à 12 m	13	2275				
+Tremblement de terre	Prê 8, Dru 8	MdJ	299	degats,controle	secousse sismique	15	3000	3000			
+Vent divin	Prê 6, Dru 7	MdJ	300	transport,vol	le groupe devient vapeur et file à grande vitesse	11	1650	1650			
+Verrou dimensionnel	Prê 8, Ens/Mag 8	MdJ	301	controle	bloque téléportation et voyage planaire un jour par niveau	15	3000	3000			
+Voie végétale	Dru 6	MdJ	302	transport	entrer dans une plante et ressortir par une autre	11	1650				
+Voyage par les arbres	Dru 5	MdJ	303	transport,fuite	entrer dans un arbre et ressortir d'un autre	9	1125				
+Zone d'antimagie	Prê 8, Ens/Mag 6	MdJ	303	anti-mage	réprime toute magie à 3 m	11	1650	3000			
+Absorption d'énergie	Prê 9, Ens/Mag 9	MdJ	196	degats,mal	2d4 niveaux négatifs	17	3825	3825			
+Aliénation mentale	Ens/Mag 7	MdJ	197	controle	la cible reste confuse en permanence	13	2275				
+Analyse d'enchantement	Ens/Mag 6, Bard 6	MdJ	198	info,detection	révèle les propriétés magiques	11	1650				
+Animation suspendue	Ens/Mag 8	MdJ	199	cache,survie	met la cible en stase	15	3000				
+Arrêt du temps	Ens/Mag 9	MdJ	201	fuite	toi seul agis pendant 1d4+1 rounds	17	3825				
+Attirance	Dru 9, Ens/Mag 8	MdJ	202	controle	un lieu ou un objet attire certaines créatures	15	4500				1500
+Aversion	Dru 9, Ens/Mag 8	MdJ	203	controle,protection	un lieu ou un objet repousse certaines créatures	15	3000				
+Boule de feu à retardement	Ens/Mag 7	MdJ	207	degats,pieges	1d6 par niveau, jusqu'à 5 rounds de délai	13	2275				
+Brume acide	Ens/Mag 6	MdJ	208	degats,controle	brouillard d'acide	11	1650				
+Brume mentale	Ens/Mag 5, Bard 5	MdJ	208	controle	-10 en Sagesse et aux jets de Volonté	9	1125				
+Brume mortelle	Ens/Mag 5	MdJ	208	degats	tue les créatures de 3 DV ou moins	9	1125				
+Cage de force	Ens/Mag 7	MdJ	208	controle	cube de force qui emprisonne	13	2275				
+Cauchemar	Ens/Mag 5, Bard 5	MdJ	209	peur,degats	visions qui fatiguent et blessent un dormeur	9	1125				
+Cercle de mort	Ens/Mag 6	MdJ	209	degats,mal	tue 1d4 DV par niveau	11	1650				
+Cercle de téléportation	Ens/Mag 9	MdJ	209	transport	envoie qui entre dans le cercle à une destination fixée	17	3825				
+Chant de discorde	Bard 5	MdJ	211	controle,distraction	les cibles s'entretuent	13	1625				
+Chien de garde de Mordenkainen	Ens/Mag 5	MdJ	212	detection,protection	chien spectral qui garde et combat	9	1125				
+Clone	Ens/Mag 8	MdJ	213	survie	un double s'éveille à la mort de l'original	15	3000				
+Coffre secret de Léomund	Ens/Mag 5	MdJ	213	cache	coffre caché sur le plan Éthéré	9	1125				
+Cône de froid	Ens/Mag 5	MdJ	215	degats	1d6 de froid par niveau	9	1125				
+Contact avec les plans	Ens/Mag 5	MdJ	215	info	interroger une entité extraplanaire	9	1125				
+Contrat	Ens/Mag 5	MdJ	216	invocation	force un élémentaire ou un Extérieur de 6 DV à une tâche	9	1125				
+Contrat intermédiaire	Ens/Mag 6	MdJ	217	invocation	contrat jusqu'à 12 DV	11	1650				
+Contrat suprême	Ens/Mag 8	MdJ	217	invocation	contrat jusqu'à 18 DV	15	3000				
+Convocation d'ombres suprême	Ens/Mag 7	MdJ	221	illusion,invocation	invocations jusqu'au 6e niveau, réelles à 60 %	13	2275				
+Corps de fer	Ens/Mag 8	MdJ	223	protection	ton corps devient fer vivant	15	3000				
+Création majeure	Ens/Mag 5	MdJ	224	artisanat	crée un objet, même de pierre ou de métal	9	1125				
+Cri suprême	Ens/Mag 8, Bard 6	MdJ	225	degats	10d6 de son, étourdit et brise	15	3000				
+Danse irrésistible d'Otto	Ens/Mag 8, Bard 6	MdJ	226	controle	force le sujet à danser	15	3000				
+Débilité	Ens/Mag 5	MdJ	226	anti-mage,controle	Intelligence et Charisme tombent à 1	9	1125				
+Dédale	Ens/Mag 8	MdJ	227	controle	enferme la cible dans un labyrinthe	15	3000				
+Défense magique	Ens/Mag 6	MdJ	227	protection,pieges	plusieurs effets magiques gardent une zone	11	1650				
+Délivrance	Ens/Mag 9	MdJ	228	soins	libère d'un emprisonnement	17	3825				
+Désintégration	Ens/Mag 6	MdJ	228	degats,acces	fait disparaître un objet ou une créature	11	1650				
+Disjonction de Mordenkainen	Ens/Mag 9	MdJ	232	anti-mage	dissipe la magie et les propriétés des objets	17	3825				
+Dissimulation suprême	Ens/Mag 7	MdJ	234	invisibilite,contre-divination	invisible même à la scrutation	13	2275				
+Domination universelle	Ens/Mag 9	MdJ	235	controle,charme	domination sur n'importe qui	17	3825				
+Double illusoire	Ens/Mag 6, Bard 5	MdJ	235	invisibilite,distraction,illusion	tu deviens invisible et un double prend ta place	11	1650				
+Éclair multiple	Ens/Mag 6	MdJ	235	degats	1d6 par niveau et arcs secondaires	11	1650				
+Écran	Ens/Mag 8	MdJ	235	contre-divination,cache	empêche de voir une zone, même par scrutation	15	3000				
+Emprisonnement	Ens/Mag 9	MdJ	237	controle	enferme la cible au centre de la Terre	17	3825				
+Ennemi subconscient	Ens/Mag 9	MdJ	238	peur,degats	assassin imaginaire sur une zone	17	3825				
+Entrave	Ens/Mag 8	MdJ	238	controle	emprisonne une créature de diverses façons	15	3000				
+Épée de Mordenkainen	Ens/Mag 7	MdJ	238	degats	lame d'énergie flottante	13	2275				
+Esprit impénétrable	Ens/Mag 8	MdJ	239	contre-divination,protection,saves	immunise contre les sorts mentaux et la scrutation	15	3000				
+Exigence	Ens/Mag 8	MdJ	240	communication,controle	message à distance avec suggestion	15	3000				
+Fabrication	Ens/Mag 5	MdJ	240	artisanat	transforme des matières premières en produit fini	9	1125				
+Faux-semblant	Ens/Mag 5, Bard 5	MdJ	241	deguisement	change l'aspect d'une personne tous les deux niveaux	9	1125				
+Flétrissure	Ens/Mag 8	MdJ	242	degats	1d6 par niveau à 9 m	15	3000				
+Flétrissement végétal	Ens/Mag 5	MdJ	242	degats	1d6 par niveau contre une créature végétale	9	1125				
+Globe d'invulnérabilité renforcée	Ens/Mag 6	MdJ	245	protection,anti-mage	bloque les sorts jusqu'au 4e niveau	11	1650				
+Héroïsme suprême	Ens/Mag 6, Bard 5	MdJ	247	force,peur	+4 aux attaques et tests, immunité à la peur	11	1650				
+Image permanente	Ens/Mag 6, Bard 6	MdJ	248	illusion,distraction	illusion complète et durable	11	1750				100
+Image prédéterminée	Ens/Mag 5, Bard 5	MdJ	248	illusion,distraction	illusion complète sans concentration	9	1125				
+Image programmée	Ens/Mag 6, Bard 6	MdJ	248	illusion,pieges	illusion déclenchée par une condition	11	1675				25
+Immobilisation de monstre de groupe	Ens/Mag 9	MdJ	249	controle	à 9 m à la ronde	17	3825				
+Immobilisation de personne de groupe	Ens/Mag 7	MdJ	249	controle	à 9 m à la ronde	13	2275				
+Invisibilité de groupe	Ens/Mag 7	MdJ	251	invisibilite	rend plusieurs sujets invisibles	13	2275				
+Invocation instantanée de Drawmij	Ens/Mag 7	MdJ	251	transport,cache	un objet préparé apparaît dans ta main	13	2275				
+Leurre	Ens/Mag 5, Bard 5	MdJ	252	contre-divination,illusion	trompe la scrutation	9	1375				250
+Lien télépathique de Rary	Ens/Mag 5	MdJ	252	communication,silence	le groupe communique mentalement	9	1125				
+Magie des ombres	Ens/Mag 5, Bard 5	MdJ	254	illusion	évocations jusqu'au 4e niveau, réelles à 20 %	9	1125				
+Magie des ombres suprême	Ens/Mag 8	MdJ	254	illusion	jusqu'au 7e niveau, réelles à 60 %	15	3000				
+Main broyeuse de Bigby	Ens/Mag 9	MdJ	254	controle,degats	main géante qui abrite, pousse ou broie	17	3825				
+Main impérieuse de Bigby	Ens/Mag 6	MdJ	255	controle	main qui repousse les adversaires	11	1650				
+Main interposée de Bigby	Ens/Mag 5	MdJ	255	protection,controle	abri contre un adversaire	9	1125				
+Manoir somptueux de Mordenkainen	Ens/Mag 7	MdJ	256	survie,cache	demeure extradimensionnelle	13	2275				
+Mauvais œil	Ens/Mag 6, Bard 6	MdJ	257	peur,controle	panique, fièvre ou coma	11	1650				
+Métamorphose funeste	Ens/Mag 5, Dru 5	MdJ	259	controle	transforme la cible en animal inoffensif	9	1125				
+Métamorphose universelle	Ens/Mag 8	MdJ	259	deguisement,artisanat	transforme n'importe quoi en autre chose	15	3000				
+Mirage	Ens/Mag 5, Bard 5	MdJ	260	illusion,cache	terrain illusoire avec constructions	9	1125				
+Moment de prescience	Ens/Mag 8	MdJ	261	saves	un gros bonus sur un jet au choix	15	3000				
+Mot de pouvoir aveuglant	Ens/Mag 7	MdJ	262	controle	aveugle jusqu'à 200 pv de créatures	13	2275				
+Mot de pouvoir étourdissant	Ens/Mag 8	MdJ	262	controle	étourdit une créature de 150 pv ou moins	15	3000				
+Mot de pouvoir mortel	Ens/Mag 9	MdJ	262	degats	tue un adversaire de 100 pv ou moins	17	3825				
+Motif scintillant	Ens/Mag 8	MdJ	263	controle	couleurs qui rendent confus ou inconscient	15	3000				
+Mur de fer	Ens/Mag 6	MdJ	263	controle,artisanat	mur de fer qu'on peut faire tomber sur l'ennemi	11	1700				50
+Mur de force	Ens/Mag 5	MdJ	264	controle,protection	mur invisible insensible aux dégâts	9	1125				
+Mur prismatique	Ens/Mag 8	MdJ	265	protection,controle	mur aux effets variés	15	3000				
+Mythes et légendes	Ens/Mag 6, Bard 4	MdJ	266	info	l'histoire d'un lieu, d'un être ou d'un objet	11	1650				
+Nuage incendiaire	Ens/Mag 8	MdJ	266	degats,cache	4d6 de feu par round	15	3000				
+Nuée de météores	Ens/Mag 9	MdJ	267	degats	quatre sphères de 6d6	17	3825				
+Œil indiscret	Ens/Mag 5	MdJ	267	info,detection	yeux flottants qui partent en éclaireurs	9	1125				
+Œil indiscret suprême	Ens/Mag 8	MdJ	268	info,detection,vision	avec vision lucide	15	3000				
+Permanence	Ens/Mag 5	MdJ	270	sorts	rend certains sorts permanents	9	1125				
+Pétrification	Ens/Mag 6	MdJ	271	controle	change la cible en statue	11	1650				
+Plainte d'outre-tombe	Ens/Mag 9	MdJ	272	degats,mal	tue une créature par niveau	17	3825				
+Poigne de Bigby	Ens/Mag 7	MdJ	272	controle	main géante qui agrippe	13	2275				
+Poing de Bigby	Ens/Mag 8	MdJ	272	controle,degats	main géante qui frappe	15	3000				
+Porte de phase	Ens/Mag 7	MdJ	273	acces,fuite	passage invisible à travers bois ou pierre	13	2275				
+Possession	Ens/Mag 5	MdJ	273	controle,deguisement	s'emparer du corps d'un autre	9	1125				
+Prémonition	Dru 9, Ens/Mag 9	MdJ	274	detection,protection	un sixième sens avertit du danger	17	3825				
+Prévoyance	Ens/Mag 6	MdJ	275	sorts,protection	un sort se déclenche sous condition	11	1650				
+Projection d'image	Ens/Mag 7, Bard 6	MdJ	276	illusion,distraction,social	double illusoire qui parle et lance des sorts	13	2280				5
+Protection contre les sorts	Ens/Mag 8	MdJ	277	protection,saves,anti-mage	+8 aux sauvegardes contre les sorts	15	3500				500
+Rayon polaire	Ens/Mag 8	MdJ	280	degats	1d6 de froid par niveau au contact à distance	15	3000				
+Rayons prismatiques	Ens/Mag 7	MdJ	280	degats,controle	rayons aux effets variés	13	2275				
+Reflets d'ombre	Ens/Mag 9	MdJ	281	illusion	jusqu'au 8e niveau, réels à 80 %	17	3825				
+Remémoration de Mordenkainen	Ens/Mag 6	MdJ	282	sorts	retrouver un sort déjà lancé (magiciens)	11	1650				
+Renvoi des sorts	Ens/Mag 7	MdJ	282	anti-mage,protection	retourne les sorts à leur lanceur	13	2275				
+Résonance	Bard 6	MdJ	284	anti-golem,degats	2d10 par round aux constructions	16	2400				
+Sanctuaire de Mordenkainen	Ens/Mag 5	MdJ	286	contre-divination,protection	interdit d'observer ou scruter une zone	9	1125				
+Séquestration	Ens/Mag 8	MdJ	287	controle	enferme la cible dans une gemme	15	3000				
+Simulacre	Ens/Mag 7	MdJ	288	deguisement,illusion	double partiellement réel d'un sujet	13	2275				
+Songe	Ens/Mag 5, Bard 5	MdJ	289	communication	message à un dormeur	9	1125				
+Souhait	Ens/Mag 9	MdJ	290	idee	modifie la réalité	17	28825				25000
+Souhait limité	Ens/Mag 7	MdJ	290	idee	modifie la réalité dans une certaine mesure	13	3775				1500
+Sphère glaciale d'Otiluke	Ens/Mag 6	MdJ	291	degats,eau	gèle l'eau ou blesse par le froid	11	1650				
+Sphère prismatique	Ens/Mag 9	MdJ	292	protection	mur prismatique tout autour	17	3825				
+Sphère téléguidée d'Otiluke	Ens/Mag 8	MdJ	291	controle	sphère d'isolement qu'on déplace	15	3000				
+Statue	Ens/Mag 7	MdJ	292	cache,deguisement	se changer en statue à volonté	13	2275				
+Suggestion de groupe	Ens/Mag 6, Bard 5	MdJ	292	controle,social	suggestion à une cible par niveau	11	1650				
+Télékinésie	Ens/Mag 5	MdJ	294	controle,distraction,vol	déplacer, lancer, agripper à distance	9	1125				
+Téléportation	Ens/Mag 5	MdJ	295	transport,fuite	transporte jusqu'à 150 km par niveau	9	1125				
+Téléportation d'objet	Ens/Mag 7	MdJ	295	transport	téléporte un objet	13	2275				
+Téléportation suprême	Ens/Mag 7	MdJ	296	transport,fuite	sans limite de portée ni erreur	13	2275				
+Transformation de Tenser	Ens/Mag 6	MdJ	298	force	bonus au combat	11	1650				
+Transmutation de la pierre en chair	Ens/Mag 6	MdJ	299	soins	ramène une créature pétrifiée	11	1650				
+Traversée des ombres	Ens/Mag 6, Bard 5	MdJ	299	transport,mobilite	voyager beaucoup plus vite par les ombres	11	1650				
+Vagues d'épuisement	Ens/Mag 7	MdJ	300	controle	plusieurs cibles sont épuisées	13	2275				
+Vagues de fatigue	Ens/Mag 5	MdJ	300	controle	plusieurs cibles sont fatiguées	9	1125				
+Vision lucide	Prê 5, Dru 7, Ens/Mag 6	MdJ	301	vision,detection	voir les choses telles qu'elles sont	9	1375	1375			250
+Vision magique suprême	Ens/Mag 7	MdJ	302	detection,info	voit aussi les magies actives sur les êtres	13	2275				
+Vision mystique	Ens/Mag 7	MdJ	302	info	comme mythes et légendes, plus vite	13	2275				
+Voile	Ens/Mag 6, Bard 6	MdJ	302	deguisement,illusion	change l'aspect de tout un groupe	11	1650				
+Vol supérieur	Ens/Mag 5	MdJ	302	vol,transport	voler sur de longues distances	9	1125				
+Endurance de l'ours de groupe	Prê 6, Dru 6, Ens/Mag 6	MdJ	237	force,protection	un sujet par niveau	11	1650	1650			
+Force de taureau de groupe	Prê 6, Dru 6, Ens/Mag 6	MdJ	243	force	un sujet par niveau	11	1650	1650			
+Grâce féline de groupe	Dru 6, Ens/Mag 6, Bard 6	MdJ	246	mobilite	un sujet par niveau	11	1650				
+Ruse du renard de groupe	Ens/Mag 6, Bard 6	MdJ	285	sorts,info	un sujet par niveau	11	1650				
+Sagesse du hibou de groupe	Prê 6, Dru 6, Ens/Mag 6	MdJ	285	saves,detection	un sujet par niveau	11	1650	1650			
+Splendeur de l'aigle de groupe	Prê 6, Ens/Mag 6, Bard 6	MdJ	292	social	un sujet par niveau	11	1650	1650			
+Charme-monstre de groupe	Ens/Mag 8, Bard 6	MdJ	211	charme,social	plusieurs créatures sous le charme	15	3000				
+Contrecoup réciproque	Ens/Mag 5	CpA	53	anti-mage,degats	la créature ou l'objet subit 1d12 par niveau de sort qui l'affecte	9	1125				
+Indomptable	Ens/Mag 5	CpA	120	protection	le sujet ne peut pas descendre sous 1 pv	9	1125				
+Mur de dissipation de la magie	Ens/Mag 5, Prê 5	CpA	149	anti-mage	ceux qui le traversent subissent une dissipation ciblée	9	1125	1125			
+Protection de fer mineure	Ens/Mag 5	CpA	181	protection,armure	immunise contre les métaux non magiques	9	1125				
+Protection duale	Ens/Mag 5	CpA	181	anti-mage	+4 aux tests et contresort en action immédiate	9	1125				
+Refus	Ens/Mag 5	CpA	195	anti-mage,protection	les lanceurs de sorts ne peuvent entrer dans la zone	9	1125				
+Souffle dissipant	Ens/Mag 5	CpA	211	anti-mage,anti-dragon	ton souffle dissipe la magie	9	1125				
+Sphère antifroid	Ens/Mag 5, Dru 5	CpA	216	protection,survie	tient à l'écart les créatures du froid	9	1125				
+Symbole de perte magique	Ens/Mag 5, Prê 5	CpA	219	anti-mage,pieges	rune qui absorbe les sorts non lancés	9	1125	1125			
+Zone de répit	Ens/Mag 5, Prê 5	CpA	244	protection,controle	empêche la téléportation dans la zone	9	1125	1125			
+Arc lunaire	Ens/Mag 5	CpA	15	degats	trois particules électriques	9	1125				
+Bouclier cacophonique	Ens/Mag 5	CpA	29	silence,protection	bloque les sons et blesse qui le traverse	9	1125				
+Bouclier de feu de groupe	Ens/Mag 5	CpA	29	protection,degats	les alliés brûlent leurs assaillants et résistent au feu ou au froid	9	1125				
+Boule de foudre	Ens/Mag 5	CpA	28	degats	1d6 d'électricité par niveau en zone	9	1125				
+Brandon	Ens/Mag 5	CpA	31	degats,lumiere	1d6 de feu par niveau	9	1145				20
+Explosion cacophonique	Ens/Mag 5	CpA	91	degats	1d6 de son par niveau en zone	9	1125				
+Explosion de feu suprême	Ens/Mag 5	CpA	91	degats	1d10 de feu par niveau à 4,50 m	9	1125				
+Grondement sonique	Ens/Mag 5	CpA	115	degats	cône de son	9	1125				
+Linceul de feu	Ens/Mag 5	CpA	130	degats	le sujet brûle, 2d6 par round	9	1125				
+Mur de membres	Ens/Mag 5	CpA	149	controle,degats	membres qui blessent et agrippent	9	1125				
+Rayon prismatique	Ens/Mag 5	CpA	188	controle	rayon qui aveugle et produit un effet au hasard	9	1125				
+Souffle cyclonique	Ens/Mag 5	CpA	211	degats,controle	1d6 par niveau et renverse	9	1125				
+Tempête d'éclats	Ens/Mag 5	CpA	221	degats	3d6 en zone	9	1125				
+Banquet illusoire	Ens/Mag 5	CpA	26	controle,distraction,illusion	des mets illusoires hébètent les sujets	9	1125				
+Forme d'ombre	Ens/Mag 5	CpA	102	discretion,fuite,acces	+4 en discrétion et camouflage, traverse des obstacles	9	1125				
+Main d'ombre	Ens/Mag 5	CpA	138	controle,transport	main qui bloque l'adversaire ou porte des objets	9	1125				
+Passage d'ombre	Ens/Mag 5	CpA	169	transport,fuite	portail vers le plan de l'Ombre	9	1125				
+Allié draconique mineur	Ens/Mag 5	CpA	10	invocation	un dragon de 15 DV rend un service	9	1125				
+Appel de zelekhut	Ens/Mag 5, Prê 5	CpA	13	invocation	un zelekhut accomplit une mission	9	1125	1125			
+Arc de foudre	Ens/Mag 5	CpA	15	degats	frappe deux créatures, 1d6 par niveau	9	1125				
+Convocation de morts-vivants V	Ens/Mag 5, Prê 5	CpA	52	mal,invocation	morts-vivants qui combattent pour toi	9	1125	1125			
+Enveloppe acide	Ens/Mag 5	CpA	83	protection,degats	blesse qui t'attaque	9	1125				
+Globe visqueux	Ens/Mag 5	CpA	110	controle	englue la cible à distance	9	1125				
+Loge cachée	Ens/Mag 5	CpA	131	survie,cache	cottage qui se fond dans le décor	9	1125				
+Porte dimensionnelle suprême	Ens/Mag 5	CpA	178	transport,fuite,mobilite	plusieurs sauts courts	9	1125				
+Sphère au vitriol	Ens/Mag 5	CpA	211	degats	acide, 6d6 puis davantage	9	1125				
+Voleur imaginaire	Ens/Mag 5	CpA	239	distraction,acces	force invisible qui chaparde pour toi	9	1125				
+Caresse de la nuit	Ens/Mag 5	CpA	36	degats,mal	1d6 par niveau et Constitution	9	1125				
+Gris manteau	Ens/Mag 5	CpA	115	degats,anti-fielon	bloque guérison et régénération	9	1125				
+Miasmes d'entropie	Ens/Mag 5	CpA	149	degats,acces	pourrit les matériaux naturels en cône	9	1125				
+Mur d'esprits	Ens/Mag 5	CpA	149	peur,controle,mal	mur d'esprits qui panique et draine	9	1125				
+Spasmes d'agonie	Ens/Mag 5, Prê 5	CpA	211	degats	tu exploses à ta mort	9	1125	1125			
+Agrandissement suprême	Ens/Mag 5	CpA	8	force	agrandi une heure par niveau	9	1125				
+Clignotement suprême	Ens/Mag 5	CpA	48	fuite,protection	clignotement contrôlé entre deux plans	9	1125				
+Déplacement xorn	Ens/Mag 5	CpA	71	acces,fuite	se déplacer dans la terre comme un xorn	9	1125				
+Foulée sûre de groupe	Ens/Mag 5	CpA	105	mobilite,survie	plusieurs sujets avancent sans gêne	9	1125				
+Geyser de pierres	Ens/Mag 5, Prê 5	CpA	109	degats	7d6 aux créatures de la zone	9	1125	1125			
+Lance lumineuse	Ens/Mag 5, Prê 6	CpA	127	degats,lumiere	une lance faite de la lumière ambiante	9	1125	1650			
+Matrice magique mineure	Ens/Mag 5	CpA	146	sorts	stocke un sort de niveau 3 ou moins	9	1125				
+Métamorphose diabolique	Ens/Mag 5	CpA	148	deguisement,force	forme et pouvoirs d'un fiélon	9	1125				
+Morsure du sanglier-garou	Ens/Mag 5	CpA	148	force	Force et attaques d'un sanglier-garou	9	1125				
+Puissance draconique	Ens/Mag 5	CpA	185	force,protection	+4 For, Con, Cha et armure naturelle	9	1125				
+Rapetissement suprême	Ens/Mag 5	CpA	185	discretion,deguisement	rapetissé 10 minutes par niveau	9	1125				
+Souffle substitué	Ens/Mag 5	CpA	211	degats	change le type de ton souffle	9	1125				
+Transformation en tueur des ombres	Ens/Mag 5	CpA	221	force,discretion	+4 Dex et attaque sournoise +3d6	9	1125				
+Viscères serpentins	Ens/Mag 5	CpA	237	degats,idee	un tentacule sort de ton ventre et attaque	9	1125				
+Vision draconique	Ens/Mag 5	CpA	237	vision,detection	vision nocturne, dans le noir et aveugle	9	1125				
+Vol de groupe	Ens/Mag 5	CpA	89	vol,transport	une créature par niveau vole	9	1125				
+Vulnérabilité	Ens/Mag 5, Prê 5	CpA	243	degats,protection	diminue la réduction des dégâts d'un adversaire	9	1125	1125			
+Aura d'esquive totale	Ens/Mag 6, Prê 5	CpA	24	saves,anti-dragon	esquive totale contre les souffles à 3 m	9	1125	1125			
+Rayon rubis d'inversion	Ens/Mag 6	CpA	188	pieges,anti-mage	annule pièges et dangers magiques ou non	11	1650				
+Résistance supérieure	Ens/Mag 6, Prê 6, Dru 6	CpA	200	saves	+6 aux jets de sauvegarde	11	1650	1650			
+Scellement de portail	Ens/Mag 6	CpA	205	controle	scelle un portail interplanaire	11	1700				50
+Signe de scellement suprême	Ens/Mag 6	CpA	207	pieges,controle	sceau sur une porte, explose si on ouvre	11	1650				
+Téléportation anticipée suprême	Ens/Mag 6	CpA	220	detection,protection	annonce et retarde les arrivées par téléportation	11	1650				
+Transcription de symbole	Ens/Mag 6	CpA	221	pieges	déplace un symbole sans le déclencher	11	1650				
+Exploration des pensées	Ens/Mag 6	CpA	91	info,social	lire les pensées, une question par round	11	1650				
+Lien télépathique interplanaire	Ens/Mag 6	CpA	129	communication	les alliés communiquent entre plans	11	1650				
+Chaîne hurleuse	Ens/Mag 6	CpA	39	degats,controle	chaîne de force qui fait trébucher	11	1650				
+Feux purificateurs	Ens/Mag 6, Dru 6	CpA	96	degats	le sujet prend feu et devient une arme	11	1650				
+Rayon de lumière	Ens/Mag 6	CpA	188	controle,lumiere	aveugle le sujet	11	1650				
+Déguisement réfléchissant de groupe	Ens/Mag 6	CpA	70	deguisement,social,illusion	le groupe change de race et de sexe	11	1650				
+Fosse illusoire	Ens/Mag 6	CpA	104	controle,illusion	les créatures tombent et croient chuter	11	1650				
+Lutteur de l'ombre	Ens/Mag 6	CpA	133	controle,illusion	une force illusoire agrippe le sujet	11	1650				
+Projection onirique	Ens/Mag 6	CpA	183	social,communication	altère les rêves pour obtenir ce qu'on veut	11	1650				
+Araignées de feu	Ens/Mag 6	CpA	14	degats,invocation	nuée de minuscules élémentaires du Feu	11	1650				
+Brouillard gelant	Ens/Mag 6	CpA	30	controle,cache	ralentit, masque la vue	11	1650				
+Mur mécanique	Ens/Mag 6	CpA	149	controle,degats	mur d'engrenages mobiles	11	1650				
+Saut de gemme	Ens/Mag 6	CpA	204	transport,fuite	téléporte vers une gemme précise	11	1650				
+Tempête acide	Ens/Mag 6	CpA	221	degats	1d6 d'acide par niveau à 6 m	11	1650				
+Tunnel engloutissant	Ens/Mag 6	CpA	231	degats,controle	un tunnel qui broie	11	1650				
+Aura d'épouvante	Ens/Mag 6	CpA	24	peur	aura de terreur	11	1650				
+Brise-chair	Ens/Mag 6	CpA	30	degats,controle	étourdit, blesse et donne la nausée	11	1650				
+Contact spectral	Ens/Mag 6	CpA	53	degats,mal	un niveau négatif par round au contact	11	1650				
+Contagion de groupe	Ens/Mag 6, Prê 5, Dru 5	CpA	52	mal,degats	contagion à 6 m	9	1125	1125			
+Nova intangible	Ens/Mag 6, Prê 5	CpA	154	anti-mort-vivant	détruit les morts-vivants intangibles	9	1125	1125			
+Piège de la goule	Ens/Mag 6	CpA	174	mal,controle	change la victime en goule soumise	11	1650				
+Rayon d'entropie	Ens/Mag 6	CpA	188	controle	-4 en For, Dex et Con	11	1650				
+Réanimation de mort-vivant	Ens/Mag 6	CpA	193	mal	relève un mort-vivant détruit	11	1650				
+Regard impérieux	Ens/Mag 6	CpA	195	peur,controle	les sujets se recroquevillent	11	1650				
+Regard opalescent	Ens/Mag 6, Prê 6	CpA	196	degats,peur	tue ou effraie d'un regard	11	1650	1650			
+Corps de roche	Ens/Mag 6, Prê 6	CpA	58	protection	corps de roche vivante	11	1650	1650			
+Durcissement	Ens/Mag 6	CpA	76	artisanat,protection	renforce la solidité d'un objet	11	1650				
+Extraction d'élémentaire de l'Eau	Ens/Mag 6, Dru 6	CpA	94	degats,invocation,eau	tire l'eau de la cible et en fait un élémentaire	11	1650				
+Lame de lumière	Ens/Mag 6, Prê 7, Dru 7	CpA	125	degats,lumiere	l'arme ignore l'armure	11	1650	2275			
+Manipulation de vase	Ens/Mag 6	CpA	142	controle	prendre le contrôle d'une vase	11	1650				
+Mante marine	Ens/Mag 6, Dru 5	CpA	142	eau,protection,mobilite	flou, liberté de mouvement et respiration sous l'eau	9	1125				
+Morsure du tigre-garou	Ens/Mag 6, Dru 5	CpA	148	force	Force et attaques d'un tigre-garou	9	1125				
+Subversion planaire	Ens/Mag 6, Prê 5	CpA	220	anti-fielon,anti-mage	réduit la RD et la RM du sujet	9	1125	1125			
+Transfert de sorts au familier	Ens/Mag 6	CpA	221	sorts	confie sorts et facultés au familier	11	1650				
+Remontrance finale	Ens/Mag 7	CpA	197	degats,controle	le sujet meurt s'il rate son jet	13	2275				
+Sifflement de sommeil	Ens/Mag 6	CpA	207	controle,silence	plonge les sujets dans le coma	11	1650				
+Assaut lumineux	Ens/Mag 6, Prê 7	CpA	21	degats,lumiere	1d6 par niveau, hébète ou éblouit	11	1650	2275			
+Griffe glacée	Ens/Mag 6	CpA	113	controle,degats	griffe de glace qui agrippe	11	1650				
+Œil prismatique	Ens/Mag 6	CpA	159	controle	un orbe qui lance des rayons	11	1650				
+Poing d'émeraude enflammé	Ens/Mag 6	CpA	175	protection	immunise contre les métaux	11	1650				
+Submersion de navire	Ens/Mag 6	CpA	220	eau,transport	piloter un navire sous les flots	11	1650				
+Solipsisme	Ens/Mag 6	CpA	207	controle,illusion	la cible croit être seule au monde	11	1650				
+Allié draconique	Ens/Mag 7	CpA	10	invocation	un dragon de 18 DV rend un service	13	2275				
+Appel de kolyarut	Ens/Mag 6, Prê 7	CpA	13	invocation	un kolyarut accomplit une mission	11	1650	2275			
+Rayon étourdissant	Ens/Mag 6	CpA	193	controle	étourdit 1d4+1 rounds	11	1650				
+Bulle planaire	Ens/Mag 7, Prê 7	CpA	35	survie	une bulle qui reproduit ton plan natal	13	2275	2275			
+Écran de dissipation suprême	Ens/Mag 7	CpA	80	anti-mage	dissipation jusqu'à +20 sur ce qui traverse	13	2275				
+Immunité contre les énergies destructives	Ens/Mag 7, Prê 6, Dru 6	CpA	119	protection	immunité à un type d'énergie	11	1650	1650			
+Invisibilité pour les dragons	Ens/Mag 7	CpA	124	invisibilite,anti-dragon	les dragons ne perçoivent pas les sujets	13	2275				
+Piège spectral	Ens/Mag 7, Prê 6	CpA	174	anti-mort-vivant	les créatures intangibles deviennent tangibles	11	1650	1650			
+Protection de fer	Ens/Mag 7	CpA	181	protection,armure	immunise contre les métaux	13	2275				
+Rayon d'antimagie	Ens/Mag 7	CpA	188	anti-mage	la cible perd ses pouvoirs magiques	13	2375				100
+Cauchemar symphonique	Ens/Mag 7, Prê 7	CpA	37	controle,distraction	un bruit hante le sommeil du sujet	13	2275	2275			
+Périmètre d'immobilisation	Ens/Mag 7	CpA	172	controle,pieges	immobilise des humanoïdes jusqu'à une condition	13	2275				
+Avascularité	Ens/Mag 7	CpA	25	degats,mal	réduit les pv de moitié et étourdit	13	2275				
+Épée des ténèbres	Ens/Mag 7	CpA	83	degats,mal	lame qui draine des niveaux	13	2275				
+Étreinte du vampire	Ens/Mag 7	CpA	89	mal,force	pouvoirs de vampire	13	2325				50
+Éveil de mort-vivant	Ens/Mag 7	CpA	89	mal	donne une conscience à des morts-vivants	13	2275				
+Festin de barghest	Ens/Mag 7, Prê 6	CpA	95	mal	détruit un cadavre et empêche le retour à la vie	11	6650	6650			5000
+Flèche d'os	Ens/Mag 7	CpA	99	degats,mal	projectile qui peut tuer	13	2275				
+Flux d'énergie négative	Ens/Mag 7, Prê 7	CpA	100	degats,mal	un niveau négatif par round	13	2275	2275			
+Regard imprécatoire	Ens/Mag 7, Prê 8	CpA	195	controle	paralyse d'un regard	13	2275	3000			
+Aura de lumière	Ens/Mag 7, Prê 8, Dru 8	CpA	24	lumiere,degats	les armes des alliés ignorent l'armure	13	2275	3000			
+Champ de transformation d'énergie	Ens/Mag 7	CpA	41	anti-mage,pieges	absorbe la magie pour alimenter un sort	13	2275				
+Corps de guerre	Ens/Mag 7	CpA	57	force,protection	se changer en titan forgelier	13	2275				
+Corps élémentaire	Ens/Mag 7	CpA	58	protection	traits d'un élémentaire	13	2275				
+Façonnage de la pierre suprême	Ens/Mag 7, Prê 5, Dru 5	CpA	94	artisanat,acces	sculpte un grand volume de pierre	9	1125	1125			
+Matrice magique	Ens/Mag 7	CpA	146	sorts	stocke deux sorts de niveau 3 ou moins	13	2275				
+Morsure de l'ours-garou	Ens/Mag 7, Dru 6	CpA	148	force	Force et attaques d'un ours-garou	11	1650				
+Soufflage	Ens/Mag 7	CpA	210	controle	change le sujet en verre	13	2275				
+Souffle animé	Ens/Mag 7	CpA	211	invocation	ton souffle devient un élémentaire	13	2275				
+Transcurateur	Ens/Mag 7	CpA	221	soins	change un sort en soins, 1d8 par niveau de sort	13	2275				
+Disque d'absorption	Ens/Mag 8	CpA	73	sorts	échange des sorts préparés (magiciens)	15	3500				500
+Mur de dissipation suprême	Ens/Mag 8, Prê 8	CpA	149	anti-mage	dissipation sur qui le traverse	15	3000	3000			
+Châtiment courroucé	Ens/Mag 8	CpA	46	degats,controle	meurt ou reste hébété	15	3000				
+Chuchotements aliénants	Ens/Mag 8	CpA	47	controle	confusion et folie	15	3000				
+Anneau de foudre	Ens/Mag 8	CpA	13	degats,protection	résistance à l'électricité et deux éclairs par round	15	3000				
+Champ de rasoirs glacé	Ens/Mag 8	CpA	40	degats,controle	zone tranchante et glaciale	15	3000				
+Invisibilité supérieure	Ens/Mag 8	CpA	121	invisibilite,silence,discretion	indétectable à la vue, l'ouïe et l'odorat, même en attaquant	15	3000				
+Voies instables	Ens/Mag 8, Dru 7	CpA	239	illusion,distraction	cache un chemin et en montre un faux	13	2275				
+Changement de plan suprême	Ens/Mag 7, Prê 7	CpA	44	transport	arrivée précise sur un autre plan	13	2275	2275			
+Indomptable meute des Terres des Bêtes	Ens/Mag 8, Prê 8	CpA	121	invocation	lions célestes à tes ordres	15	3000	3000			
+Cœur de pierre	Ens/Mag 8	CpA	49	protection,mal	réduction des dégâts et résistances pendant un an	15	8000				5000
+Feu noir	Ens/Mag 8	CpA	96	degats,mal	flammes qui drainent et se propagent	15	3000				
+Garde squelettique	Ens/Mag 8	CpA	108	mal,invocation	squelettes résistant au renvoi	15	3000				
+Malédiction suprême	Ens/Mag 8, Prê 7	CpA	141	controle,mal	malédiction plus lourde	13	2275	2275			
+Masse avasculaire	Ens/Mag 8	CpA	145	degats,controle,mal	moitié des pv et enchevêtrement	15	3000				
+Voile de la non-vie	Ens/Mag 8, Prê 8	CpA	239	protection,mal	traits des morts-vivants	15	3000	3000			
+Dépeçage	Ens/Mag 8	CpA	70	degats,mal	douleur et pertes chaque round	15	3000				
+Excavation	Ens/Mag 8	CpA	91	acces	passage permanent dans la terre et les murs	15	3000				
+Forme fantomatique	Ens/Mag 8	CpA	102	fuite,acces,discretion	forme intangible	15	3000				
+Manifestation forcée de groupe	Ens/Mag 8, Prê 6	CpA	142	anti-fielon	sur toute la zone	11	1650	1650			
+Souffle étourdissant suprême	Ens/Mag 8	CpA	210	controle	ton souffle étourdit 2d4 rounds	15	3000				
+Absorption	Ens/Mag 9	CpA	6	anti-mage,sorts	absorbe la magie pour tes propres sorts	17	3825				
+Dissipation voleuse	Ens/Mag 9	CpA	74	anti-mage	détourne à ton profit les effets dissipés	17	3825				
+Épuration resplendissante	Ens/Mag 9	CpA	85	anti-mage,protection	sphères qui annulent la magie hostile	17	3825				
+Gueule du Chaos	Ens/Mag 9	CpA	115	degats,controle	énergie chaotique qui hébète	17	3825				
+Miasmes magiques	Ens/Mag 9	CpA	148	anti-mage,cache	brouillard qui baisse le niveau de lanceur de 4	17	3825				
+Rupture d'entraves	Ens/Mag 9	CpA	202	soins	libère des sorts de coercition	17	3825				
+Œil de pouvoir	Ens/Mag 9	CpA	161	info,sorts	œil du mage qui lance des sorts	17	3825				
+Vision du passé	Ens/Mag 9	CpA	238	info	voir dans le passé	17	4825				1000
+Amnésie programmée	Ens/Mag 9	CpA	11	social,controle,cache	efface ou remplace des souvenirs	17	3825				
+Maelström de réalité	Ens/Mag 9	CpA	136	controle	envoie créatures et objets sur un autre plan	17	3825				
+Refuge instantané	Ens/Mag 9	CpA	194	fuite,transport	te transporte en lieu sûr	17	4075				250
+Allié draconique suprême	Ens/Mag 9	CpA	10	invocation	un dragon de 22 DV rend un service	17	3825				
+Grâce de la vie	Prê 5	CpA	111	protection,anti-mort-vivant	immunité à de nombreuses attaques de morts-vivants	9	1125	1125			
+Malédiction de la malchance de groupe	Prê 5	CpA	140	controle	-2 aux attaques et sauvegardes des ennemis	9	1125	1125			
+Ombre rampante	Prê 5	CpA	163	discretion,protection	un voile qui dissimule et protège	9	1125	1125			
+Pacte de vigueur	Prê 5	CpA	166	force,soins	bonus quand tu perds la moitié de tes pv	9	1125	1125			
+Rayonnement incandescent	Prê 5	CpA	188	lumiere,degats	éblouit et brûle à 15 m	9	1125	1125			
+Revivification	Prê 5	CpA	201	soins	ramène un mort tout frais sans perte de niveau	9	2125	2125			1000
+Sanctuaire de groupe	Prê 5	CpA	203	protection,discretion	une créature par niveau ne peut être attaquée	9	1125	1125			
+Souffle de dragon	Prê 5	CpA	210	degats	reproduit le souffle d'un dragon	9	1125	1125			
+Triade magique	Prê 5	CpA	221	sorts	lance un sort préparé trois fois	9	1125	1125			
+Vigueur suprême	Prê 5, Dru 5	CpA	236	soins	4 pv par round	9	1125	1125			
+Zone de révélation	Prê 5	CpA	244	detection,vision	rend visibles l'invisible et l'éthéré	9	1125	1125			
+Agilité divine	Prê 5	CpA	8	mobilite,acces	+10 en Dextérité	9	1125	1125			
+Brume sombre	Prê 5	CpA	34	cache,controle	brume noire qui hébète	9	1125	1125			
+Convocation d'éladrin bralani	Prê 5	CpA	54	invocation	un éladrin à tes ordres	9	1125	1125			
+Convocation de diable barbu	Prê 5	CpA	54	invocation,mal	un diable à tes ordres	9	1125	1125			
+Fureur vertueuse des fidèles	Prê 5	CpA	106	force	une attaque de plus et +3 aux alliés	9	1125	1125			
+Cercle de vigueur	Prê 6, Dru 6	CpA	39	soins	3 pv par round à tout le groupe	11	1650	1650			
+Chute de comète	Prê 6, Dru 6	CpA	47	degats,controle	une comète qui renverse	11	1650	1650			
+Convocation de babau	Prê 6	CpA	54	invocation,mal	un démon babau à tes ordres	11	1650	1650			
+Coup de froid	Prê 6, Dru 5	CpA	59	survie	abaisse la température de la zone	9	1125	1650			
+Dissimulation de zone	Prê 6, Dru 6	CpA	74	contre-divination,cache	zone protégée des divinations	11	1650	1650			
+Échange planaire	Prê 6	CpA	78	transport,fuite	échange ta place avec une créature d'un plan	11	1650	1650			
+Éclair de gloire	Prê 6	CpA	77	degats,anti-mort-vivant,anti-fielon	énergie positive contre morts-vivants et fiélons	11	1650	1650			
+Fléau d'araignées	Prê 6	CpA	98	invocation	araignées géantes au combat	11	1650	1650			
+Fleurs de glace	Prê 6, Dru 5	CpA	100	degats	1d6 par niveau	9	1125	1650			
+Mante de l'âme glacée	Prê 6, Dru 5	CpA	142	protection,survie	sous-type froid	9	1135	1660			10
+Pacte du zélote	Prê 6	CpA	166	force	bonus automatiques contre l'alignement opposé	11	1650	1650			
+Rappel à la vie d'Extérieur	Prê 6	CpA	187	soins	ramène un Extérieur	11	6650	6650			5000
+Rejet	Prê 6	CpA	196	controle	repousse tout ce qui est dans le cône	11	1650	1650			
+Sarcophage de pierre	Prê 6	CpA	203	controle	enferme le sujet	11	1650	1650			
+Visage divin	Prê 6	CpA	236	protection,social	devenir céleste ou fiélon	11	1700	1700			50
+Araignée mentale	Prê 7	CpA	15	info,detection	espionne les pensées de huit créatures	13	2275	2275			
+Champ phtisique suprême	Prê 7	CpA	43	degats,mal	tue à 9 m les créatures de moins de 10 pv	13	2275	2275			
+Dépérissement	Prê 7	CpA	71	degats,mal	For et Con au contact	13	2275	2275			
+Destin propice	Prê 7	CpA	72	soins,protection	guérison suprême si tu es tué par des dégâts	13	2275	2275			
+Dragon funeste	Prê 7	CpA	76	force,protection	armure naturelle, parade et attaques naturelles	13	2275	2275			
+Étoile bénie	Prê 7	CpA	88	protection,degats	particules qui protègent et attaquent	13	2275	2275			
+Pacte de regain	Prê 7	CpA	165	soins	soigne dès qu'un état préjudiciable te frappe	13	2275	2275			
+Résistance à la magie de groupe	Prê 7	CpA	200	anti-mage,protection	RM à plusieurs sujets	13	2275	2275			
+Restauration de groupe	Prê 7	CpA	200	soins	restauration pour plusieurs	13	2275	2275			
+Sang en eau	Prê 7	CpA	204	degats,mal	2d6 de Constitution	13	2275	2275			
+Transformation infernale	Prê 7	CpA	221	deguisement,force,mal	forme de diable osseux	13	2275	2275			
+Transformation sacrée	Prê 7	CpA	221	deguisement,force	forme d'archon canin	13	2275	2275			
+Vague de limon	Prê 7, Dru 7	CpA	232	degats,controle	une étendue de limon vert	13	2275	2275			
+Absorption de chaleur	Prê 8	CpA	7	degats,soins	froid qui te rend des pv	15	3000	3000			
+Échange planaire suprême	Prê 8	CpA	77	transport	version supérieure	15	3000	3000			
+Maître des morts-vivants	Prê 8	CpA	139	mal,anti-mort-vivant	augmente les DV de morts-vivants contrôlés	15	3000	3000			
+Pacte mortel	Prê 8	CpA	166	soins	un dieu te ramène à la vie automatiquement	15	3000	3000			
+Protection contre la mort de groupe	Prê 8, Dru 9	CpA	181	protection,anti-mort-vivant	pour plusieurs sujets	15	3000	3000			
+Rage tempête	Prê 8, Dru 8	CpA	186	vol,degats	vol et éclairs par les yeux	15	3000	3000			
+Regard de bodak	Prê 8	CpA	195	degats,mal	tue d'un regard	15	3000	3000			
+Rugissement du lion	Prê 8	CpA	201	degats,force	blesse les ennemis, soutient les alliés	15	3000	3000			
+Armée abyssale	Prê 9	CpA	15	invocation,mal	des démons à tes ordres	17	3825	3825			
+Éveil de créature artificielle	Prê 9	CpA	89	social,anti-golem	donne une conscience à une créature artificielle	17	3825	3825			
+Appel de marut	Prê 9	CpA	14	invocation	un marut accomplit une mission	17	3825	3825			
+Ost céleste	Prê 9	CpA	165	invocation	des archons à tes ordres	17	3825	3825			
+Horde infernale	Prê 9	CpA	117	invocation,mal	des diables à tes ordres	17	3825	3825			
+Chasseurs d'Hadès	Prê 9	CpA	46	invocation,mal	deux fiélons traqueurs	17	3825	3825			
+Horde de morts-vivants	Prê 9	CpA	117	invocation,mal	anime une horde	17	3925	3925			100
+Convocation de monolithe élémentaire	Prê 9, Dru 9	CpA	52	invocation	un monolithe au combat	17	3825	3825			
+Ennemi éternel de la non-vie	Prê 9	CpA	81	protection,anti-mort-vivant	contre l'énergie négative et les morts-vivants	17	3825	3825			
+Mort infecte	Prê 9	CpA	148	mal	un mort-vivant devient fiélon	17	3825	3825			
+Visage divin suprême	Prê 9	CpA	236	protection,social	devenir demi-céleste ou demi-fiélon	17	3825	3825			
+Avalanche vengeresse	Ens/Mag 9	CpA	25	degats,controle	une avalanche qui ensevelit	17	3825				
+Lame noire du désastre	Ens/Mag 9	CpA	125	degats	arme flottante qui désintègre	17	3825				
+Sphère de destruction ultime	Ens/Mag 9	CpA	211	degats	2d6 par niveau et désintègre	17	3825				
+Souffle d'énergie négative	Ens/Mag 9	CpA	210	degats,mal	ton souffle inflige 2d4 niveaux négatifs	17	3825				
+Duplication incantatoire	Ens/Mag 9	CpA	76	sorts	copie un sort observé	17	3825				
+Maître des profondeurs	Ens/Mag 9, Dru 9	CpA	139	acces,force	pouvoirs liés à la terre	17	4325				500
+Matrice magique suprême	Ens/Mag 9	CpA	146	sorts	stocke trois sorts de niveau 3 ou moins	17	3825				
+Périnarque planaire	Ens/Mag 9, Dru 9	CpA	173	controle	contrôle une petite zone d'un plan	17	3825				
+Souffle mélangé	Ens/Mag 9	CpA	210	degats	ajoute une énergie à ton souffle	17	3825				
+Transmutation de la pierre en lave	Ens/Mag 9, Dru 9	CpA	221	degats,pieges	change la pierre en lave	17	3825				
+Brasier	Dru 5	CpA	31	degats	la créature brûle chaque round	9	1125				
+Brume de pureté	Dru 5	CpA	34	poison,survie	chasse fumée, poussière et poisons de l'air	9	1125				
+Cerf fantôme	Dru 5	CpA	39	transport,survie	monture magique une heure par niveau	9	1125				
+Charmes de la jungle	Dru 5	CpA	46	controle,degats	malédiction qui retire de la Dextérité	9	1125				
+Cocon de jouvence	Dru 5	CpA	48	soins,protection	protège puis soigne	9	1125				
+Corps végétal	Dru 5	CpA	59	protection	le sujet devient de type plante	9	1125				
+Crâne d'observation	Dru 5	CpA	62	info,detection	voir, entendre et parler par un crâne d'animal	9	1125				
+Déplacement marécageux	Dru 5	CpA	71	transport,eau	voyager d'une étendue d'eau à l'autre	9	1125				
+Épines empoisonnées	Dru 5	CpA	84	poison,protection	des épines empoisonnent tes adversaires	9	1125				
+Explosion de piquants	Dru 5	CpA	93	degats	volée de piquants	9	1125				
+Faim sanguinaire	Dru 5	CpA	94	controle,distraction	le sujet attaque qui l'entoure	9	1125				
+Grâce de la sirène	Dru 5	CpA	111	eau,social,protection	Charisme, Dextérité et respiration sous l'eau	9	1125				
+Guérison de compagnon animal	Dru 5	CpA	115	soins	guérison suprême sur le compagnon	9	1125				
+Perspicacité du hibou	Dru 5	CpA	173	saves,detection	bonus de Sagesse égal à la moitié de ton niveau	9	1125				
+Pourriture spirituelle	Dru 5	CpA	179	anti-mage,degats	des spores dévorent l'Intelligence	9	1125				
+Protection contre le feu	Dru 5	CpA	181	protection	éteint et réprime les feux de la zone	9	1125				
+Tunnel de vent	Dru 5	CpA	231	degats	+5 aux armes à distance et portée doublée	9	1125				
+Animation de la neige	Dru 6	CpA	13	invocation,controle	la neige se bat pour toi	11	1650				
+Aspect du chasseur tellurien	Dru 6	CpA	21	deguisement,mobilite	se changer en bulette	11	1650				
+Carapace de tortue	Dru 6	CpA	36	protection,armure	+6 en armure naturelle	11	1650				
+Cocon enveloppant	Dru 6	CpA	49	controle	prive le sujet de sauvegarde	11	1650				
+Convocation d'élémentaire noble	Dru 6	CpA	52	invocation	un élémentaire noble à tes ordres	11	1650				
+Courroux du soleil de midi	Dru 6	CpA	61	lumiere,degats,anti-mort-vivant	aveugle à 6 m et blesse les morts-vivants	11	1650				
+Débandade de dinosaures	Dru 6	CpA	65	degats	dinosaures fantômes	11	1650				
+Désorientation imaginaire	Dru 6	CpA	72	controle,illusion	la cible perd le sens de l'orientation	11	1650				
+Emprise de pierre	Dru 6	CpA	81	controle	bras de pierre qui agrippe	11	1650				
+Gel	Dru 6	CpA	108	controle,degats	rayon qui immobilise	11	1650				
+Gésier affamé	Dru 6	CpA	109	controle,degats	engloutit et agrippe	11	1650				
+Miasme	Dru 6	CpA	148	controle,degats	un gaz étouffe la créature	11	1650				
+Noyade	Dru 6	CpA	159	degats,controle	la cible se noie, sans eau	11	1650				
+Raz-de-marée	Dru 6	CpA	193	degats,eau	vague qui bouscule	11	1650				
+Sirocco sanguinaire	Dru 6	CpA	208	degats,controle	vent qui renverse et saigne	11	1650				
+Aura de vitalité	Dru 7	CpA	24	force	+4 For, Dex et Con à plusieurs	13	2275				
+Maître de la terre	Dru 7	CpA	139	transport,fuite	aller n'importe où en passant par la terre	13	2275				
+Marche des nuages	Dru 7	CpA	143	vol,transport	le groupe vole à l'extérieur	13	2275				
+Orage de fureur élémentaire	Dru 7	CpA	163	degats	pluie, pierres et flammes	13	2275				
+Parole d'équilibre	Dru 7	CpA	167	controle,degats	frappe les créatures non neutres	13	2275				
+Poumon marécageux	Dru 7	CpA	179	controle,degats	de l'eau emplit les poumons	13	2275				
+Tour orageuse	Dru 7	CpA	221	protection,anti-mage	nuages qui arrêtent tirs, électricité et projectiles magiques	13	2275				
+Trombe d'eau	Dru 7	CpA	221	degats,controle,eau	soulève et projette les adversaires	13	2275				
+Bombardement	Dru 8	CpA	28	degats,controle	pluie de pierres qui ensevelit	15	3000				
+Cocon	Dru 8	CpA	48	soins,survie	préserve un corps et le réincarne	15	3000				
+Éveil de groupe	Dru 8	CpA	89	social	éveil sur plusieurs créatures	15	3000				
+Loup fantôme	Dru 8	CpA	131	invocation	un loup intangible combat pour toi	15	3000				
+Marée rouge	Dru 8	CpA	143	controle,eau	eau saumâtre qui renverse et affaiblit	15	3000				
+Racines inébranlables	Dru 8	CpA	185	protection,soins	des racines t'ancrent et te soignent	15	3000				
+Tourbillon	Dru 8	CpA	221	degats,controle,eau	tourbillon qui piège	15	3000				
+Traquenard	Dru 8	CpA	221	degats,pieges	chute de bois qui renverse	15	3000				
+Avatar de la nature	Dru 9	CpA	25	force	un animal devient redoutable	17	3825				
+Cyclone suprême	Dru 9	CpA	65	degats,controle	cyclone plus grand	17	3825				
+Noyade de groupe	Dru 9	CpA	154	degats,controle	noyade sur plusieurs sujets	17	3825				
+Ours fantôme	Dru 9	CpA	165	invocation	un ours intangible combat pour toi	17	3825				
+Paysage d'ombre	Dru 9	CpA	168	controle,pieges	rend un milieu dangereux et gardé	17	3825				
+Regard pétrifiant	Dru 9	CpA	196	controle	regard qui change en pierre	17	3825				
+Tsunami	Dru 9	CpA	221	degats,eau	vague gigantesque	17	3825				
