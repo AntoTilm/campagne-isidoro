@@ -1,0 +1,17 @@
+{
+  "name": "Les Lames de Tymora",
+  "short_name": "Lames de Tymora",
+  "description": "Registre de la campagne D&D 3.5 au Lac de Vapeur.",
+  "lang": "fr",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5EFEB",
+  "theme_color": "#1F1C36",
+  "icons": [
+    { "src": "assets/img/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

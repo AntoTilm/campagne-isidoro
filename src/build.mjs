@@ -26,7 +26,7 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 const RUBRIQUES = {
   campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['catalogue.html', 'Objets et sorts'], ['archives.html', 'Archives']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
-  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
+  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
 
 const COLLECTIONS = {
@@ -298,6 +298,9 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
 <meta name="description" content="${echapper(description || '')}">
 <link rel="stylesheet" href="${r}assets/css/site.css?v=${V_CSS}">
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${r}assets/img/icone-192.png">
+<link rel="manifest" href="${r}manifest.webmanifest">
+<meta name="theme-color" content="#1F1C36">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="${classe}" data-racine="${r}">
@@ -861,10 +864,27 @@ console.log(`Site généré : ${recherche.length} sections indexées.`);
   if (perimees) console.warn(`${perimees} information(s) périmée(s) à retirer ou à réécrire : node src/perimes.mjs`);
 }
 
+// ------------------------------------------------------------ lecture hors ligne
+// sw.js : modèle src/sw.js + la liste des fichiers gardés d'avance sur l'appareil, avec leur empreinte
+// (seuls ceux qui ont changé sont repris à la mise à jour). Les romans, les PDF, les photos et les tuiles
+// de la carte sont trop lourds : ils ne sont gardés qu'une fois ouverts.
+{
+  const dossier = (d, motif) => readdirSync(join(RACINE, d)).filter((f) => motif.test(f)).map((f) => (d ? d + '/' : '') + f);
+  const gardes = [
+    ...dossier('', /\.html$/).filter((f) => !f.startsWith('bibliotheque')), 'manifest.webmanifest',
+    ...['seances', 'journal', 'documents'].flatMap((d) => dossier(d, /\.html$/)),
+    ...dossier('assets/css', /\.css$/), ...dossier('assets/js', /\.js$/), ...dossier('assets/fonts', /\.woff2$/),
+    'assets/img/soleil.svg', 'assets/img/icone-192.png', 'assets/carte/faerun-apercu.webp', 'assets/carte/traces.svg',
+  ].sort();
+  const liste = Object.fromEntries(gardes.map((f) => [f, versionDe(f)]));
+  ecrire('sw.js', '// Généré par src/build.mjs à partir de src/sw.js\nconst FICHIERS = ' + JSON.stringify(liste, null, 1) + ';\n' + readFileSync(join(RACINE, 'src', 'sw.js'), 'utf8'));
+}
+
 // ------------------------------------------------------------ archive complète
 // registre-isidoro.zip : tout le registre, rangé par sections. Archive déterministe
 // (date fixe, ordre trié) pour ne pas changer à chaque build si rien n'a bougé.
-{
+// Elle n'est pas dans le dépôt (46 Mo) : GitHub la fabrique à chaque publication. En local : node src/build.mjs --archive
+if (process.env.GITHUB_ACTIONS || process.argv.includes('--archive')) {
   const CRC = new Int32Array(256).map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; return c; });
   const crc32 = (b) => { let c = -1; for (const x of b) c = CRC[(c ^ x) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; };
   const entrees = [];
@@ -878,7 +898,7 @@ console.log(`Site généré : ${recherche.length} sections indexées.`);
     `Générée le ${new Date().toISOString().slice(0, 10)}.`, '',
     '1-Textes/       Tous les textes en Markdown : séances, journal d\'Isidoro, documents de campagne, pages (personnages, lieux, fiche, règles, chronologie...).',
     '2-PDF/          Les documents de campagne d\'origine (PDF).',
-    '3-Images/       Plans, cartes, fiches de personnage et pages du Manuel des Joueurs.',
+    '3-Images/       Plans, cartes, fiches de personnage.',
     '4-Site/         Le site complet : ouvrir 4-Site/index.html dans un navigateur, sans connexion.', '',
   ].join('\r\n'));
   [['seances', 'Seances'], ['journal', 'Journal-d-Isidoro'], ['documents', 'Documents'], ['pages', 'Pages']]

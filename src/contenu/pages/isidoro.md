@@ -23,7 +23,7 @@ description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiq
 
 ## La fiche
 
-Isidoro est niveau 4. La fiche ci-dessous suit les photos de la fiche papier du niveau 4, prises le 1er décembre 2026 et reproduites plus bas ; les chiffres peu lisibles portent un (?). Les points de vie et le total d'expérience sont illisibles sur les photos, et la page des aptitudes est floue. Les sauvegardes de la fiche ne s'accordent pas avec le build ni avec [l'écran de jeu](ecran-de-jeu.html) : à vérifier sur le papier.
+Isidoro est niveau 4. La fiche ci-dessous suit les photos de la fiche papier du niveau 4, prises le 1er décembre 2026 et reproduites plus bas ; les chiffres peu lisibles portent un (?). Les points de vie et le total d'expérience sont illisibles sur les photos, et la page des aptitudes est floue. Les sauvegardes de la fiche ne s'accordent pas avec le build : à vérifier sur le papier.
 
 <div class="carac" role="list" aria-label="Caractéristiques">
 <div role="listitem"><abbr title="Force">For</abbr><b>15</b><span>+2</span></div>

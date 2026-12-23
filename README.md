@@ -51,7 +51,7 @@ Le reste de la section est replié ; un lien vers la section ou vers un de ses p
 
 1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`. L'entrée de journal porte aussi `chapitre: N` : sur la page Journal, les entrées d'un chapitre sont repliées sous son Livre (l'entrée qui porte `livre: oui`) ; tant que le chapitre n'a pas de Livre, elles s'affichent dépliées.
 2. Dans l'en-tête de la séance : `maintenant:` (le lieu) et `maintenant-date:` (la date, par exemple « après le 25 Ches 1373 CV (?) »), et dans l'essentiel un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, le pense-bête et la chronologie en tirent seuls leur « Où nous en sommes » (repères `<!-- maintenant:accueil -->`, `<!-- maintenant:pense-bete -->`, `<!-- maintenant:frise -->`) : c'est la séance la plus récente qui porte `maintenant:` qui compte.
-3. Dans `pages/prochaine-seance.md` (« La suite »), mettre à jour les fils : « En cours » et « Les fils ouverts », avec le statut correspondant (`statut--encours`, `statut--ouvert`). La page ne parle que de l'avenir : un fil résolu (`statut--resolu`), un plan joué ou un recoupement accompli se déplace, sans être supprimé, dans `pages/archives.md`. Les anciennes pages `fils-ouverts.html` et `futur-de-la-campagne.html` renvoient à « La suite ».
+3. Dans `pages/prochaine-seance.md` (« La suite »), refaire d'abord « L'essentiel », qui doit tenir sur un écran de téléphone : l'objectif, trois choses à préparer (`- [ ]`, elles se cochent sur le site et la coche reste dans le navigateur) et les questions au MJ les plus pressantes. Le reste est replié. Puis mettre à jour les fils : « En cours » et « Les fils ouverts », avec le statut correspondant (`statut--encours`, `statut--ouvert`). La page ne parle que de l'avenir : un fil résolu (`statut--resolu`), un plan joué ou un recoupement accompli se déplace, sans être supprimé, dans `pages/archives.md`. Les anciennes pages `fils-ouverts.html` et `futur-de-la-campagne.html` renvoient à « La suite ».
 4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.
 
 5. Retirer ce qui est dépassé : passer à « passé » les repères concernés de `src/contenu/reperes.txt`, lancer `node src/perimes.mjs`, puis réécrire chaque passage listé ou le déplacer dans `pages/archives.md`. Relire les pages vivantes (en-tête `a-jour: N`) et y mettre le numéro de la séance : la même commande signale celles qui sont en retard.
@@ -82,10 +82,6 @@ Dans les séances et le journal, la première mention de chaque personnage et de
 ```
 
 Camps possibles : `allie`, `ennemi`, `neutre`, `mixte` (pas de couleur), `histoire` (figures du passé). Un nouveau personnage s'ajoute dans la section de son camp, pas dans une section par aventure.
-
-### L'écran de jeu
-
-`pages/ecran-de-jeu.html` (Les héros → En jeu) est un écran de séance pour mobile : points de vie, défense, renvois avec calcul du test, sorts préparés, effets en cours compte à rebours, consommables. Ses valeurs fixes sont dans le bloc JSON `#ecran-donnees` en bas du fichier, à corriger à chaque niveau ; ce qui change en jeu est gardé dans le navigateur (`localStorage`). Le code est en fin de `assets/js/site.js`.
 
 ### Le catalogue des objets et des sorts
 
@@ -142,10 +138,18 @@ Les lieux sont la liste de `src/contenu/pages/carte.html` : chaque `<li data-car
 
 Le fond illustré (côtes, reliefs, forêts) se régénère avec les scripts de `src/carte/` (voir leur README).
 
+### Lecture hors ligne
+
+Le site s'installe sur l'écran d'accueil du téléphone (`manifest.webmanifest`). `src/sw.js` est le modèle de `sw.js`, que `build.mjs` complète avec la liste des fichiers gardés d'avance : toutes les pages de la campagne, la recherche, le catalogue et l'aperçu de la carte. Les romans, les PDF, les photos et les détails de la carte ne sont gardés qu'une fois ouverts. En ligne, on affiche toujours la version publiée.
+
+### L'archive à télécharger
+
+`registre-isidoro.zip` n'est pas dans le dépôt : GitHub la fabrique à chaque publication. Pour l'obtenir en local : `node src/build.mjs --archive`.
+
 ## Structure
 
 - `assets/css`, `assets/js` : style et recherche ; `assets/js/recherche-index.js` est généré
-- `assets/img` : cartes, plans, fiche du personnage, photos du Manuel des Joueurs
+- `assets/img` : cartes, plans, fiche du personnage
 - `assets/pdf` : documents d'origine (polices allégées, texte identique)
 - `assets/carte` : fond de la carte de Faerûn (aperçu, tuiles, carte de référence) ; `assets/css/carte.css` et `assets/js/carte.js`
 - `assets/fonts` : IM Fell English, Spectral et Spectral SC (licence SIL OFL)
@@ -153,4 +157,4 @@ Le fond illustré (côtes, reliefs, forêts) se régénère avec les scripts de 
 
 ## À savoir
 
-Le dépôt contient des photos de pages du Manuel des Joueurs et une impression du bestiaire de gemmaline.com : à garder privé si le dépôt est publié en ligne.
+Le dépôt est public : pas de photo ni de scan de livres publiés (les pages du Manuel des Joueurs et le bestiaire de gemmaline.com ont été retirés en décembre 2026 ; ils restent dans l'historique Git). On cite le livre et la page.

@@ -8,10 +8,27 @@ a-jour: 6
 
 <!-- maintenant:pense-bete -->
 
-Prochaine séance : date à confirmer. Cap sur Malakar. <!-- jusque: aventure-7 -->
+Prochaine séance : date à confirmer. <!-- jusque: aventure-7 -->
 
-Cette page ne parle que de l'avenir. Ce qui est joué ou réglé passe dans [les archives](archives.html) ; l'histoire se lit dans [les séances](seances.html) et [le journal](journal.html).
+## L'essentiel
 
+**L'objectif** : [Malakar](personnages.html#p-malakar), pour réconcilier l'ancienne compagnie du père d'Isidoro contre Balagos. Ensuite le convoi du phylactère, attendu à Cimbar le 16 Mirtul si Teldorn a tenu ses dates, puis les Monts Néther. <!-- jusque: malakar, convoi -->
+
+### À préparer
+
+- [ ] **Malakar** : ce qu'Isidoro dira de son père, du père de Lucas, du maître du temple et de Balagos. <!-- jusque: malakar -->
+- [ ] **La fiche** : la passer au niveau 5 dès que le MJ confirme l'expérience de Kzelter, puis la photographier. <!-- jusque: niveau-5 -->
+- [ ] **L'équipement** : reporter sur [la fiche](isidoro.html) les achats de l'enclave et ce qui a été bu à Kzelter ([le détail](#le-detail)). <!-- jusque: aventure-7 -->
+
+### À demander au MJ
+
+- [ ] Le mot de passe de Malakar vaut-il encore, vingt jours après ? Qui le leur a donné, et où est sa tour ? <!-- jusque: malakar -->
+- [ ] L'expérience de Kzelter fait-elle passer Isidoro au niveau 5 ? <!-- jusque: niveau-5 -->
+- [ ] Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
+
+Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les archives](archives.html).
+
+::: repli
 ## En cours
 
 - <span class="statut statut--encours">en cours</span> **Malakar** : un archimage de la génération du père d'Isidoro, réputé mauvais mais ennemi d'Alcatar. Des tyrannœils et d'autres créatures gardent son seuil ; un mot de passe, changé à chaque pleine lune, permet de passer, mais vingt jours ont passé depuis qu'on le leur a donné. Isidoro sent un lien entre son père, celui de Lucas, le maître du temple de Derlusk, Malakar et le dragon Balagos : cette ancienne compagnie pourrait arrêter le dragon, si elle se réconciliait. C'est la prochaine étape. *Apparu : [aventure 4](seances/aventure-4.html) ; dernier point : [aventure 6](seances/aventure-6.html#malakar-le-dragon-et-la-compagnie-du-pere).* <!-- jusque: malakar -->
@@ -22,12 +39,11 @@ Cette page ne parle que de l'avenir. Ce qui est joué ou réglé passe dans [les
 - <span class="statut statut--encours">en cours</span> **Le partage des Lames** : Nour et Roland, une aventure d'avance, iraient vers la forêt de Qurth (?) ; Isidoro et Lucas, chez Malakar, puis sur la piste du convoi et aux Monts Néther. *Apparu : [aventure 5](seances/aventure-5.html#etape-9-le-partage) ; dernier point : [aventure 6](seances/aventure-6.html#etape-14-la-suite).* <!-- jusque: aventure-7 -->
 - <span class="statut statut--encours">en cours</span> **Les Lames de Tymora** : la charte laissée par Théodoric à la Pinte sans Fond, auberge en travaux qui accepte les offrandes pour s'agrandir ; les quatre s'y sont réunis en conseil, et le jeune frère de Kzelter y est envoyé. Voir [la compagnie](lames-de-tymora.html). *Apparu : [aventure 3](seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal) ; dernier point : [aventure 6](seances/aventure-6.html#etape-12-le-jeune-frere-et-la-pinte-sans-fond).*
 - <span class="statut statut--encours">en cours</span> **Isola**, confiée au père Damino, au camp de réfugiés. Isidoro lui a promis de revenir et de prier avec elle pour son père. *Apparu : [aventure 3](seances/aventure-3.html#etape-5-isola).*
+:::
 
-## Avant de jouer
+::: repli
+## Avant de jouer, le reste
 
-- [ ] **Malakar** : faire confirmer au MJ que le mot de passe vaut encore, malgré les vingt jours écoulés, et qui le leur a donné ; demander où est sa tour. Préparer ce qu'Isidoro dira de son père, du père de Lucas, du maître du temple et de Balagos. <!-- jusque: malakar -->
-- [ ] **Le niveau 5** : le MJ parle de « petits aventuriers de niveau 5 » ; faire confirmer l'expérience de la mission de Kzelter, puis photographier la nouvelle fiche. Sur celle du niveau 4 restaient à vérifier les points de vie et l'expérience, les sauvegardes (+8 et +9 sur la fiche, +7 et +8 attendus), les dégâts de la masse d'armes (1d10 ou 1d8 ?) et la page des aptitudes, floue. <!-- jusque: niveau-5 -->
-- [ ] **L'équipement** : reporter sur [la fiche](isidoro.html) et sur [l'écran de jeu](ecran-de-jeu.html) les achats de l'enclave (baguette de *silence*, 9 charges restantes ; disque de portail silencieux ; potions de *soins légers* et de *protection contre le Mal*), ce qui a été bu à Kzelter (deux potions d'*invisibilité*, toutes les *pattes d'araignée*), les charges de la baguette de soins et la part de la vente de l'anneau de Morgus (625 po). <!-- jusque: aventure-7 -->
 - [ ] **Le butin restant** : 500 po de bijoux de Morgus, 1 258 po de son coffre, les 400 po de bijoux de Mirel, le remboursement fixé au procès ; le livre de Mirel, maléfique, à brûler ou à vendre (950 po ?). <!-- jusque: aventure-7 -->
 - [ ] **Le nom du jeune frère** : le MJ laisse Antoine le choisir ; le reporter ensuite dans [la séance](seances/aventure-6.html#etape-10-le-jeune-frere) et sur [les personnages](personnages.html#p-le-prisonnier-de-kzelter). <!-- jusque: aventure-7 -->
 - [ ] **Le prochain niveau** : une quatrième langue ; *Création de parchemins*, que suggère le MJ (des parchemins de soins que Lucas lirait par Utilisation d'objets magiques) ; *compréhension des langages* et *don des langues* pour les voyages. <!-- jusque: niveau-5 -->
@@ -39,12 +55,17 @@ Cette page ne parle que de l'avenir. Ce qui est joué ou réglé passe dans [les
 - [ ] **Les documents** : relire [les carnets de Mirel](documents/carnets-mirel.html), [le journal de Morgus](documents/journal-morgus.html) et [Velsharoon selon Thay](documents/velsharoon-thay.html), puis les documents de Mintar remis par Nour et Roland : [Teldorn](documents/chroniques-teldorn-sombrespoir.html), [Dreadnis et Barthélemy](documents/chroniques-dreadnis-barthelemy.html), [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).
 - [ ] **Le sac sans fond** sent la belladone, et il est plein : penser à le ranger avant d'en avoir besoin. <!-- jusque: aventure-7 -->
 
-### Questions à poser au MJ
+### Le détail
+
+- **Le niveau 5** : le MJ parle de « petits aventuriers de niveau 5 ». Sur la fiche du niveau 4 restaient à vérifier les points de vie et l'expérience, les sauvegardes (+8 et +9 sur la fiche, +7 et +8 attendus), les dégâts de la masse d'armes (1d10 ou 1d8 ?) et la page des aptitudes, floue. <!-- jusque: niveau-5 -->
+- **L'équipement** : les achats de l'enclave (baguette de *silence*, 9 charges restantes ; disque de portail silencieux ; potions de *soins légers* et de *protection contre le Mal*), ce qui a été bu à Kzelter (deux potions d'*invisibilité*, toutes les *pattes d'araignée*), les charges de la baguette de soins et la part de la vente de l'anneau de Morgus (625 po). <!-- jusque: aventure-7 -->
+
+### Les autres questions au MJ
 
 1. Où sont les Pics des Crépuscules ?
-2. Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
-3. Le phylactère du convoi peut-il être détruit, et comment ?
-4. Le père d'Isidoro, ancien fouilleur de ruines néthérisiennes, a-t-il fouillé Ankharia ?
+2. Le phylactère du convoi peut-il être détruit, et comment ?
+3. Le père d'Isidoro, ancien fouilleur de ruines néthérisiennes, a-t-il fouillé Ankharia ?
+:::
 
 ::: repli
 ## Le phylactère d'Alcatar

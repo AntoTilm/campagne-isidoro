@@ -12,3 +12,6 @@ src/carte/_c.*
 
 # Python
 __pycache__/
+
+# Archive à télécharger, fabriquée par GitHub à chaque publication
+registre-isidoro.zip

@@ -2,7 +2,7 @@
 rubrique: heros
 titre: Règles
 sous-titre: Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d'Antoine.
-description: Règles D&D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table, bibliothèque et photos du Manuel des Joueurs.
+description: Règles D&D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table et bibliothèque d'Antoine.
 ---
 
 <p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle.</p>
@@ -70,15 +70,6 @@ Livres VF confirmés sur photos (24 août 2026).
 - **Royaumes Oubliés** : Les Royaumes Oubliés (Campaign Setting), Magie de Faerûn, Manuel des Joueurs de Faerûn, Races de Faerûn, Monstres de Faerûn, L'Outreterre, Les Marches d'argent, Le Sud Étincelant, Dogmes et Panthéon (Lathandre p. 37, Tymora p. 77, Velsharoon p. 110), Seigneurs des ténèbres, L'Inaccessible Orient, La Cité de la Reine Araignée.
 - **À identifier** : « D'ombre et de lumière » et « Par l'Encre et le Sang », deux titres 3.0.
 
-## Photos du Manuel
+## Où lire les sorts et les domaines
 
-<div class="galerie">
-<figure><a href="assets/img/mdj-sorts-pretre-0-3.jpg"><img src="assets/img/mdj-sorts-pretre-0-3.jpg" alt="Manuel des Joueurs, sorts de prêtre des niveaux 0 à 3" loading="lazy"></a><figcaption><b>Sorts de prêtre, niveaux 0 à 3</b>Manuel des Joueurs, p. 190</figcaption></figure>
-<figure><a href="assets/img/mdj-sorts-pretre-4-7.jpg"><img src="assets/img/mdj-sorts-pretre-4-7.jpg" alt="Manuel des Joueurs, sorts de prêtre des niveaux 4 à 7" loading="lazy"></a><figcaption><b>Sorts de prêtre, niveaux 4 à 7</b>Manuel des Joueurs</figcaption></figure>
-<figure><a href="assets/img/mdj-sorts-pretre-8-9-domaines-air-chaos.jpg"><img src="assets/img/mdj-sorts-pretre-8-9-domaines-air-chaos.jpg" alt="Manuel des Joueurs, sorts de prêtre des niveaux 8 et 9, domaines de l'Air et du Chaos" loading="lazy"></a><figcaption><b>Niveaux 8 et 9, domaines Air et Chaos</b>Manuel des Joueurs</figcaption></figure>
-<figure><a href="assets/img/mdj-domaines-connaissance-feu.jpg"><img src="assets/img/mdj-domaines-connaissance-feu.jpg" alt="Manuel des Joueurs, domaines de la Connaissance au Feu" loading="lazy"></a><figcaption><b>Domaines Connaissance à Feu</b>Manuel des Joueurs</figcaption></figure>
-<figure><a href="assets/img/mdj-domaines-flore-mal.jpg"><img src="assets/img/mdj-domaines-flore-mal.jpg" alt="Manuel des Joueurs, domaines de la Flore au Mal" loading="lazy"></a><figcaption><b>Domaines Flore à Mal</b>Manuel des Joueurs</figcaption></figure>
-<figure><a href="assets/img/mdj-domaines-mort-voyage.jpg"><img src="assets/img/mdj-domaines-mort-voyage.jpg" alt="Manuel des Joueurs, domaines de la Mort au Voyage, dont le Soleil" loading="lazy"></a><figcaption><b>Domaines Mort à Voyage</b>Manuel des Joueurs, avec le domaine du Soleil</figcaption></figure>
-</div>
-
-Le [bestiaire des tyrannœils](assets/pdf/bestiaire-tyrannoeils.pdf) (impression de gemmaline.com) décrit le tyrannœil, le gauth et le tyramort rencontrés à Mintar. Gemmaline n'est pas une source de règles officielle : à recouper avec le Manuel des Monstres.
+*Manuel des Joueurs* : la liste des sorts de prêtre commence p. 190, suivie des domaines, dont le Soleil. Pour les tyrannœils, le gauth et le tyramort rencontrés à Mintar, voir le *Manuel des Monstres* et ses suppléments.
