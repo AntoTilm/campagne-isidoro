@@ -8,6 +8,7 @@ provenance: Parchemin de plans tactiques ; le commando de Théodoric s'en est se
 regard: Allié, préparé pour des vétérans. Les notes de Bern corrigent plusieurs points.
 pdf: plan-elrayck-attaque-mintar.pdf
 resume: Les cinq étapes pour entrer dans la citadelle de Mintar, abattre Teldorn et briser le Noyau de Jacinthe.
+étiquettes: personnage:elrayck-bridgestone, intrigue:chute-de-mintar, lieu:mintar
 ---
 
 *(Note de lecture : Ce parchemin est annoté de croquis tactiques complexes de la cité de Mintar et de la citadelle de la Main Noire. Les avertissements ont été réécrits à l'encre rouge : la sécurité de la Citadelle a été drastiquement renforcée par le seigneur Teldorn. Le ton d'Elrayck est d'une gravité absolue. Il s'adresse à des vétérans accomplis.)*

@@ -8,6 +8,7 @@ provenance: Journal personnel en trois parties, pris par Théodoric de Bridgesto
 regard: Ennemi, témoin direct de l'entourage d'Alcatar ; vaniteux, il se donne le beau rôle.
 pdf: journal-vandor.pdf
 resume: Trente ans aux côtés d'Alcatar, de la crypte des Monts Nethéres jusqu'au sac de Saelmur.
+étiquettes: personnage:vandor-d-hauterive
 ---
 
 ## Partie 1 — La disgrâce du faucon (1355 – 1361 CV)

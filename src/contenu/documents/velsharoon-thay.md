@@ -8,6 +8,7 @@ provenance: Retranscription des parchemins des scriptoriums de la Tharch de la N
 regard: Propagande de Thay, écrite par les ennemis jurés de Velsharoon. Elle rabaisse tout ce qu'il a fait ; les faits qu'elle avance sont à croiser.
 pdf: velsharoon-thay.pdf
 resume: Velsharoon vu par Thay : un Magicien Rouge renégat qui a défié Szass Tam, volé les carnets de Talos en 1368 et siphonné sa tempête pour devenir dieu, et qui doit depuis sa survie à Azouth et Mystra.
+étiquettes: divinite:velsharoon, faction:magiciens-rouges
 ---
 
 *Ceci est la retranscription brute des parchemins conservés dans les scriptoriums de la Tharch de la Nécromancie à Eltabbar. Texte rédigé par l'Inquisiteur-Scribe Vaelin de Thay, révisé et annoté sous la dictée souveraine du Zulkir Szass Tam.*

@@ -225,7 +225,7 @@ Deux jours de marche mènent Isidoro et Lucas dans le comté du Clos, jusqu'au v
 **Le prêtre de Champ-Doré**
 
 - Le comte du Clos a envoyé tous les hommes valides contre les forces qui pourraient arriver par Bridgestone. Il ne reste plus de gardes au village.
-- Le comte compte sur des membres de sa famille qui tiennent le pont. Reste à savoir « si le sang prévaudra sur la foi ». Le prêtre est mal à l'aise.
+- Le comte compte sur des membres de sa famille qui tiennent le pont. Reste à savoir « si le sang prévaudra sur la foi ». Le prêtre est mal à l'aise. <!-- étiquettes: personnage:comte-du-clos, intrigue:trahison-de-bridgestone -->
 - Rappel d'histoire familiale : lors d'un haut fait passé à Bridgestone, le père d'Isidoro, un moine et le père de Lucas avaient trouvé un chemin jusqu'aux souterrains des esclaves. Ils y avaient déclenché la révolte contre les forces de Mintar. C'est de là qu'Isidoro connaît le nom de Bridgestone.
 - Isidoro apprend (Diplomatie 16) qu'ici, seul son culte de Derlusk prêche Lathandre. Hors du Lac de Vapeur, il risque de se sentir seul dans son combat contre l'injustice.
 
@@ -284,8 +284,8 @@ Deux jours de marche mènent Isidoro et Lucas dans le comté du Clos, jusqu'au v
 **Rayana, prêtresse de Deneir**
 
 - Isidoro cherche quelqu'un pour instruire Lucas (Renseignements 16). On lui indique une prêtresse de Deneir, joueuse de luth.
-- Isidoro lui présente sa requête ; un peu surprise, elle accepte.
-- La trentaine, elle semble avoir beaucoup vécu. Elle porte une chemise de mailles de très bonne facture, des lames aux côtés et un luth dans le dos, et se déplace avec grâce.
+- Isidoro lui présente sa requête ; un peu surprise, elle accepte. <!-- étiquettes: personnage:rayana -->
+- La trentaine, elle semble avoir beaucoup vécu. Elle porte une chemise de mailles de très bonne facture, des lames aux côtés et un luth dans le dos, et se déplace avec grâce. <!-- étiquettes: personnage:rayana -->
 - Isidoro aperçoit (Détection 17) un pendentif en forme de harpe caché sous sa chemise, mais rate son jet de Religion : il ne reconnaît pas le symbole.
 - Elle reprend lentement le passage de Lucas, en montrant les gestes et les intonations, et lui apprend un pas de danse. Lucas le rejoue : elle applaudit, et il entend de nouveau des applaudissements dans sa tête. Pour lui, c'est grisant.
 - Lucas tente de la charmer ; elle sourit gentiment et devient un contact. Le MJ a hésité sur son nom (Marika) ; on retient **Rayana**.
@@ -303,7 +303,7 @@ Ce qui suit sont des futurs possibles, pas des faits : Patricius a rappelé que 
 
 1. Une grande ville au sud de l'abbaye, un panneau « rue des Tanneurs, n°6 » et une porte plus sombre gravée de runes archaïques. Isidoro et Lucas y entrent, discutent durement avec un magicien, puis combattent squelettes et morts-vivants. Lucas s'y voit mourir ou vaincre.
 2. Un jour, il frappe à la porte d'un édifice nommé **la Chope sans Fond**.
-3. Loin à l'ouest, sur un marché, il montre à la foule un sentier venu des collines. Deux petits sentiers de montagne, camouflés par magie, mènent au-dessus d'une forteresse adossée à une falaise. Il retient l'arbre qui marque le départ et les points de repère.
+3. Loin à l'ouest, sur un marché, il montre à la foule un sentier venu des collines. Deux petits sentiers de montagne, camouflés par magie, mènent au-dessus d'une forteresse adossée à une falaise. Il retient l'arbre qui marque le départ et les points de repère. <!-- étiquettes: intrigue:operation-kzelter, lieu:kzelter -->
 
 Lucas manque d'étouffer et ressort troublé.
 
@@ -396,7 +396,7 @@ Le lendemain, Isidoro et Lucas identifient la maison de la vision, y entrent par
 
 - Saelmur est sous loi martiale : miliciens en armure légère, garde de Heaume en armure lourde. Environ 5 000 hommes patrouillent et 1 000 à 2 000 tiennent les remparts.
 - Les armées du dehors semblent prêtes à partir en campagne plutôt qu'à soutenir un siège.
-- Les habitants se méfient des réfugiés, et les génasi sont mal vus.
+- Les habitants se méfient des réfugiés, et les génasi sont mal vus. <!-- étiquettes: personnage:radagar -->
 - La tension est palpable (Psychologie 19). L'héritier d'une grande famille marchande a été retrouvé pendu à Derlusk avec son équipage. Depuis, une guerre de l'ombre oppose des familles marchandes, des entrepôts brûlent et chacun soupçonne des espions.
 - Lucas apprend (Renseignements 21) que l'ancien temple de Lathandre se trouve près du Parlement, et piste la rue des Tanneurs.
 
@@ -404,7 +404,7 @@ Le lendemain, Isidoro et Lucas identifient la maison de la vision, y entrent par
 
 - Isidoro y étudie les parchemins, et une étrange histoire d'encyclopédie.
 
-- Pour 2 po, le cadastre révèle que le n°6 est en cours de vente. L'acheteur en prend possession dans quelques jours ; le vendeur, un magicien, a déjà touché l'argent mais occupe encore les lieux.
+- Pour 2 po, le cadastre révèle que le n°6 est en cours de vente. L'acheteur en prend possession dans quelques jours ; le vendeur, un magicien, a déjà touché l'argent mais occupe encore les lieux. <!-- étiquettes: personnage:mirel -->
 - La harpe est le symbole des **Ménestrels**, une organisation secrète du Nord et des terres de l'Ouest. On y compte beaucoup d'elfes, de rôdeurs et de bardes.
 - Les Ménestrels combattent le culte du Dragon, le Trône de Fer, les Magiciens Rouges, les Zhentarim et l'Église de Bane. Ils aident discrètement les aventuriers qui servent le bien. Leurs dieux sont surtout Mystra, Deneir et Tymora.
 - Les deux potions de Lucas, identifiées pour 50 po, sont un poison mortel : 1d4 de Constitution par minute, avec un jet de Vigueur à chaque minute. Le temple les rachète 250 po pièce pour les remettre aux autorités, soit 225 po net chacun.
@@ -414,7 +414,7 @@ Le lendemain, Isidoro et Lucas identifient la maison de la vision, y entrent par
 **Repérage**
 
 - Lucas se déguise en mendiant (Déguisement 24, Discrétion 19) et mène une filature dans les ruelles sombres des docks. Les indices confirment la vision : la maison est celle du suspect, Mirel.
-- Par une ruelle, il gagne la cour arrière. Le rez-de-chaussée est éclairé, puis tout s'éteint vers 20 h.
+- Par une ruelle, il gagne la cour arrière. Le rez-de-chaussée est éclairé, puis tout s'éteint vers 20 h. <!-- étiquettes: personnage:mirel -->
 
 **Le cas de conscience** : entrer de force sur la foi d'une vision gêne Isidoro. Ils décident de frapper, de se présenter comme messagers de l'elfe, puis d'immobiliser le magicien. Isidoro prépare Injonction et Bouclier de la foi.
 
@@ -431,7 +431,7 @@ Le lendemain, Isidoro et Lucas identifient la maison de la vision, y entrent par
 
 **La fouille**
 
-- Des notes comptent les corps livrés dans les égouts : une cinquantaine déjà ; le contrat en prévoit plus de 100. Le magicien embauchait des réfugiés comme main-d'œuvre, puis les tuait.
+- Des notes comptent les corps livrés dans les égouts : une cinquantaine déjà ; le contrat en prévoit plus de 100. Le magicien embauchait des réfugiés comme main-d'œuvre, puis les tuait. <!-- étiquettes: personnage:mirel, intrigue:chute-de-saelmur -->
 - Un contrat avec Alcatar : livrer plus de 100 cadavres de réfugiés à son complice des égouts, l'elfe sauvage **Famaruth**, en échange d'un **livre néthérisien sur les puits d'ombre**, qui masquent les sorts de scrutation. Isidoro lit le néthérisien et garde le livre.
 - Un coffre piégé : Lucas esquive la fléchette et le désamorce. Il contient 2 400 po, le produit de la vente de la maison et la fortune personnelle du magicien.
 - Des bijoux pour 400 po, le grimoire de Mirel et dix livres de connaissances (dont des ouvrages sur les gobelinoïdes, environ 500 po), pris par Isidoro.

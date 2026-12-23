@@ -8,6 +8,7 @@ provenance: Registre relié en cuir de loup. Elrayck écrit qu'à sa mort il se 
 regard: Allié, de première main. Père de Théodoric et de Marius.
 pdf: testament-comte-elrayck.pdf
 resume: La vie d'Elrayck, la découverte de Kismet, le secret de Marius et le plan désespéré contre Teldorn.
+étiquettes: personnage:elrayck-bridgestone, faction:bridgestone
 ---
 
 *(Note de lecture : Le registre est épais, relié dans un cuir de loup usé. L'écriture des premières pages est vive, nerveuse, celle d'un homme qui a connu les parvis sacrés de la noblesse avant de choisir l'ombre des bois.)*

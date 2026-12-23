@@ -8,6 +8,7 @@ provenance: Fiche imprimée, photographiée le 12 juillet 2026.
 regard: Règles de jeu de l'objet (contenu de campagne).
 image: kismet-fiche.jpg
 resume: L'épée d'Elrayck puis de Théodoric : ses propriétés, son ego et les lois qui la lient à son porteur.
+étiquettes: personnage:kismet
 ---
 
 - **Type d'arme** : Épée à deux mains de maître (Arme de guerre).

@@ -8,6 +8,7 @@ provenance: Lu par Nour et Roland, qui l'ont annoncé au conseil de la Pinte san
 regard: Les parties I et II rapportent une histoire très ancienne, vue par des chercheurs néthérisses ; Famaruth, serviteur d'Alcatar, la commente. La partie III est son propre rapport : un ennemi, qui ne connaît les aventuriers qu'il traque que par ses espions.
 pdf: codex-memnon.pdf
 resume: La guerre de Calim et Memnon, qui a fait le désert ; leurs essences scellées par les elfes, puis réparties par Karsus entre trois livres ; la prophétie d'Alaundo pour 1373 ; et Famaruth à Saelmur, sur la piste du premier livre.
+étiquettes: intrigue:livres-de-karsus, creature:genie
 ---
 
 ::: note

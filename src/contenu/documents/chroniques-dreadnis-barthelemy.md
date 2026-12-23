@@ -8,6 +8,7 @@ provenance: Rapports chiffrés envoyés à Château-Zhentil, puis transférés a
 regard: Ennemis d'Alcatar puis alliés ; Barthélemy éprouve pour lui une amitié qu'il avoue.
 pdf: chroniques-dreadnis-barthelemy.pdf
 resume: D'où vient Alcatar, comment il est devenu l'Élu de Velsharoon et comment il a livré Manshoon à Fzoul.
+étiquettes: personnage:dreadnis, personnage:barthelemy-l-austere, personnage:alcatar
 ---
 
 ## Volume I, par le Père Dreadnis — L'Infiltration de l'Elfe d'Or et la Falsification de la Sombre Académie (1355 - 1357 CV)

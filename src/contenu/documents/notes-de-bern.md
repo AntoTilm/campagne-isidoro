@@ -8,6 +8,7 @@ provenance: Page imprimée, photographiée le 23 août 2026. Seule la première 
 regard: Allié, renseignement de terrain qui met à jour le plan d'Elrayck.
 image: notes-bern.jpg
 resume: Trois corrections au plan d'Elrayck : les chiens d'ombre, le vignoble des nains et la lentille fissurée du tyramort.
+étiquettes: personnage:bern, intrigue:chute-de-mintar, lieu:mintar
 ---
 
 ## 1. La mutation des chiens d'ombre (les docks)

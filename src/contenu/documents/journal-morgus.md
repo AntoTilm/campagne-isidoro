@@ -8,6 +8,7 @@ provenance: Feuillets retrouvés au fond de la cave de Mirel, 6, rue des Tanneur
 regard: Ennemi, fou et haineux, qui se croit plus malin que tous ses alliés. Il écrit avant l'attaque : ce qu'il annonce est un plan, pas un fait accompli.
 pdf: journal-morgus.pdf
 resume: Le meurtrier de Bhaal emmuré à Kzelter, relevé en mohrg et béni par Cyric ; Brixen manipulé, les baguettes d'Alcatar corrompues, le pacte avec les rats-garous, et le prisonnier d'Amaunator de Kzelter.
+étiquettes: personnage:morgus
 ---
 
 *Feuillets de parchemin tanné à la graisse humaine, tracés d'une griffe tremblante dans une encre noire mêlée de bile séchée. Retrouvé au fond de la cave de Mirel, 6, rue des Tanneurs, Saelmur.*

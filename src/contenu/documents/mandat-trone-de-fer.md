@@ -9,6 +9,7 @@ provenance: Retrouvé dissimulé dans les doubles-fonds du bureau de Teldorn, à
 regard: Ennemi, écrit de sa main. Contredit sa propre chronique sur le sort du phylactère.
 pdf: mandat-trone-de-fer.pdf
 resume: Teldorn engage le Trône de Fer pour piller le convoi qui emporte le phylactère d'Alcatar vers Fzoul.
+étiquettes: faction:trone-de-fer, intrigue:convoi
 ---
 
 *Lettre cryptée sur parchemin de cuir, portant le sceau de cire brisée du gantelet de Teldorn Sombrespoir, retrouvée dissimulée dans les double-fonds de son bureau de Mintar.*

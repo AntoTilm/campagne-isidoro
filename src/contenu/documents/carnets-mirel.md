@@ -8,6 +8,7 @@ provenance: « Retrouvé dans la cave du 6, rue des Tanneurs, Saelmur, au milieu
 regard: Ennemi, vaniteux et sûr de son génie. Il croit sincèrement qu'Alcatar frappe Saelmur pour sauver ses habitants, et ne voit les desseins de Morgus qu'à la fin.
 pdf: carnets-mirel.pdf
 resume: De la tannerie de Lunargent à celle de Saelmur : la Sombre Académie légalisée par Alcatar, le tribut de Talos, Kzelter et Morgus, la belladone, les réfugiés livrés et l'ordre d'exterminer les Corvath.
+étiquettes: personnage:mirel, objet:grimoire-de-mirel
 ---
 
 ## Livre I — Les ombres de Lunargent et le génie de l'acier mort

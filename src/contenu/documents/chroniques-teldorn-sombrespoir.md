@@ -8,6 +8,7 @@ provenance: Volume I consigné dans les cryptes du Grand Temple de Mintar ; volu
 regard: Ennemi, de première main. Orgueilleux ; il réécrit ses échecs.
 pdf: chroniques-teldorn-sombrespoir.pdf
 resume: La conquête de Mintar, la trahison des Bridgestone, le pacte avec Alcatar, le fiasco de Saelmur et la route du phylactère.
+étiquettes: personnage:teldorn-sombrespoir, faction:main-noire
 ---
 
 ## Volume I — Les Fondations de l’Empire, le Piège des Bridgestone et la Lignée de Fer (Jusqu'en 1365 CV)

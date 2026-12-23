@@ -8,6 +8,7 @@ provenance: Trouvé par Isidoro et Lucas dans l'atelier de Mirel, rue des Tanneu
 regard: Écrit par des serviteurs de la Nagahydra, puis d'Alcatar. Sincère et rongé de remords, mais Urth le Jeune voit en Alcatar un libérateur.
 pdf: carnet-urth.pdf
 resume: Trois générations d'elfes sauvages à Ankharia, l'avant-poste néthérisien de la forêt de Qurth : la Nagahydra, le Mini-Mythallar d'Amaunator, le puits d'ombres de Shar, et Alcatar, jusqu'aux nécrophages livrés à Saelmur.
+étiquettes: objet:carnet-d-urth, personnage:urth-le-jeune, lieu:ankharia
 ---
 
 ## L'emballage

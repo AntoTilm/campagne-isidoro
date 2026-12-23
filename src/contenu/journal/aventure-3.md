@@ -39,6 +39,7 @@ C'était son père. Il ne l'était plus depuis longtemps, mais je n'ai pas trouv
 C'est là que j'ai renoncé à la bibliothèque. Dans l'eau de l'abbaye, ce qui m'avait le plus effrayé, c'était un livre qui brûle, parce qu'un livre brûlé ne revient jamais. Elle non plus ne serait pas revenue. J'ai choisi. Je ne sais pas si Oghma me le pardonnera. Je crois que Lathandre, lui, l'a compris avant moi.
 
 ## Onze
+<!-- étiquettes: intrigue:onze-morts, personnage:isola -->
 
 Je dois maintenant écrire ce que j'aurais voulu ne jamais avoir à écrire.
 

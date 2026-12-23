@@ -61,8 +61,8 @@ Plusieurs jets de Connaissances, de 11 à 15, puis 27 pour Innarlith et 12 pour 
 ### Ankhapur
 
 - **Le roi mort-vivant** : il y a moins de dix ans, un roi mort-vivant régnait sur Ankhapur et voulait faire passer son âme dans l'un de ses enfants. Avec l'aide de Lissa, une prêtresse de Lathandre qu'Isidoro a côtoyée plusieurs années à Derlusk, l'un de ses fils bâtards l'a détruit et a pris le trône : le roi Janol (« Jamilo », nom exact à retrouver dans le lore officiel, dit le MJ). Depuis, la ville s'est un peu mise aux couleurs de Lathandre.
-- **Un roi absent** : il disparaît des mois entiers, revient quelques semaines et repart. Il laisse la ville à un conseil de marchands vite perverti, qui ne pense qu'à lui. Il n'aimait pas les nobles : il les a lourdement taxés et a exempté les commerçants. La ville s'est développée, mais tout ne change pas d'un coup ; le MJ y rattache une histoire de Nour et Roland, une loi votée pour abolir l'esclavage (?).
-- **En Tarsakh 1373**, le roi n'est toujours pas revenu, et la ville « part en cacahuète », ce qui n'est pas brillant pour un fidèle de Lathandre. Une bibliothèque a brûlé (?). Officiellement, le roi gouverne ; tout le monde sait que c'est le conseil des marchands qui décide.
+- **Un roi absent** : il disparaît des mois entiers, revient quelques semaines et repart. Il laisse la ville à un conseil de marchands vite perverti, qui ne pense qu'à lui. Il n'aimait pas les nobles : il les a lourdement taxés et a exempté les commerçants. La ville s'est développée, mais tout ne change pas d'un coup ; le MJ y rattache une histoire de Nour et Roland, une loi votée pour abolir l'esclavage (?). <!-- étiquettes: personnage:janol -->
+- **En Tarsakh 1373**, le roi n'est toujours pas revenu, et la ville « part en cacahuète », ce qui n'est pas brillant pour un fidèle de Lathandre. Une bibliothèque a brûlé (?). Officiellement, le roi gouverne ; tout le monde sait que c'est le conseil des marchands qui décide. <!-- étiquettes: personnage:janol, lieu:ankhapur -->
 - C'est à Ankhapur qu'Isidoro et Lucas ont eu leurs premiers démêlés ([journal, partie 1](../journal/partie-1.html)).
 
 ### Innarlith
@@ -104,13 +104,14 @@ Intelligence 17 : Isidoro se rappelle ses visions de l'abbaye qui touchent Kzelt
 ::: vision
 - **La falaise** : le plus souvent seul, il arrivait par l'arrière d'une forteresse à flanc de montagne et descendait en rappel. Il y avait parfois des zones de magie sauvage, d'où le risque de la *feuille morte* : la corde reste plus sûre. Le petit chemin est escarpé ; il s'y voyait assurer Lucas, qui tombait parfois.
 - **Les remparts** : arriver directement sur les remparts, maîtriser les sentinelles, descendre aux prisons et y lancer une révolte. Parfois une grande armée prenait la citadelle d'assaut ; parfois pas d'armée du tout, et ils s'enfuyaient de justesse avec un ou deux prisonniers.
-- **L'homme à la rose** : il mourait plusieurs fois face aux gardes, surtout face à un homme en grosse armure noire, une sorte de rose sur le côté, lent mais redoutable. À chaque combat contre lui, Isidoro et Lucas mouraient. C'est le chef des hommes vus à Saelmur, sur une petite place, en train d'ôter leurs armures ([aventure 3](aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter)) : Garrick de Bridgestone, « le cousin ».
+- **L'homme à la rose** : il mourait plusieurs fois face aux gardes, surtout face à un homme en grosse armure noire, une sorte de rose sur le côté, lent mais redoutable. À chaque combat contre lui, Isidoro et Lucas mouraient. C'est le chef des hommes vus à Saelmur, sur une petite place, en train d'ôter leurs armures ([aventure 3](aventure-3.html#etape-8-garrick-de-bridgestone-et-les-hommes-de-kzelter)) : Garrick de Bridgestone, « le cousin ». <!-- étiquettes: intrigue:rose-noire -->
 - **Les ogres** : quatre ou cinq ogres attablés dans une petite bergerie, sur le sentier de montagne qu'on ne peut pas éviter. Isidoro s'est vu les tuer, et mourir en essayant.
 :::
 
 Elrayck avait déjà pris Kzelter par les hauteurs en 1348 ([son testament](../documents/testament-comte-elrayck.html#12-de-kythorn-1348-cv)) : depuis, la forteresse s'est protégée.
 
 ## Étape 3 — Le vieux maître d'armes
+<!-- étiquettes: lieu:kzelter, intrigue:operation-kzelter -->
 
 Théodoric avait ramené l'ancienne garde de son père. Isidoro et Lucas trouvent le vieux maître d'armes en train de boire : il était du Miracle de 1348.
 
@@ -122,6 +123,7 @@ Théodoric avait ramené l'ancienne garde de son père. Isidoro et Lucas trouven
 - **Une petite troupe passe, une armée non** : ils étaient passés sans se faire voir par un petit chemin, et une forteresse ne met que quelques gardes sur les remparts la nuit.
 
 ## Étape 4 — Le plan
+<!-- étiquettes: lieu:kzelter, intrigue:operation-kzelter -->
 
 Longue discussion ; le MJ presse la table de s'en tenir à un seul plan et d'avancer d'obstacle en obstacle.
 

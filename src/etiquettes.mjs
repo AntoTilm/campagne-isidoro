@@ -234,12 +234,12 @@ export function decouper(chemin, { genre, page, url }) {
   page = page || meta.titre || basename(chemin);
   const toute = listeEtiquettes(meta['étiquettes']);
   const passages = [];
-  const etat = { titres: [], ancre: '', section: '', manuel: [], pris: new Set(), encadres: [] };
+  const etat = { titres: [], ancre: '', section: '', pris: new Set(), encadres: [] };
   const ajouter = (ligne, texte, plus = {}) => {
     if (!texte) return;
     passages.push({ genre, page, url: url + (plus.ancre || etat.ancre ? '#' + (plus.ancre || etat.ancre) : ''), fichier: `src/contenu/${chemin.replace(/\\/g, '/')}`, ligne: ligne + 1,
-      section: plus.section || etat.section, encadre: etat.encadres.filter((e) => /vision|hors-jeu|note/.test(e)).pop() || '', texte,
-      manuel: [...toute, ...etat.titres.flatMap((t) => t.manuel), ...(plus.manuel || [])] });
+      section: plus.section || etat.section, titre: plus.section ? '' : etat.section, encadre: etat.encadres.filter((e) => /vision|hors-jeu|note/.test(e)).pop() || '', texte,
+      manuel: [...etat.titres.flatMap((t) => t.manuel), ...(plus.manuel || [])], pageEntiere: toute });
   };
   // Une ligne qui n'a qu'une étiquette vaut pour toute la section où elle se trouve.
   const poserSection = (ids) => { const t = etat.titres[etat.titres.length - 1]; if (t) t.manuel.push(...ids); else toute.push(...ids); };
@@ -382,17 +382,22 @@ export function lirePassages({ romans = true } = {}) {
   return tous;
 }
 
-// Pose sur un passage les étiquettes repérées dans son texte et celles posées à la main.
+// Pose sur un passage ses étiquettes : id -> { e, debut, fin } si le nom est dans le texte ; { e, titre } s'il n'est que dans
+// le titre de sa section ; { e, main } si elle est posée à la main ; { e, page } si elle vaut pour toute la page.
 export function etiqueter(p) {
-  const mentions = reperer(p.texte), ids = new Map();
-  for (const m of mentions) if (!ids.has(m.e.id)) ids.set(m.e.id, m);
+  const ids = new Map();
+  for (const m of reperer(p.texte)) if (!ids.has(m.e.id)) ids.set(m.e.id, m);
+  for (const m of p.titre ? reperer(p.titre) : []) if (!ids.has(m.e.id)) ids.set(m.e.id, { e: m.e, debut: 0, fin: 0, titre: true, partagee: m.partagee });
   // Une fiche, un lieu : le passage parle d'abord de son titre.
   const propre = p.genre === 'fiche' || p.genre === 'carte' ? [...VOCABULAIRE.values()].find((e) => e.ancre === p.url) : null;
   if (propre) ids.set(propre.id, { e: propre, debut: 0, fin: 0, titre: true });
-  for (const id of p.manuel) {
-    const retire = id.startsWith('-'), e = trouverEtiquette(retire ? id.slice(1) : id, `${p.fichier}:${p.ligne}`);
-    if (retire) ids.delete(e.id); else if (!ids.has(e.id)) ids.set(e.id, { e, debut: 0, fin: 0, main: true });
-  }
+  const poser = (liste, sorte) => {
+    for (const id of liste) {
+      const retire = id.startsWith('-'), e = trouverEtiquette(retire ? id.slice(1) : id, `${p.fichier}:${p.ligne}`);
+      if (retire) ids.delete(e.id); else if (!ids.has(e.id)) ids.set(e.id, { e, debut: 0, fin: 0, [sorte]: true });
+    }
+  };
+  poser(p.manuel, 'main'); poser(p.pageEntiere, 'page');
   p.etiquettes = ids;
   return p;
 }

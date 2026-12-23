@@ -8,6 +8,7 @@ provenance: Registre de cuir noir frappé du symbole de la Main Noire. Le docume
 regard: Ennemi et frère de Théodoric ; rancunier, terrifié par Teldorn.
 pdf: journal-jerome-bridgestone.pdf
 resume: La trahison de Bridgestone vue de l'intérieur, la traque de Théodoric et le projet d'incendier l'abbaye du Cœur Radieux.
+étiquettes: personnage:jerome, faction:bridgestone, intrigue:trahison-de-bridgestone
 ---
 
 *(Ce registre de cuir noir porte le symbole de la Main Noire de Baine. L'écriture est celle d'un homme méthodique, habitué à la bureaucratie, mais sa rancœur envers Théodoric grandit au fil des pages. On y perçoit surtout une terreur sous-jacente dès qu'il évoque son suzerain, Teldorn, son écriture devenant alors plus serrée et tremblante.)*

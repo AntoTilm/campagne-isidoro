@@ -16,7 +16,7 @@ resume: La nuit de la chute de Saelmur, Isola, le renvoi qui tue, les hommes de 
 - **Isola** : ils tuent un nécrophage qui attaquait une fillette ; c'était son père. Lucas la portera presque toute la nuit.
 - **Le renvoi qui tue** : des rats renvoyés explosent dans la foule et tuent onze fuyards.
 - **Garrick de Bridgestone**, un cousin passé à Baine, cache ses hommes de Kzelter parmi les réfugiés.
-- **La sortie** par la douve, sous les flèches ; du rempart, Isidoro croise le regard de l'elfe d'or.
+- **La sortie** par la douve, sous les flèches ; du rempart, Isidoro croise le regard de l'elfe d'or. <!-- étiquettes: personnage:alcatar -->
 - **Le 21 Ches, au camp** : quatre hommes de Garrick arrêtés, le maréchal Sébastien de Saint-Lun, et le niveau 3.
 
 **Ce que l'on sait désormais**
@@ -109,7 +109,7 @@ Isidoro et Lucas suivent une cinquantaine d'hommes armés qui descendent vers le
 
 Isidoro et Lucas évitent les docks et cherchent à gagner la place d'Armes. On se bat jusque dans les maisons ; la foule court dans tous les sens, des enfants appellent leurs parents, et des morts commencent à se relever en nécrophages.
 
-- **La fillette** : au loin, un nécrophage se dirige vers une petite fille. Le symbole d'Isidoro s'illumine.
+- **La fillette** : au loin, un nécrophage se dirige vers une petite fille. Le symbole d'Isidoro s'illumine. <!-- étiquettes: personnage:isola -->
 - **Le combat** : Lucas charge et touche. Le nécrophage frappe ; Isidoro prend à son tour **un niveau négatif**, Lucas d'autres coups. Ils le prennent en tenaille et l'abattent.
 - **« Vous avez tué mon papa »** : c'était son père, perdu depuis longtemps. Elle s'appelle **Isola** et a environ six ans. Isidoro la prend dans ses bras.
 - **Le choix** : ni la bibliothèque d'Oghma ni les portes. Ils descendront les remparts à la corde. Isidoro soigne avec sa baguette.
@@ -122,7 +122,7 @@ Près de l'avenue centrale qui mène à la porte ouest, un bataillon de Tyr mont
 - Des rats-garous semblent rabattre la foule. Un petit rat arrive entre deux fuyards.
 - Isidoro le renvoie (test 11). Dans un rayon de dix mètres, les rats explosent à la lumière de son symbole, et les gens autour d'eux meurent aussi. L'explosion a lieu au bord de la foule ; au milieu, c'eût été bien pire.
 - Volonté 10 : Isidoro est saisi d'une culpabilité profonde. Cinq hommes, cinq femmes et un enfant, déchiquetés. Les survivants le remercient en courant, et piétinent des blessés qui n'étaient pas encore morts.
-- Lucas cache les yeux d'Isola et presse Isidoro de partir : il met la petite en danger, il faut penser aux vivants.
+- Lucas cache les yeux d'Isola et presse Isidoro de partir : il met la petite en danger, il faut penser aux vivants. <!-- étiquettes: intrigue:onze-morts -->
 - Isidoro refuse de les laisser aux nécromanciens de la ville. Religion 14 : rassembler les corps et prier pour qu'ils ne se relèvent pas, cinq minutes. Une immense explosion aux docks le trouble, mais il va au bout de la prière.
 
 ## Étape 7 — La débâcle
@@ -167,7 +167,7 @@ Une boucle pour éviter le combat les égare : une troupe de Bainiens passe en c
 **La douve**
 
 - Un demi-mètre de terre ferme, puis l'eau. Lucas reprend Isola et lui dit de se boucher le nez et de retenir sa respiration. Isidoro saute.
-- Il ne sait pas nager : il marche au fond, dans la vase, en apnée. Lucas nage avec la petite. Les flèches pleuvent.
+- Il ne sait pas nager : il marche au fond, dans la vase, en apnée. Lucas nage avec la petite. Les flèches pleuvent. <!-- étiquettes: personnage:isola -->
 - Isidoro sort de l'eau en courant, à découvert, pour attirer sur lui les flèches des remparts et protéger Lucas et Isola. Il prend une flèche dans le dos (7 dégâts), plonge dans les roseaux et s'éclipse (Discrétion 23). Lucas sort discrètement avec Isola, se soigne et s'éloigne sans être vu.
 - **300 XP.** Le MJ résume la nuit : tout le bestiaire y est passé, et ils n'ont sauvé qu'une vie, celle d'une enfant qui n'avait rien demandé.
 
@@ -181,7 +181,7 @@ Une boucle pour éviter le combat les égare : une troupe de Bainiens passe en c
 
 **Isola**
 
-- Isidoro l'interroge doucement. Son père était malade. Il s'était disputé avec sa mère, après une dispute de sa mère avec ses grands-parents, puis il avait voulu l'emmener dehors. Il avait les yeux noirs et voulait la griffer.
+- Isidoro l'interroge doucement. Son père était malade. Il s'était disputé avec sa mère, après une dispute de sa mère avec ses grands-parents, puis il avait voulu l'emmener dehors. Il avait les yeux noirs et voulait la griffer. <!-- étiquettes: personnage:isola -->
 - Le reste de sa famille a été tué. Isidoro lui dit qu'il est désolé.
 
 **Les hommes de Garrick**
@@ -196,7 +196,7 @@ Une boucle pour éviter le combat les égare : une troupe de Bainiens passe en c
 ## Étape 11 — La nuit au camp
 
 - Isidoro fait sécher son matériel, trempé par la douve, trouve à manger pour Isola et la sèche. Elle s'endort contre Lucas.
-- Il reconnaît en elle un sentiment qu'il a connu enfant, celui d'un père souvent au loin. Elle devient pour lui comme la petite sœur qu'il n'a jamais eue.
+- Il reconnaît en elle un sentiment qu'il a connu enfant, celui d'un père souvent au loin. Elle devient pour lui comme la petite sœur qu'il n'a jamais eue. <!-- étiquettes: personnage:isola -->
 - Toute la nuit, des explosions secouent la ville ; des bâtiments s'effondrent encore. Les étendards zhentarim flottent sur toutes les tours du rempart.
 - Les explosions nécrotiques et les visages des onze morts le hantent. Nuit agitée ; au réveil, une certitude : un grand acte maléfique a été commis ici.
 
@@ -214,13 +214,13 @@ Au matin, le père Damino quitte un groupe d'aventuriers et les reçoit.
 
 - Sa vision de l'abbaye, l'elfe d'or qui manigançait, les nécrophages des égouts, les infiltrés. Il avoue au père qu'il doute et se sent faible.
 - Le père n'est pas le premier à entendre parler d'un elfe derrière les morts-vivants : on lui a parlé d'un certain **Alcatar**. Le groupe d'aventuriers venu avant eux avait des renseignements sur lui ; il les a menés au maréchal.
-- Si les elfes s'en mêlent, après des siècles de paix… Il espère qu'il s'agit d'un seul individu.
+- Si les elfes s'en mêlent, après des siècles de paix… Il espère qu'il s'agit d'un seul individu. <!-- étiquettes: personnage:alcatar, faction:elfes-d-or -->
 - Il demande si l'elfe d'or ne serait pas l'elfe sauvage des égouts. D'après ses bribes, Isidoro pense qu'il s'agit de deux personnes différentes.
 - Le père, débordé, conclut : ils sont vivants, c'est la priorité. Qu'ils aillent voir le maréchal.
 
 **Ce qu'Isidoro sait des elfes d'or** (Histoire 19, puis 14)
 
-- D'après les légendes, ils ont quitté ce continent il y a des milliers d'années pour une île lointaine.
+- D'après les légendes, ils ont quitté ce continent il y a des milliers d'années pour une île lointaine. <!-- étiquettes: faction:elfes-d-or -->
 - Leur espérance de vie est presque illimitée, quand les autres elfes vivent de 500 à 1 000 ans. On leur prête la création de la haute magie elfique.
 - C'est cette magie qui, pendant la guerre entre elfes et humains, a frappé les côtes humaines de raz-de-marée et rasé des villes entières.
 - Isidoro l'a vu : des cheveux d'or et un regard perçant. Pour Lucas, un elfe reste un elfe, comme un humain reste un humain.
@@ -303,7 +303,7 @@ Après la lecture, le MJ a expliqué ce que sait Isidoro (Histoire 20, Religion 
 | Talos | Il comptait en faire son vassal, et se retrouve floué. |
 
 - Aucun dieu bon n'apprécie Velsharoon, et peu de dieux mauvais. Il a, selon le MJ, « le cul entre plusieurs chaises ».
-- C'est un opportuniste : il cherche à se faire des amis partout, avec un succès mitigé. Il espère monter en puissance, mais les grandes divinités le courtisent autant qu'elles cherchent à le détruire.
+- C'est un opportuniste : il cherche à se faire des amis partout, avec un succès mitigé. Il espère monter en puissance, mais les grandes divinités le courtisent autant qu'elles cherchent à le détruire. <!-- étiquettes: divinite:velsharoon -->
 - **Le lien avec Alcatar** : son Élu a négocié avec Talos l'ouverture d'une bibliothèque néthérisienne dans l'Anauroch, contre la destruction d'une cité. Le MJ y voit la même politique entre les dieux.
 - Ce jeu change chaque année : le MJ suit pour cela les suppléments officiels.
 

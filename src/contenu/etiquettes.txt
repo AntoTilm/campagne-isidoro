@@ -36,7 +36,8 @@ malediction-de-qurth | La malédiction de Qurth | malédiction de Qurth, malédi
 alcatar-dieu | Alcatar, un dieu en devenir | prend la place de Velsharoon, prenne la place de Velsharoon, prenant la place de Velsharoon, étincelle divine, Élu de Velsharoon, essence liée à Alcatar, garde ses sorts, gardé ses sorts | D'où lui viennent ses sorts, et ce qu'il deviendrait si personne ne l'arrête. | personnage:alcatar, divinite:velsharoon
 dette-de-talos | La dette de Talos | dette de Talos, tribut, pacte avec Talos, invoqué Talos, Dieu des Tempêtes, jour pour jour, bibliothèque interdite, bibliothèque de l'Anauroch, réclame toujours son dû, créance | Saelmur devait payer le prix de la bibliothèque interdite. | divinite:talos, personnage:alcatar
 livres-de-karsus | Les trois livres de Karsus | livre de Memnon, Codex de Memnon, codex de Memnon, trois livres, trois tomes, Karsus, Siphon | Les âmes de Calim et de Memnon, réparties entre trois livres que cherchent Alcatar et Famaruth. | personnage:famaruth, faction:netheril
-chute-de-saelmur | La chute de Saelmur | attaque de Saelmur, chute de Saelmur, nuit de Saelmur, sac de Saelmur, fiasco de Saelmur, rats explosifs, rat explosif, deux mille rats, squelette vert, baguettes corrompues, corrompt les baguettes | La nuit du 20 Ches 1373, vue par ceux qui l'ont préparée et par ceux qui l'ont subie. | lieu:saelmur, personnage:mirel, personnage:morgus, personnage:vandor-d-hauterive
+chute-de-saelmur | La chute de Saelmur | attaque de Saelmur, chute de Saelmur, nuit de Saelmur, sac de Saelmur, fiasco de Saelmur, rats explosifs, rat explosif, deux mille rats, squelette vert, crâne vert, baguettes corrompues, corrompt les baguettes | La nuit du 20 Ches 1373, vue par ceux qui l'ont préparée et par ceux qui l'ont subie. | lieu:saelmur, personnage:mirel, personnage:morgus, personnage:vandor-d-hauterive
+onze-morts | Les onze morts | onze morts, rats renvoyés, renvoi qui tue | Les fuyards tués quand Isidoro a renvoyé les rats explosifs, la nuit de Saelmur. | personnage:isidoro, intrigue:chute-de-saelmur, regle:renvoi
 belladone | La belladone et les loups | belladone, herbe des loups, lycanthrop*, loup-garou*, loups-garous, rat-garou, rats-garous | Le remède que Mirel avait accaparé, et le mal qu'il soigne. | personnage:mirel, personnage:damino, creature:lycanthrope
 fausse-potion | La fausse potion et le procès | fausse potion, chute ralentie, procès, dol | Le marchand du camp, jugé et condamné. | personnage:marchand-du-camp
 reves | Les rêves d'Isidoro | cauchemar*, ses rêves, les rêves, rêves d'Isidoro, rêve d'un elfe | Depuis des années, un elfe d'or qui relève les morts. | personnage:alcatar, divinite:velsharoon
@@ -66,6 +67,7 @@ cyricistes | Les cyricistes | cyriciste*, prêtre de Cyric, église de Cyric | C
 netheril | Néthéril | Néthéril, Néthérisse*, néthérisse*, néthérisien*, cité volante, cités volantes, nef volante | L'empire des mages dont viennent Ankharia, les mythallars et les puits d'ombres. | lieu:ankharia, lieu:anauroch, intrigue:ankharia
 penombre | Pénombre | Pénombre, Ombreux, !Fontaine de Pénombre | La cité néthérisse revenue du plan de l'Ombre, au-dessus de l'Anauroch. | lieu:anauroch, divinite:shar
 elfes-de-qurth | Les elfes sauvages de Qurth | elfe* sauvage*, elfes de Qurth, spriggan* | Le peuple d'Ankharia, dévoué à Alcatar depuis 1365. | lieu:qurth, lieu:ankharia, personnage:urth-le-jeune
+elfes-d-or | Les elfes d'or | elfes d'or, haute magie, Éternelle-Rencontre, Évermeet | Le peuple d'Alcatar, que l'on dit reparti sur une île lointaine. | personnage:alcatar, lieu:evereska
 corvath | La famille Corvath | Corvath | Des contrebandiers qu'Alcatar veut faire disparaître, pour un livre volé. | personnage:corvus-corvath, objet:carnet-d-urth
 bridgestone | La maison de Bridgestone | les Bridgestone, des Bridgestone, famille Bridgestone, famille de Bridgestone, maison de Bridgestone, Bridgestones | Elrayck, ses fils et ses neveux. | lieu:bridgestone, personnage:elrayck-bridgestone, intrigue:trahison-de-bridgestone
 sombre-academie | La Sombre Académie | Sombre Académie | Le cercle de nécromanciens de Lunargent, légalisé par Dame Alustriel. | lieu:lunargent, personnage:malekth-le-bleme, personnage:mirel
@@ -87,7 +89,7 @@ baine | Baine | Baine, Bane, Xvim, Iyachtu Xvim | Le dieu de la tyrannie, revenu
 bhaal | Bhaal | Bhaal | Le dieu du meurtre, mort au Temps des Troubles. | intrigue:enfants-de-bhaal
 myrkul | Myrkul | Myrkul | L'ancien dieu des morts, qu'Alcatar servait avant Velsharoon. | personnage:alcatar
 shar | Shar | Shar | La déesse de l'ombre ; son puits fait face au temple d'Amaunator. | intrigue:ankharia, faction:penombre
-mystra | Mystra et la Toile | Mystra, la Toile, la Trame, Azouth | La magie elle-même. | faction:netheril
+mystra | Mystra et la Toile | Mystra, la Toile, la Trame, Azouth, Azuth | La magie elle-même. | faction:netheril
 deneir | Deneir | Deneir | Le Seigneur des glyphes ; Rayana le sert. | personnage:rayana
 oghma | Oghma | Oghma | Sa bibliothèque de Saelmur a brûlé. | lieu:saelmur
 chevaliere-rouge | La Chevalière Rouge | Chevalière Rouge | La déesse de la stratégie, dont les fidèles accompagnent le roi d'Ankhapur. | personnage:janol, lieu:ankhapur
@@ -128,6 +130,7 @@ baguette-de-silence | La baguette de silence | baguette de *silence*, baguette d
 baguette-de-soins | La baguette de soins légers | baguette de soins | Les charges qui restent se comptent. | usage:soins
 eau-benite | L'eau bénite | eau bénite | Contre les morts-vivants. | creature:mort-vivant
 grimoire-de-mirel | Les livres de Mirel | grimoire de Mirel, livre de Mirel, livres de Mirel, grimoire du magicien, dix livres | Remis au camp, recopiés, ou à brûler. | personnage:mirel
+poudre | La poudre et les armes à feu | poudre explosive, arquebuse*, pistolet* | Une ville du Lac en vend : laquelle ? | lieu:lac-vapeur
 adamantium | L'adamantium | adamantium | De quoi briser un phylactère ? | intrigue:phylacteres
 
 [regle] Règles | Les points de règles qui reviennent, avec les livres et ce qui a été décidé à la table.
@@ -171,6 +174,20 @@ janol | | Janol, Jamilo, roi d'Ankhapur |
 kismet | Kismet, la Lame du Surtaut | Lame du Surtaut, Surtaut |
 urth-le-jeune | | Urth le Jeune |
 urth-le-pere | | Urth le Père, ~Urth, !carnet d'Urth, !Carnet d'Urth, !Urth le Jeune |
+nagahydra | | Nagahydra, Sssila |
+mere-d-isidoro | | mère d'Isidoro |
+seigneur-de-trefleure | | seigneur de Trèfleure |
+orc-de-mirel | | orc de Mirel |
+vieux-comte-de-bridgestone | | vieux comte, !vieux Comte Elrayck |
+legionnaires | | légionnaire* |
+vieux-maitre-d-armes | | vieux maître d'armes |
+marchand-de-l-enclave-thayenne | | marchand de l'enclave |
+barde-de-derlusk | | barde de Derlusk |
+marchand-du-camp | | marchand du camp, procès du marchand |
+madame-irma | | Madame Irma |
+pretre-de-champ-dore | | prêtre de Champ-Doré |
+traqueur | | traqueur |
+f | | « F. » |
 kaelen | | ~Kaelen |
 kaelen-de-rougemeleze | | ~Kaelen |
 kaelen-de-vandor | | ~Kaelen |
