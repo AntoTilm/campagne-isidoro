@@ -156,7 +156,7 @@ objectifs, quoi faire, priorité, urgence, mission, commando, belladone, tonneau
 [prochaine-seance.html#les-fils-ouverts]
 quêtes, pistes, intrigues, mystères, questions, à suivre, fils ouverts, Théodoric, Lames de Tymora, Pinte sans Fond, comté du Clos, mythal, forêt de Qurth, puits d'ombre, Urs, lumière, prismes, volumes du livre, Famaruth, hospice, copies des livres, Alcatar, Ménestrels, harpe, sentier caché, forteresse, falaise, confrères, temple vendu, Bridgestone, pont, guerre de l'ombre, familles marchandes, pendu, barde, Milil, Alaundo, prophéties, voleur, Ghlinin, Glen, habit bleu, Corvath, F, Taldanik, Talos, dette de Velsharoon, enclave thayenne
 
-[futur-de-la-campagne.html]
+[prochaine-seance.html]
 futur, avenir, suite, plan, stratégie, que faire, prochains mois, objectifs, calendrier, coalition, alliés, forces du Bien, convoi, phylactère, Trône de Fer, Banque de Fer, Thay, Cimbar, Selgaunt, Ordulin, Mintar, bastions, Qurth, Mini-Mythallar, Urth, prismes
 
 [operation-kzelter.html]
@@ -707,6 +707,15 @@ chute de Saelmur, comte du Clos se soumet, attaque de l'abbaye, 26 Ches, assaut 
 
 [recoupements.html]
 hypothèses, théories, croisements, analyse, ce qu'on peut deviner, spéculations, indices, suite, pistes
+
+[archives.html#la-forteresse-sur-la-falaise]
+forteresse, falaise, rappel, tour, sentier caché, Kzelter, bastions, citadelle, Zhentarim, repérage, maréchal
+
+[archives.html#charles-et-le-rendez-vous-de-bridgestone]
+Charles, Bridgestone, rendez-vous, Ninfaya, comte du Clos, neveux, traîtres, Peter, Jérôme
+
+[archives.html]
+archives, passé, ancien plan, fils résolus, terminé, historique
 
 [recoupements.html#la-rancune-des-bainiens]
 Bainiens, trahison, flotte de Mintar, rats retournés, Morgus, sabotage, Taldanik, Alaster, baguettes corrompues, alliance brisée

@@ -1,5 +1,6 @@
 ---
 rubrique: campagne
+onglet: archives.html
 titre: Opération Kzelter
 sous-titre: Tous les moyens de faire tomber le bastion de Brixen Sombrespoir et d'en sortir vivant le jeune prêtre d'Amaunator.
 description: Opération Kzelter : ce que l'on sait du bastion, les visions du rappel, le précédent du Miracle de Kzelter, le repérage, les stratagèmes (rappel, souterrains, portes ouvertes de l'intérieur, corruption, Brixen, portail de l'Ombre, siège), trois plans complets, les sorts et les règles utiles.
@@ -12,7 +13,7 @@ description: Opération Kzelter : ce que l'on sait du bastion, les visions du ra
 :::
 
 ::: note
-Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fera après le repérage. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ». Le plan d'ensemble de la campagne est dans [Le futur de la campagne](futur-de-la-campagne.html).
+Une page de joueur : des pistes, pas des faits. Le MJ tranche, et le choix se fera après le repérage. Ce que seul le joueur sait est signalé dans un encadré « Hors-jeu ». Le plan d'ensemble de la campagne est dans [La suite](prochaine-seance.html).
 :::
 
 **Sur cette page** : [En bref](#en-bref) · [Le plan retenu](#le-plan-retenu-une-descente-un-prisonnier) · [Ce que l'on sait](#ce-que-l-on-sait-de-kzelter) · [Les visions](#ce-que-montrent-les-visions) · [Le Miracle de 1348](#le-precedent-le-miracle-de-kzelter-1348) · [Le repérage](#le-reperage-ce-qu-il-faut-rapporter) · [Les stratagèmes](#les-stratagemes) · [Trois plans](#trois-plans-complets) · [À préparer](#a-demander-et-a-preparer) · [Règles](#regles-utiles) · [Pour aller plus loin](#pour-aller-plus-loin)

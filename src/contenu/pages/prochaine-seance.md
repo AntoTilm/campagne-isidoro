@@ -1,25 +1,27 @@
 ---
 rubrique: campagne
-titre: Prochaine séance
-sous-titre: Le pense-bête du joueur, puis tous les fils de la campagne : en cours, ouverts et résolus.
-description: Pense-bête pour la prochaine séance d'Isidoro et fils de la campagne : les fils en cours (Malakar, le convoi du phylactère et le Trône de Fer, les Monts Néther, le jeune frère de Kzelter), la fiche du niveau 5, le savoir de joueur à ne pas utiliser, puis les fils ouverts et résolus.
+titre: La suite
+sous-titre: Ce qui vient : la prochaine séance, le plan, puis tout ce qui reste ouvert.
+description: La suite de la campagne d'Isidoro : les fils en cours (Malakar, le convoi du phylactère, les Monts Néther), ce qu'il faut préparer avant de jouer, les questions au MJ, les alliés à rallier, le phylactère, Qurth et les fils ouverts.
+a-jour: 6
 ---
 
 <!-- maintenant:pense-bete -->
 
 Prochaine séance : date à confirmer. Cap sur Malakar. <!-- jusque: aventure-7 -->
 
+Cette page ne parle que de l'avenir. Ce qui est joué ou réglé passe dans [les archives](archives.html) ; l'histoire se lit dans [les séances](seances.html) et [le journal](journal.html).
+
 ## En cours
 
 - <span class="statut statut--encours">en cours</span> **Malakar** : un archimage de la génération du père d'Isidoro, réputé mauvais mais ennemi d'Alcatar. Des tyrannœils et d'autres créatures gardent son seuil ; un mot de passe, changé à chaque pleine lune, permet de passer, mais vingt jours ont passé depuis qu'on le leur a donné. Isidoro sent un lien entre son père, celui de Lucas, le maître du temple de Derlusk, Malakar et le dragon Balagos : cette ancienne compagnie pourrait arrêter le dragon, si elle se réconciliait. C'est la prochaine étape. *Apparu : [aventure 4](seances/aventure-4.html) ; dernier point : [aventure 6](seances/aventure-6.html#malakar-le-dragon-et-la-compagnie-du-pere).* <!-- jusque: malakar -->
-- <span class="statut statut--encours">en cours</span> **Le phylactère en convoi** : un convoi blindé l'emporte de Mintar vers Fzoul, à Château-Zhentil, pour le 11 Eleint ; il est passé à Ankhapur une vingtaine de jours avant la fin de l'aventure 6, pour remonter vers le nord, puis prendre un bateau. Teldorn a payé le Trône de Fer pour le piller, mais le Trône de Fer vient d'être chassé d'Ankhapur. Le plan d'Isidoro : rattraper le convoi, puis frapper le Trône de Fer juste après son attaque, quand il sera affaibli. Pour briser le phylactère, une arme d'adamantium pourrait suffire. *Apparu : [chroniques de Teldorn](documents/chroniques-teldorn-sombrespoir.html) et [mandat](documents/mandat-trone-de-fer.html), aventure 4 ; dernier point : [aventure 6](seances/aventure-6.html#prendre-le-convoi-au-trone-de-fer).* <!-- jusque: convoi -->
+- <span class="statut statut--encours">en cours</span> **Le phylactère en convoi** : un convoi blindé l'emporte de Mintar vers Fzoul, à Château-Zhentil, pour le 11 Eleint ; il est passé à Ankhapur une vingtaine de jours avant la fin de l'aventure 6, pour remonter vers le nord, puis prendre un bateau. Teldorn a payé le Trône de Fer pour le piller, mais le Trône de Fer vient d'être chassé d'Ankhapur. Le plan d'Isidoro : rattraper le convoi, puis frapper le Trône de Fer juste après son attaque, quand il sera affaibli, avant qu'il ne vende le coffre à Thay. Pour briser le phylactère, une arme d'adamantium pourrait suffire. *Apparu : [chroniques de Teldorn](documents/chroniques-teldorn-sombrespoir.html) et [mandat](documents/mandat-trone-de-fer.html), aventure 4 ; dernier point : [aventure 6](seances/aventure-6.html#prendre-le-convoi-au-trone-de-fer).* <!-- jusque: convoi -->
 - <span class="statut statut--encours">en cours</span> **Les Monts Néther** : après le convoi, Isidoro veut y aller par un portail, et non par bateau, pour le phylactère qu'Élysia y garde, l'un des premiers ; puis remonter vers Lunargent et Eauprofonde, et en parler aux Ménestrels. *Apparu : [journal de Vandor](documents/journal-vandor.html) ; dernier point : [aventure 6](seances/aventure-6.html#le-nord-les-monts-nether).* <!-- jusque: monts-nether -->
+- <span class="statut statut--ouvert">ouvert</span> **Ensuite, Qurth** : le Mini-Mythallar d'Ankharia et les autres réceptacles d'Alcatar. Le détail est [plus bas](#qurth-et-le-mini-mythallar). <!-- jusque: qurth -->
 - <span class="statut statut--encours">en cours</span> **Le jeune frère de Kzelter** : délivré, aveugle et très affaibli, il part pour la Pinte sans Fond, où il pourrait fonder une église de Lathandre et guider deux novices revenus de l'abbaye ; Isidoro l'a envoyé lire chez Micheline les écrits recueillis. Il n'a pas encore de nom, et son récit (deux ans de cachot après une révolte à Mintar) ne s'accorde pas avec le journal de Morgus. *Apparu : [journal de Morgus](documents/journal-morgus.html) ; dernier point : [aventure 6](seances/aventure-6.html#etape-12-le-jeune-frere-et-la-pinte-sans-fond).* <!-- jusque: aventure-7 -->
 - <span class="statut statut--encours">en cours</span> **Le partage des Lames** : Nour et Roland, une aventure d'avance, iraient vers la forêt de Qurth (?) ; Isidoro et Lucas, chez Malakar, puis sur la piste du convoi et aux Monts Néther. *Apparu : [aventure 5](seances/aventure-5.html#etape-9-le-partage) ; dernier point : [aventure 6](seances/aventure-6.html#etape-14-la-suite).* <!-- jusque: aventure-7 -->
 - <span class="statut statut--encours">en cours</span> **Les Lames de Tymora** : la charte laissée par Théodoric à la Pinte sans Fond, auberge en travaux qui accepte les offrandes pour s'agrandir ; les quatre s'y sont réunis en conseil, et le jeune frère de Kzelter y est envoyé. Voir [la compagnie](lames-de-tymora.html). *Apparu : [aventure 3](seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal) ; dernier point : [aventure 6](seances/aventure-6.html#etape-12-le-jeune-frere-et-la-pinte-sans-fond).*
 - <span class="statut statut--encours">en cours</span> **Isola**, confiée au père Damino, au camp de réfugiés. Isidoro lui a promis de revenir et de prier avec elle pour son père. *Apparu : [aventure 3](seances/aventure-3.html#etape-5-isola).*
-
-Le plan à plus long terme (les alliés, les bastions de Teldorn, le phylactère, Qurth) est dans [Le futur de la campagne](futur-de-la-campagne.html).
 
 ## Avant de jouer
 
@@ -37,21 +39,76 @@ Le plan à plus long terme (les alliés, les bastions de Teldorn, le phylactère
 - [ ] **Les documents** : relire [les carnets de Mirel](documents/carnets-mirel.html), [le journal de Morgus](documents/journal-morgus.html) et [Velsharoon selon Thay](documents/velsharoon-thay.html), puis les documents de Mintar remis par Nour et Roland : [Teldorn](documents/chroniques-teldorn-sombrespoir.html), [Dreadnis et Barthélemy](documents/chroniques-dreadnis-barthelemy.html), [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).
 - [ ] **Le sac sans fond** sent la belladone, et il est plein : penser à le ranger avant d'en avoir besoin. <!-- jusque: aventure-7 -->
 
-## Savoir de joueur : ne pas l'utiliser en jeu
+### Questions à poser au MJ
 
-::: hors-jeu
-- **Théodoric** : Isidoro l'a rencontré sur la grève et connaît sa charte ; sa mort à Mintar et le retour de Kismet sont connus des personnages. Le détail de son dernier assaut reste un savoir de joueur.
-- **Arnroc** : les personnages ont vu l'explosion et les trois comètes. Les joueurs savent en plus que c'est, selon le MJ, la fin d'une ancienne campagne jouée il y a une quinzaine d'années, où Alcatar combattait aux côtés du groupe.
-- **Roland** : selon le MJ, il voulait passer par le temple de Derlusk pour qu'un sort d'*expiation* change son alignement ; il ne l'a pas dit à Isidoro.
-- **L'autre table** : Nour et Roland ont une aventure d'avance (une ferme brûlée près de la Pinte sans Fond, des réfugiés tués par une boule de feu de Roland) ; Isidoro n'en sait rien. <!-- jusque: aventure-7 -->
-- **Le lore officiel** : les noms de Janol, dit Pinch, de Manferic III, de Melissan et de Yaga-Shura viennent des romans et des jeux. Ne s'en servir que si le MJ les donne.
-- **Les documents de l'ancienne table** : Isidoro a le journal de Vandor, les chroniques de Teldorn, celles de Dreadnis et Barthélemy et le mandat du Trône de Fer. Il recevra plus tard le journal de Jérôme, le testament et le plan d'Elrayck, les notes de Bern et la fiche de Kismet : d'ici là, leur contenu est un savoir de joueur. <!-- jusque: documents-lames -->
-- **L'abbaye** : Isidoro sait qu'on la dit détruite ; il ignore que Peter Bridgestone avait projeté de l'incendier à l'aube du 26 Ches, d'après le journal de Jérôme. <!-- jusque: documents-lames -->
-- **La nuit du 24 Ches**, selon le MJ, Théodoric et Marius affrontaient Vandor dans les égouts, et Nour et Roland traquaient Famaruth. Isidoro n'en sait que ce que le maréchal lui a dit.
-- **Jérôme** proclame la chute de Saelmur le 22 Ches et le comte du Clos se soumet à Mintar, selon le même journal.
+1. Où sont les Pics des Crépuscules ?
+2. Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
+3. Le phylactère du convoi peut-il être détruit, et comment ?
+4. Le père d'Isidoro, ancien fouilleur de ruines néthérisiennes, a-t-il fouillé Ankharia ?
+
+::: repli
+## Le phylactère d'Alcatar
+
+- **Le Trône de Fer** : [le mandat](documents/mandat-trone-de-fer.html) ne donne ni date ni lieu. Teldorn y demande de piller le convoi, de ne jamais briser les runes de plomb du coffre, puis de le cacher dans les entrepôts du Trône de Fer à Selgaunt ou dans son comptoir fortifié de Cimbar, deux étapes du convoi. Le coup tombera donc sans doute avant Cimbar, ou à Cimbar.
+- **Thay, la vraie échéance** : Teldorn est mort avant d'avoir récupéré le coffre, et le contrat autorise alors sa vente aux Magiciens Rouges. Or Szass Tam veut remettre Velsharoon, dont Alcatar est l'Élu, dans ses fers ([Velsharoon selon Thay](documents/velsharoon-thay.html)). Et Thay a sans doute une enclave tout près du Clos, là où Nour et Roland ont négocié ([la carte](carte.html#l-l-enclave)) : à surveiller, la vente pourrait passer par là.
+- **Le choix** : ne pas devancer le Trône de Fer. On le laisse affronter l'escorte, puis on reprend le coffre aux marchands.
+- **La cible : Cimbar, le 16 Mirtul**. C'est la grande halte du convoi et le comptoir du Trône de Fer, au Chessenta, d'où venaient les légions de Tyr. Ruse : faire saisir le comptoir par la justice de Tyr pour recel au profit du Zhentarim, comme le procès de la grenadine, en plus grand.
+- **Le repli : Selgaunt, le 26 Kythorn**. Si le Trône de Fer n'a pas frappé, la fenêtre se ferme à Ordulin, le 16 Flamerule.
+- **Les runes de plomb** : ne pas les briser avant de pouvoir détruire le phylactère. Elles masquent sans doute son aura (hypothèse).
+- **Le détruire** : de mémoire, d'après le *Manuel des Monstres* (gabarit de la liche, à vérifier), un phylactère a une solidité de 20 et 40 points de résistance, DD 40 pour le briser, et l'adamantium n'ignore que les solidités inférieures à 20 (*Guide du Maître*). Piste de campagne : le pousser dans un portail de l'Ombre, qui exploserait selon Teldorn. Au MJ de trancher.
+- **Ce n'est pas le seul** : Élysia garde un autre phylactère dans les Monts Nethères, et Alcatar a un second sanctuaire sous l'Anauroch ([journal de Vandor](documents/journal-vandor.html#18-de-eleint-l-annee-du-bouclier-1367-cv)) ; une part de son âme est liée au Mini-Mythallar d'Ankharia ([carnet d'Urth](documents/carnet-urth.html#chapitre-5-l-emergence-de-la-liche-et-le-sacrifice-de-l-ame)). Le coffre du convoi n'est qu'un réceptacle parmi d'autres : le reprendre sert surtout à l'enlever à Fzoul et à Thay.
+
+### Le calendrier du convoi
+
+<!-- jusque: convoi -->
+
+Les étapes du convoi encore devant nous, si Teldorn a tenu ses dates.
+
+| Date | Ce qui se passe | Pour nous |
+| --- | --- | --- |
+| 16 Mirtul | Le convoi à Cimbar, où le Trône de Fer a un comptoir | **Cible principale** |
+| 26 Kythorn | Le convoi à Selgaunt, où le Trône de Fer a des entrepôts | Repli |
+| 16 Flamerule | À Ordulin, la cavalerie du Réseau Noir rejoint le convoi | La fenêtre se ferme |
+| 11 Eleint | Le phylactère arrive chez Fzoul, à la Citadelle du Corbeau | Trop tard |
+
+::: note
+Deux dates ne s'accordent pas : l'itinéraire de Teldorn fait passer le convoi à Ankhapur le 16 Ches, le MJ le 16 Tarsakh ([aventure 5](seances/aventure-5.html)). S'il a un mois de retard, Cimbar tomberait vers le 16 Kythorn. Et la date exacte d'aujourd'hui, en Mirtul, reste à confirmer. <!-- jusque: convoi -->
 :::
 
-Pour ce que les documents de la campagne de Théodoric laissent deviner de la suite, voir la page [Recoupements](recoupements.html).
+Sources : [l'itinéraire du convoi](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde) et [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).
+:::
+
+::: repli
+## Qurth et le Mini-Mythallar
+
+- **Ce que sait Isidoro**, par le carnet d'Urth : [Ankharia](carte.html#l-ankharia) est un ancien avant-poste néthérisien de la forêt de Qurth, juste à l'ouest de Derlusk. Sur la rive est, le temple d'Amaunator et son Mini-Mythallar, où Alcatar a lié une part de son âme en 1372 : le cristal luit de mauve et de vert. Il repousse l'Ombre du Puits d'Ombres de la rive ouest, réduit à moins d'un kilomètre.
+- **Pour Isidoro** : sa Confrérie du Soleil Glorieux tient Lathandre pour Amaunator revenu ([sa fiche](isidoro.html)). Alcatar a donc lié son âme au cœur d'un temple de son propre dieu.
+- **Le piège** : briser le cristal lâcherait l'Ombre sur Qurth, aux portes de Derlusk. Et selon Alcatar, détruire un Puits pourrait déséquilibrer les deux autres, sous l'Anauroch et dans le laboratoire néthérisien du Shaar.
+- **Un allié possible** : [Urth le Jeune](personnages.html#p-urth-le-jeune) voulait détruire le Puits avec six prismes de diamant brut qui amplifient la lumière du Mythallar ; Alcatar l'en a empêché. Un prêtre du Soleil est l'homme de la situation. L'ordre serait : neutraliser le Puits d'abord, libérer le cristal ensuite.
+- **Le lien avec Kzelter** : le jeune frère délivré est un prêtre d'Amaunator élevé à Derlusk. Il connaît les rites d'Amaunator : le meilleur guide pour le temple d'Ankharia. Le néthérisien, Isidoro le lit lui-même : son père le lui a appris.
+- **La base** : Derlusk, le temple de Lathandre fondé par son père, et Nour, moine de ce temple.
+- **Les dangers** : la malédiction calishite de Qurth, qui fait muter la faune et s'agiter les arbres quand des humains y entrent ; les spriggans de l'ombre soumis par Alcatar ; le troll Arrk, qui fait la navette entre Qurth et Innarlith ; et Alcatar a menacé Teldorn du sort de son espion, égorgé à Derlusk.
+- **Plus tard** : le sanctuaire sous l'Anauroch. Pour le trouver, *localisation suprême*, sort du domaine de la Connaissance au niveau 8 (*Manuel des Joueurs*, p. 193), donc au niveau 15 de prêtre.
+:::
+
+::: repli
+## Rallier les forces du Bien
+
+Une vision montre Isidoro reformant la compagnie de son père, avec un magicien et un moine ([les visions](#les-fils-ouverts)). Coordonner les forces du Bien du Lac de Vapeur, c'est peut-être cela.
+
+| Allié | Ce qu'il apporte | Comment l'approcher |
+| --- | --- | --- |
+| [Malakar](personnages.html#p-malakar) et l'ancienne compagnie du père | Un archimage, le père d'Isidoro, celui de Lucas et le maître du temple : peut-être de quoi arrêter Balagos | Le mot de passe, s'il vaut encore ; les réconcilier <!-- jusque: malakar --> |
+| Ankhapur : [Lissa](personnages.html#p-lissa), le roi Janol, Khelben Bâton-Noir | Peut-être de quoi détruire le phylactère ; ils ont chassé le Trône de Fer | Par Lissa, qu'Isidoro a connue à Derlusk |
+| [Les Lames de Tymora](lames-de-tymora.html) | Des commandos, des documents ; plus tard Marius, Ninfaya et Kismet | La charte de Théodoric |
+| [Charles Bridgestone](personnages.html#p-charles) | Bridgestone et sa légitimité | À Bridgestone, reprise avant le 15 Tarsakh |
+| [Le comte du Clos](personnages.html#p-le-comte-du-clos) | Le comté voisin de la Pinte | Le ramener dans le camp du Bien, maintenant que Bridgestone est reprise et Mintar brûlée |
+| L'Église de Lathandre ([le père Damino](personnages.html#p-pere-damino), le grand temple de Derlusk fondé par [le père d'Isidoro](personnages.html#p-pere-theodoro)) | Des soins, un réseau, des fidèles | Isidoro est des leurs |
+| [Nour](personnages.html#p-roland-et-nour), moine du temple de Derlusk, et Roland | Deux aventuriers aguerris | Les personnages de l'autre table : à voir avec le MJ |
+| Le monastère d'Amaunator de Derlusk | Le savoir sur Amaunator et Ankharia | Par le jeune frère délivré de Kzelter, envoyé à la Pinte sans Fond |
+| [Les nains Fireblade](personnages.html#p-georborg-et-lindil-fireblade) | Des entrées dans Mintar | Hors-jeu pour l'instant (plan d'Elrayck) |
+| Les Ménestrels ([Rayana](personnages.html#p-rayana)) | Du renseignement | Prudence : Dame Alustriel protège Alcatar |
+:::
 
 ::: repli
 ## Les fils ouverts
@@ -101,14 +158,31 @@ Pour ce que les documents de la campagne de Théodoric laissent deviner de la su
 :::
 
 ::: repli
-## Les fils résolus
+## Savoir de joueur : ne pas l'utiliser en jeu
 
-- <span class="statut statut--resolu">résolu</span> **Le prisonnier de Kzelter** : le jeune frère d'Amaunator, délivré par Isidoro et Lucas la nuit du 15 Tarsakh, par le toit de la forteresse. *[Aventure 6](seances/aventure-6.html#etape-10-le-jeune-frere).*
-- <span class="statut statut--resolu">résolu</span> **Le repérage du maréchal** : fait la nuit du 15 Tarsakh, mais le maréchal Sébastien de Saint-Lun est mort dans l'embuscade, et son armée s'est dispersée. *[Aventure 6](seances/aventure-6.html#etape-11-le-retour).*
-- <span class="statut statut--resolu">résolu</span> **Le rendez-vous de Bridgestone** : Bridgestone reprise, le conseil de guerre s'y est tenu avant le 15 Tarsakh. *[Aventure 6](seances/aventure-6.html#etape-6-l-armee-de-torm-et-le-conseil-de-guerre).*
-- <span class="statut statut--resolu">résolu</span> **La belladone de Mirel** : confiée par le maréchal à la fin de l'aventure 3, rapportée de Saelmur et remise au père Damino. *[Aventure 4](seances/aventure-4.html#etape-11-le-proces-du-marchand).*
-- <span class="statut statut--resolu">résolu</span> **Morgus**, ce qui dormait dans le cercueil de Mirel : détruit dans la cave de la rue des Tanneurs. *[Aventure 4](seances/aventure-4.html#etape-8-morgus).*
-- <span class="statut statut--resolu">résolu</span> **Le marchand de la fausse potion** : reconnu coupable de dol par la justice militaire du camp. *[Aventure 4](seances/aventure-4.html#etape-11-le-proces-du-marchand).*
-- <span class="statut statut--resolu">résolu</span> **Mirel**, le magicien de la rue des Tanneurs, complice d'Alcatar : démasqué par Isidoro et tué par Lucas le 20 Ches. *[Aventure 2](seances/aventure-2.html).*
-- <span class="statut statut--resolu">résolu</span> **La défense de Saelmur** : la ville est tombée dans la nuit du 20 au 21 Ches 1373. *[Aventure 3](seances/aventure-3.html).*
+::: hors-jeu
+- **Théodoric** : Isidoro l'a rencontré sur la grève et connaît sa charte ; sa mort à Mintar et le retour de Kismet sont connus des personnages. Le détail de son dernier assaut reste un savoir de joueur.
+- **Arnroc** : les personnages ont vu l'explosion et les trois comètes. Les joueurs savent en plus que c'est, selon le MJ, la fin d'une ancienne campagne jouée il y a une quinzaine d'années, où Alcatar combattait aux côtés du groupe.
+- **Roland** : selon le MJ, il voulait passer par le temple de Derlusk pour qu'un sort d'*expiation* change son alignement ; il ne l'a pas dit à Isidoro.
+- **L'autre table** : Nour et Roland ont une aventure d'avance (une ferme brûlée près de la Pinte sans Fond, des réfugiés tués par une boule de feu de Roland) ; Isidoro n'en sait rien. <!-- jusque: aventure-7 -->
+- **Le lore officiel** : les noms de Janol, dit Pinch, de Manferic III, de Melissan et de Yaga-Shura viennent des romans et des jeux. Ne s'en servir que si le MJ les donne.
+- **Les documents de l'ancienne table** : Isidoro a le journal de Vandor, les chroniques de Teldorn, celles de Dreadnis et Barthélemy et le mandat du Trône de Fer. Il recevra plus tard le journal de Jérôme, le testament et le plan d'Elrayck, les notes de Bern et la fiche de Kismet : d'ici là, leur contenu est un savoir de joueur (les nains Fireblade et le Noyau de Jacinthe, par exemple). <!-- jusque: documents-lames -->
+- **L'abbaye** : Isidoro sait qu'on la dit détruite ; il ignore que Peter Bridgestone avait projeté de l'incendier à l'aube du 26 Ches, d'après le journal de Jérôme. <!-- jusque: documents-lames -->
+- **La nuit du 24 Ches**, selon le MJ, Théodoric et Marius affrontaient Vandor dans les égouts, et Nour et Roland traquaient Famaruth. Isidoro n'en sait que ce que le maréchal lui a dit.
+- **Jérôme** proclame la chute de Saelmur le 22 Ches et le comte du Clos se soumet à Mintar, selon le même journal.
 :::
+:::
+
+::: repli
+## Faire repasser la région dans le camp du Bien
+
+L'armée du maréchal est dispersée, mais les Zhentarim n'ont plus de force active dans la région : le domaine de Teldorn se défait en comtés et en baronnies ([aventure 6](seances/aventure-6.html#etape-11-le-retour)).
+
+- **Le Clos** : selon Jérôme, le comte s'est soumis à Mintar le 22 Ches, effrayé par l'annonce d'une victoire totale (savoir de joueur). La Pinte n'est qu'à deux ou trois kilomètres : Isidoro peut l'apprendre sur place, puis montrer au comte que Bridgestone est reprise et que Mintar a brûlé.
+- **Kzelter** : toujours tenue par Brixen Sombrespoir. Pour un éventuel retour, voir [Opération Kzelter](operation-kzelter.html).
+- **Mintar** : brûlée par Balagos le 15 Tarsakh, sans Teldorn ni garnison active. Qui la reprendra ?
+- **Les autres bastions de Teldorn** : les cavernes des Pics des Crépuscules, base de ses mages de guerre (à situer avec le MJ), et une forteresse dans les [Collines des Serpents](carte.html#l-serpents), au nord-est de l'Amn, très loin.
+- **Saelmur** : toujours à reprendre, sans armée pour le faire aujourd'hui.
+:::
+
+Pour ce que les documents laissent deviner de la suite, voir [les recoupements](recoupements.html).

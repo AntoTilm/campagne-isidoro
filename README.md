@@ -51,10 +51,11 @@ Le reste de la section est replié ; un lien vers la section ou vers un de ses p
 
 1. Nouvelle séance dans `src/contenu/seances/` et entrée de journal dans `src/contenu/journal/`, avec le même `ordre`. L'entrée de journal porte aussi `chapitre: N` : sur la page Journal, les entrées d'un chapitre sont repliées sous son Livre (l'entrée qui porte `livre: oui`) ; tant que le chapitre n'a pas de Livre, elles s'affichent dépliées.
 2. Dans l'en-tête de la séance : `maintenant:` (le lieu) et `maintenant-date:` (la date, par exemple « après le 25 Ches 1373 CV (?) »), et dans l'essentiel un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, le pense-bête et la chronologie en tirent seuls leur « Où nous en sommes » (repères `<!-- maintenant:accueil -->`, `<!-- maintenant:pense-bete -->`, `<!-- maintenant:frise -->`) : c'est la séance la plus récente qui porte `maintenant:` qui compte.
-3. Dans `pages/prochaine-seance.md`, mettre à jour le pense-bête et les fils : chaque fil est dans sa section (« En cours », « Les fils ouverts », « Les fils résolus ») avec le statut correspondant (`statut--encours`, `statut--ouvert`, `statut--resolu`) ; on le déplace quand il change de statut et on ajoute les nouveaux. L'ancienne page `fils-ouverts.html` renvoie là.
+3. Dans `pages/prochaine-seance.md` (« La suite »), mettre à jour les fils : « En cours » et « Les fils ouverts », avec le statut correspondant (`statut--encours`, `statut--ouvert`). La page ne parle que de l'avenir : un fil résolu (`statut--resolu`), un plan joué ou un recoupement accompli se déplace, sans être supprimé, dans `pages/archives.md`. Les anciennes pages `fils-ouverts.html` et `futur-de-la-campagne.html` renvoient à « La suite ».
 4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.
 
-5. Retirer ce qui est dépassé : passer à « passé » les repères concernés de `src/contenu/reperes.txt`, lancer `node src/perimes.mjs`, puis retirer ou réécrire chaque passage listé.
+5. Retirer ce qui est dépassé : passer à « passé » les repères concernés de `src/contenu/reperes.txt`, lancer `node src/perimes.mjs`, puis réécrire chaque passage listé ou le déplacer dans `pages/archives.md`. Relire les pages vivantes (en-tête `a-jour: N`) et y mettre le numéro de la séance : la même commande signale celles qui sont en retard.
+6. Dans `personnages.md`, revoir les marques en bout de ligne : `<!-- en-ce-moment -->` cite la fiche en tête de page, `<!-- en-retrait -->` la replie en bas de sa section. Un mort passe seul en retrait, sauf `<!-- au-premier-plan -->`.
 
 ### Annoter une information qui se périmera
 
@@ -66,7 +67,7 @@ Un plan, un « où il en est », une date de séance ou une question au MJ ne va
 
 - Les repères (`malakar`, `convoi`, `qurth`…) sont déclarés dans `src/contenu/reperes.txt`, « à venir » ou « passé ». `aventure-7` n'a pas besoin de l'être : il passe dès que la séance existe.
 - `node src/perimes.mjs` liste ce qui est périmé (`--tout` : toutes les annotations). `node src/build.mjs` en donne le nombre.
-- Les séances, le journal et les documents racontent le passé : ils ne se périment pas et ne s'annotent pas. Une page de référence (recoupements, pense-bête, futur, personnages) ne garde que ce qui sert encore ; l'histoire reste dans les séances.
+- Les séances, le journal et les documents racontent le passé : ils ne se périment pas et ne s'annotent pas. Les pages « La suite » et « Recoupements » ne gardent que ce qui sert encore ; le reste va dans les archives, et l'histoire dans les séances.
 
 ### Liens automatiques vers les fiches
 

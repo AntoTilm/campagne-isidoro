@@ -50,11 +50,22 @@ export function annotations() {
   return trouvees;
 }
 
+// Pages vivantes : leur en-tête porte « a-jour: N », la dernière aventure prise en compte.
+export function pagesEnRetard() {
+  const derniere = Math.max(...readdirSync(join(CONTENU, 'seances')).map((f) => +(f.match(/^aventure-(\d+)\.md$/) || [])[1] || 0));
+  return readdirSync(join(CONTENU, 'pages')).map((f) => {
+    const m = readFileSync(join(CONTENU, 'pages', f), 'utf8').match(/^a-jour:\s*(\d+)\s*$/m);
+    return m && +m[1] < derniere ? { page: f, vue: +m[1], derniere } : null;
+  }).filter(Boolean);
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const toutes = annotations();
   const perimees = toutes.filter((a) => a.passes.length);
   for (const a of process.argv.includes('--tout') ? toutes : perimees) {
     console.log(`${a.passes.length ? 'PÉRIMÉ ' : 'à jour '} ${a.ou}  [${(a.passes.length ? a.passes : a.cles).join(', ')}]\n         ${a.texte.slice(0, 160)}`);
   }
-  console.log(`${perimees.length} information(s) périmée(s) sur ${toutes.length} annotée(s).`);
+  const retards = pagesEnRetard();
+  for (const r of retards) console.log(`À RELIRE src/contenu/pages/${r.page} : à jour de l'aventure ${r.vue}, la dernière est la ${r.derniere}`);
+  console.log(`${perimees.length} information(s) périmée(s) sur ${toutes.length} annotée(s), ${retards.length} page(s) à relire.`);
 }

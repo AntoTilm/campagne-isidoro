@@ -13,7 +13,7 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { deflateRawSync } from 'node:zlib';
-import { annotations, sansAnnotations } from './perimes.mjs';
+import { annotations, pagesEnRetard, sansAnnotations } from './perimes.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -24,7 +24,7 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'Prochaine séance'], ['preparer-une-mission.html', 'Achats et sorts'], ['futur-de-la-campagne.html', 'Le futur'], ['operation-kzelter.html', 'Kzelter']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['preparer-une-mission.html', 'Achats et sorts'], ['archives.html', 'Archives']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
   heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
@@ -681,6 +681,9 @@ function liste(nom) {
 // Dans personnages.md, chaque ligne des tableaux « Nom | Qui | Où il en est | Sources » devient une fiche :
 // le nom, la première phrase de « Qui », « Où il en est », puis le reste et les sources, repliés.
 // Le camp d'une section se déclare sur une ligne seule sous son titre, suivie d'une ligne vide :
+// Au bout d'une ligne, une marque règle la place de la fiche :
+//   <!-- en-ce-moment -->    aussi citée en tête de page      <!-- en-retrait -->   repliée en bas de sa section
+//   Un mort passe seul en retrait, sauf <!-- au-premier-plan -->.
 //   <!-- camp: allie -->   (allie, ennemi, neutre, mixte ou histoire : la couleur du bord des fiches)
 const CAMPS = { allie: 'Allié', ennemi: 'Ennemi', neutre: 'Neutre', mixte: '', histoire: 'Histoire' };
 const apercus = {}; // ancre -> aperçu affiché en bulle quand on touche un nom dans les séances et le journal
@@ -710,6 +713,7 @@ const texteCourt = (html, max = 240) => {
 
 function fichesPersonnages(html) {
   const pris = new Set();
+  const enCeMoment = [];
   let section = '', camp = '';
   return html.replace(/<h2 id="[^"]+">([\s\S]*?)<\/h2>|<!--\s*camp:\s*([\w-]+)\s*-->|<div class="tableau"><table>([\s\S]*?)<\/table><\/div>/g, (tout, titre, nouveau, table) => {
     if (titre !== undefined) { section = texteBrut(titre); camp = ''; return tout; }
@@ -720,21 +724,26 @@ function fichesPersonnages(html) {
     if (!/<th[^>]*>Nom<\/th>/.test(table)) return tout;
     const rangs = [...table.matchAll(/<tr(?:\s[^>]*)?>([\s\S]*?)<\/tr>/g)]
       .map((r) => [...r[1].matchAll(/<td>([\s\S]*?)<\/td>/g)].map((c) => c[1])).filter((c) => c.length >= 2);
-    const cartes = rangs.map(([nom, qui = '', etat = '', sources = '']) => {
+    const cartes = { devant: [], retrait: [] };
+    for (const [nom, qui = '', etat = '', sources = '', marque = ''] of rangs) {
       const id = idFiche(texteCellule(nom.replace(/&nbsp;/g, ' ')));
       const ancre = pris.has(id) ? '' : (pris.add(id), ` id="${id}"`);
       const [tete, reste] = premierePhrase(qui);
       const mort = /^\s*<span class="etat etat--mort">/.test(etat);
       if (ancre) apercus[id] = { n: texteBrut(nom), c: [CAMPS[camp], section].filter(Boolean).join(' · '), q: texteCourt(tete), e: texteCourt(etat, 200) };
       const plus = (reste ? `<p>${reste}</p>` : '') + (sources ? `<p class="fiche__sources"><span class="fiche__label">Sources</span> ${sources}</p>` : '');
+      if (/en-ce-moment/.test(marque)) enCeMoment.push(`<li><a href="#${id}">${nom}</a></li>`);
+      const retrait = /en-retrait/.test(marque) || (mort && !/au-premier-plan|en-ce-moment/.test(marque));
       // Le titre garde la forme <h3 id="…"> sans autre attribut : la recherche découpe la page sur ces titres.
-      return `<article class="fiche${mort ? ' fiche--mort' : ''}"><h3${ancre}>${nom}</h3>` +
+      cartes[retrait ? 'retrait' : 'devant'].push(`<article class="fiche${mort ? ' fiche--mort' : ''}"><h3${ancre}>${nom}</h3>` +
         (tete ? `<p class="fiche__qui">${tete}</p>` : '') +
         (etat ? `<p class="fiche__etat"><span class="fiche__label">Où il en est</span> ${etat}</p>` : '') +
-        (plus ? `<details class="fiche__plus"><summary>${reste ? 'Plus de détails et sources' : 'Sources'}</summary>${plus}</details>` : '') + `</article>`;
-    });
-    return `<div class="fiches${camp ? ` fiches--${camp}` : ''}">${cartes.join('')}</div>`;
-  });
+        (plus ? `<details class="fiche__plus"><summary>${reste ? 'Plus de détails et sources' : 'Sources'}</summary>${plus}</details>` : '') + `</article>`);
+    }
+    const grille = (c) => `<div class="fiches${camp ? ` fiches--${camp}` : ''}">${c.join('')}</div>`;
+    return (cartes.devant.length ? grille(cartes.devant) : '') +
+      (cartes.retrait.length ? `<details class="repli repli--retrait"><summary><span class="repli__titre">En retrait</span></summary><div class="repli__corps">${grille(cartes.retrait)}</div></details>` : '');
+  }).replace(/<!--\s*en-ce-moment\s*-->/, () => `<nav class="en-ce-moment" aria-label="Ceux qui comptent dans la suite"><p>En ce moment</p><ul>${enCeMoment.join('')}</ul></nav>`);
 }
 
 // Lieux : la description de l'index de la carte, pour la même bulle d'aperçu.
@@ -762,9 +771,10 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   html = compterReplis(html);
   const entete = meta.titre && meta.entete !== 'non'
     ? enteteDePage({ titre: meta.titre, sousTitre: meta['sous-titre'], r: '' }) : '';
+  if (meta['a-jour']) html = `<p class="a-jour">À jour de l’aventure ${echapper(meta['a-jour'])}</p>` + html;
   const corpsPage = meta.cadre === 'non' ? html : `<div class="page">${entete}${html}</div>`;
   const savoirPage = lireSavoir(meta.savoir, f);
-  ecrire(sortie, gabarit({ chemin: sortie, titre: meta.titre || "Accueil", description: meta.description, corps: corpsPage, classe: `page-${basename(sortie, '.html')}`, rubrique: meta.rubrique || '', actif: sortie, savoirPage }));
+  ecrire(sortie, gabarit({ chemin: sortie, titre: meta.titre || "Accueil", description: meta.description, corps: corpsPage, classe: `page-${basename(sortie, '.html')}`, rubrique: meta.rubrique || '', actif: meta.onglet || sortie, savoirPage }));
   indexer(sortie, meta.titre || 'Accueil', html, savoirPage);
 }
 
@@ -815,7 +825,7 @@ ecrire('assets/js/recherche-index.js', '// Généré par src/build.mjs\nwindow.R
 }
 console.log(`Site généré : ${recherche.length} sections indexées.`);
 {
-  const perimees = annotations().filter((a) => a.passes.length).length;
+  const perimees = annotations().filter((a) => a.passes.length).length + pagesEnRetard().length;
   if (perimees) console.warn(`${perimees} information(s) périmée(s) à retirer ou à réécrire : node src/perimes.mjs`);
 }
 

@@ -2,6 +2,7 @@
 rubrique: heros
 titre: Les Lames de Tymora
 sous-titre: La compagnie fondée par Théodoric de Bridgestone pour abattre Alcatar.
+a-jour: 6
 description: Les Lames de Tymora : la compagnie de Théodoric de Bridgestone, ses membres, la Pinte sans Fond, l'épée Kismet, et les deux tables qui jouent la campagne.
 ---
 

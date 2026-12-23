@@ -887,3 +887,11 @@ tr:target > td { background: rgba(200, 150, 58, .16); }
 .achats__quantite .ecran__bouton { min-width: 2.75rem; padding: .3rem; }
 .achats__total { position: sticky; bottom: 0; z-index: 2; margin: 0; padding: .8rem 1rem; max-width: none; background: var(--nuit); color: var(--sur-nuit); border-radius: 6px 6px 0 0; font-size: 1.1rem; }
 .achats__total.est-trop { background: var(--aurore); color: var(--papier); }
+
+/* Pages vivantes : dernière aventure prise en compte ; personnages du moment et fiches en retrait */
+.a-jour { font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); margin: 0 0 1rem; }
+.en-ce-moment { margin: 0 0 1.4rem; }
+.en-ce-moment p { font-family: var(--capitales); margin: 0 0 .3rem; }
+.en-ce-moment ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+.en-ce-moment li { margin: 0; padding: 0; }
+.en-ce-moment a { display: inline-block; padding: .3rem 0; }
