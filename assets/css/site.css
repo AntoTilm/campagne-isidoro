@@ -1128,3 +1128,12 @@ mark.trouve.est-ici { background: var(--or-clair); color: #1F1C36; box-shadow: 0
 .voir-trajet { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 .4rem; padding: .35rem .8rem .35rem .7rem; border: 1px solid var(--filet); border-left: 4px solid var(--trajet); border-radius: 4px; background: var(--papier-2); color: var(--encre); font-size: .95rem; text-decoration: none; }
 .voir-trajet:hover { border-color: var(--trajet); }
 .voir-trajet span { color: var(--encre-douce); font-size: .9em; }
+
+/* ------------------------------------------------ dates : « 20 de Ches 1373 » dans un titre renvoie au calendrier */
+.ce-jour { display: inline-block; vertical-align: -.1em; width: 1.5em; height: 1.1em; margin-left: .1em; color: var(--encre-douce); }
+.ce-jour::before { content: ''; display: block; width: .8em; height: .9em; margin: .08em auto 0; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Crect x='1.5' y='3' width='13' height='13.2' rx='2'/%3E%3Cpath d='M1.5 7.2h13M5 1.2v3M11 1.2v3'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Crect x='1.5' y='3' width='13' height='13.2' rx='2'/%3E%3Cpath d='M1.5 7.2h13M5 1.2v3M11 1.2v3'/%3E%3C/svg%3E") center / contain no-repeat; }
+.ce-jour:hover { color: var(--aurore); }
+.dans { display: block; font-size: .86rem; font-weight: 400; font-style: italic; color: var(--encre-douce); white-space: nowrap; }
+.maintenant__date a { color: inherit; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 3px; }

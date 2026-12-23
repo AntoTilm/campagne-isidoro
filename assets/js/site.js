@@ -753,7 +753,7 @@ Lames.signets = (function () {
     bulle.setAttribute('role', 'dialog');
     bulle.setAttribute('aria-label', f.n);
     var dossier = /^dossiers\//.test(u) ? u : f.i ? 'dossiers/' + f.i.replace(':', '-') + '.html' : '';
-    var liens = (dossier !== u ? '<a href="' + h(racine + u) + '">' + (/^carte/.test(u) ? 'Voir sur la carte' : /^catalogue/.test(u) ? 'Voir dans le catalogue' : 'Ouvrir la fiche') + '</a>' : '') +
+    var liens = (dossier !== u ? '<a href="' + h(racine + u) + '">' + (/^carte/.test(u) ? 'Voir sur la carte' : /^catalogue/.test(u) ? 'Voir dans le catalogue' : /#jour=/.test(u) ? 'Voir dans le calendrier' : 'Ouvrir la fiche') + '</a>' : '') +
       (dossier ? '<a href="' + h(racine + dossier) + '">' + 'Dossier <span class="etiq__n">' + f.d + '</span></a>' : '');
     bulle.innerHTML = (f.c ? '<p class="bulle__camp">' + h(f.c) + '</p>' : '') +
       '<p class="bulle__nom">' + h(f.n) + '</p>' +
@@ -835,6 +835,21 @@ document.querySelectorAll('[data-imprimer]').forEach((b) => b.addEventListener('
     });
     boite.appendChild(champ);
     li.insertBefore(boite, li.firstChild);
+  });
+})();
+
+// « dans 12 jours », à côté d'une date à venir : recompté si l'on a réglé la date d'aujourd'hui dans le calendrier (calendrier.js).
+(function () {
+  'use strict';
+  var l = document.querySelectorAll('.dans[data-jour]'), choix = [];
+  if (!l.length) return;
+  try { choix = (localStorage.getItem('lames-aujourdhui') || '').split('|'); } catch (e) { /* stockage indisponible */ }
+  if (choix[1] !== l[0].getAttribute('data-depuis')) return;
+  // Rang d'un jour dans l'année : douze mois de trente jours, et une fête après le 1er, le 4e, le 7e, le 9e et le 11e mois
+  var rang = function (jour) { var p = jour.split('-'), m = +p[0]; return (m - 1) * 30 + +p[1] + [1, 4, 7, 9, 11].filter(function (f) { return f < m; }).length; };
+  l.forEach(function (e) {
+    var n = rang(e.getAttribute('data-jour')) - rang(choix[0]);
+    e.textContent = n ? (n > 0 ? 'dans ' : 'il y a ') + Math.abs(n) + ' jour' + (Math.abs(n) > 1 ? 's' : '') : 'aujourd’hui';
   });
 })();
 

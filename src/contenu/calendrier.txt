@@ -1,0 +1,10 @@
+# Le calendrier de 1373, en tête de la chronologie. Il se remplit tout seul : la frise (pages/chronologie.html), les étapes
+# à venir des trajets (trajets.txt, lignes « > ») et toutes les pages qui citent un jour. On n'écrit ici que le reste :
+#
+#   16 Mirtul | ce qui doit arriver | adresse             une échéance qui n'est ni dans la frise ni dans un trajet
+#   lune | 20 Ches | ce qui s'y est passé | adresse       une pleine lune racontée en jeu
+#
+# La date d'aujourd'hui se règle dans la dernière séance : « maintenant-jour: 4 Mirtul ».
+
+lune | 20 Ches | L'attaque de Saelmur commence. | seances/aventure-2.html
+lune | 15 Tarsakh | La nuit où Mintar brûle. | seances/sacrifice-de-mintar.html

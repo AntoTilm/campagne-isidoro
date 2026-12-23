@@ -6,6 +6,7 @@ campagne: Table d'Isidoro
 periode: Tarsakh 1373 CV (?), jusqu'à la nuit du 15, puis Mirtul
 maintenant: La Pinte sans Fond, au sud du Clos
 maintenant-date: Mirtul 1373 CV (?)
+maintenant-jour: 4 Mirtul
 points: Ankhapur, Innarlith, Saradush : ce qu'Isidoro et Lucas savent du Lac de Vapeur | Le vieux maître d'armes, l'enclave thayenne et le conseil de guerre de Bridgestone | Les ogres de la bergerie : Lucas tiré de la marmite | Entrés par le toit de Kzelter, Isidoro et Lucas délivrent le jeune frère d'Amaunator ; la même nuit, le maréchal meurt dans une embuscade | La suite : Malakar, le convoi et le Trône de Fer, les Monts Néther
 resume: La mission de Kzelter, la nuit où Mintar brûla : la géopolitique du Lac, les préparatifs, le conseil de guerre de Bridgestone, les ogres de la bergerie, l'entrée par le toit, le jeune frère délivré, l'embuscade où meurt le maréchal, puis les nouvelles d'Ankhapur et le plan pour la suite.
 ---

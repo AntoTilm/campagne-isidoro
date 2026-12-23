@@ -3,12 +3,14 @@
 //   un personnage, un lieu              -> sa fiche (personnages.html, carte.html)
 //   dieu, faction, créature, objet…     -> son dossier (dossiers/…)
 //   *boule de feu*, un nom en italique  -> son entrée dans Objets et sorts
+//   16 Mirtul                           -> ce jour dans le calendrier (chronologie.html), si une autre page en parle
 //
 // Seule la première mention est liée (par page, par section ou par fiche). Les noms viennent de src/etiquettes.mjs : un mot
 // trop courant (marqué « ~ » dans etiquettes.txt) compte pour les dossiers mais ne fait pas de lien.
 
 import { FAMILLES, reperer } from './etiquettes.mjs';
 import { FAMILLES_DOSSIERS, NOMS_DE_ROMAN, adresse, lienEtiquette, lireCatalogue } from './dossiers.mjs';
+import { AN, adresseJour, lireDates, nomJour } from './calendrier.mjs';
 import { sansAccents } from './outils.mjs';
 
 const SAUTER = /^<(a|h[1-6]|code|pre|script|style|summary|button|abbr|svg|label|title)\b|^<\w+ [^>]*class="(registre__(etiquette|aide)|fiche__label|frise__(an|source)|recoupement__source|provenance__titre|etiquettes|statut|surtitre|maintenant__date|a-jour|chapeau|lieu__(nom|vo|liens|approx))\b/i;
@@ -52,15 +54,16 @@ function objetsDans(texte) {
 
 // ---------------------------------------------------------------- liens dans un texte
 
-export function creerLiens({ dossiers, contenu }) {
+export function creerLiens({ dossiers, contenu, calendrier }) {
   lireNoms(contenu);
-  const utiles = new Set();   // adresses liées : elles ont besoin d'un aperçu
+  const utiles = new Set(), jours = new Set();   // adresses et jours liés : ils ont besoin d'un aperçu
   const cible = (e) => (['personnage', 'lieu'].includes(e.famille) && e.ancre ? e.ancre : dossiers.has(e.id) ? adresse(e) : e.ancre && e.famille === 'regle' ? e.ancre : '');
 
   // coupe : balises où l'on recommence à lier (une section, une fiche) ; sauf : identifiants à ne pas lier ;
   // page : adresse de la page, pour ne pas la lier à elle-même ; roman : fiche d'un roman.
   function lier(html, { r = '', coupe = null, sauf = new Set(), page = '', roman = false } = {}) {
-    let faits = new Set(), pile = [], campagne = !roman, ici = '';
+    let faits = new Set(), pile = [], campagne = !roman, ici = '', an = AN, dates = [];   // an, dates : ce que dit le dernier titre
+    const jourUtile = (d) => (d.an || an) === AN && calendrier.aSuivre(d.jours[0], page);
     const morceaux = html.split(/(<[^>]+>)/);
     return morceaux.map((m, i) => {
       if (m.startsWith('<')) {
@@ -68,10 +71,18 @@ export function creerLiens({ dossiers, contenu }) {
         const id = m.match(/\sid="([^"]+)"/); if (id) ici = `${page}#${id[1]}`;
         if (roman && /^<h2\b/i.test(m)) campagne = /campagne/i.test(morceaux[i + 1] || '');
         const ferm = m.match(/^<\/([a-z0-9]+)/i);
+        if (/^<h[1-6]\b/i.test(m)) { an = AN; dates = []; }
+        // Une page de journal datée (« 20 de Ches 1373 CV ») renvoie à ce que les autres disent de ce jour.
+        if (ferm && /^h[1-6]$/i.test(ferm[1]) && dates.length && !roman && jourUtile(dates[0])) {
+          const jour = dates[0].jours[0];
+          jours.add(jour); m = `<a class="ce-jour" href="${r}${adresseJour(jour)}" aria-label="${nomJour(jour)} ${AN} : ce que l’on sait de ce jour"></a>${m}`;
+          dates = [];
+        }
         if (ferm) { if (pile.length && pile[pile.length - 1] === ferm[1].toLowerCase()) pile.pop(); }
         else if (SAUTER.test(m) && !m.endsWith('/>')) pile.push(m.match(/^<([a-z0-9]+)/i)[1].toLowerCase());
         return m;
       }
+      if (/^h[1-6]$/.test(pile[pile.length - 1] || '')) { an = +(m.match(/\b(1[23]\d\d)\b/) || [])[1] || an; if (page !== 'chronologie.html') dates.push(...lireDates(m)); }
       if (pile.length || !m.trim()) return m;
       // Un nom d'objet ou de sort, seul en italique ou en gras
       const avant = (morceaux[i - 1] || '').match(/^<(em|strong|b|i)>$/i);
@@ -84,7 +95,8 @@ export function creerLiens({ dossiers, contenu }) {
           return `<a class="lien-fiche lien-objet" href="${r}${href}">${m}</a>`;
         }
       }
-      const mentions = [...reperer(m).filter((t) => t.fin > t.debut).map((t) => ({ ...t, fin: t.debut + m.slice(t.debut, t.fin).replace(/\s*\($/, '').length })), ...(roman ? [] : objetsDans(m).map((o) => ({ ...o, e: { id: o.x.id, famille: 'catalogue' } })))]
+      const mentions = [...reperer(m).filter((t) => t.fin > t.debut).map((t) => ({ ...t, fin: t.debut + m.slice(t.debut, t.fin).replace(/\s*\($/, '').length })), ...(roman ? [] : objetsDans(m).map((o) => ({ ...o, e: { id: o.x.id, famille: 'catalogue' } }))),
+        ...(roman || page === 'chronologie.html' ? [] : lireDates(m).filter(jourUtile).map((d) => ({ ...d, jour: d.jours[0], e: { id: '', famille: 'jour' } })))]
         .sort((a, b) => a.debut - b.debut || (b.fin - b.debut) - (a.fin - a.debut) || PRIORITE.indexOf(a.e.famille) - PRIORITE.indexOf(b.e.famille));
       let c = 0, fin = 0, sortie = '';
       for (const t of mentions) {
@@ -92,9 +104,9 @@ export function creerLiens({ dossiers, contenu }) {
         fin = t.fin;
         const { e } = t;
         if (t.partagee || JAMAIS.has(e.id) || sauf.has(e.id) || (!campagne && !dansUnRoman(e, m.slice(t.debut, t.fin)))) continue;
-        const href = t.x ? `catalogue.html#fiche=${encodeURIComponent(t.x.id)}` : cible(e);
+        const href = t.x ? `catalogue.html#fiche=${encodeURIComponent(t.x.id)}` : t.jour ? adresseJour(t.jour) : cible(e);
         if (!href || faits.has(href) || href === ici || href === page) continue;
-        faits.add(href); utiles.add(href);
+        faits.add(href); if (t.jour) jours.add(t.jour); else utiles.add(href);
         sortie += m.slice(c, t.debut) + `<a class="lien-fiche${t.x ? ' lien-objet' : ''}" href="${r}${href}">${m.slice(t.debut, t.fin)}</a>`;
         c = t.fin;
       }
@@ -120,5 +132,5 @@ export function creerLiens({ dossiers, contenu }) {
     return `<aside class="recouper sans-surlignage" aria-label="Pour recouper"><p class="recouper__titre">Pour recouper <span>les dossiers de ce dont parle cette page</span></p><p class="etiquettes">${puces(tete)}</p>` +
       (suite.length > 3 ? `<details class="extraits__suite"><summary>Voir les ${suite.length} autres</summary>${parFamille.map(([f, l]) => `<p class="recouper__famille">${FAMILLES.get(f).titre}</p><p class="etiquettes">${puces(l)}</p>`).join('')}</details>` : suite.length ? `<p class="etiquettes">${puces(suite)}</p>` : '') + `</aside>`;
   }
-  return { lier, pourRecouper, utiles };
+  return { lier, pourRecouper, utiles, jours };
 }

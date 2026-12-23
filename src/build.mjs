@@ -20,6 +20,7 @@ import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, page
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
+import { adresseJour, creerCalendrier, daterFrise, lireDates } from './calendrier.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -411,8 +412,17 @@ const DOSSIERS = rassembler(PASSAGES);
 const TRAJETS = lireTrajets(readFileSync(join(CONTENU, 'trajets.txt'), 'utf8'), new Map([...VOCABULAIRE.values()].filter((e) => e.famille === 'lieu' && e.x).map((e) => [`l-${e.cle}`, e])));
 const voirTrajets = (liste, r) => (liste.length ? `<p class="voir-trajets"><span class="voir-trajets__label">Sur la carte</span>${liste.map(({ trajet, etape }) => `<a class="voir-trajet trajet--${trajet.couleur}" href="${r}${adresseTrajet(trajet, etape && etape.n)}">${typo(echapper(trajet.nom.split(',')[0]))}</a>`).join('')}</p>` : '');
 
+// La séance la plus récente dit où en est l'histoire : « maintenant: » (lieu), « maintenant-date: » et « maintenant-jour: » (pour compter les jours).
+const DERNIERE = [...collections.seances].filter((x) => x.meta.maintenant).sort((a, b) => (+b.meta.ordre || 0) - (+a.meta.ordre || 0))[0];
+// Calendrier de l'année (src/calendrier.mjs, src/contenu/calendrier.txt) : ce que le site sait de chaque jour.
+const CALENDRIER = creerCalendrier({
+  texte: readFileSync(join(CONTENU, 'calendrier.txt'), 'utf8'), frise: readFileSync(join(CONTENU, 'pages', 'chronologie.html'), 'utf8'), passages: PASSAGES, trajets: TRAJETS,
+  maintenant: DERNIERE ? { date: DERNIERE.meta['maintenant-date'], jour: DERNIERE.meta['maintenant-jour'] } : {},
+});
+ecrire('assets/js/jours.js', '// Généré par src/build.mjs\nwindow.JOURS = ' + JSON.stringify(CALENDRIER.donnees) + ';\n');
+
 // Liens posés tout seuls (src/liens.mjs) et passages de chaque page, pour ses étiquettes.
-const { lier, pourRecouper, utiles: ADRESSES_LIEES } = creerLiens({ dossiers: DOSSIERS, contenu: CONTENU });
+const { lier, pourRecouper, utiles: ADRESSES_LIEES, jours: JOURS_LIES } = creerLiens({ dossiers: DOSSIERS, contenu: CONTENU, calendrier: CALENDRIER });
 const parPage = new Map();
 for (const p of PASSAGES) { const f = p.url.split('#')[0]; if (!parPage.has(f)) parPage.set(f, []); parPage.get(f).push(p); }
 const idFiche = (nom) => 'p-' + slug(nom);
@@ -424,13 +434,13 @@ const versDossier = (e, r = '') => (e && DOSSIERS.has(e.id) ? `<a class="vers-do
 // La séance la plus récente qui porte « maintenant: » (lieu) et « maintenant-date: » fournit le point
 // de situation de l'accueil, du pense-bête et de la chronologie, avec son paragraphe « Où l'on s'est arrêté ».
 function maintenant(type, r = '') {
-  const s = [...collections.seances].filter((x) => x.meta.maintenant).sort((a, b) => (+b.meta.ordre || 0) - (+a.meta.ordre || 0))[0];
+  const s = DERNIERE;
   if (!s) return '';
   const m = s.meta;
   const ligne = (s.corps.match(/^\*\*Où l['’]on s['’]est arrêté\*\*\s*:\s*(.+)$/m) || [])[1] || '';
   const texte = enLigne(ligne.charAt(0).toUpperCase() + ligne.slice(1));
   const date = m['maintenant-date'] || '';
-  const lieuDate = typo(echapper([m.maintenant, date].filter(Boolean).join(', ')));
+  const lieuDate = [typo(echapper(m.maintenant)), date && `<a href="${r}chronologie.html#calendrier">${typo(echapper(date))}</a>`].filter(Boolean).join(', ');
   const nomSeance = echapper(String(m.titre).split(' — ')[0]);
   if (type === 'frise') {
     const an = (date.match(/\b(1\d{3})\b/) || [])[1] || '';
@@ -712,7 +722,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n))
     .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type));
   if (sortie === 'personnages.html') html = fichesPersonnages(html);
-  if (sortie === 'chronologie.html') html = ancrerFrise(html);
+  if (sortie === 'chronologie.html') html = daterFrise(ancrerFrise(html));
   if (sortie === 'recoupements.html') html = etiqueterRecoupements(html);
   if (sortie === 'carte.html') html = html.replace('<!-- trajets -->', () => listeTrajets(TRAJETS, enLigne));
   html = html.replace(/<!-- trajet:([\w-]+) -->/g, (_, cle) => {
@@ -721,6 +731,11 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     return voirTrajets([{ trajet }], '');
   });
   if (sortie === 'carte.html') html = html.replace(/(<li id="(l-[\w-]+)"[^>]*>[\s\S]*?)<\/li>/g, (_, li, id) => `${li} ${versDossier(etiquetteFiche.get(`carte.html#${id}`))}</li>`);
+  // Un tableau de dates à venir dit combien de jours il reste (assets/js/site.js recompte si l'on a réglé la date dans le calendrier).
+  if (sortie === 'prochaine-seance.html') html = html.replace(/<td>([^<]+)<\/td>/g, (tout, t) => {
+    const [d] = lireDates(t), ecart = d && !d.debut && d.fin === t.length && CALENDRIER.ecart(d.jours[0]);
+    return ecart ? `<td>${t} <small class="dans" data-jour="${d.jours[0]}" data-depuis="${CALENDRIER.donnees.aujourdhui}">${ecart}</small></td>` : tout;
+  });
   if (COUPES[sortie]) html = lier(html, { coupe: COUPES[sortie], page: sortie });
   if (COUPES[sortie] && !['personnages.html', 'carte.html', 'chronologie.html'].includes(sortie)) html += pourRecouper(parPage.get(sortie) || [], { visibles: 14 });
   html = compterReplis(html);
@@ -815,6 +830,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     else if (e && apercus[u]) textes[u] = { ...apercus[u], ...(d ? { i: e.id, d: d.nombre } : {}) };
     else if (d) textes[u] = { n: typo(d.e.nom), c: NOM_FAMILLE[d.e.famille], q: typo(d.e.phrase || ''), e: '', d: d.nombre };
   }
+  for (const j of JOURS_LIES) textes[adresseJour(j)] = CALENDRIER.apercu(j);
   ecrire('assets/js/apercus.js', '// Généré par src/build.mjs\nwindow.APERCUS = ' + JSON.stringify(textes) + ';\n');
 }
 {
