@@ -14,6 +14,8 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { deflateRawSync } from 'node:zlib';
 import { annotations, pagesEnRetard, sansAnnotations } from './perimes.mjs';
+import { echapper, sansAccents, slug, typo, typoHtml } from './outils.mjs';
+import { sansEtiquettes } from './etiquettes.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -62,26 +64,9 @@ const attrSavoir = (s) => (s ? ` data-savoir="${s}"` : '');
 
 // ---------------------------------------------------------------- utilitaires
 
-const echapper = (s) => String(s)
-  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-const sansAccents = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
-
-const slug = (s) => sansAccents(String(s).replace(/<[^>]+>/g, '').replace(/\*/g, '').replace(/œ/g, 'oe').replace(/Œ/g, 'Oe'))
-  .toLowerCase().replace(/['’]/g, '-').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
-  .slice(0, 60) || 'section';
-
-// Espaces fines insécables de la typographie française.
-const typoHtml = (html) => html.replace(/>([^<]+)</g, (m, t) => '>' + typo(t) + '<');
-const typo = (s) => s
-  .replace(/([A-Za-zÀ-ÿ])'/g, '$1’')
-  .replace(/(\d) - (\d)/g, '$1 – $2')
-  .replace(/(\d) (\d{3})(?!\d)/g, '$1\u202F$2')
-  .replace(/ ([;:!?»])/g, ' $1')
-  .replace(/« /g, '« ');
-
 function lireEnTete(brut) {
-  const source = sansAnnotations(brut); // <!-- jusque: … --> : voir src/contenu/reperes.txt
+  // <!-- jusque: … --> : voir src/contenu/reperes.txt ; <!-- étiquettes: … --> : voir src/contenu/etiquettes.txt
+  const source = sansEtiquettes(sansAnnotations(brut));
   const meta = {};
   let corps = source;
   if (source.startsWith('---\n')) {

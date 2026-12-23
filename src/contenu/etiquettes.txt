@@ -1,0 +1,190 @@
+# Étiquettes : le vocabulaire commun qui relie tout le site.
+#
+# Une étiquette s'écrit « famille:clé », en minuscules, sans accent, avec des tirets : intrigue:phylacteres,
+# personnage:malakar, lieu:saelmur, usage:discretion. Chacune a son dossier, fabriqué par src/build.mjs :
+# dossiers/<famille>-<clé>.html rassemble tout ce que le site en dit, avec un lien vers chaque passage.
+#
+# Les passages sont repérés tout seuls, par les noms. Quand le nom n'y est pas, on étiquette à la main, sans que
+# rien ne s'affiche sur la page :
+#     <!-- étiquettes: intrigue:convoi, mission:infiltration -->   au bout d'une ligne : ce passage ;
+#                                                                  seul sur sa ligne, sous un titre : toute la section ;
+#     étiquettes: intrigue:convoi                                  dans l'en-tête du fichier : toute la page.
+#     <!-- étiquettes: -lieu:memnon -->                            un « - » devant : retire une étiquette posée à tort.
+#
+# Pour chercher : node src/recouper.mjs malakar          tout ce que le site dit de Malakar, avec fichier et ligne
+#                 node src/recouper.mjs alcatar talos    les passages qui parlent des deux
+#
+# Familles tirées d'ailleurs, à ne pas recopier ici : personnage (fiches de pages/personnages.md), lieu (index de
+# pages/carte.html), usage, mission et livre (catalogue/), roman (bibliotheque/). Une ligne ci-dessous peut quand même
+# compléter l'une de ces étiquettes : laisser vide ce qui ne change pas.
+#
+# Une ligne : clé | nom affiché | formes reconnues dans le texte, séparées par des virgules | une phrase | voir aussi
+#   Une forme qui commence par une majuscule respecte la casse ; en minuscules, elle est trouvée partout.
+#   « * » à la fin d'un mot accepte toutes ses terminaisons (phylactère* : phylactère, phylactères).
+#   « ! » devant une forme l'écarte (!livre de Memnon : ce n'est pas le lieu Memnon).
+#   « ~ » devant une forme : le nom est porté par plusieurs ; il compte dans le dossier, mais ne fait pas de lien.
+
+[intrigue] Intrigues | Les fils de l'histoire, du premier indice à aujourd'hui.
+
+phylacteres | Les phylactères d'Alcatar | phylactère*, réceptacle*, silo*, réceptacle d'âme | Où la liche a réparti son âme, combien il y en a, et comment les détruire. | personnage:alcatar, intrigue:convoi, intrigue:ankharia, creature:liche
+convoi | Le convoi du phylactère | convoi blindé, convoi noir, convoi du phylactère, le convoi, du convoi, au convoi, boîte d'onyx, coffre du convoi | La boîte d'onyx envoyée à Fzoul, que le Trône de Fer est payé pour voler. | intrigue:phylacteres, faction:trone-de-fer, personnage:fzoul-chembryl
+compagnie-du-pere | L'ancienne compagnie du père | compagnie du père, compagnie de son père, compagnie du père d'Isidoro, ancienne compagnie, groupe de son père, petit groupe avec le père d'Isidoro, révolte des esclaves | Le père d'Isidoro, celui de Lucas, Malakar et le maître du temple : ceux qui pourraient arrêter Balagos s'ils se réconciliaient. | personnage:malakar, personnage:theodoro, personnage:antonio
+mot-de-passe | Le mot de passe de Malakar | mot de passe | Il change à chaque pleine lune. | personnage:malakar
+balagos | La colère de Balagos | dracosire, wyrm rouge, dragon rouge | Le dragon des prophéties, qui a brûlé Mintar le 15 Tarsakh 1373. | personnage:balagos, lieu:mintar, creature:dragon
+ankharia | Ankharia et le Mini-Mythallar | Mini-Mythallar, mythallar*, puits d'ombre*, Puits d'Ombre* | Le cristal néthérisien où Alcatar a lié une part de son âme, face au puits d'ombres de Shar. | lieu:ankharia, lieu:qurth, intrigue:phylacteres, personnage:urth-le-jeune
+malediction-de-qurth | La malédiction de Qurth | malédiction de Qurth, malédiction calishite, la malédiction, Sept Brûlures | Elle se réveille quand des humains entrent dans la forêt. | lieu:qurth, personnage:corvus-corvath
+alcatar-dieu | Alcatar, un dieu en devenir | prend la place de Velsharoon, prenne la place de Velsharoon, prenant la place de Velsharoon, étincelle divine, Élu de Velsharoon, essence liée à Alcatar, garde ses sorts, gardé ses sorts | D'où lui viennent ses sorts, et ce qu'il deviendrait si personne ne l'arrête. | personnage:alcatar, divinite:velsharoon
+dette-de-talos | La dette de Talos | dette de Talos, tribut, pacte avec Talos, invoqué Talos, Dieu des Tempêtes, jour pour jour, bibliothèque interdite, bibliothèque de l'Anauroch, réclame toujours son dû, créance | Saelmur devait payer le prix de la bibliothèque interdite. | divinite:talos, personnage:alcatar
+livres-de-karsus | Les trois livres de Karsus | livre de Memnon, Codex de Memnon, codex de Memnon, trois livres, trois tomes, Karsus, Siphon | Les âmes de Calim et de Memnon, réparties entre trois livres que cherchent Alcatar et Famaruth. | personnage:famaruth, faction:netheril
+chute-de-saelmur | La chute de Saelmur | attaque de Saelmur, chute de Saelmur, nuit de Saelmur, sac de Saelmur, fiasco de Saelmur, rats explosifs, rat explosif, deux mille rats, squelette vert, baguettes corrompues, corrompt les baguettes | La nuit du 20 Ches 1373, vue par ceux qui l'ont préparée et par ceux qui l'ont subie. | lieu:saelmur, personnage:mirel, personnage:morgus, personnage:vandor-d-hauterive
+belladone | La belladone et les loups | belladone, herbe des loups, lycanthrop*, loup-garou*, loups-garous, rat-garou, rats-garous | Le remède que Mirel avait accaparé, et le mal qu'il soigne. | personnage:mirel, personnage:damino, creature:lycanthrope
+fausse-potion | La fausse potion et le procès | fausse potion, chute ralentie, procès, dol | Le marchand du camp, jugé et condamné. | personnage:marchand-du-camp
+reves | Les rêves d'Isidoro | cauchemar*, ses rêves, les rêves, rêves d'Isidoro, rêve d'un elfe | Depuis des années, un elfe d'or qui relève les morts. | personnage:alcatar, divinite:velsharoon
+visions | Les visions du Cœur Radieux | vision*, vasque*, fontaine des visions, prophétie*, Alaundo | Ce qu'Isidoro et Lucas ont vu dans les vasques, ce qui s'est accompli et ce qui reste à venir. | lieu:coeur-radieux
+operation-kzelter | L'opération Kzelter | mission de Kzelter, nuit de Kzelter, Opération Kzelter, Miracle de 1348, Miracle de Kzelter, le Miracle, jeune frère, prisonnier de Kzelter, prisonnier d'Amaunator | La forteresse sur la falaise, du Miracle d'Elrayck à la délivrance du jeune frère. | lieu:kzelter, personnage:prisonnier-de-kzelter
+chute-de-mintar | L'assaut de Mintar | sacrifice de Mintar, chute de Mintar, assaut de Mintar, attaque de Mintar, commando de Mintar, Noyau de Jacinthe, pierre de jade, opération Mintar | Le plan d'Elrayck, le commando de Théodoric et la nuit où la ville a brûlé. | lieu:mintar, personnage:theodoric-bridgestone, personnage:teldorn-sombrespoir, intrigue:balagos
+trahison-de-bridgestone | La trahison de Bridgestone | trahison des Bridgestone, trahison de Bridgestone, chute de Bridgestone, reprise de Bridgestone, reprendre Bridgestone, Bridgestone reprise, livré Bridgestone, ont livré le pont, empoisonneur | Peter et Jérôme ont ouvert les portes à Mintar ; le pont est repris, et Charles y tient la place. | lieu:bridgestone, personnage:peter, personnage:jerome, personnage:charles
+rose-noire | L'homme à la rose noire | rose noire, armure noire à la rose, homme à la rose | Dans les visions, celui qui tue Isidoro à chaque combat. | personnage:garrick-de-bridgestone, intrigue:visions
+f-et-faeltar | « F. », Faeltar et le Zhentarim | « F. », Faeltar | Un lieutenant d'Alcatar infiltré au Zhentarim signe « F. » : est-ce Faeltar, que Vandor dit exécuté en 1371 ? | personnage:faeltar, lieu:rougemeleze, personnage:andbar
+arnroc | L'explosion d'Arnroc | trois comètes, comètes, explosion « au moins divine » | Une explosion « au moins divine » au-dessus du volcan, et trois comètes. | lieu:arnroc, intrigue:livres-de-karsus
+enfants-de-bhaal | Saradush et les enfants de Bhaal | enfants de Bhaal, enfant de Bhaal, Bhaal | Ils s'entretuent ; la légende dit que Bhaal reviendra quand il n'en restera qu'un. | lieu:saradush, divinite:bhaal
+nord-en-guerre | Le Nord en guerre | phaerimm*, Phaerimm*, Obould, guerre du Nord | Pénombre, les phaerimm et Evereska. | faction:penombre, lieu:evereska, lieu:anauroch
+allies | Rallier les forces du Bien | forces du Bien, camp du Bien, rallier | Qui peut aider, et comment l'approcher. | faction:coalition, faction:lames-de-tymora, faction:menestrels
+heritage-de-theodoric | L'héritage de Théodoric | charte, documents de Teldorn, documents de Mintar | Ce que le fondateur des Lames laisse à la Pinte sans Fond : la charte, Kismet, les documents. | personnage:theodoric-bridgestone, faction:lames-de-tymora, personnage:kismet
+
+[faction] Factions et peuples | Ordres, églises, royaumes, peuples et compagnies.
+
+lames-de-tymora | Les Lames de Tymora | Lames de Tymora, les Lames, des Lames | La compagnie fondée par Théodoric à la Pinte sans Fond. | lieu:pinte-sans-fond, personnage:theodoric-bridgestone
+zhentarim | Le Zhentarim, ou Réseau Noir | Zhentarim*, zhentarim*, Réseau Noir, Zhents | Le réseau de Fzoul, avec qui Alcatar a pactisé. | personnage:fzoul-chembryl, lieu:chateau-zhentil, faction:main-noire
+main-noire | La Main Noire et les Bainiens | Main Noire, Bainien*, bainien* | Le clergé de Baine : Mintar, Kzelter, et derrière eux Fzoul. | divinite:baine, personnage:teldorn-sombrespoir, personnage:brixen-sombrespoir
+trone-de-fer | Le Trône de Fer | Trône de Fer | Le cartel que Teldorn paie pour piller le convoi ; chassé d'Ankhapur. | intrigue:convoi, lieu:ankhapur
+magiciens-rouges | Les Magiciens Rouges de Thay | Magicien Rouge, Magiciens Rouges, Szass Tam, enclave thayenne, thayen*, Thayen*, zulkir*, Zulkir* | Ils veulent remettre Velsharoon dans leurs fers, et tiennent une enclave près du Clos. | lieu:thay, lieu:l-enclave, divinite:velsharoon
+menestrels | Les Ménestrels | Ménestrel*, ménestrel*, harpe d'argent, harpe* | La confrérie à la harpe ; on les dit divisés. | personnage:rayana, personnage:khelben-baton-noir
+coalition | La coalition de Torm, Tyr et Heaume | coalition, armée de Torm, armée du maréchal, légions de Tyr, légionnaire*, camp de Torm, camp de Tyr, garde de Heaume | L'armée du maréchal, écrasée la nuit du 15 Tarsakh. | personnage:sebastien-de-saint-lun, personnage:gareth, lieu:camp-militaire
+soleil-glorieux | La Confrérie du Soleil Glorieux | Soleil Glorieux | Pour elle, Lathandre est Amaunator revenu. | divinite:lathandre, divinite:amaunator
+cyricistes | Les cyricistes | cyriciste*, prêtre de Cyric, église de Cyric | Ceux qui tirent les ficelles à Innarlith, dit-on. | divinite:cyric, lieu:innarlith, personnage:morgus
+netheril | Néthéril | Néthéril, Néthérisse*, néthérisse*, néthérisien*, cité volante, cités volantes, nef volante | L'empire des mages dont viennent Ankharia, les mythallars et les puits d'ombres. | lieu:ankharia, lieu:anauroch, intrigue:ankharia
+penombre | Pénombre | Pénombre, Ombreux, !Fontaine de Pénombre | La cité néthérisse revenue du plan de l'Ombre, au-dessus de l'Anauroch. | lieu:anauroch, divinite:shar
+elfes-de-qurth | Les elfes sauvages de Qurth | elfe* sauvage*, elfes de Qurth, spriggan* | Le peuple d'Ankharia, dévoué à Alcatar depuis 1365. | lieu:qurth, lieu:ankharia, personnage:urth-le-jeune
+corvath | La famille Corvath | Corvath | Des contrebandiers qu'Alcatar veut faire disparaître, pour un livre volé. | personnage:corvus-corvath, objet:carnet-d-urth
+bridgestone | La maison de Bridgestone | les Bridgestone, des Bridgestone, famille Bridgestone, famille de Bridgestone, maison de Bridgestone, Bridgestones | Elrayck, ses fils et ses neveux. | lieu:bridgestone, personnage:elrayck-bridgestone, intrigue:trahison-de-bridgestone
+sombre-academie | La Sombre Académie | Sombre Académie | Le cercle de nécromanciens de Lunargent, légalisé par Dame Alustriel. | lieu:lunargent, personnage:malekth-le-bleme, personnage:mirel
+longue-mort | Les moines de la Longue Mort | Longue Mort | Leur monastère est tout près d'Innarlith. | lieu:longue-mort
+
+[divinite] Dieux et cultes | Ceux qu'on prie, ceux qu'on craint.
+
+lathandre | Lathandre, le Seigneur du Matin | Lathandre, Seigneur du Matin, lathandrien* | Le dieu d'Isidoro. | faction:soleil-glorieux, divinite:amaunator
+amaunator | Amaunator | Amaunator | Le dieu-soleil de Néthéril, dont le temple d'Ankharia garde le Mini-Mythallar. | divinite:lathandre, intrigue:ankharia, personnage:prisonnier-de-kzelter
+velsharoon | Velsharoon | Velsharoon | Le dieu de la nécromancie ; Alcatar est son Élu. | personnage:alcatar, faction:magiciens-rouges, divinite:talos
+tymora | Tymora, la Dame de la Chance | Tymora, Dame de la Chance, !Lames de Tymora | La déesse de Théodoric et des Lames. | faction:lames-de-tymora, personnage:theodoric-bridgestone
+torm | Torm | Torm | Le dieu des paladins ; son temple de Saelmur est tombé. | faction:coalition, lieu:saelmur
+tyr | Tyr | Tyr | Le dieu de la justice, et ses légions venues du Chessenta. | faction:coalition
+heaume | Heaume | Heaume | Le dieu gardien, qui avait un temple et une caserne à Saelmur. | faction:coalition, lieu:saelmur
+kelemvor | Kelemvor, le juge des morts | Kelemvor | Son clergé détruit les phylactères : l'allié naturel d'Isidoro. | intrigue:phylacteres, creature:mort-vivant
+talos | Talos, le Seigneur des Tempêtes | Talos | Il attendait Saelmur en tribut ; il a peut-être une créance sur l'âme d'Alcatar. | intrigue:dette-de-talos, divinite:velsharoon
+cyric | Cyric | Cyric | Le Prince des mensonges, que servait Morgus. | faction:cyricistes, personnage:morgus
+baine | Baine | Baine, Bane, Xvim, Iyachtu Xvim | Le dieu de la tyrannie, revenu en 1372. | faction:main-noire
+bhaal | Bhaal | Bhaal | Le dieu du meurtre, mort au Temps des Troubles. | intrigue:enfants-de-bhaal
+myrkul | Myrkul | Myrkul | L'ancien dieu des morts, qu'Alcatar servait avant Velsharoon. | personnage:alcatar
+shar | Shar | Shar | La déesse de l'ombre ; son puits fait face au temple d'Amaunator. | intrigue:ankharia, faction:penombre
+mystra | Mystra et la Toile | Mystra, la Toile, la Trame, Azouth | La magie elle-même. | faction:netheril
+deneir | Deneir | Deneir | Le Seigneur des glyphes ; Rayana le sert. | personnage:rayana
+oghma | Oghma | Oghma | Sa bibliothèque de Saelmur a brûlé. | lieu:saelmur
+chevaliere-rouge | La Chevalière Rouge | Chevalière Rouge | La déesse de la stratégie, dont les fidèles accompagnent le roi d'Ankhapur. | personnage:janol, lieu:ankhapur
+sseth | Sseth et les Dieux-Serpents | Sseth, Dieux-Serpents | Les dieux de la Nagahydra. | personnage:nagahydra
+selune | Séluné, la lune | Séluné, pleine lune | La lune et ses phases. | intrigue:mot-de-passe
+
+[creature] Créatures | Ce qu'on affronte, et ce qu'on en sait.
+
+mort-vivant | Morts-vivants | mort-vivant, morts-vivants, mort-vivante, zombie*, squelette* | Tout ce qui se relève. | creature:liche, creature:vampire, creature:goule, regle:renvoi, usage:anti-mort-vivant
+liche | Liches | liche* | Alcatar, et ce que disent les règles de son phylactère. | personnage:alcatar, intrigue:phylacteres
+vampire | Vampires | vampire*, dhampir* | Vandor, Élysia, Malakor. | personnage:vandor-d-hauterive, personnage:elysia, personnage:malakor
+goule | Goules et nécrophages | goule, goules, nécrophage* | La cave de Mirel et les bas-fonds de Saelmur. | personnage:famaruth, personnage:mirel
+mohrg | Le mohrg | mohrg* | Morgus. | personnage:morgus
+fantome | Fantômes, ombres et spectres | fantôme*, spectre*, âme en peine, chien* d'ombre, !coursiers fantômes, !Quatre Fantômes | Ceux qu'une arme ordinaire ne touche pas. | creature:mort-vivant
+dragon | Dragons | dragon*, dracosire*, wyrm*, dracoliche*, drake*, !Fureur du Dragon, !Dragons Regardants, !culte du Dragon | Balagos, la mère dragon vert du Bois d'Épines, les drakes noirs d'Innarlith. | personnage:balagos, intrigue:balagos, usage:anti-dragon
+tyrannoeil | Tyrannœils | tyrannœil*, tyramort*, gauth* | Ceux de Teldorn, et ceux qui gardent le seuil de Malakar. | personnage:tyramort, personnage:malakar
+lycanthrope | Lycanthropes | lycanthrope*, rat-garou, rats-garous, loup-garou*, loups-garous | La meute de Radagar. | personnage:radagar, intrigue:belladone
+gobelinoide | Orques et gobelinoïdes | orque*, orc, orcs, gobelin*, gobelinoïde*, hobgobelin* | L'embuscade des orques à l'aventure 2, et ceux d'Obould au Nord. | lieu:fort-corner
+geant | Ogres, trolls et géants | ogre*, troll*, géant* | La bergerie de Kzelter, et le troll Arrk. | personnage:arrk, lieu:kzelter
+hippogriffe | Hippogriffes | hippogriffe* | Les montures des mages de guerre. | faction:zhentarim, lieu:mintar
+demon | Démons et diables | démon, démons, diable, diables, fiélon*, succube*, !pauvre diable | Les fiélons. | usage:anti-fielon
+genie | Djinns et éfrits | djinn*, éfrit*, génies, sang de génie, Calim, !Porte-Calim, !Désert de Calim, !désert de Calim | La guerre de Calim et de Memnon. | intrigue:livres-de-karsus
+golem | Golems et statues | golem*, statue animée | Les gardiens artificiels. | usage:anti-golem
+naga | Nagas et hommes-serpents | Nagahydra, naga*, homme-serpent, hommes-serpents, prêtre-serpent | La Reine Sssila d'Ankharia. | personnage:nagahydra
+aboleth | Aboleths | aboleth* | Celui de la baie de Mintar. | lieu:mintar
+
+[objet] Objets de l'histoire | Reliques, livres et trouvailles : qui les a, d'où ils viennent.
+
+carnet-d-urth | Le carnet d'Urth | carnet d'Urth, livre néthérisien, livre néthérisse | Le livre des puits d'ombre, volé à Alcatar. Isidoro garde l'original. | intrigue:ankharia, personnage:urth-le-jeune, faction:corvath
+statuette | La statuette d'Alcatar | statuette | Un focalisateur divin qui parle au temple d'Ankharia ; ne rien dire d'important devant elle. | personnage:urth-le-jeune, personnage:roland-et-nour
+baton-d-onyx | Le bâton d'onyx | bâton d'onyx | Alcatar y a scellé l'âme de son corbeau. | personnage:alcatar, intrigue:phylacteres
+sceptre-de-fzoul | Le sceptre de Fzoul | sceptre de Fzoul, sceptre de fer, le sceptre, Sceptre, !sceptre de défi | L'œuvre de Teldorn, achevée grâce aux notes volées d'Alcatar. | personnage:fzoul-chembryl, personnage:teldorn-sombrespoir
+baguettes-de-saelmur | Les baguettes de Saelmur | baguettes d'Alcatar, baguettes d'explosion, sept baguettes, notes d'Alaster, baguettes corrompues, corrompre les baguettes, corrompt les baguettes | Celles qui ont fait exploser les rats, corrompues par Morgus. | personnage:morgus, personnage:taldanik, intrigue:chute-de-saelmur
+anneau-de-morgus | L'anneau de Morgus | anneau de Morgus, anneau magique de Morgus | Vendu à l'enclave thayenne. | personnage:morgus
+encensoir | L'Encensoir de Lucas | Encensoir | Une morgenstern qui asperge d'eau bénite. | personnage:lucas, creature:mort-vivant
+sac-sans-fond | Le sac sans fond | sac sans fond | Il sent la belladone, et il masque ce qu'il contient. | personnage:mirel
+baguette-de-silence | La baguette de silence | baguette de *silence*, baguette de silence | Achetée à l'enclave thayenne pour Kzelter. | usage:silence, lieu:kzelter
+baguette-de-soins | La baguette de soins légers | baguette de soins | Les charges qui restent se comptent. | usage:soins
+eau-benite | L'eau bénite | eau bénite | Contre les morts-vivants. | creature:mort-vivant
+grimoire-de-mirel | Les livres de Mirel | grimoire de Mirel, livre de Mirel, livres de Mirel, grimoire du magicien, dix livres | Remis au camp, recopiés, ou à brûler. | personnage:mirel
+adamantium | L'adamantium | adamantium | De quoi briser un phylactère ? | intrigue:phylacteres
+
+[regle] Règles | Les points de règles qui reviennent, avec les livres et ce qui a été décidé à la table.
+
+renvoi | Le renvoi des morts-vivants | renvoi des morts-vivants, tentative* de renvoi, renvoi suprême, renvois suprêmes, renvoyer les morts-vivants, le renvoi, Emprise sur les morts-vivants | Combien de fois par jour, contre quoi, et ce qui l'améliore. | creature:mort-vivant, usage:renvoi, regle:serviteur-radieux
+sort-persistant | Sort persistant et Métamagie divine | Sort persistant, sort persistant, sorts persistés, sort persisté, Métamagie divine, métamagie | Le moteur du build. | regle:renvoi, regle:serviteur-radieux
+serviteur-radieux | Le Serviteur radieux | Serviteur radieux | La classe de prestige visée au niveau 7. | personnage:isidoro, regle:renvoi
+pretre-cloitre | Le prêtre cloîtré | prêtre cloîtré, Savoir du prêtre, savoir bardique | La classe d'Isidoro. | personnage:isidoro
+domaines | Les domaines | domaine du Soleil, domaine de la Force, domaine de la Connaissance, domaine du Bien, sort* de domaine, trois domaines | Soleil, Force et Connaissance. | personnage:isidoro
+parchemins-et-baguettes | Parchemins, baguettes et potions | Utilisation d'objets magiques, Création de parchemins, parchemin de sort, parchemins de soins, déchiffrer le parchemin | Qui peut les utiliser, et comment les fabriquer. | personnage:lucas, usage:sorts
+traits | Les traits et l'expérience | trait de scribe, La Correction, Première Fois, Doute Accepté, les traits, ses traits, PX, XP | La règle maison qui rapporte de l'expérience. | personnage:isidoro
+divination | Voir et se cacher | scrutation, divination*, contre-divination, localisation suprême, Localisation suprême, détection de la magie, Détection de la magie, aura magique | Trouver un phylactère, ou échapper aux regards. | usage:contre-divination, usage:detection, intrigue:phylacteres
+portails | Les portails | portail*, Porte de l'Ombre, portails de l'ombre | Comment on voyage vite, et ce que l'Ombre interdit. | faction:zhentarim, intrigue:convoi
+competences | Les jets de Connaissances | jet de Connaissances, jets de Connaissances, Connaissances (, Renseignements, Décryptage | Ce qu'un jet a appris. | personnage:isidoro
+alignement | La foi et l'alignement | hérésie*, hérétique, alignement, !hérésie chronologique, !hérésie intolérable, neutre bon, impur, livre impur | Ce que Lathandre accepte ou non. | divinite:lathandre, usage:mal
+niveau-5 | Le passage au niveau 5 | niveau 5 | Ce qui change au prochain niveau. | personnage:isidoro
+
+# ============================================================ compléments aux étiquettes tirées des pages
+
+[personnage] Personnages | Ceux qu'on a croisés, ceux dont on parle.
+
+isidoro | | !Isidoro |
+alcatar | | Albatar, Al-Qatar, Livre-Gris |
+lucas | | El Tiempo |
+theodoro | | père d'Isidoro |
+antonio | | père de Lucas |
+mirel | Mirel, le magicien de la rue des Tanneurs | |
+sebastien-de-saint-lun | | Saint-Lun, le maréchal, du maréchal, au maréchal, maréchal Sébastien |
+roland-et-nour | | Nour, Roland |
+theodoric-bridgestone | | Théodoric |
+teldorn-sombrespoir | | Teldorn |
+brixen-sombrespoir | | Brixen |
+scyllua-sombrespoir | | Scyllua |
+comte-du-clos | | comte du Clos |
+tyramort | | tyramort |
+prisonnier-de-kzelter | Le jeune frère de Kzelter | jeune frère, prisonnier de Kzelter |
+corvus-corvath | | Corvus |
+fzoul-chembryl | | Fzoul |
+khelben-baton-noir | | Khelben, Bâton-Noir |
+janol | | Janol, Jamilo, roi d'Ankhapur |
+kismet | Kismet, la Lame du Surtaut | Lame du Surtaut, Surtaut |
+urth-le-jeune | | Urth le Jeune |
+urth-le-pere | | Urth le Père, ~Urth, !carnet d'Urth, !Carnet d'Urth, !Urth le Jeune |
+kaelen | | ~Kaelen |
+kaelen-de-rougemeleze | | ~Kaelen |
+kaelen-de-vandor | | ~Kaelen |
+
+[lieu] Lieux | Les cités, les routes et les ruines, telles qu'elles sont sur la carte.
+
+monts-netheres | Les Monts Néther | Monts Néther, Monts Nethères, Monts Nethéres, Monts Nétheres |
+coeur-radieux | L'abbaye du Cœur Radieux | Cœur Radieux, l'abbaye |
+loge-ossement | | Loge de l'Ossement, la Loge |
+qurth | | Qurth |
+camp-refugies | | camp des réfugiés, camp de réfugiés |
+camp-militaire | | camp militaire, camp de Torm |
+citadelle-corbeau | | Citadelle du Corbeau |
+crypte-anauroch | | sanctuaire sous l'Anauroch, second sanctuaire, second temple |
+l-enclave | L'enclave thayenne du Clos | l'enclave |
+memnon | | !livre de Memnon, !Codex de Memnon, !codex de Memnon, !Calim et Memnon, !Calim et de Memnon |
+le-nord | | !phylactère du Nord |
