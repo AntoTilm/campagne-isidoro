@@ -104,6 +104,11 @@ window.Lames = (function () {
       s.passages.push(o);
       o.etiquettes.forEach(function (e) { s.etiquettes[e] = 1; });
     });
+    // Qui sert qui, qui est où… (src/contenu/relations.txt) ; la suite dans relations.js
+    if (D.relations) P.relations = D.relations.liens.map(function (l) {
+      var s = D.relations.sortes[l[0]];
+      return { sorte: { cle: s[0], ab: s[1], ba: s[2], double: !!s[3], poids: s[4] }, a: P.etiquettes[l[1]], b: P.etiquettes[l[2]], note: l[3], suppose: !!l[4], source: l[5] || '' };
+    });
     if (D.catalogue) P.catalogue = D.catalogue.map(function (c) { return { id: c[0], nom: c[1], detail: c[2], etiquettes: c[3] ? ids(c[3]) : [], url: 'catalogue.html#fiche=' + encodeURIComponent(c[0]) }; });
     return P;
   }

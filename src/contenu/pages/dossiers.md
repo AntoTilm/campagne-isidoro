@@ -2,7 +2,7 @@
 rubrique: dossiers
 titre: Dossiers
 sous-titre: Tout ce que le registre dit d'un nom, au même endroit.
-scripts: croiser.js
+scripts: relations.js, croiser.js
 description: Un dossier par personnage, lieu, intrigue, faction, dieu, créature, objet et règle de la campagne, avec un lien vers chaque passage du site qui en parle, et de quoi croiser deux dossiers.
 ---
 

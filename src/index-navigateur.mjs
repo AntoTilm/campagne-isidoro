@@ -8,9 +8,12 @@
 //   pages       [titre, sorte de page, étiquettes de toute la page, numéro du roman]
 //   sections    [adresse, page, titre, étiquettes du titre, mots-clés cachés]
 //   passages    [section, texte, étiquettes]
+//   relations   { sortes: [clé, ce qu'on dit de a à b, puis de b à a, 1 si elle vaut dans les deux sens, poids],
+//                 liens: [sorte, a, b, précision, 1 si supposé, source] }   (la campagne seulement ; voir src/relations.mjs)
 
 import { FAMILLES, GENRES, VOCABULAIRE } from './etiquettes.mjs';
 import { FAMILLES_DOSSIERS, formesLisibles, lireCatalogue, nomCourt } from './dossiers.mjs';
+import { POIDS } from './relations.mjs';
 import { typo } from './outils.mjs';
 
 const CAMPAGNE = /campagne/i;   // section d'une fiche de roman qui dit ce qu'on peut en tirer
@@ -59,12 +62,12 @@ function poserMotsCles(range, motsCles, ancres, passages) {
   return reste;
 }
 
-export function donneesNavigateur({ passages, dossiers, resumes, ancres, motsCles, synonymes, noms, contenu }) {
+export function donneesNavigateur({ passages, dossiers, resumes, ancres, motsCles, synonymes, noms, contenu, relations }) {
   const campagne = passages.filter((p) => p.genre !== 'roman'), romans = passages.filter((p) => p.genre === 'roman');
 
-  // Étiquettes citées au moins une fois, dans l'ordre des familles
+  // Étiquettes citées au moins une fois, ou liées à une autre, dans l'ordre des familles
   const citees = new Set(passages.flatMap((p) => (p.genre === 'roman' && !CAMPAGNE.test(p.section) ? [] : [...p.etiquettes.keys()])));
-  const etiquettes = FAMILLES_DOSSIERS.flatMap((f) => [...VOCABULAIRE.values()].filter((e) => e.famille === f && citees.has(e.id)));
+  const etiquettes = FAMILLES_DOSSIERS.flatMap((f) => [...VOCABULAIRE.values()].filter((e) => e.famille === f && (citees.has(e.id) || relations.parNom.has(e.id))));
   const rang = new Map(etiquettes.map((e, i) => [e.id, i])), numero = (id) => (rang.has(id) ? rang.get(id) : -1);
 
   // Le résumé d'une séance, d'une entrée de journal ou d'un document répond pour la page entière.
@@ -84,6 +87,10 @@ export function donneesNavigateur({ passages, dossiers, resumes, ancres, motsCle
     familles: Object.fromEntries(FAMILLES_DOSSIERS.map((f) => [f, FAMILLES.get(f).titre])), genres: GENRES,
     etiquettes: etiquettes.map((e) => [e.id, typo(nomCourt(e)), typo(e.phrase || ''), dossiers.has(e.id) ? dossiers.get(e.id).nombre : 0, e.ancre || '', dossiers.has(e.id) ? 1 : 0, formesLisibles(e).join('|'), ...(nomCourt(e) !== e.nom ? [typo(e.nom)] : [])]),
     pages: c.pages, sections: c.sections, passages: c.passages, catalogue, synonymes,
+    relations: {
+      sortes: [...relations.sortes.values()].map((s) => [s.cle, typo(s.ab), typo(s.ba), s.double ? 1 : 0, POIDS[s.cle] || 1]),
+      liens: relations.liens.map((l) => [[...relations.sortes.keys()].indexOf(l.sorte.cle), numero(l.a.id), numero(l.b.id), typo(l.note), l.suppose ? 1 : 0, ...(l.source ? [l.source] : [])]),
+    },
   };
 
   const r = ranger(romans, numero, { etiquettes: (p) => CAMPAGNE.test(p.section) });

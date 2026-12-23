@@ -141,6 +141,9 @@ fils ouverts, intrigues, quêtes, pistes, à suivre, statut, en cours, résolu, 
 [lames-de-tymora.html]
 Lames de Tymora, compagnie, Théodoric, Marius, Bern, Ninfaya, Micheline, Kismet, Lame du Surtaut, Pinte sans Fond, charte, deux tables, ancienne campagne, Antoine, François, Thôn, David
 
+[liens.html]
+qui est où, qui sert qui, qui a tué qui, qui prie qui, organigramme, hiérarchie, arbre, généalogie, famille, parents, relations, chefs, serviteurs, alliés, ennemis, membres, factions, temples
+
 [index.html#deux-tables]
 deux tables, ancienne campagne, table de Théodoric, table d'Isidoro, spoiler, divulgâcher, savoir de joueur, qui sait quoi, provenance, point de vue
 

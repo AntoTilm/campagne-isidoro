@@ -59,6 +59,19 @@
       '<p>' + (r.p ? extrait(r.p.texte, choisis) : '') + (r.n > 1 ? ' <a class="extraits__plus" href="' + h(s.url) + '">+\u00A0' + (r.n - 1) + ' passage' + (r.n > 2 ? 's' : '') + '</a>' : '') + '</p></li>';
   }
 
+  // Ce qui lie les noms choisis : leurs liens directs ; à défaut, pour deux noms, de l'un à l'autre en passant par d'autres. [{ lien, de }]
+  function liens() {
+    var l = [];
+    choisis.forEach(function (a, i) { choisis.slice(i + 1).forEach(function (b) { Lames.relations.entre(P, a, b).forEach(function (x) { l.push({ lien: x }); }); }); });
+    return l.length || choisis.length !== 2 ? l : Lames.relations.chemin(P, choisis[0], choisis[1]);
+  }
+  function blocLiens() {
+    var l = liens(), directs = !l.length || !l[0].de, liste = directs ? 'ul' : 'ol';
+    if (!l.length) return '';
+    return '<div class="croiser__liens"><p class="dossier__label">' + (directs ? 'Ce qui les lie' : 'De l’un à l’autre <span>aucun lien direct n’est connu</span>') + '</p>' +
+      '<' + liste + ' class="liens-lignes">' + l.map(function (x) { return Lames.relations.ligne(x.lien, x.de); }).join('') + '</' + liste + '></div>';
+  }
+
   function puceAjout(e, n) {
     return '<button type="button" class="etiq etiq--' + e.famille + '" data-ajouter="' + e.id + '"' + (n === 0 ? ' disabled' : '') + '>' + h(e.nom) + ' <span class="etiq__n">' + (n === undefined ? e.n : n) + '</span></button>';
   }
@@ -79,7 +92,7 @@
     var comptes = {};
     reunir(P, choisis).forEach(function (r) { if (!r.entiere) Object.keys(r.s.etiquettes).forEach(function (i) { comptes[i] = (comptes[i] || 0) + 1; }); });
     l = Object.keys(comptes).filter(function (i) { return choisis.indexOf(i) < 0 && P.parId[i].dossier && comptes[i] > (choisis.length > 1 ? 0 : 1); })
-      .sort(function (a, b) { return comptes[b] / Math.sqrt(P.parId[b].n) - comptes[a] / Math.sqrt(P.parId[a].n); }).slice(0, 12);
+      .sort(function (a, b) { return comptes[b] / Math.sqrt(P.parId[b].n) - comptes[a] / Math.sqrt(P.parId[a].n); }).slice(0, choisis.length > 1 && window.innerWidth < 600 ? 5 : 12);
     propositions.innerHTML = l.length ? '<span class="croiser__aide">' + (choisis.length > 1 ? 'Resserrer avec' : 'Croiser avec') + '</span>' + l.map(function (i) { return puceAjout(P.parId[i], reunir(P, choisis.concat(i)).length); }).join('') : '';
   }
 
@@ -101,7 +114,7 @@
       resultats.innerHTML = '<p class="croiser__un"><a href="' + h(seul.dossier || seul.fiche) + '">Ouvrir le dossier ' + h(seul.nom) + '</a>' + (seul.phrase ? ' <span>' + h(seul.phrase) + '</span>' : '') + '</p>';
       return;
     }
-    var l = reunir(P, choisis), noms = choisis.map(function (i) { return P.parId[i].nom; }), html = '';
+    var l = reunir(P, choisis), noms = choisis.map(function (i) { return P.parId[i].nom; }), html = filtre ? '' : blocLiens();
     var titre = (l.length ? l.length + ' endroit' + (l.length > 1 ? 's parlent' : ' parle') : 'Aucun endroit ne parle') + ' à la fois de ' + noms.slice(0, -1).join(', ') + ' et de ' + noms[noms.length - 1];
     html += '<h2 class="croiser__titre">' + h(titre.replace(/ de (?=[AEIOUYÀÂÉÈÊÎÔ])/g, ' d’').replace(/ de Les? /g, function (x) { return / Les /.test(x) ? ' des ' : ' du '; })) + '</h2>';
     var genres = Object.keys(P.genres).filter(function (g) { return l.some(function (r) { return r.s.page.genre === g; }); });
@@ -127,8 +140,8 @@
   }
   // Le croisement en texte, pour le coller dans une conversation ou dans ses notes
   function enTexte() {
-    var racine = location.href.replace(/[^/]*$/, '');
-    return choisis.map(function (i) { return P.parId[i].nom; }).join(' × ') + '\n' + location.href + '\n\n' + reunir(P, choisis).map(function (r) {
+    var racine = location.href.replace(/[^/]*$/, ''), l = liens();
+    return choisis.map(function (i) { return P.parId[i].nom; }).join(' × ') + '\n' + location.href + '\n\n' + (l.length ? l.map(function (x) { return Lames.relations.texte(x.lien, x.de); }).join('\n') + '\n\n' : '') + reunir(P, choisis).map(function (r) {
       return '- ' + r.s.page.titre + (r.s.titre && r.s.titre !== r.s.page.titre ? ' > ' + r.s.titre : '') + ' (' + racine + r.s.url + ')' + (r.p ? '\n  ' + r.p.texte : '');
     }).join('\n');
   }

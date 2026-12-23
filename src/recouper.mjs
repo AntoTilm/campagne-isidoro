@@ -1,7 +1,8 @@
-// Recoupe tout ce que le site sait d'un nom, d'une étiquette ou d'un mot : chaque passage, avec son fichier et sa ligne.
+// Recoupe tout ce que le site sait d'un nom, d'une étiquette ou d'un mot : ses liens (src/contenu/relations.txt), puis chaque
+// passage, avec son fichier et sa ligne.
 //
 //   node src/recouper.mjs malakar                     tout ce qui parle de Malakar
-//   node src/recouper.mjs alcatar talos               les passages qui parlent des deux
+//   node src/recouper.mjs alcatar talos               ce qui lie les deux, directement ou par d'autres, et les passages qui en parlent
 //   node src/recouper.mjs alcatar talos --section     les sections où les deux apparaissent, même dans deux passages
 //   node src/recouper.mjs alcatar -isidoro            Alcatar, sans les passages où l'on parle d'Isidoro
 //   node src/recouper.mjs intrigue:phylacteres        une étiquette précise (voir src/contenu/etiquettes.txt)
@@ -22,6 +23,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FAMILLES, GENRES, VOCABULAIRE, lireNomsRomans, lirePassages, reperer } from './etiquettes.mjs';
+import { chemin, lireRelations, voisins } from './relations.mjs';
 import { sansAccents, slug } from './outils.mjs';
 
 const SITE = 'https://antotilm.github.io/campagne-isidoro/';
@@ -111,11 +113,30 @@ for (const id of [...new Set(voulus.flatMap((c) => c.ids))].slice(0, 4)) {
   imprimer(`  ${e.id} — ${e.nom}${e.phrase ? ` : ${e.phrase}` : ''}${e.voir.length ? `  (voir aussi ${e.voir.join(', ')})` : ''}`);
 }
 
+// ---------------------------------------------------------------- les liens
+{
+  const R = lireRelations(), noms = voulus.filter((c) => c.ids.length).map((c) => c.ids), doute = (l) => (l.suppose ? ' (?)' : '');
+  const precision = (l) => [l.note, l.source && (options.liens ? SITE : '') + l.source].filter(Boolean).join(' ; ');
+  const entreParentheses = (t) => (t ? ` (${t})` : '');
+  if (noms.length === 1) for (const id of noms[0].slice(0, 4)) {
+    const rangs = new Map();
+    for (const v of voisins(R, id)) { if (!rangs.has(v.titre)) rangs.set(v.titre, []); rangs.get(v.titre).push(`${v.autre.nom}${doute(v)}${entreParentheses(precision(v))}`); }
+    if (rangs.size) imprimer('', `== Liens de ${VOCABULAIRE.get(id).nom}`, ...[...rangs].map(([titre, l]) => `  ${titre} : ${l.join(', ')}`));
+  }
+  if (noms.length > 1) {
+    const paires = noms.flatMap((a, i) => noms.slice(i + 1).flatMap((b) => a.slice(0, 3).flatMap((x) => b.slice(0, 3).map((y) => [x, y])))).filter(([x, y]) => x !== y);
+    const directs = paires.flatMap(([x, y]) => voisins(R, x).filter((v) => v.autre.id === y).map((v) => `  ${VOCABULAIRE.get(x).nom} — ${v.dit}${doute(v)} — ${v.autre.nom}${entreParentheses(precision(v))}`));
+    const detour = directs.length || paires.length !== 1 ? [] : chemin(R, ...paires[0]).map((v) => `  ${v.de.nom} — ${v.dit}${doute(v)} — ${v.autre.nom}${entreParentheses(precision(v))}`);
+    if (directs.length) imprimer('', '== Ce qui les lie', ...directs);
+    else if (detour.length) imprimer('', '== De l’un à l’autre (aucun lien direct)', ...detour);
+  }
+}
+
 // ---------------------------------------------------------------- à ses côtés
 const cotes = new Map();
 for (const p of trouves) for (const [id] of p.etiquettes) if (!voulus.some((c) => c.ids.includes(id))) cotes.set(id, (cotes.get(id) || 0) + 1);
 const premiers = [...cotes].sort((a, b) => b[1] - a[1]).slice(0, options.avec ? 60 : 12);
-if (premiers.length) imprimer(`  Le plus souvent avec : ${premiers.map(([id, n]) => `${id} (${n})`).join(', ')}`);
+if (premiers.length) imprimer('', `== Le plus souvent avec : ${premiers.map(([id, n]) => `${id} (${n})`).join(', ')}`);
 if (options.avec) process.exit(0);
 
 // ---------------------------------------------------------------- les passages

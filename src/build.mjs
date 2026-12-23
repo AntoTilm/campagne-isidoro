@@ -16,8 +16,9 @@ import { deflateRawSync } from 'node:zlib';
 import { annotations, pagesEnRetard, sansAnnotations } from './perimes.mjs';
 import { echapper, sansAccents, slug, typo, typoHtml } from './outils.mjs';
 import { VOCABULAIRE, ancrerFrise, lireNomsRomans, lirePassages, sansEtiquettes } from './etiquettes.mjs';
-import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, pageDossier, rassembler } from './dossiers.mjs';
-import { compteur, lireRelations } from './relations.mjs';
+import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, nomCourt, pageDossier, rassembler } from './dossiers.mjs';
+import { compteur, lireRelations, voisins } from './relations.mjs';
+import { listeLiens } from './page-liens.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { lireThemes, listeRomans } from './romans.mjs';
@@ -51,6 +52,7 @@ const RUBRIQUES = {
     ['bibliotheque.html', 'Romans', '117 livres, et où chercher un nom']] },
   dossiers: { lien: 'dossiers.html', titre: 'Dossiers', court: 'Dossiers', onglets: [
     ['dossiers.html', 'Tous les dossiers', 'tout ce que le site dit d’un nom, ou de plusieurs à la fois'],
+    ['liens.html', 'Liens', 'qui est où, qui sert qui, qui est parent de qui'],
     ['recoupements.html', 'Recoupements', 'ce qu’on peut en déduire'],
     ['signets.html', 'Mes signets', 'les passages gardés avec ☆, et vos notes']] },
   heros: { lien: 'isidoro.html', titre: 'Les héros', court: 'Héros', onglets: [
@@ -500,6 +502,13 @@ for (const p of PASSAGES) { const f = p.url.split('#')[0]; if (!parPage.has(f)) 
 const idFiche = (nom) => 'p-' + slug(nom);
 const texteCellule = (s) => s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').replace(/\*|`/g, '').trim();
 const etiquetteFiche = new Map([...VOCABULAIRE.values()].filter((e) => e.ancre).map((e) => [e.ancre, e]));   // personnages.html#p-… -> son étiquette
+// Sur la carte : qui se trouve dans ce lieu, d'après src/contenu/relations.txt
+function surPlace(e) {
+  const l = e ? voisins(RELATIONS, e.id).filter((v) => v.sorte.cle === 'ou' && v.sens === 'b') : [];
+  if (!l.length) return '';
+  const nom = ({ autre: x, note, suppose }) => { const href = DOSSIERS.has(x.id) ? adresse(x) : x.ancre, texte = typo(echapper(nomCourt(x))); return (href ? `<a href="${href}">${texte}</a>` : texte) + (suppose ? '\u00A0(?)' : '') + (note ? ` <i>${typo(echapper(note))}</i>` : ''); };
+  return ` <span class="lieu__ici"><b>${l[0].titre}</b> ${l.map(nom).join(', ')}</span>`;
+}
 const versDossier = (e, r = '') => (e && DOSSIERS.has(e.id) ? `<a class="vers-dossier" href="${r}${adresse(e)}">Dossier <span class="etiq__n">${DOSSIERS.get(e.id).nombre}</span></a>` : '');
 
 // ---------------------------------------------------------------- « Où nous en sommes », tiré de la dernière séance
@@ -662,6 +671,7 @@ function listeDocuments() {
 
 function liste(nom) {
   if (nom === 'dossiers') return listeDossiers(DOSSIERS);
+  if (nom === 'liens') return listeLiens(RELATIONS, { dossiers: DOSSIERS, commun: EN_COMMUN, r: '' });
   if (nom === 'romans') return listeRomans(collections.bibliotheque, lireThemes(readFileSync(join(CONTENU, 'romans-themes.txt'), 'utf8'), collections.bibliotheque), enLigne);
   if (nom === 'seances') return listeSeances();
   if (nom === 'journal') return listeJournal();
@@ -796,7 +806,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     if (!trajet) throw new Error(`${sortie} : trajet inconnu « ${cle} »`);
     return voirTrajets([{ trajet }], '');
   });
-  if (sortie === 'carte.html') html = html.replace(/(<li id="(l-[\w-]+)"[^>]*>[\s\S]*?)<\/li>/g, (_, li, id) => `${li} ${versDossier(etiquetteFiche.get(`carte.html#${id}`))}</li>`);
+  if (sortie === 'carte.html') html = html.replace(/(<li id="(l-[\w-]+)"[^>]*>[\s\S]*?)<\/li>/g, (_, li, id) => { const e = etiquetteFiche.get(`carte.html#${id}`); return `${li}${surPlace(e)} ${versDossier(e)}</li>`; });
   // Un tableau de dates à venir dit combien de jours il reste (assets/js/site.js recompte si l'on a réglé la date dans le calendrier).
   if (sortie === 'prochaine-seance.html') html = html.replace(/<td>([^<]+)<\/td>/g, (tout, t) => {
     const [d] = lireDates(t), ecart = d && !d.debut && d.fin === t.length && CALENDRIER.ecart(d.jours[0]);
@@ -852,7 +862,7 @@ for (const l of RELATIONS.liens) {
     if (!cible) throw new Error(`mots-cles.txt, ligne ${n + 1} : des mots-clés sans [page#ancre] au-dessus.`);
     cible.mots = [cible.mots, l].filter(Boolean).join(', ');
   });
-  const { principal, romans } = donneesNavigateur({ passages: PASSAGES, dossiers: DOSSIERS, resumes, ancres, motsCles, synonymes, noms: lireNomsRomans(), contenu: CONTENU });
+  const { principal, romans } = donneesNavigateur({ passages: PASSAGES, dossiers: DOSSIERS, resumes, ancres, motsCles, synonymes, noms: lireNomsRomans(), contenu: CONTENU, relations: RELATIONS });
   ecrire('assets/js/passages.js', '// Généré par src/build.mjs\nwindow.PASSAGES = ' + JSON.stringify(principal) + ';\n');
   ecrire('assets/js/passages-romans.js', '// Généré par src/build.mjs\nwindow.PASSAGES_ROMANS = ' + JSON.stringify(romans) + ';\n');
   console.log(`Site généré : ${principal.sections.length} sections, ${principal.passages.length} passages, ${DOSSIERS.size} dossiers.`);

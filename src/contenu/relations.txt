@@ -31,7 +31,7 @@ urth-le-pere > urth-le-jeune
 traqueur > prisonnier-de-kzelter
 
 [fratrie] Frères et sœurs | = | frères ou sœurs
-bertrand, peter, jerome, charles, theodoric
+bertrand, peter, jerome, charles, theodoric | fils d'Elrayck et d'Aurelia
 marius > bertrand, peter, jerome, charles, theodoric | demi-frères
 comte-du-clos, elrayck | l'aîné et le cadet
 vandor, elysia
@@ -249,7 +249,7 @@ fzoul > objet:sceptre-de-fzoul
 marchand-de-l-enclave > objet:anneau-de-morgus | racheté
 ? roland-et-nour > objet:statuette | l'ont rapportée ; on ne sait pas qui la garde
 
-[nature] Nature | Ceux qu'on connaît | est de l'espèce | compte parmi eux
+[nature] Nature | Ceux qu'on connaît | est de l'espèce | comptent parmi eux
 alcatar > creature:liche | depuis 1367 environ
 vandor, elysia, isolda > creature:vampire
 malakor > creature:vampire | détruit en 1360

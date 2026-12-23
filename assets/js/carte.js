@@ -208,11 +208,12 @@
     fiche.classList.remove('carte__fiche--trajet');
     l.el.classList.add('etiquette--actif');
     var li = l.li;
-    var vo = li.querySelector('.lieu__vo'), desc = li.querySelector('.lieu__desc'), liens = li.querySelector('.lieu__liens'), dossier = li.querySelector('.vers-dossier');
+    var vo = li.querySelector('.lieu__vo'), desc = li.querySelector('.lieu__desc'), liens = li.querySelector('.lieu__liens'), dossier = li.querySelector('.vers-dossier'), ici = li.querySelector('.lieu__ici');
     ficheCorps.innerHTML =
       '<p class="carte__fiche-type">' + (TYPES[l.type] || 'Lieu') + (li.hasAttribute('data-approx') ? ' · position supposée' : '') + (dossier ? dossier.outerHTML : '') + '</p>' +
       '<h2 class="carte__fiche-titre">' + l.nom + '</h2>' +
       (vo ? '<p class="carte__fiche-vo">VO : <span lang="en">' + vo.textContent + '</span></p>' : '') +
+      (ici ? '<p class="carte__fiche-ici">' + ici.innerHTML + '</p>' : '') +
       (desc ? '<p class="carte__fiche-desc">' + desc.innerHTML + '</p>' : '') +
       (li.dataset.plan ? '<a class="carte__fiche-plan" href="' + li.dataset.plan + '" target="_blank" rel="noopener"><img src="' + li.dataset.plan + '" alt="' + (li.dataset.planTitre || 'Plan') + '" loading="lazy"><span>' + (li.dataset.planTitre || 'Plan') + ' — toucher pour agrandir</span></a>' : '') +
       passagesA(li.id) +

@@ -267,6 +267,13 @@
 .voyage__pied button:hover { background: #fff; border-color: #8a3a2a; }
 .voyage__pied button:disabled { opacity: .35; cursor: default; }
 .voyage__pied button:focus-visible { outline: 2px solid var(--or-carte); outline-offset: 1px; }
+/* Qui s'y trouve (src/contenu/relations.txt) : dans la fiche d'un lieu et dans l'index */
+.carte__fiche-ici { margin: 0 0 .6rem; font-size: .95rem; line-height: 1.5; }
+.carte__fiche-ici b { display: block; font-family: var(--capitales); font-size: .82rem; font-weight: 400; letter-spacing: .04em; color: #6b5644; }
+.carte__fiche-ici i { color: #6b5644; }
+.lieu__ici { display: block; font-size: .98rem; }
+.lieu__ici b { font-family: var(--capitales); font-weight: 400; font-size: .92rem; color: var(--encre-douce); }
+.lieu__ici i { color: var(--encre-douce); }
 .carte__fiche-passages { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .4rem; margin: 0 0 .6rem; }
 .carte__fiche-passages > span { flex-basis: 100%; font-family: var(--capitales); font-size: .82rem; letter-spacing: .04em; color: #6b5644; }
 .carte__fiche-passages button { padding: .3rem .6rem; border: 1px solid rgba(59, 44, 28, .3); border-left: 4px solid var(--trajet); border-radius: 4px; background: #fffaf0; color: #2a1e16; font: inherit; font-size: .9rem; cursor: pointer; text-align: left; }
