@@ -2,6 +2,8 @@
 titre: Mandat de saisie du convoi noir
 sous-titre: « Document secret : mandat de saisie et d'interception du convoi noir »
 ordre: 7
+groupe: La Main Noire de Mintar
+en-main: oui
 auteur: Teldorn Sombrespoir, vicaire de Mintar
 destinataire: Le Conseil des Scribes, cartel du Trône de Fer
 periode: Ches 1373 CV

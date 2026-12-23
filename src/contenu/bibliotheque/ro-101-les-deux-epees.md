@@ -97,3 +97,19 @@ Drizzt retrouve ses amis et Catti-Brie, à qui il avoue enfin son amour par ses 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Two Swords* · R. A. Salvatore · cycle : Les lames du chasseur
+
+**Où et quand** : Castelmithral, la Surbrin, Épine dorsale du Monde, Nesmé et landes aux Trolls, Boilune, Marches d'Argent ; Année non donnée dans le roman, d'un automne à l'hiver suivant (1371 CV, hors du roman, à confirmer).
+
+**L'histoire** : Le roi orque Obould des Flèches, soutenu par les géants du givre et des trolls, a enfermé le clan Marteaudeguerre dans Castelmithral. Le roi Bruenor, revenu des portes de la mort, défend son castel et cherche des alliés. Drizzt Do'Urden, persuadé que ses compagnons ont péri, chasse les orques avec l'elfe Innovindil. Le roman clôt la trilogie sur une demi-victoire : les nains tiennent, mais le royaume des Flèches sombres reste debout.
+
+**Pour la campagne** : Le lien est faible. Ni Lathandre, ni Amaunator, ni les liches, ni l'Ombre, ni le Sud du Lac de Vapeur n'apparaissent. Le Nord est très loin de la région des Lames de Tymora.
+
+**Noms principaux** (nombre de mentions, chapitres) : Obould (432, ch. 1, 3–8, 10–11, 14–17, 19–20, 23–31); Drizzt (405, ch. 3, 7, 11, 14–15, 19–31); Bruenor (320, ch. 1–5, 7–8, 10–11, 14–20, 22–31); Castelmithral (214, ch. 1–6, 8–20, 22–24, 26–31); Innovindil (202, ch. 3, 7, 10–11, 14, 19, 21, 23–26, 28, 30–31); Wulfgar (193, ch. 1, 5, 8, 10–11, 15, 17–20, 22, 24–25, 27–31); Gerti (138, ch. 4, 6, 8, 10–11, 14, 19, 21, 23–27, 31); Catti-Brie (137, ch. 3, 5, 8, 10–11, 14–15, 17–20, 22, 25–31); Régis (125, ch. 1–2, 5, 8–10, 15, 17–20, 22, 28–31); Dagna (115, ch. 2, 6, 9, 13, 15–17); Delly (110, ch. 1, 10–11, 17, 19–20, 22, 24, 27–29); Galen (101, ch. 2, 6, 9, 13, 16, 27); Kaer’lic (99, ch. 2, 6, 9, 16, 19, 29–31); Ivan (87, ch. 5, 8, 15, 18, 20, 22, 24, 27–31); Nesmé (81, ch. 2, 4–6, 9, 13, 16–17, 19–20, 27, 29, 31); Felbarr (79, ch. 3–5, 8–12, 14–20, 22, 24, 26–27); Tsinka (73, ch. 4, 7–8, 10–11, 29–30); Galen Firth (69, ch. 2, 5–6, 9, 13, 16, 27); Alustriel (68, ch. 8–9, 13, 15–16, 19–20, 23, 27, 29, 31); Tos’un (67, ch. 2, 6, 9, 16, 19, 29–31); Surbrin (66, ch. 2–5, 8–12, 14–15, 17–20, 22, 24, 26–29, 31); Torgar (66, ch. 5, 13, 15–16, 20); Soleil-levant (59, ch. 3, 7, 11, 14, 19, 21, 23–26, 28–30); Khazid’hea (59, ch. 5, 22, 24, 26–31); Marteaudeguerre (58, ch. 1–6, 8–11, 13–14, 16–20, 23, 27, 29–30); Lunargent (58, ch. 1, 3–4, 6, 8–11, 13–17, 19–20, 22, 24, 27, 29, 31); Drizzt Do’Urden (55, ch. 1, 3, 7, 10–11, 14, 19, 23–30); Pikel (52, ch. 5, 8, 15, 18, 20, 22, 24, 28–31); Proffit (49, ch. 2, 4, 6, 8–9, 11, 16, 19, 27, 29); Colson (47, ch. 1, 10, 17, 19–20, 22, 24, 27–29).
+
+**Chapitres** : 1. Prologue · 2. Pour l’amour d’mon fils · 3. Ossements et pierres · 4. Passion · 5. Point de vue royal · 6. Un peu trop à découvert · 7. Un orque avant-gardiste · 8. Selon la volonté de Gruumsh · 9. L’obstination de Galen · 10. Intervention divine en question · 11. Tournant inattendu · 12. Mauvaise rencontre · 13. Un nain averti en vaut deux… · 14. Séparation · 15. Regroupement · 16. Bravoure de nain · 17. Doutes et certitudes · 18. Trop d’empressement · 19. De justesse · 20. Amical rappel à la réalité · 21. La sonnette de Gerti · 22. Voix intérieures · 23. Intérêt commun · 24. Aux ordres d’une volonté extérieure · 25. Pour le plaisir de Gerti · 26. De retour sur la brèche · 27. Grognements · 28. Une déferlante d’émotions · 29. Prêt à se battre · 30. Quand rugissent les dieux · 31. Épilogue.
+:::

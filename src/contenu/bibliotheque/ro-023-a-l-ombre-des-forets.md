@@ -101,3 +101,19 @@ Les elfes, avec leur nouveau roi, reprennent la Crête du Dénis grâce à une r
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*In Sylvan Shadows* · R. A. Salvatore · cycle : La pentalogie du Clerc
+
+**Où et quand** : Shilmista, Monts-Flocons, Édifiante Bibliothèque, Carradoon, lac Impresk, Château-Trinité ; Année des Vierges, 1361 CV, de la fin de l'été à l'automne.
+
+**L'histoire** : Quelques semaines après avoir sauvé l'Édifiante Bibliothèque, Cadderly, érudit du dieu Dénéir, reste hanté par l'homme qu'il a tué. Le prince elfe Elbereth vient chercher de l'aide : des monstres portant un emblème proche de celui de Talona menacent sa forêt. Cadderly part avec la moniale Danica, bientôt rejoint au combat par les nains Ivan et Pikel. L'enjeu dépasse Shilmista : si la forêt tombe, les montagnes et les rives du lac suivront.
+
+**Pour la campagne** : Lien faible : ni liche, ni phylactère, ni Ombre, ni Lathandre ou Amaunator, et aucun des ennemis de la campagne. Les morts-vivants ne sont qu'un souvenir du tome précédent. La région est éloignée du lac de Vapeur (hors du roman, à confirmer).
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (474, ch. 1, 3–7, 9–26); Danica (338, ch. 1, 3–4, 6–7, 9–26); Elbereth (323, ch. 1, 3–7, 9–11, 13–25); Ivan (175, ch. 4, 6, 12–26); Pikel (124, ch. 1, 4, 6, 10, 12–26); Shayleigh (123, ch. 2, 5, 8–11, 17–25); Dorigène (123, ch. 4–5, 8, 10–11, 13–17, 19–23, 25–26); Ragnor (94, ch. 4–5, 8, 15–17, 19, 22–26); Galladel (86, ch. 2–3, 5, 8–10, 15, 17–23, 25); Rufo (83, ch. 4, 6–7, 9–11, 13, 17–22, 25); Shilmista (78, ch. 1–10, 13, 15, 17–22, 25–26); Druzil (68, ch. 4–5, 8, 10–11, 13–15, 17–22, 26); Tintagel (62, ch. 2, 5, 8–9, 17–18, 20–21, 23–25); Barjin (54, ch. 1, 3–5, 7–8, 10–11, 13, 15, 22, 26); Aballister (42, ch. 4–5, 8, 10, 15, 26); Tiennek (34, ch. 4–5, 8, 13–15); Kierkan Rufo (31, ch. 4, 6–7, 10–11, 13, 15, 17, 19–22, 25–26); Avery (30, ch. 1, 3–4, 7, 17, 26); Hammadeen (30, ch. 5, 8, 12–13, 15, 18–19, 23, 25); Felkin (26, ch. 5); Dénéir (18, ch. 1, 3–4, 6–7, 16–17, 23–24); Temmerisa (17, ch. 4, 6–7, 9, 15, 20–23, 25); Dellanil Quil’quien (17, ch. 5, 15–18, 20–21); Syldritch Trea (17, ch. 19–21, 24–25); Daoine Teague Feer (15, ch. 8–11, 18); Pertélope (14, ch. 3–4, 13, 15, 17); Daoine Dun (14, ch. 5, 8–10, 15, 17–18); Talona (11, ch. 1, 3–5, 13, 15); Thobicus (11, ch. 3–4, 11); Château-Trinité (10, ch. 4–5, 8, 10, 26).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV · 26. Épilogue.
+:::

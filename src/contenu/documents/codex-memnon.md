@@ -2,6 +2,7 @@
 titre: Le Codex de Memnon
 sous-titre: « Les Annales de l'Incinération », « Les Livres du Siphon » et « La Chasse aux Reliques »
 ordre: 14
+groupe: Alcatar, son dieu et ses serviteurs
 auteur: Arcanistes-historiens néthérisses d'Ankharia (parties I et II), annotés par Famaruth ; Famaruth, prêtre-serpent au service d'Alcatar (partie III) ; traduit par Nour
 periode: De −8000 CV à la chute de Néthéril ; rapport de Famaruth écrit après le 20 Ches 1373 CV
 provenance: Lu par Nour et Roland, qui l'ont annoncé au conseil de la Pinte sans Fond comme « le livre de Memnon » et l'ont promis à Isidoro et Lucas (aventure 5). Nour a traduit les écrits de Famaruth. Feuillets imprimés, photographiés le 13 décembre 2026.

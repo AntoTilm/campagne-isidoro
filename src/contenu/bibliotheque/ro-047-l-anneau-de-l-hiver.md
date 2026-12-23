@@ -105,3 +105,19 @@ Mezro se reconstruit. Ubtao choisit une nouvelle bara et le conseil accepte de f
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Ring of Winter* · James Lowder · cycle : Les Ménestrels
+
+**Où et quand** : Cormyr (Suzail), Porte de Baldur, Mer des Épées, Chult (Port Castigliar, jungle, Mezro) ; Année non donnée dans le roman, après le Temps des Troubles (vers 1361 CV, hors du roman, à confirmer).
+
+**L'histoire** : Artus Cimber, explorateur cormyrien et Ménestrel en rupture de ban, cherche depuis dix ans l'Anneau de l'Hiver, un artefact qui peut couvrir le monde de glace et rend son porteur immortel. Une piste le mène au Chult avec son vieil ami, le mage Hydel Pontifax. Son ennemi Kaverin MainsNoires, chef du Culte du Froid, veut le même trophée. La quête finit par une guerre pour la cité cachée de Mezro.
+
+**Pour la campagne** : Le lien est faible. L'action se déroule au Chult et au Cormyr. Ni le Lac de Vapeur, ni Lathandre ou Amaunator, ni les liches n'y jouent de rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Artus (738, ch. 1–5, 7–19); Kaverin (154, ch. 5–8, 10–11, 13–19); Pontifax (139, ch. 1–12, 14, 18–19); Lugg (116, ch. 10–19); Rayburton (113, ch. 2–3, 7, 11–19); Sanda (95, ch. 12–15, 17–19); Byrt (90, ch. 10–19); Skuld (85, ch. 2–5, 10–11, 13–18); Kwalu (82, ch. 3, 11–15, 17–19); Mezro (80, ch. 3, 11–19); Theron (61, ch. 2–4, 7–12, 14, 19); Ubtao (60, ch. 7–9, 12–19); Judar (45, ch. 8–10); Ibn (43, ch. 7–9); Cimber (35, ch. 2, 4–5, 8–11, 14–16, 18); Grumog (30, ch. 3, 9–11, 15); Phyrra (29, ch. 2, 5, 10, 13–14); Nsi (29, ch. 12, 15–19); Chult (28, ch. 2–5, 7–8, 11–14, 17–19); Quiracus (28, ch. 4–5, 7, 10); Nelock (24, ch. 4–5, 7); Osaw (23, ch. 12–13, 15, 17–19); Cormyr (22, ch. 1–2, 7, 11–14, 17–19); Balt (22, ch. 9–11, 14–15); Kaverin Mains (19, ch. 2, 4–7, 9–10, 12–13, 15–16, 18–19); Inyanga (18, ch. 7–8); Suzail (15, ch. 1–4, 7, 12–13, 15, 19); Mainu (14, ch. 12, 15, 17, 19); Hydel (13, ch. 2–4, 8); Kwee (13, ch. 3).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. marpenoth, année du Prince · 7. Chapitre V · 8. Chapitre VI · 9. Chapitre VII · 10. Chapitre VIII · 11. Chapitre IX · 12. Chapitre X · 13. Chapitre XI · 14. Chapitre XII · 15. Chapitre XIII · 16. Chapitre XIV · 17. Chapitre XV · 18. Chapitre XVI · 19. Épilogue.
+:::

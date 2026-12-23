@@ -106,3 +106,19 @@ Le dénouement est une défaite. Vangerdahast prépare un orbe de lumière et de
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Siege* · Troy Denning · cycle : Le retour des Archimages
+
+**Où et quand** : Anauroch, Sharaedim (Evereska), Myth Drannor, Cormyr (Arabel, Tilverton), Eau Profonde, cité d'Ombre ; 26 tarsakh – 27 mirtul 1372 CV (année de la Magie Entropique).
+
+**L'histoire** : Le livre se déroule au printemps 1372 CV, pendant la guerre contre les phaerimms libérés dans l'Anauroch. L'elfe de lune Galaeron Nihmedu, contaminé par la magie de l'ombre, et la guerrière vaasane Vala Thorsdotter vivent chez les Shadovars, les maîtres de la cité volante d'Ombre. Le Très Haut, Telamont Tanthul, veut faire fondre le glacier du Haut Gel pour rendre l'Anauroch à Ombre, quel qu'en soit le coût pour les Royaumes. L'enjeu : sauver Evereska, sans laisser les Shadovars en devenir les maîtres.
+
+**Pour la campagne** : Lien moyen : le livre ne touche pas le Lac de Vapeur, mais il fournit l'arrière-plan sur l'Ombre, Nethéril et les phaerimms.
+
+**Noms principaux** (nombre de mentions, chapitres) : Galaeron (496, ch. 1–10, 12–14, 16); Vala (340, ch. 1–10, 12–14, 16); Escanor (159, ch. 1–9, 13–16); Aris (147, ch. 2–4, 6–10, 12–14, 16); Ruha (146, ch. 3–4, 6–8, 10, 12–13, 15–16); Laérale (145, ch. 2, 6–9, 11–12, 14–15); Malik (107, ch. 2–4, 6–8, 10, 12–13, 15); Khelben (103, ch. 2, 5–11, 14); Keya (102, ch. 2, 4–5, 8, 10–11, 14); Telamont (102, ch. 4–9, 13, 15–16); Hadrhune (93, ch. 2–8, 13, 15); Rivalen (86, ch. 2, 4–5, 12–16); Evereska (83, ch. 1–16); Vangerdahast (79, ch. 12–16); Alusair (56, ch. 12–16); Ménestrelle (48, ch. 3–4, 6–8, 10, 12–13, 15); Piergeiron (45, ch. 2, 7, 9, 12); Malygris (45, ch. 3, 6–8, 10, 16); Aglarel (43, ch. 2–3, 7, 9); Oragie (41, ch. 2, 5–7, 10, 12–13); Dexon (35, ch. 5, 8, 10–11, 14); Caladnei (32, ch. 15–16); Anauroch (31, ch. 2–9, 15); Clariburnus (29, ch. 3, 9, 11, 14–15); Cormyr (29, ch. 5, 8, 12–16); Melegaunt (27, ch. 4–7, 9, 12–14); Duirsar (26, ch. 1, 5, 8, 10–11); Sharaedim (26, ch. 1–5, 8–9, 11, 14–16); Corineus (24, ch. 10, 12–13); Rapha (22, ch. 2, 4).
+
+**Chapitres** : 1. tarsakh, année de la Magie Entropique · 2. tarsakh, année de la Magie Entropique · 3. mirtul, année de la Magie Entropique · 4. mirtul, année de la Magie Entropique · 5. mirtul, année de la Magie Entropique · 6. mirtul, année de la Magie Entropique · 7. mirtul, année de la Magie Entropique · 8. mirtul, année de la Magie Entropique · 9. mirtul, année de la Magie Entropique · 10. mirtul, année de la Magie Entropique · 11. mirtul, année de la Magie Entropique · 12. mirtul, année de la Magie Entropique · 13. mirtul, année de la Magie Entropique · 14. mirtul, année de la Magie Entropique · 15. mirtul, année de la Magie Entropique · 16. mirtul, année de la Magie Entropique.
+:::

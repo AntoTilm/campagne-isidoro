@@ -108,3 +108,19 @@ Une femme en bleu lui apparaît pendant sa convalescence. Le roman ne la nomme p
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The City of Ravens* · Richard Baker · cycle : Séquence des cités
+
+**Où et quand** : Le Nid des Corbeaux (Raven's Bluff), la Mer Intérieure.
+
+**L'histoire** : Jack Corbeausauvage, voleur charmeur et vantard, et son compère nordique Anders se retrouvent mêlés aux guildes et aux intrigues de la cité du Nid des Corbeaux.
+
+**Pour la campagne** : Faible ; une cité de la Mer de Lune, guildes de voleurs.
+
+**Noms principaux** (nombre de mentions, chapitres) : Jack (450, ch. 1–14); Illyth (120, ch. 2–7, 9–14); Zandria (98, ch. 2–3, 6–10, 12–13); Jelan (63, ch. 3, 7, 9, 11–14); Anders (54, ch. 1–2, 6–8, 10, 13); Tharzon (52, ch. 5–10, 13); CorbeauSauvage (31, ch. 1–2, 4, 6–10, 12–13); Sarbreen (31, ch. 2, 5–10, 12–13); Elana (30, ch. 1–7, 9, 12–13); Tigre (30, ch. 6–7, 9–12); Sarkonagael (28, ch. 1–7, 9, 13); Marcus (26, ch. 3, 5, 9, 12–13); Nid des Corbeaux (25, ch. 1–8, 10, 12–14); Jack CorbeauSauvage (25, ch. 1–2, 4–13); Ontrodes (24, ch. 1–3, 6, 9–10, 12); Mante Religieuse (24, ch. 6–7, 9–12); Yu Wei (22, ch. 7, 9, 13–14); Panthère (21, ch. 4); Cedrizarun (18, ch. 2–3, 5–6, 8–9); Fléau Delgath (17, ch. 3); Iphegor (17, ch. 4–5, 7, 9–12); Brunn (16, ch. 6, 8, 10, 13); Gérard (15, ch. 1–5); Myrkyssa Jelan (15, ch. 3, 7, 9–10, 12–14); SauleFrêne (15, ch. 3, 6–7, 9, 11–13).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Épilogue.
+:::

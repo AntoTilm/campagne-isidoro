@@ -2,6 +2,8 @@
 titre: Le journal de Morgus
 sous-titre: « Le Registre d'os et de sang : chroniques de Morgus »
 ordre: 12
+groupe: Alcatar, son dieu et ses serviteurs
+en-main: oui
 auteur: Morgus, mohrg et prêtre de Cyric, détruit par Isidoro et Lucas dans la cave de Mirel
 periode: Avant le Temps des Troubles – 20 Ches 1373 CV
 provenance: Feuillets retrouvés au fond de la cave de Mirel, 6, rue des Tanneurs, à Saelmur, par Isidoro et Lucas après le combat contre Morgus (aventure 4).

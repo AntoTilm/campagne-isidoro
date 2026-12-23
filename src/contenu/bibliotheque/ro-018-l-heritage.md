@@ -101,3 +101,19 @@ Drizzt rejoint sa sœur. Croyant ses amis morts, il se bat avec une fureur froid
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Legacy* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Castelmithral, nord de l'Épine dorsale du Monde, Outreterre, Menzoberranzan ; Un printemps, près de trente ans après le départ de Drizzt de Menzoberranzan (année non donnée ; 1357 CV hors du roman, à confirmer).
+
+**L'histoire** : Drizzt Do'Urden vit en paix à Castelmithral, auprès du roi nain Bruenor, et le mariage de Catti-Brie avec le barbare Wulfgar approche. À Menzoberranzan, sa sœur Vierna a promis son cœur à Lolth pour relever leur maison détruite. Un ancien ennemi s'est déjà glissé parmi les amis du rôdeur sous un faux visage. La crise s'achève en bataille dans les tunnels et coûte très cher aux Compagnons.
+
+**Pour la campagne** : Lien faible : ni mort-vivant, ni liche, ni Lathandre ou Amaunator, ni lieu de la région du Lac de Vapeur. L'action reste dans le Nord et sous terre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (753, ch. 1–27); Bruenor (359, ch. 1–13, 15–17, 19–21, 23–27); Catti-Brie (284, ch. 1–7, 9, 11–13, 15–21, 23–25, 27); Wulfgar (267, ch. 1–7, 9, 11–13, 15–21, 24–25, 27); Régis (230, ch. 3–11, 13–14, 18–25, 27); Entreri (228, ch. 3, 8, 10–23, 25, 27); Vierna (225, ch. 1–2, 6, 8, 12–27); Jarlaxle (135, ch. 1–2, 5–6, 8, 13–14, 16–18, 20, 24–26); Guenhwyvar (97, ch. 1, 4–5, 7–11, 14, 16–18, 20–21, 23–24); Dinin (90, ch. 1–2, 6, 8, 12–14, 16, 20); Gaspard (75, ch. 9, 11–13, 15–17, 19–21, 23–25); Castelmithral (74, ch. 1–5, 7–18, 21, 25–27); Drizzt Do’Urden (71, ch. 1–4, 6, 8–16, 19–27); Dagna (65, ch. 3–5, 7, 12, 17, 23, 25); Cobble (54, ch. 3–5, 7–9, 11–13, 15, 17, 23, 25); Lolth (53, ch. 1–2, 6, 8, 12–13, 20, 24–25, 27); Menzoberranzan (40, ch. 1–3, 6, 8, 10–18, 24–27); Gandalug (39, ch. 26); Matrone Baenre (28, ch. 2, 6, 26); Pointepique (27, ch. 9, 11–13, 15, 17, 20, 23–24, 26); Faucheur (26, ch. 26); Artémis Entreri (24, ch. 3, 8, 11, 13–14, 17, 19, 21–22, 24–25); Zaknafein (24, ch. 6, 8, 10–12, 14–15, 20, 24–25, 27); Outreterre (20, ch. 1–2, 6–8, 11, 14–15, 18–19, 21, 24–26); Portcalim (18, ch. 3, 7–8, 10–11, 13, 16, 19); Marteaudeguerre (16, ch. 3–4, 7, 9, 11, 16, 23, 26); Baenre (16, ch. 6, 8, 17, 26); Maison Do’Urden (14, ch. 1, 6, 12, 27); Gaspard Pointepique (13, ch. 9, 11–13, 15–16, 20, 23–25); Bruenor Marteaudeguerre (11, ch. 2–5, 9, 16, 20, 24).
+
+**Chapitres** : 1. Prologue · 2. Une aube de printemps · 3. Réunis · 4. Pourparlers · 5. Le jouet nain · 6. Drow de peu de foi · 7. La vie reprend son cours · 8. Silence dans les ténèbres · 9. Étincelles dans le vent · 10. Des blessures trop propres · 11. Dans les facettes d’une gemme extraordinaire · 12. Affaires de famille · 13. La vérité éclate · 14. Serment brisé · 15. Surclassés · 16. Place au spectacle · 17. Tissage de fibres · 18. Un ami encombrant · 19. Danger commun · 20. Sacrifice · 21. Brutalement · 22. Le vent des montagnes · 23. La charge de la brigade lourde · 24. L’incarnation du guerrier · 25. Le long chemin du retour · 26. Sur la paume de sa main · 27. Épilogue.
+:::

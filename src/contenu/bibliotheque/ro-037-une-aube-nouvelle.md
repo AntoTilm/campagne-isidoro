@@ -101,3 +101,19 @@ Dans la caverne, Errtu domine le combat. Kierstaad arrive avec Crocs de l'égide
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Passage to Dawn* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : côte des Épées, Eauprofonde, Mintarn, Caerwich, Carradoon et les monts Floconeigeux, Luskan, Valbise, mer des Glaces Flottantes, Abysses ; Six ans après le départ de Drizzt et Catti-Brie de Castelmithral (année non donnée dans le roman ; 1364 CV hors du roman, à confirmer).
+
+**L'histoire** : Drizzt Do'Urden et Catti-Brie chassent les pirates depuis six ans à bord de l'Esprit follet de la mer. Le balor Errtu, qu'un bannissement retient dans les Abysses, les attire dans un piège : il détient un prisonnier que Drizzt croit être son père, Zaknafein. La piste passe par l'île d'une voyante aveugle, par un grand prêtre de Dénéïr, puis ramène les héros au Valbise. Là, le démon met la main sur Crenshinibon, l'Éclat de cristal.
+
+**Pour la campagne** : Lien faible. Rien ne touche au Lac de Vapeur, à Alcatar, à Velsharoon, à Lathandre ou à l'Ombre. Le Temps des Troubles n'apparaît que par ses séquelles.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (711, ch. 2–6, 8–19, 21–29); Catti-Brie (465, ch. 1–19, 21–29); Deudermont (317, ch. 2–17, 19, 21, 23, 29); Bruenor (237, ch. 1, 3, 7–9, 11–12, 14, 18–29); Errtu (200, ch. 1, 4, 10, 15–17, 21–29); Berkthgar (174, ch. 1, 7–8, 11–12, 18, 20–21, 23–26, 29); Harkle (145, ch. 5–6, 8–15, 19, 23); Robillard (141, ch. 2–6, 8–13, 16–17, 19); Guenhwyvar (113, ch. 2, 4, 6, 8–14, 16, 19, 21–23, 25–29); Régis (112, ch. 1–2, 7, 9, 18, 21–29); Revjak (108, ch. 7, 11–12, 18, 20–21, 23–26, 29); Stompette (108, ch. 11–12, 18, 20, 22–29); Cadderly (94, ch. 13–17, 19, 21, 23, 25, 29); Wulfgar (91, ch. 1–2, 7, 11–12, 14, 18–21, 23–26, 28–29); Dunkin (88, ch. 8–11, 16–17, 19); Kierstaad (82, ch. 7, 11–12, 18, 20, 23, 25–26, 28–29); Valbise (81, ch. 7, 9, 11–12, 15, 17–25, 27–29); Eauprofonde (63, ch. 1–16, 21, 23, 29); Drizzt Do’Urden (58, ch. 1, 4, 6–7, 10–16, 18, 21, 23–28); Crenshinibon (55, ch. 17–18, 20, 22–24, 26–29); Caerwich (48, ch. 4, 6, 8–12, 14, 19, 23); Castelmithral (38, ch. 1, 3–4, 7–8, 12, 14–15, 18–19, 21, 23, 25–26, 28); Danica (37, ch. 14–15, 19); Zaknafein (32, ch. 10–11, 14–18, 22, 25, 27–29); Mintarn (31, ch. 6, 8–10); Bizmatec (30, ch. 22, 24, 27); Waillan (29, ch. 3–4, 8–11, 16–17, 19); Cairn de Kelvin (29, ch. 7, 9, 11, 16–18, 20–21, 23–24); Ivan (29, ch. 14, 17, 19); Menzoberranzan (28, ch. 1, 4, 6–7, 10–11, 15, 18–19, 21–22, 29).
+
+**Chapitres** : 1. Prologue · 2. L’Esprit follet de la mer · 3. Premier messager · 4. Le message, à demi-mot · 5. Une « aide » bien importune · 6. Une idée en passant · 7. Les nomades · 8. Mintarn · 9. Propos en mer · 10. Caerwich · 11. Le cœur de Kierstaad · 12. La tempête se déclare · 13. La brume prédestinée · 14. L’envol de l’esprit · 15. Un sorcier bien embarrassé · 16. La noirceur incarnée · 17. L’appât · 18. Sensation de pouvoir · 19. Chevaucher le vent · 20. Le monde entier est leur · 21. De l’argent bien gagné · 22. À tout moment · 23. Comme au bon vieux temps · 24. Cryshal-Tirith · 25. La marche de Stompette · 26. Vers les icebergs · 27. Pas d’effet de surprise · 28. Confrontation · 29. Fils de Beornegar.
+:::

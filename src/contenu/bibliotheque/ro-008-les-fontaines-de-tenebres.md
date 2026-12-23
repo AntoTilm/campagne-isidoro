@@ -104,3 +104,19 @@ Tarl lance le Marteau de Tyr dans la Fontaine, qui disparaît. L'arme revient à
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Pools of Darkness* · James M. Ward et Anne K. Brown · cycle : Les héros de Phlan
+
+**Où et quand** : Mer de Lune, Phlan, Glistère, Vallée des Chutes, abords de Château-Zhentil, Cour Elfique, caverne et tour rouge de Marcus ; année non donnée dans le roman, dix ans après la libération de la Fontaine de Lumière (vers 1350 CV, hors du roman, à confirmer).
+
+**L'histoire** : Une tempête surnaturelle enlève la ville de Phlan et la dépose dans une immense caverne, sous la tour d'un Sorcier Rouge au service de Baine. À l'intérieur, le prêtre de Tyr Tarl et la magicienne Shal tiennent les remparts contre des vagues de monstres. Dehors, leur vieil ami Ren réunit une petite compagnie pour les retrouver. L'enjeu est double : les âmes d'une cité entière, et la montée en puissance du dieu du Fléau.
+
+**Pour la campagne** : Lien moyen : ni liche, ni Velsharoon, ni Lac de Vapeur. Les ponts sont les morts-vivants, le clergé de Baine, Thay, et la Mer de Lune.
+
+**Noms principaux** (nombre de mentions, chapitres) : Ren (260, ch. 3, 7, 10–14, 16–17, 19, 21–23); Evaine (185, ch. 6, 9–11, 13–14, 16–17, 19, 21–23); Gamaliel (121, ch. 6, 9–11, 13–14, 16–17, 19, 21–23); Marcus (120, ch. 2, 5, 8, 12–15, 17–19, 21–23); Phlan (118, ch. 2–18, 20, 22–24); Tarl (112, ch. 2–4, 7–8, 10, 12, 15, 18, 20–23); Andoralson (107, ch. 7, 10–11, 13–14, 16–17, 19, 21–22); Miltiades (93, ch. 11, 13–14, 16–17, 19, 21–23); Shal (61, ch. 2–4, 7–8, 10, 12, 15, 18, 20–23); Talenthia (55, ch. 7, 10–11, 13–14, 16, 23); Tyr (53, ch. 2, 4, 7, 10–12, 16–17, 19–24); Baine (44, ch. 1–2, 5, 8, 11–13, 15, 23–24); Karkas (38, ch. 8, 15, 22); Tanetal (37, ch. 5, 8, 12, 15, 18, 20, 22); Latenat (25, ch. 5, 8, 12, 14, 18, 20–22); Tulen (18, ch. 2, 8); Anton (15, ch. 2, 7, 10, 12); Sylvanus (15, ch. 7, 10–11, 14, 16, 22); Ston (14, ch. 2, 8, 15); Moander (13, ch. 8, 12, 15, 18); Féérune (12, ch. 1, 5, 8, 11–12, 15, 23–24); Denlor (11, ch. 3–4, 7, 12, 20, 23); Thay (9, ch. 2, 5, 8, 12, 15, 19, 22); Gam (9, ch. 6, 9, 13, 16, 23); Célie (8, ch. 4, 18); Zarl (8, ch. 11); Bartholomew (7, ch. 7); Toril (6, ch. 5, 7, 15, 23–24); Wainwright (6, ch. 7, 10); Sorcier Rouge de Thay (6, ch. 12–13, 15, 19, 22).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Épilogue.
+:::

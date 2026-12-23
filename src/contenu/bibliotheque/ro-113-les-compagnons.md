@@ -108,3 +108,19 @@ La nuit de l'équinoxe de 1484, Drizzt monte à la Rampe de Bruenor, mourant apr
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Companions* · R. A. Salvatore · cycle : Le codex des Compagnons
+
+**Où et quand** : Iruladoon, Valbise, Anauroch (Nétheril), citadelle de Felbarr, Aglarond, côte des Épées (Luskan, Padhiver), Castelmithral ; De 1462 à 1484 CV (cœur du récit de 1463 à 1484).
+
+**L'histoire** : Dans la forêt enchantée d'Iruladoon, la déesse Mailikki propose aux anciens amis de Drizzt Do'Urden une seconde vie. En échange, ils devront le rejoindre à l'équinoxe de printemps de 1484, sur le Cairn de Kelvin. Catti-Brie renaît chez les Bédouins d'Anauroch, Régis en Aglarond et Bruenor parmi les nains de Felbarr. Le roman suit leurs trois enfances, leurs tentations et leur long chemin vers Valbise.
+
+**Pour la campagne** : Le lien est faible : le récit est postérieur d'un siècle et ne touche ni le Lac de Vapeur, ni le Shaar, ni Halruaa. Ni Alcatar ni Velsharoon n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Régis (608, ch. 1–2, 4, 6–7, 9–12, 15, 17–18, 20–22, 24–31); Bruenor (494, ch. 1–2, 4–5, 8–12, 14, 16–20, 22–23, 25–31); Catti-Brie (462, ch. 1–2, 4, 6–14, 16–26, 28–31); Avelyere (164, ch. 10, 13, 16, 19, 22, 25, 28, 31); Pericolo (123, ch. 9, 12, 15, 18, 21, 24); Ruqiah (119, ch. 1, 7, 10, 13, 16, 19, 22, 25, 31); Drizzt (110, ch. 2–14, 18–20, 22–26, 28–31); Mailikki (105, ch. 2, 4–8, 10–11, 13–14, 16, 18–20, 22–23, 25–26, 28–31); Donnola (105, ch. 12, 15, 18, 21, 24, 27, 29–30); Eiverbreen (98, ch. 6, 9, 12, 15, 18, 21, 29); Niraj (91, ch. 1, 7, 10, 16, 19, 22, 25); Kavita (84, ch. 1, 7, 10, 16, 19, 22, 25); Valbise (80, ch. 1–2, 4, 7, 10–14, 18–21, 23–31); Castelmithral (71, ch. 1–2, 5, 7–8, 11, 14, 17, 19–20, 22–26, 29, 31); Wulfgar (70, ch. 1–2, 4, 6–7, 9, 14, 17, 20, 22, 25–26, 28–29, 31); Err-Err (58, ch. 5, 8, 11, 14, 17, 20); Moradin (57, ch. 2, 4–5, 8, 11, 14, 17, 20, 23, 26); Parise (53, ch. 3, 10, 13, 19, 22, 25, 31); Deventry (52, ch. 23); Lestes-Doigts (51, ch. 15, 18, 21, 24); Iruladoon (46, ch. 2, 4, 6–7, 10–12, 17–20, 22–23, 25–26, 28–30); Dain (46, ch. 14, 17, 20); Delthuntle (43, ch. 6, 9, 12, 15, 18, 21, 24, 27, 29); Untaris (39, ch. 1, 10, 13); Emerus (38, ch. 5, 8, 11, 14, 17, 20); Gaspard (36, ch. 2, 11, 20, 23, 26); Alpirs (35, ch. 1, 10, 13); Luskan (34, ch. 1, 6–7, 20, 24–25, 27–29); Rhyalle (34, ch. 10, 13, 16, 19, 22, 25); Felbarr (31, ch. 5, 8, 11, 14, 17, 20).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29 · 31. Épilogue.
+:::

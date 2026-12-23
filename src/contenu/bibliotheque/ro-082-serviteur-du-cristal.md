@@ -102,3 +102,19 @@ Entre les parties, des lettres de Drizzt méditent sur la nature du mal, sur cet
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Servant of the Shard* · R. A. Salvatore · cycle : Mercenaires
+
+**Où et quand** : Calimshan (Portcalim, oasis Dallabad), Luskan, montagnes Floconeigeuses ; année non donnée dans le roman (vers 1366 CV, hors du roman, à confirmer).
+
+**L'histoire** : Artémis Entreri, le meilleur assassin de Portcalim, sert de façade à la compagnie drow Bregan D'aerthe, installée en secret à la surface. Son chef Jarlaxle détient Crenshinibon, l'Éclat de cristal, qui lui dicte peu à peu ses choix. Menacé par les lieutenants rebelles de Jarlaxle, Entreri doit sauver son protecteur et faire détruire l'artefact. L'année n'est pas donnée.
+
+**Pour la campagne** : Lien faible. Aucun lieu, ennemi ni dieu principal de la campagne n'apparaît. Zhentarim, Trône de Fer et Magiciens Rouges ne sont cités qu'en passant par Cadderly.
+
+**Noms principaux** (nombre de mentions, chapitres) : Entreri (690, ch. 1–20, 22–27); Jarlaxle (629, ch. 1–27); Rai-guy (306, ch. 1, 3–16, 18–26); Kimmuriel (274, ch. 1, 3–15, 18–26); Crenshinibon (200, ch. 1, 3, 5, 7–26); Cadderly (159, ch. 1, 11, 13, 16–17, 19, 21–26); Artémis Entreri (130, ch. 1–4, 6–27); Sharlotta (124, ch. 1, 4–7, 9–10, 12, 14–16, 19, 21); Dwahvel (100, ch. 2, 6–7, 10–14, 16); Dallabad (99, ch. 1, 4, 6–16, 21–22); Bregan (95, ch. 1, 3–16, 18, 21–24, 26); Portcalim (91, ch. 1–2, 4–16, 18–20, 22, 26); Danica (89, ch. 17, 19, 21–27); Berg’inyon (75, ch. 3, 5, 9, 11–12, 14–15, 19–21, 24–25); Morik (70, ch. 4–5, 7, 9–10, 12); Domo (65, ch. 5–6, 9, 12–14, 20); Yharaskrik (64, ch. 8, 10–12, 14–15, 21, 23–25); Kohrin Soulez (60, ch. 1, 6–11, 13, 25); Griffe de Charon (57, ch. 1, 6, 8–15, 18, 20, 25); Soulez (57, ch. 1, 6–11); Menzoberranzan (52, ch. 2–6, 8–18, 21–23, 25–26); Basadoni (47, ch. 1–2, 4–9, 11–12, 14–15); Artémis (47, ch. 1–10, 12–16, 18, 20, 22, 26–27); Hephaestus (44, ch. 23–26); Pikel (38, ch. 17, 19, 21, 23–26); Ivan (37, ch. 17, 19, 21, 23–26); Drizzt Do’Urden (35, ch. 1, 3, 5–7, 9–10, 15–17, 19–20, 22, 25–27); Sha’lazzi (32, ch. 1, 6, 10); Sharlotta Vespers (31, ch. 1, 4–7, 9–10, 12, 14–16, 19, 21); Gord Abrix (26, ch. 15, 19–21).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Épilogue.
+:::

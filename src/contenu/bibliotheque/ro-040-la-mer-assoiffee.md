@@ -100,3 +100,19 @@ Ruha cache la mort de Lander aux guerriers, en prenant son apparence par magie. 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Parched Sea* · Troy Denning · cycle : La séquence des Harpistes
+
+**Où et quand** : Désert d'Anauroch, Sembie (évoquée), Valombre (évoquée) ; Année non donnée dans le roman ; un été dans l'Anauroch, après l'ascension de Cyric (vers 1359 CV, hors du roman, à confirmer).
+
+**L'histoire** : Une armée du Zhentarim, accompagnée de mercenaires reptiliens qui ne combattent que la nuit, traverse l'Anauroch pour ouvrir une route commerciale. Elle massacre ou asservit les tribus bédouines sur son chemin. Ruha, une jeune femme bédouine qui voit l'avenir et pratique la magie en cachette, survit au massacre de sa nouvelle tribu. Elle croise Lander, un jeune Ménestrel venu de Sembie pour espionner les Zhentilars. Ensemble, ils tentent de convaincre les tribus de s'unir et de se servir de la magie pour chasser l'envahisseur.
+
+**Pour la campagne** : Lien moyen. Le livre ne contient ni liche, ni phylactère, ni Alcatar, ni Velsharoon, ni Thay. Ses apports sont ailleurs.
+
+**Noms principaux** (nombre de mentions, chapitres) : Ruha (700, ch. 1–2, 4–19); Lander (543, ch. 3, 5–19); Zhentilars (263, ch. 3–19); Kadumi (257, ch. 2, 4–14, 19); Sa’ar (203, ch. 8–12, 14–19); Utaiba (116, ch. 9, 11–12, 14–19); Ajaman (79, ch. 1–2, 4–6, 10, 15, 18); Bhadla (67, ch. 3, 7–8, 12–13, 17–19); Al’Aif (60, ch. 4–7, 9); Mtairs Dhafirs (39, ch. 1–2, 4–9, 13); Yhekal (36, ch. 7–9, 11, 13, 15–19); Zarud (34, ch. 4–6, 8–9); At’ar (30, ch. 2–5, 7, 12–16, 19); Anauroch (25, ch. 1–4, 7–9, 12, 16–18); Rahalat (24, ch. 4, 6–7, 11); Orofin (24, ch. 16–19); Musalim (23, ch. 3, 8); Nata (19, ch. 5–6); Raz’hadis (19, ch. 9–12, 14, 16, 19); Qoha’dar (17, ch. 1–2, 5, 10, 12–16, 18); Sembie (17, ch. 8–10, 12, 14–15, 17, 19); Didaji (17, ch. 15–17, 19); Mtairs (15, ch. 2, 6–9); Elah’zad (14, ch. 12–15); Cyric (13, ch. 3, 7, 9, 12, 15); Kozah (13, ch. 4–6, 9, 11–12); Zhentarim (12, ch. 3, 6–9, 11, 17, 19); Eldath (12, ch. 14–17); El Ma’ra (11, ch. 1–2, 4, 6–7); Haushi (10, ch. 14–16).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX.
+:::

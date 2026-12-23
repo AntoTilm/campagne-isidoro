@@ -104,3 +104,19 @@ Au dernier chapitre, sept Malaugryms les attendent dans les ruines. Syluné leur
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Cloak of Shadows* · Ed Greenwood · cycle : La trilogie des ombres
+
+**Où et quand** : Val de la Dague, Valombre, Eauprofonde, Sylverymoon, Thay, plan d'Acheron, demi-plan des Ombres (Château des Ombres) ; Année des Ombres, du 29 mirtul au 20 kythorn (Temps des Troubles ; 1358 CV hors du roman, à confirmer).
+
+**L'histoire** : Le roman se déroule au début du Temps des Troubles, quand les dieux sont chassés du ciel et marchent sur Toril sous forme d'avatars. Elminster de Valombre, dont la magie est devenue dangereuse, est la cible des Malaugryms, un clan de métamorphes qui vit dans un demi-plan d'ombres. Leur sorcier Milhvar met au point un « Manteau des Ombres » qui doit les rendre invisibles aux Élus de Mystra. La guerrière Sharantyr et les Ménestrels Belkram et Itharr servent de gardes à un faux Elminster, puis portent la guerre chez l'ennemi avec une épée offerte par Mystra.
+
+**Pour la campagne** : Lien moyen mais indirect : le cœur du livre (les Malaugryms) n'a rien à voir avec Alcatar, Velsharoon ou les morts-vivants. Les ponts sont thématiques : Temps des Troubles, Fléau-Baine et son clergé, Zhentarim, Thay et Szass Tam, Mystra, Tymora, Elminster et Khelben.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (226, ch. 1–10, 12–19, 21); Sharantyr (197, ch. 1–4, 6–8, 10–12, 14–21); Belkram (180, ch. 1, 3–4, 6–8, 10, 12, 14–21); Itharr (162, ch. 1, 3–8, 10–12, 14–21); Syluné (92, ch. 2, 4, 6–8, 10–12, 14, 17–21); Shar (84, ch. 4, 6–8, 10–12, 14–21); Milhvar (60, ch. 1, 3, 8–9, 11–14, 17–21); Amdramnar (58, ch. 5, 15–20); Mystra (47, ch. 1–2, 4–5, 10–12, 14–21); Dhalgrave (45, ch. 1–2, 4–5, 7–9, 13, 17, 19); Taernil (45, ch. 3–5, 7, 9, 12–13); Bheloris (38, ch. 3–5, 7, 9, 18–19, 21); Huerbara (34, ch. 3–5, 7, 9, 11–12, 17, 19); Olorn (33, ch. 5, 17, 19–21); Simbule (32, ch. 1–2, 5, 7–8, 10, 19); Oragie (30, ch. 2–4, 6, 19); Valombre (28, ch. 1–2, 4–8, 10, 14–17, 19–21); Kostil (28, ch. 3–5, 7–9, 18); Yabrant (28, ch. 4–5, 7–9, 18); Toril (27, ch. 1–2, 4–5, 7–13, 15–16, 19–21); Neleyd (25, ch. 3, 5, 9, 19); Galdus (21, ch. 9–10); Laeral (21, ch. 13, 16); Issaran (18, ch. 3–5, 8); Khelben (17, ch. 13, 16); Thay (16, ch. 2, 10, 12, 14); Malaug (13, ch. 1–3, 5, 7–8, 10, 16, 19); Aglarond (11, ch. 1–2, 5, 7, 9, 19); Zhentarim (11, ch. 3–5, 8, 16–17); Randal Morn (11, ch. 5–8, 10).
+
+**Chapitres** : 1. Chapitre premier Une longue journée · 2. Chapitre II Ce sorcier doit être éliminé · 3. Chapitre III Allons, en avant, faire ruisseler le sang ! · 4. Chapitre IV LA LUNE AUX LOUPS · 5. Chapitre V CHUTE DE FLAMMES · 6. Chapitre VI UN FEU DANS LA NUIT · 7. Chapitre VII CHAMPIGNONS ET RÉVÉLATIONS · 8. Chapitre VIII ÊTRE TÊTE DE FILE EN CE MONDE · 9. Chapitre IX UNE AUTRE JOURNÉE PASSÉE À SAUVER LES ROYAUMES · 10. Chapitre X PARLER AUX DIEUX · 11. Chapitre XI TOUTE LAME A DEUX TRANCHANTS · 12. Chapitre XII METTRE LES DÉMENTS EN ORDRE DE BATAILLE · 13. Chapitre XIII LES « INVITÉS » DE BLACKSTAFF · 14. Chapitre XIV DE LA VISITE AU CHÂTEAU · 15. Chapitre XV TUMULTES ET FRAYEURS · 16. Chapitre XVI L’INVITÉ SURPRISE NE SAIT PAS OÙ S’ASSEOIR · 17. kythorn · 18. Chapitre XVIII DES OMBRES SUR LES MURS DU CHÂTEAU · 19. Chapitre XIX UN ENDROIT PLUTÔT VASTE POUR RÔDER FURTIVEMENT · 20. Chapitre XX UNE ÉPÉE CONTRE LES OMBRES · 21. Chapitre XXI LE VOILE DES OMBRES, UN MERVEILLEUX LINCEUL.
+:::

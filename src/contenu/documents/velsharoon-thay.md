@@ -2,6 +2,8 @@
 titre: Velsharoon selon Thay
 sous-titre: « Le Parvenu de la Haute-Thay : chroniques de l'usurpateur Velsharoon »
 ordre: 13
+groupe: Alcatar, son dieu et ses serviteurs
+en-main: oui
 auteur: L'Inquisiteur-Scribe Vaelin de Thay, révisé et annoté sous la dictée du Zulkir Szass Tam
 periode: Rédigé après 1368 CV ; couvre la vie de Velsharoon jusqu'à son ascension
 provenance: Retranscription des parchemins des scriptoriums de la Tharch de la Nécromancie, à Eltabbar. Négociée par Nour et Roland à l'enclave thayenne, puis remise à Isidoro et Lucas à la Pinte sans Fond (aventure 4).

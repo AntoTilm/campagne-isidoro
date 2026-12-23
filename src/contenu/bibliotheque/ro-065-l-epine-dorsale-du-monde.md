@@ -100,3 +100,19 @@ Wulfgar retourne en secret à Luskan demander pardon à Arumn, à Josi et à Del
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Spine of the World* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Luskan, Auckney, Épine dorsale du Monde, Valbise (évoqué), Eauprofonde ; année non donnée dans le roman (vers 1369-1370 CV, hors du roman, à confirmer) ; d'une année à son printemps suivant.
+
+**L'histoire** : Wulfgar, revenu des Abysses, noie ses cauchemars dans l'alcool et travaille comme videur à Luskan, loin de ses anciens compagnons. Accusé à tort d'une tentative d'assassinat, puis banni, il devient bandit de grand chemin avec le voleur Morik. En parallèle, Méralda, fille de fermiers d'Auckney, doit épouser le jeune seigneur du lieu pour sauver sa mère malade. Drizzt n'apparaît que dans les réflexions qui ouvrent les parties : c'est le roman de la chute et du relèvement de Wulfgar.
+
+**Pour la campagne** : Lien faible : tout se passe dans le Nord, loin du Lac de Vapeur. Pas de liche, de phylactère, de Velsharoon, d'Ombre ni d'ennemi de la compagnie. Lathandre, Amaunator et Tymora ne jouent aucun rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Wulfgar (777, ch. 1–2, 4, 6, 8, 10, 12, 14–15, 17, 19–20, 22–27); Morik (570, ch. 1–2, 4, 6, 8, 10, 12, 14–15, 17, 19–20, 22–27); Méralda (487, ch. 3, 5, 7, 9, 11, 13, 16, 18, 20–27); Féringal (344, ch. 3, 5, 7, 9, 11, 13, 16, 18, 20–27); Jaka (193, ch. 3, 5, 7, 9, 11, 13, 16, 18, 20–21, 25, 27); Priscilla (187, ch. 3, 5, 7, 9, 11, 13, 16, 18, 20–22, 24–27); Deudermont (180, ch. 2, 4, 8, 10, 12, 14, 23, 27); Témigast (145, ch. 3, 5, 9, 13, 16, 18, 20–26); Luskan (125, ch. 1–6, 8, 10–25, 27); Robillard (120, ch. 2, 4, 8, 10, 12, 14); Arumn (83, ch. 2, 4, 6, 8, 10, 27); Josi (83, ch. 2, 4, 6, 8, 10, 27); Auckney (81, ch. 3, 5, 7, 9, 13, 16, 18, 20–26); Tori (76, ch. 3, 5, 7, 9, 11, 13, 16, 18, 21, 27); Jharkheld (69, ch. 10, 12, 14–15, 22); Dohni (55, ch. 3, 5, 7, 9, 11, 13, 20–21); Errtu (49, ch. 1–2, 4, 8, 10, 12, 14–15, 17, 22–23, 25–26); Auck (41, ch. 3, 5, 9, 11, 13, 16, 18, 20–21, 23–24, 26); Delly (40, ch. 2, 4, 6, 27); Catti-Brie (40, ch. 2, 4, 8, 12, 14–15, 17, 20, 23–25); Tia-nicknick (38, ch. 2, 4, 8, 10, 12, 14); Biaste (38, ch. 5, 9, 11, 13, 16, 20–21); Drizzt (34, ch. 2, 4, 8, 12, 15, 17, 19, 23–26); Valbise (33, ch. 2–3, 6, 15, 17, 19–20, 22–26); Jaka Sculi (31, ch. 3, 5, 7, 9, 11, 13, 16, 18, 20–21, 25–26); Liam (31, ch. 5, 13, 18, 20, 22, 24, 26); Dohni Ganderlay (30, ch. 3, 5, 7, 9, 11, 13, 25); Eauprofonde (28, ch. 2–3, 5, 11, 13–14, 16, 23, 27); Josi Petitemares (28, ch. 2, 4, 6, 8, 10, 14, 27); Bruenor (22, ch. 2, 7–8, 14–15, 17, 20, 23, 25).
+
+**Chapitres** : 1. Prologue · 2. À quai · 3. Sous le charme · 4. La goutte qui fait déborder le vase · 5. Comme une dame · 6. Dans de sales draps · 7. Altruisme · 8. Abandon d’un vieil ami · 9. Tendres sentiments · 10. Au plus mal · 11. Le passage · 12. Tous ensemble · 13. Pour le bien de la famille · 14. Le Carnaval du Prisonnier · 15. Semence dérobée · 16. Adieu fillette · 17. Un foyer · 18. Coercition · 19. Le cœur assez solide · 20. Coup de chance · 21. Dernier grand acte d’égoïsme · 22. Le fléau propre aux voleurs · 23. Le bon seigneur Brandebourg · 24. La justice de nouveau bafouée · 25. Pause hivernale · 26. Révélation · 27. Épilogue.
+:::

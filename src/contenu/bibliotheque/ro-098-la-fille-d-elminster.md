@@ -93,3 +93,19 @@ Elminster propose la solution : que Vangerdahast devienne lui-même le dragon ga
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elminster's Daughter* · Ed Greenwood · cycle : Elminster
+
+**Où et quand** : Cormyr, Eauprofonde, Valombre ; année des Dragons renégats, début du printemps ; 1373 CV (hors du roman, à confirmer).
+
+**L'histoire** : Narnra Shalace, voleuse solitaire d'Eauprofonde (Waterdeep), a le malheur de vouloir détrousser Elminster. Elle le suit à travers un portail jusqu'au Cormyr, où un enfant roi est menacé par une conjuration et où l'ancien magicien royal Vangerdahast veut mettre des dragons en réserve pour défendre le pays. Le roman mêle quête d'un père, intrigue de cour et guerre de magiciens, au début du printemps de l'année des Dragons renégats.
+
+**Pour la campagne** : Le lien géographique est faible : rien ne se passe autour du Lac de Vapeur, du Shaar ou d'Halruaa, qui n'apparaît que dans un souvenir de Caladnei. Il n'est pas question d'Alcatar, de Velsharoon ni de Baine comme force active.
+
+**Noms principaux** (nombre de mentions, chapitres) : Narnra (420, ch. 1–10, 13–22); Elminster (222, ch. 1–7, 9, 11, 13–14, 17–23); Caladnei (217, ch. 2–5, 7–11, 14–15, 17–22); Vangerdahast (149, ch. 2, 4–5, 9–11, 13–20, 22–23); Cormyr (146, ch. 1–6, 9–11, 13–23); Rhauligan (132, ch. 5–8, 10, 12–15, 17–20, 22–23); Surth (89, ch. 5–7, 15–16, 21–23); Bezrar (65, ch. 5–7, 10, 15–16, 21–23); Eauprofonde (64, ch. 1–5, 8–9, 12–14, 17, 19, 21–23); Mystra (64, ch. 1, 3–7, 9–11, 13–19, 21–22); Laspeera (63, ch. 2–3, 5, 8, 10, 13–18, 20, 22); Myrmeen (59, ch. 9, 11, 13, 15–16, 19–20, 22); Marsembre (51, ch. 2–3, 5–6, 8–10, 12–16, 18–23); Alusair (45, ch. 5, 8–11, 13, 15–16, 20–22); Ambrur (43, ch. 7–10, 12–13, 15, 18–19); Faerûn (42, ch. 1–2, 4–5, 7–12, 14, 17, 19–23); Joysil (34, ch. 7, 9–10, 12, 15–16, 18–19, 22); Starangh (32, ch. 7, 9–10, 13, 15–16, 18, 20, 22); Rauthur (31, ch. 13, 15–16, 18); Noirsorts (30, ch. 6–7, 9–10, 13, 15–16, 18–19, 22–23); Narnra Shalace (28, ch. 1, 3–8, 10, 12–15, 17–22); Nouméa (28, ch. 9–10, 12, 14, 22–23); Obarskyr (26, ch. 1–3, 9, 11, 14–15, 20–22); Suzail (25, ch. 1–2, 9, 13–16, 18–20, 22); Filfaeril (23, ch. 5, 9, 15, 20–22); Malakar Surth (22, ch. 5–7, 9–10, 15–16, 21–22); Glarasteer Rhauligan (21, ch. 5–8, 13–14, 18–19, 22–23); Simbule (20, ch. 4–7, 9, 20); Starmara (20, ch. 6–8); Durexter (20, ch. 6–8).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre 2 · 3. Chapitre 3 · 4. Chapitre 4 · 5. Chapitre 5 · 6. Chapitre 6 · 7. Chapitre 7 · 8. Chapitre 8 · 9. Chapitre 9 · 10. Chapitre 10 · 11. Chapitre 11 · 12. Chapitre 12 · 13. Chapitre 13 · 14. Chapitre 14 · 15. Chapitre 15 · 16. Chapitre 16 · 17. Chapitre 17 · 18. Chapitre 18 · 19. Chapitre 19 · 20. Chapitre 20 · 21. Chapitre 21 · 22. Chapitre 22 · 23. Épilogue.
+:::

@@ -108,3 +108,19 @@ Dans l'épilogue, les dieux reviennent dans les plans et le monde se calme. Minu
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Avatar Trilogy – Waterdeep, Book Three* · Troy Denning · cycle : Avatar
+
+**Où et quand** : Cormyr, Montagnes de Croc-Dragon, Haute Lande, route d'Eauprofonde, Eauprofonde, plaine de Fugue ; Année non donnée dans le roman ; début d'hiver, pendant le bannissement des dieux (hors du roman, à confirmer : 1358 CV, le Temps des Troubles).
+
+**L'histoire** : Le roman clôt la série Avatars. Ao a banni les dieux dans les Royaumes sous forme d'avatars mortels, parce que Myrkul et Baine ont volé les deux Tablettes du Destin. Minuit, Kelemvor et Adon veulent rendre ces tablettes avant que le monde ne sombre dans le chaos. Ils sont poursuivis par Cyric, par le dieu du meurtre Bhaal et par Myrkul, Seigneur des Morts. L'action va de l'est du Cormyr jusqu'à la grande bataille d'Eauprofonde, en plein hiver précoce.
+
+**Pour la campagne** : Lien moyen : le livre est un récit des dieux, pas une enquête sur les liches ni sur Alcatar. Il donne le fond du Temps des Troubles que les joueurs connaissent par leurs dieux.
+
+**Noms principaux** (nombre de mentions, chapitres) : Kelemvor (687, ch. 1–20); Adon (546, ch. 1–20); Cyric (448, ch. 1–12, 14–20); Myrkul (175, ch. 1–2, 10–12, 14–19); Bhaal (161, ch. 3–6, 8–12, 14, 16–18, 20); Elminster (124, ch. 1–2, 5, 11, 14–20); Dalzhel (122, ch. 3, 6–7, 9–11); Eauprofonde (88, ch. 1–4, 6–8, 10–12, 14–20); Deverell (72, ch. 5–11, 14); Zhentilars (46, ch. 2–10); Heaum (38, ch. 1, 3, 10–11, 13, 15, 17, 19–20); Haute-Corne (36, ch. 5–8, 11–12, 14); Fane (33, ch. 3, 6); Baine (31, ch. 1, 4–5, 7–8, 10–12, 17–20); Tantras (28, ch. 1–4, 6–8, 10–11, 18–20); Château Paldragon (28, ch. 10–12, 14, 16–17); Fri Aug (25, ch. 1–20); Mystra (24, ch. 1, 3, 6, 8, 10–12, 14–15, 17, 19–20); Rhaymon (23, ch. 15); Durnan (23, ch. 16–17); Sunie (21, ch. 1–2, 5, 8–9, 12, 15–16, 19); Kel (20, ch. 2, 4, 7, 10–12, 14, 17–18); Valombre (19, ch. 1–3, 5–8, 11, 15, 20); Gower (19, ch. 16); Sombrefort (18, ch. 6–9); Cormyr (17, ch. 1–6, 11, 14, 20); Soirétoile (15, ch. 3–8); Ylarell (14, ch. 16–17); Ogden (12, ch. 1–2); Bérengaria (12, ch. 4).
+
+**Chapitres** : 1. Prologue · 2. Visiteurs · 3. L’alarme · 4. Les chênes noirs · 5. Haute-Corne · 6. Soleil vert · 7. La plaine de la Cuve · 8. Arrivés au sommet · 9. Carrefour dangereux · 10. En mauvaise compagnie · 11. Le pont de Boreskyr · 12. Château Paldragon · 13. Glace noire · 14. Sombre éveil · 15. La plaine blanche · 16. La cité des Splendeurs · 17. Myrkul · 18. Cyric · 19. Ao parle · 20. Épilogue.
+:::

@@ -104,3 +104,19 @@ Guenhwyvar revient avec d'autres félins astraux, tue Amas et disperse les rats-
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Halfling's Gem* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Padhiver, Eauprofonde, côte des Épées, Porte de Baldur, Calimshan (Memnon, désert Calim, Portcalim), plan de Tartérus, Castelmithral ; année non donnée dans le roman (vers 1357 CV, hors du roman, à confirmer) ; de la fin d'un été à l'année suivante et au-delà.
+
+**L'histoire** : L'assassin Artémis Entreri a enlevé le halfelin Régis, ancien voleur, pour le livrer à son maître, le Pacha Amas de Portcalim. L'elfe noir Drizzt Do'Urden et le barbare Wulfgar se lancent à leur poursuite. Le nain Bruenor, que tous croient mort, et sa fille adoptive Catti-Brie les rejoignent en route. Le récit mêle course sur mer, traversée du désert, guilde infestée de rats-garous et passage par les plans, avant le retour vers le royaume perdu des nains.
+
+**Pour la campagne** : Lien faible : ni liche, ni phylactère, ni Velsharoon, ni Lathandre ou Amaunator, ni Netheril, ni Ménestrels nommés. Rien ne se passe autour du Lac de Vapeur.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (596, ch. 1–9, 11–29); Bruenor (448, ch. 1, 3, 5–9, 12–17, 19, 21–29); Wulfgar (440, ch. 2–9, 11–17, 19, 21–29); Entreri (285, ch. 2–3, 7–8, 10–11, 14–16, 18–24, 27–28); Catti-Brie (263, ch. 1, 3, 7–9, 12–19, 21–29); Régis (258, ch. 1–5, 7, 9–12, 14–29); Deudermont (126, ch. 5, 8, 11, 13–14, 16, 18–19, 28–29); Valle (119, ch. 10–11, 15, 18, 20, 23–28); Portcalim (92, ch. 2–3, 7–21, 23, 27–29); Rassiter (83, ch. 10, 15, 18–24, 27); Guenhwyvar (54, ch. 1, 3, 8, 18, 20, 22–29); Malchor (52, ch. 2, 4–5); Sali Dalib (52, ch. 16–17, 19); Pinochet (51, ch. 11, 13–16, 18, 20); Drizzt Do’Urden (45, ch. 1–9, 11–14, 17–19, 22–23, 25–29); Dondon (42, ch. 19–21); Castelmithral (41, ch. 1–3, 6–7, 9, 12, 14–18, 21, 23–24, 29); Artémis Entreri (39, ch. 1, 3–4, 7, 10–11, 14–15, 17–24, 27–28); Eauprofonde (37, ch. 2–3, 5, 7, 11–12, 15–16, 19, 28–29); Harkle (34, ch. 1–2, 12); Cercle de Taros (34, ch. 10, 23–27); Alustriel (33, ch. 9, 12–13); Porte de Baldur (30, ch. 7–8, 10–11, 13–15, 21–22, 27); Memnon (24, ch. 14, 16–19, 27); Khelben (23, ch. 5); Obéron (23, ch. 7–8, 10–11, 15, 18, 20); Agatha (22, ch. 2, 4–5); Harpell (21, ch. 1–2, 5, 9, 12, 29); Valbise (21, ch. 1–3, 7, 9, 11–12, 14, 19, 29); Bungo (21, ch. 5).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Épilogue · 9. Chapitre 7 · 10. Chapitre 8 · 11. Chapitre 9 · 12. Chapitre 10 · 13. Chapitre 11 · 14. Chapitre 12 · 15. Chapitre 13 · 16. Chapitre 14 · 17. Chapitre 15 · 18. Épilogue · 19. Chapitre 16 · 20. Chapitre 17 · 21. Chapitre 18 · 22. Chapitre 19 · 23. Chapitre 20 · 24. Chapitre 21 · 25. Chapitre 22 · 26. Chapitre 23 · 27. Chapitre 24 · 28. Chapitre 25 · 29. Épilogue.
+:::

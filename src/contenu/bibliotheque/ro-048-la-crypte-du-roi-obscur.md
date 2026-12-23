@@ -104,3 +104,19 @@ La crypte s'écroule. Ferret retient la chaîne des portes le temps que les autr
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Crypt of the Shadowking* · Mark Anthony · cycle : Les Ménestrels
+
+**Où et quand** : Iriaebor, fleuve Chionthar, Montagnes du Soleil Couchant, Berdusk, Elturel, Champs de la Mort ; année non donnée dans le roman ; après le Temps des Troubles, puisque Cyric y est dieu du meurtre (hors du roman, à confirmer).
+
+**L'histoire** : Après sept ans d'errance, le barde Caledan Caldorien revient à Iriaebor. La cité marchande est tombée sous la coupe de Ravendas, une Zhentilar qui a tué autrefois la femme qu'il aimait. Avec une jeune Ménestrelle et son ancienne confrérie, il cherche le moyen de l'arrêter avant qu'elle n'atteigne la crypte du Roi Obscur. La clé est un don de famille qu'il tenait pour un jeu : faire danser les ombres en musique.
+
+**Pour la campagne** : Lien faible. Ni le Lac de Vapeur, ni Lathandre, ni Alcatar ou Velsharoon n'apparaissent, et l'Ombre de Netheril n'est pas en cause. La « magie des ombres » est ici un don musical.
+
+**Noms principaux** (nombre de mentions, chapitres) : Caledan (834, ch. 2–23); Ravendas (231, ch. 3–23); Tyveris (177, ch. 7–23); Ferret (157, ch. 7–23); Morhion (140, ch. 7, 11–23); Estah (133, ch. 4, 7–9, 11–18, 20–23); Ménestrelle (84, ch. 3–18, 20–23); Cormik (80, ch. 4–8, 10, 13, 18–22); Iriaebor (76, ch. 1–18, 21, 23); Caldorien (66, ch. 3–14, 17–18, 20–21, 23); Kellen (54, ch. 7, 14, 18–19, 21–23); Cutter (48, ch. 2–9, 12–13, 19, 21); Zhentarim (43, ch. 3–9, 11–13, 15, 18–23); Zhentilars (40, ch. 3–10, 14–15, 18–23); Kera (32, ch. 7, 11, 14–15, 19–20, 22); Mista (30, ch. 2–4, 8, 11, 13, 15, 18, 23); Tembris (30, ch. 9–10); Talembar (26, ch. 11–12, 15–22); Kyana (26, ch. 20–21); Jolle (23, ch. 4, 7–8, 12–13, 18, 20, 23); Dario (23, ch. 5–6, 8); Talek Talembar (17, ch. 11–12, 14–15, 17–19, 22); Oghma (16, ch. 8, 10–11, 16–17, 20–21); Pog (14, ch. 4, 7, 9, 18); Sombregarde (14, ch. 10–11, 20, 23); Anja (13, ch. 3); Caledan Caldorien (12, ch. 3–5, 8–11, 17, 19, 23); Nog (12, ch. 4, 7, 9, 18); Mal’eb’dala (12, ch. 10–12, 14, 18); Cyric (11, ch. 8).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Épilogue.
+:::

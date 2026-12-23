@@ -107,3 +107,19 @@ La reine se relève guérie et le soleil revient. Alicia ne refuse pas définiti
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Prophet of Moonshae* · Douglas Niles · cycle : La terre des Druides
+
+**Où et quand** : Îles Sélénæ (Moonshae), Alaron, Callidyrr, Bellecime, Gnarhelm, Gwynneth, Griroc, Mer des Sélénæ ; année non donnée dans le roman, vingt ans après la guerre du Coureur des Ténèbres (vers 1365 CV, hors du roman, à confirmer).
+
+**L'histoire** : Depuis cinq ans, les Sélénæ subissent des tempêtes et des disettes, et la Déesse Mère passe pour morte. Les prêtres et les créatures de Talos profitent de cette faiblesse pour dresser le Ppeuple et les Nordiques les uns contre les autres. La princesse Alicia, fille du Haut Roi Tristan Kendrick, part régler une affaire de mine d'or et de Source de Lune, et se retrouve au cœur du retour de la déesse. Pendant ce temps, sa sœur cadette Deirdre cède à l'attrait de la magie et à un séducteur au service de Talos.
+
+**Pour la campagne** : Lien faible : tout se passe aux Sélénæ, loin du Lac de Vapeur. Ni Lathandre, ni Amaunator, ni les liches, ni les ennemis de la campagne n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Alicia (268, ch. 3, 5–21); Keane (203, ch. 3–22); Tavish (110, ch. 5–22); Deirdre (109, ch. 3–6, 9, 11, 14, 16–21); Brandon (101, ch. 7–8, 10–21); Hanrald (95, ch. 3, 6–7, 10–12, 14–21); Gwyeth (81, ch. 3, 6–7, 10–12, 14–20); Pierrenoire (74, ch. 2–12, 14–17, 20–21); Callidyrr (59, ch. 3–12, 14–17, 20–22); Danrak (50, ch. 12, 14–21); Talos (47, ch. 1–7, 9, 11–14, 16–21); Malawar (47, ch. 5, 9, 11, 14, 16–21); Gotha (43, ch. 1, 4, 6, 12, 17–19, 21); Newt (43, ch. 11–15, 18–21); Gnarhelm (38, ch. 5–8, 10–18, 22); Knaff (36, ch. 8, 10–13, 15, 17–19); Robyn (33, ch. 4–6, 8–9, 11, 16, 20–22); Sélénæ (29, ch. 2–6, 9–10, 13–14); Bellecime (25, ch. 3, 6–7, 9–10, 14–17, 21–22); Tristan (24, ch. 3–5, 9–11, 13, 15–16, 20); Wultha (22, ch. 8, 13–14, 18–19, 22); Kendrick (17, ch. 3–6, 8, 10–15, 22); Larth (17, ch. 5, 7, 12–13, 17–19); Alaron (14, ch. 2–3, 5–6, 8, 11–17, 19); Cymrych Hugh (12, ch. 3–4, 11–12, 17–19); Svenyird (12, ch. 7–8, 14–16); Currag (10, ch. 2–3, 7, 9, 17); Sythissal (10, ch. 3, 6, 17, 19); Tristan Kendrick (10, ch. 3–4, 6, 13, 16); Kaffa (10, ch. 5, 7, 9, 17).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Épilogue.
+:::

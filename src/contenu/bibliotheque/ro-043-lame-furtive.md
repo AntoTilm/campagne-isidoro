@@ -98,3 +98,19 @@ La tour disparaît avec les drows. Libérés de l'artefact, les compagnons parte
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Silent Blade* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Valbise, Côte des Épées, Luskan, Porte de Baldur, Portcalim ; année non donnée dans le roman (vers 1364 CV hors du roman, à confirmer).
+
+**L'histoire** : Wulfgar est revenu de six ans de tortures chez le démon Errtu, brisé et violent. Drizzt Do'Urden, Catti-Brie, Bruenor et Régis quittent le Valbise pour porter Crenshinibon, l'Éclat de cristal, au prêtre Cadderly, seul capable de le détruire. Au même moment, Artémis Entreri rentre à Portcalim et doit reconquérir sa place parmi les guildes. Le mercenaire drow Jarlaxle noue ces fils pour établir son commerce en surface.
+
+**Pour la campagne** : Lien faible : ni Lathandre, ni Amaunator, ni liche active, ni Lac de Vapeur. Les morts-vivants sont absents, et l'action se passe surtout loin de la région.
+
+**Noms principaux** (nombre de mentions, chapitres) : Entreri (420, ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21, 23–25); Wulfgar (407, ch. 1, 3, 5, 7–9, 11, 13, 15–21, 23–25); Drizzt (359, ch. 1–3, 5, 7–9, 11, 13, 16–17, 19, 21–25); Catti-Brie (214, ch. 1, 3, 5, 7–9, 13, 15–16, 19, 21–25); Jarlaxle (194, ch. 2, 4, 13–14, 17, 19–25); Régis (178, ch. 1–9, 11, 13, 16, 19, 22–25); Bruenor (175, ch. 1, 3, 5, 7–9, 11, 13, 16, 19, 21–25); Artémis Entreri (95, ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21, 23–25); Portcalim (86, ch. 2, 4, 6, 8, 10, 12–14, 17, 19–21, 23, 25); Valle (86, ch. 2, 4, 6, 10, 12, 14); Rai-guy (62, ch. 13–14, 17, 19–25); Kimmuriel (61, ch. 13–14, 17, 19–25); Dog Perry (55, ch. 2, 6, 8, 10); Basadoni (51, ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21–22, 25); Morik (50, ch. 15, 18, 20, 25); Guenhwyvar (48, ch. 1, 3, 5, 7–9, 14, 16, 19, 22, 24–25); Bodeau (48, ch. 2, 6, 8, 10, 14); Dondon (45, ch. 4, 10, 25); Cadderly (44, ch. 1, 5, 7, 9, 17, 19, 21–25); Luskan (44, ch. 3, 5, 9, 11, 13, 15–21, 25); Errtu (43, ch. 1, 3, 5, 7–8, 11, 13, 15, 17); Sharlotta (42, ch. 2, 4, 8, 10, 17, 21, 23); Dwahvel (42, ch. 4, 8, 10, 12, 14, 17, 25); Delly (42, ch. 15, 18, 20); Arumn (41, ch. 13, 15, 18, 20); Drizzt Do’Urden (40, ch. 1–3, 8, 11, 13–14, 16–17, 19, 21, 23–25); Valric (37, ch. 11, 13); Crenshinibon (34, ch. 1, 3, 5, 9, 16–17, 22–25); Menzoberranzan (34, ch. 1–2, 4, 8, 12–14, 17, 19, 21, 24–25); Valbise (33, ch. 1, 3, 5, 7–9, 11, 15–16, 19, 24).
+
+**Chapitres** : 1. Prologue · 2. Étranger chez soi · 3. Faire cavaler la bête · 4. Reflet malvenu · 5. Appel · 6. Remuer la boue · 7. Quitter le val · 8. Murs de varech · 9. Signaux involontaires · 10. Donner des gages de conduite · 11. Vengeance inattendue, au goût amer · 12. Le mage de guerre · 13. Trouver une niche · 14. Arme secrète · 15. Réputation · 16. L’appel de Crenshinibon · 17. Frères en esprit par la magie · 18. Exorcisme · 19. De diablotins et de prêtres, et d’une quête · 20. À propos de Wulfgar · 21. Appâter · 22. Blessure à point nommé · 23. Miséricorde salvatrice · 24. Ultime défi · 25. Épilogue.
+:::

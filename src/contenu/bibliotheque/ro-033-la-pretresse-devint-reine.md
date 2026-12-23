@@ -98,3 +98,19 @@ Les firbolgs obtiennent de s'établir sur Oman. Robyn renonce à la cour pour re
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Druid Queen* · Douglas Niles · cycle : La terre des Druides
+
+**Où et quand** : Îles Sélénæ (Corwell, Gwynneth, Vallée du Loch Myr, Valhiver, Oman), Porte de Baldur ; année non donnée dans le roman, en été, vingt ans après la guerre du Coureur des Ténèbres (vers 1365 CV, hors du roman, à confirmer).
+
+**L'histoire** : Le roman clôt la trilogie de la terre des druides. Deirdre Kendrick, qui porte en elle les éclats d'un miroir de Talos, devient l'instrument des « nouveaux dieux » contre la Déesse Mère. Pendant ce temps, des firbolgs affamés reprennent aux nains une hache sacrée et marchent vers le mont où dort leur demi-dieu, Grond Picfracas. Le Haut Roi Tristan, la reine druidesse Robyn, leur fille Alicia et le mage Keane doivent défendre le royaume et la famille.
+
+**Pour la campagne** : Le lien est faible : l'action se déroule dans les Sélénæ, loin du Lac de Vapeur. On n'y voit ni liches, ni morts-vivants, ni Lathandre ou Amaunator.
+
+**Noms principaux** (nombre de mentions, chapitres) : Tristan (226, ch. 2–17); Thurgol (146, ch. 2–17); Robyn (130, ch. 2–12, 14, 17); Alicia (130, ch. 2–12, 14–17); Keane (126, ch. 2–4, 6–12, 14–17); Deirdre (103, ch. 2–8, 10–17); Finellen (88, ch. 5–7, 9–17); Sélénæ (76, ch. 2–17); Baatlrap (60, ch. 2–8, 10–12, 15, 17); Newt (54, ch. 6–7, 9–13, 15–17); Brandon (49, ch. 3, 7–9, 12, 14–15, 17); Hanrald (49, ch. 5–7, 9, 11–17); Tavish (46, ch. 3, 7–10, 12, 14, 16–17); Brigit (45, ch. 5–7, 9, 11–17); Grond Picfracas (41, ch. 3–6, 8, 10, 13, 15–17); Garisa (40, ch. 3–6, 8–9, 11, 13–16); Codscove (29, ch. 6–15, 17); Vallée du Loch Myr (27, ch. 2–11, 14–15, 17); Corwell (24, ch. 3–4, 6–8, 10–12, 14–15); Hyath (23, ch. 3–7, 14–15, 17); Picglace (21, ch. 3–5, 7–11, 14–17); Talos (20, ch. 2–8, 10–12, 15–17); Knaff (20, ch. 7–9, 12, 14–15); Ranthal (19, ch. 2, 7–8, 12–13, 16–17); Oman (18, ch. 3–8, 11–12, 15, 17); Valhiver (17, ch. 5–11, 15, 17); Shallot (15, ch. 7–13, 15); Cambro (14, ch. 4–6, 9–11); Bakar (13, ch. 2); Picfracas (13, ch. 9, 13, 15–17).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI.
+:::

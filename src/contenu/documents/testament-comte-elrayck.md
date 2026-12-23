@@ -2,6 +2,7 @@
 titre: Le testament du comte Elrayck
 sous-titre: « Chroniques secrètes du Loup de la Minta »
 ordre: 1
+groupe: Les Bridgestone et la compagnie de Théodoric
 auteur: Elrayck Bridgestone, rôdeur de Tymora, comte de Bridgestone
 periode: 28 Marpenoth 1347 – 19 Uktar 1365 CV
 provenance: Registre relié en cuir de loup. Elrayck écrit qu'à sa mort il se téléporterait au Bois d'Épines avec Kismet.

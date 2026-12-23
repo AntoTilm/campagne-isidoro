@@ -87,3 +87,19 @@ Le roi explique enfin le vrai prix des factices. Ils puisent dans la terre et us
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Errand of Mercy* · Roger E. Moore · cycle : Double diamant
+
+**Où et quand** : Plein Est, Doegan, Eldrinpar, Montprofont ; année non donnée dans le roman (vers 1369 CV, hors du roman, à confirmer).
+
+**L'histoire** : Des héros d'Eau Profonde arrivent au Doegan, un empire lointain de Plein Est, à la recherche de dame Eidola, enlevée juste avant d'épouser le haut seigneur Piergeiron Paladinson. Menés par le paladin Miltiades de Phlan, ils sont accueillis par Ikavi Garkim, chancelier télépathe du mage-roi Aetheric III. Ils découvrent que la magie qui protège le pays est aussi ce qui le détruit. Le portail s'est refermé derrière eux : ils ne peuvent plus reculer.
+
+**Pour la campagne** : Le lien est faible. Plein Est est très loin du Lac de Vapeur, et ni les liches ni les ennemis de la campagne n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Garkim (176, ch. 2–8); Miltiades (83, ch. 4–8); Noph (50, ch. 3–8); Kern (45, ch. 3–8); Jacob (37, ch. 4–8); Ikavi (27, ch. 2–3); Trandon (24, ch. 4–8); Doegan (21, ch. 2, 4, 6–8); Eidola (18, ch. 4–8); Tyr (17, ch. 3–5, 7–8); Aetheric (12, ch. 2–7); Montprofont (11, ch. 2–6, 8); Ysdar (10, ch. 7–8); Miltiades de Phlan (8, ch. 3, 7–8); Sélénæ (8, ch. 4, 7); Ikavi Garkim (7, ch. 2–3, 7); Eldrinpar (7, ch. 2–7); Aleena (7, ch. 3–6); Edenvale (6, ch. 2, 4); Konigheim (6, ch. 4); Hetharn (5, ch. 2); Boarsvic (5, ch. 4, 7); Brand (5, ch. 4); Royaumes Impériaux du Doegan (4, ch. 3–4, 7); Tempus (4, ch. 4–5, 7).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII.
+:::

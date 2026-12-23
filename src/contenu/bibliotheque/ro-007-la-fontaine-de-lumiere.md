@@ -103,3 +103,19 @@ Tyranthraxus s'empare aussitôt de Cadorna, plonge dans la Fontaine, en absorbe 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Pool of Radiance* · James M. Ward et Jane Cooper Hong · cycle : Les héros de Phlan
+
+**Où et quand** : Phlan, Mer de Lune, fleuve Stojanow, île de l'Épine, Cormyr ; année non donnée dans le roman ; avant le Temps des Troubles, vers 1357 CV selon le canon publié ou vers 1340 CV d'après les durées des tomes II et III (hors du roman, à confirmer).
+
+**L'histoire** : Détruite par des dragons un demi-siècle plus tôt, Phlan n'a repris aux monstres qu'un quartier fortifié. La magicienne Shal Bal y vient venger son maître, le prêtre Tarl Desanea y apporte une relique de Tyr, et Ren de la Lame y noie le deuil de sa compagne. Un conseiller corrompu les envoie dans les ruines, mission après mission. Au bout du chemin les attendent le Seigneur des Ruines et la Fontaine de Lumière.
+
+**Pour la campagne** : Le lien est faible. Alcatar, Velsharoon, Lathandre, Amaunator et le Lac de Vapeur sont absents. La Mer de Lune reste une destination lointaine.
+
+**Noms principaux** (nombre de mentions, chapitres) : Ren (332, ch. 3–12); Shal (330, ch. 1, 4–13); Tarl (276, ch. 2, 4–13); Cadorna (107, ch. 4–12); Ranthor (82, ch. 1, 4–10, 12); Tyr (79, ch. 2, 4–12); Anton (57, ch. 2, 4–6, 9–12); Phlan (50, ch. 1–12); Yarash (37, ch. 10–12); Denlor (34, ch. 1, 4–7, 10, 12); Sontag (32, ch. 2, 8); Gensor (31, ch. 4, 7–10, 12); Soth (28, ch. 3–7, 9–10, 12); Marteau de Tyr (22, ch. 2, 6, 10–12); Sokol (20, ch. 4–8, 10–11); Tyranthraxus (20, ch. 5–6, 9, 12); Epine (14, ch. 4–7, 10–11); Salen (12, ch. 3, 9); Stojanow (9, ch. 2, 4–5, 10–11); Jensena (9, ch. 3, 9–10, 12); Valhingen (9, ch. 4, 10–12); Donal (8, ch. 2); Gwen (7, ch. 3, 9); Porphyrys Cadorna (7, ch. 4–7, 9, 11); Valjevo (7, ch. 6, 9–12); Tem (6, ch. 2, 4, 9); Porphyrys (5, ch. 4, 10–11); Shal Bal de Cormyr (4, ch. 1, 4, 7); Shal Bal (4, ch. 4–6, 12); Martinez (4, ch. 5–6).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Épilogue.
+:::

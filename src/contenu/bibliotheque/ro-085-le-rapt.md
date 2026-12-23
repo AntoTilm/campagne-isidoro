@@ -93,3 +93,19 @@ Restent sans réponse le commanditaire des guerriers, le but des doppelgängers 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Abduction* · J. Robert King · cycle : Double diamant
+
+**Où et quand** : Eauprofonde (Waterdeep) ; Du 17 au 18 eleint, « année de l'Obsédant » (année en CV non donnée dans le roman).
+
+**L'histoire** : Piergeiron Paladinson, seigneur d'Eauprofonde, va épouser la mystérieuse Eidola de Padhiver. De ce mariage dépend un grand accord commercial vers Kara-Tur, que beaucoup veulent faire échouer. En une seule soirée, plusieurs complots se croisent dans son palais. Un adolescent désœuvré, Noph Nesher, se révèle le seul à voir clair, mais la fiancée est tout de même enlevée.
+
+**Pour la campagne** : Le lien est faible : tout se passe à Eauprofonde, loin du Lac de Vapeur, sans morts-vivants ni dieux de la campagne.
+
+**Noms principaux** (nombre de mentions, chapitres) : Piergeiron (134, ch. 1–8); Eidola (70, ch. 1–8); Noph (68, ch. 2–8); Khelben (34, ch. 2, 4–8); Madieron (27, ch. 2–4); Rulathon (14, ch. 4–5); Shaleen (11, ch. 1, 4, 6, 8); Becil (11, ch. 4); Boarskyr (10, ch. 2, 4); Blackstaff (10, ch. 2, 4–6, 8); Bullard (10, ch. 4); Laskar (9, ch. 2, 4–5); Halcyon (8, ch. 2–4, 7); Sandrew (7, ch. 2, 4–6); Laskar Nesher (6, ch. 2–4); Kastonoph (6, ch. 2, 4, 8); Nesher (5, ch. 2–4); Kara-Tur (5, ch. 3–4, 8); Torril (4, ch. 1–3, 8).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier le péril, en ce palais · 3. Chapitre II MASCARADES · 4. Chapitre III ENTREVUE AVEC LES GARÇONS · 5. Chapitre IV CE QUI JADIS RELIAIT TOUT · 6. Chapitre V CEUX À QUI ON FAIT CONFIANCE · 7. Chapitre VI UNE PASSE D’ARMES À L’AVEUGLE · 8. Chapitre VII POUR LE PIRE.
+:::

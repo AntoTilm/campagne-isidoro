@@ -94,3 +94,19 @@ Le roi Yarin veut encore faire juger Concettina, Wulfgar et Ivan. Il est retrouv
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Hero* · R. A. Salvatore · cycle : Retour à Gauntlgrym
+
+**Où et quand** : Damarie (Helgabal, monts Galènes), Gontelgrime et Luskan, Menzoberranzan, Aglarond (Delthuntle), mer des Étoiles déchues ; 1486 à 1487 CV (du printemps 1486 à la fin de 1487).
+
+**L'histoire** : Revenu de Menzoberranzan, Drizzt Do'Urden ne sait plus distinguer le réel de l'illusion et menace ceux qu'il aime. Pendant que ses amis cherchent à le sauver, ses anciens compagnons Wulfgar et Régis sont mêlés au sort de Concettina, reine de Damarie menacée de mort faute d'héritier. Un collier vendu par des marchandes drows libère dans ce royaume Malcanthet, la reine des succubes. Les deux fils se rejoignent dans les galeries des monts Galènes, puis devant Lolth elle-même.
+
+**Pour la campagne** : Le lien est faible. Le roman ne touche ni le Lac de Vapeur, ni le Shaar, ni Halruaa. Ni Lathandre, ni Velsharoon, ni les ennemis des héros n'y jouent de rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (571, ch. 1, 4–7, 9, 13–14, 16–17, 19, 21, 23, 25–30); Régis (420, ch. 1–2, 4–5, 8, 10, 13–14, 17–18, 20, 22–29); Yvonnel (297, ch. 1, 6–7, 16, 19, 21, 23, 25–30); Wulfgar (271, ch. 1–2, 4–5, 7–8, 10, 13–14, 18–20, 22, 24–29); Entreri (195, ch. 4, 6–7, 13, 17, 19, 21, 23, 25–28); Jarlaxle (184, ch. 4–7, 9, 13–17, 19–21, 23, 26, 29–30); Pikel (169, ch. 3, 11, 20, 22, 24–29); Catti-Brie (155, ch. 1, 4–5, 7, 9, 13, 16–17, 19, 21, 23, 25, 28–29); Yarin (150, ch. 3, 10–12, 14–15, 18, 20, 22, 24–25, 28); Concettina (145, ch. 3, 10–11, 15, 18, 20, 22, 24–28); Bruenor (138, ch. 1–5, 7, 9, 13, 16, 19–20, 23, 25, 29); Kane (123, ch. 13–14, 17, 19, 21, 23, 25, 28–29); Ivan (122, ch. 3, 11, 15, 18, 20, 22, 24–25, 28–29); Donnola (106, ch. 1–2, 5, 8, 10, 14, 18, 20, 29); Lolth (106, ch. 1, 6–7, 9, 13, 15–17, 19–21, 23–25, 27–30); Malcanthet (94, ch. 15, 18, 20, 22, 24–29); Gromph (91, ch. 4, 6, 9, 16, 19, 21, 23, 25–29); Afafrenfere (90, ch. 1, 13–14, 17, 19, 21, 23, 25, 29); Kimmuriel (84, ch. 4, 6, 9, 13, 19, 21, 23, 25–26); Menzoberranzan (78, ch. 1, 4, 6–7, 9, 13–17, 19–23, 25–27, 29–30); Fans-dent (77, ch. 3, 12, 15, 24–26); Drizzt Do’Urden (59, ch. 1, 4–7, 9, 13–14, 17, 19, 21, 23–25, 28–29); Damarie (49, ch. 1, 3–4, 10–11, 14–15, 18–20, 23–25, 27–29); Charri (49, ch. 3, 15, 24–28); Artémis Entreri (46, ch. 4, 13–14, 17, 19, 21, 23, 25–29); Quenthel (45, ch. 6, 16, 19); Helgabal (44, ch. 3, 10–15, 20, 22–26, 28); Dahlia (37, ch. 1, 4, 6, 9, 13, 19, 21, 25, 28); Komtoddy (36, ch. 3, 12, 15, 24, 26–27); Mallabie (34, ch. 2).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Épilogue.
+:::

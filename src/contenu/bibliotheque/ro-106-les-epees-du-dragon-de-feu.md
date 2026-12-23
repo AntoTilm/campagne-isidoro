@@ -102,3 +102,19 @@ Le roi couvre le tumulte en le présentant comme un jeu. Vangerdahast proclame l
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Swords of Dragonfire* · Ed Greenwood · cycle : Les chevaliers de Myth Drannor
+
+**Où et quand** : Cormyr (Suzail, Arabel, Halfhap, forêt de Hullack), citadelle du Corbeau, Château-Zhentil ; année de l'Éperon, soit 1348 CV (chiffre hors du roman, à confirmer).
+
+**L'histoire** : Une jeune compagnie d'aventuriers sous charte royale doit quitter le Cormyr pour Valombre. Une princesse en fugue, des Zhentarim, des spectres voleurs de corps et une auberge piégée l'en empêchent. L'enjeu devient bientôt la survie de la famille royale, menacée pendant le grand bal donné pour une envoyée de Lunargent. L'histoire se passe en l'année de l'Éperon, sous le règne d'Azoun IV.
+
+**Pour la campagne** : Le lien est indirect : rien ne se passe autour du lac de Vapeur, dans le Shaar ou en Halruaa. Il n'y a ni liche, ni Velsharoon, ni Alcatar.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pennae (274, ch. 2–6, 8–31); Florin (255, ch. 2–7, 9–10, 12–13, 15–24, 26–31); Islif (156, ch. 2–6, 9–13, 15–25, 27–30); Vangerdahast (136, ch. 2–5, 7–12, 14, 17–31); Cormyr (119, ch. 2–10, 12–14, 16–21, 23, 25–31); Laspeera (118, ch. 2–4, 7, 9–13, 15–19, 29–30); Semoor (116, ch. 2–5, 9–10, 12–13, 15, 17–25, 27–31); Jhessail (104, ch. 2–6, 9–13, 15–21, 23–25, 27–31); Doust (88, ch. 3–6, 9–10, 12–13, 15–21, 23–25, 27–30); Alusair (70, ch. 3–7, 9–10, 31); Zhentarim (57, ch. 1, 6–7, 9–17, 19, 26); Myth Drannor (57, ch. 1–6, 8–10, 12–16, 19, 23–31); Halfhap (53, ch. 8–20, 29, 31); Arabel (51, ch. 2–12, 14–15, 26–27, 29, 31); Yellandre (44, ch. 8, 10–13, 16–18, 31); Manshoon (43, ch. 1, 7–10, 16–17, 19, 26); Azoun (41, ch. 2, 6–7, 9, 12–13, 18–20, 22, 24–25, 28–31); Eldroon (34, ch. 8, 11–13, 16–18); Couronnedargent (33, ch. 2–4, 8, 17–18, 22, 28–30); Sarhthor (30, ch. 6–7, 9, 16, 19, 26); Yassandra (28, ch. 3–4, 12–14, 18, 20–22, 26–27, 29); Filfaeril (27, ch. 2–4, 7, 9, 12–13, 19–20, 24–25, 29–31); Suzail (26, ch. 2–8, 10, 12, 17–21, 25, 27); Pommedépine (24, ch. 2, 7, 10–12, 18, 27–28, 30); Margaster (23, ch. 2–4, 7, 28–31); Argentnoir (23, ch. 20, 22–25, 27); Horaundoon (22, ch. 1, 7, 9–10, 13, 15–16); Lathalance (22, ch. 6–7, 9–11, 13, 15); Zhentilars (22, ch. 6, 10, 14–15, 17, 26, 31); Tarlgrael (22, ch. 24–25).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29 · 31. Épilogue.
+:::

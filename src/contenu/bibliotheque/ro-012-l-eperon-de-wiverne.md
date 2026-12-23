@@ -98,3 +98,19 @@ Dans la forteresse, Dorath accepte enfin son don, devient wiverne et sauve l'enf
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Wyvern's Spur* · Kate Novak et Jeff Grubb · cycle : La Pierre du trouveur
+
+**Où et quand** : Cormyr, Immersye, château de Rougepierre ; Année des Ombres, du 19 au 25 ches (1358 CV, hors du roman, à confirmer).
+
+**L'histoire** : L'éperon de wiverne, relique qui protège la lignée des d'Éperon de Wiverne (Wyvernspur), a disparu de la crypte familiale. Giogioni, dandy un peu moqué de la famille, part à sa recherche avec la halfeline Olive Samovar et la magicienne Féline. Tous trois se heurtent à Flattery, sorcier entouré de morts-vivants, qui a jadis tué le père du héros. L'histoire est une enquête familiale et comique, qui tourne à la guerre magique au printemps de l'année des Ombres.
+
+**Pour la campagne** : Le lien est faible. Le livre ne touche ni au Lac de Vapeur, ni à Lathandre, ni à Alcatar ou Velsharoon. Il n'y a pas de liche : le héros en évoque seulement l'idée pour provoquer son ennemi.
+
+**Noms principaux** (nombre de mentions, chapitres) : Giogi (434, ch. 1–2, 4–22); Olive (266, ch. 3, 5–10, 12–22); Flattery (164, ch. 7, 10, 12–22); Drone (114, ch. 1–2, 4, 6–22); Dorath (107, ch. 1–2, 4–13, 15–22); Steele (102, ch. 1–2, 6–10, 12–13, 15–17, 19–21); Thomas (88, ch. 1, 4–5, 7, 9, 11–15, 17–20, 22); Giogioni (68, ch. 1–2, 4–9, 11–14, 16, 18–22); Julia (59, ch. 2, 6, 9–10, 12, 15–17, 20–21); Sudacar (58, ch. 1, 3–7, 10–12, 15–16, 18, 20); Lleddew (49, ch. 1, 11–12, 14–20, 22); Frefford (46, ch. 1–2, 6, 9–10, 13, 15–20); Samovar (45, ch. 3–5, 10, 13–20, 22); Gaylyn (43, ch. 2, 6, 8–10, 15–17, 20); Cole (34, ch. 1, 6, 10–11, 18–19, 21); Immersye (33, ch. 1, 4–5, 7, 9, 11–13, 16, 18–20, 22); Séluné (26, ch. 1, 6, 9, 11–20); Freffie (22, ch. 6–10, 15, 20); Piaf (21, ch. 6–9, 14); Giogioni d’Éperon de Wiverne (20, ch. 1–4, 7, 10–11, 13, 15, 18, 20, 22); Pierre du Trouveur (13, ch. 4, 6–7, 15, 18–21); Rougepierre (12, ch. 1, 4, 9, 14, 17, 19–20, 22); Immer (12, ch. 1, 3–5, 11–12, 16); Trouveur (12, ch. 5, 12–13, 19, 22); Spot (12, ch. 9, 13, 17, 19); Azoun (11, ch. 1–4, 12, 15, 19); Paton (11, ch. 1, 6, 9, 11, 17, 19, 22); Olive Samovar (10, ch. 3, 10, 13, 15, 17–19, 21); Samtavan Sudacar (9, ch. 1, 4–5, 8, 10–11, 15–16); Port-Ponant (8, ch. 1–2, 4, 10–11).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII.
+:::

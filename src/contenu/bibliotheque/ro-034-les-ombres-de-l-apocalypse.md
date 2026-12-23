@@ -101,3 +101,19 @@ Manshoun lui-même apparaît et déclenche un brasier qui consume la force vital
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Shadows of Doom* · Ed Greenwood · cycle : La trilogie des ombres
+
+**Où et quand** : Val de la Dague (Haut Val), Valombre, Château-Zhentil, Terres Déchues (Magegarde), Flamme-Vide ; Veille du Temps des Troubles (année non donnée dans le roman ; 1358 CV hors du roman, à confirmer).
+
+**L'histoire** : À la veille de la chute des dieux, la déesse Mystra confie l'essentiel de son pouvoir à Elminster de Valombre. Il en perd tout accès à sa propre magie et devient très vulnérable. Escorté par la guerrière Sharantyr, puis par deux Ménestrels, Belkram et Itharr, il se lance dans le Haut Val de la Dague, occupé par le Zhentarim. Le roman mêle farce, bataille et deuil : il sert d'ouverture à la Trilogie des Ombres et au Temps des Troubles.
+
+**Pour la campagne** : Le lien est moyen : pas de Lathandre, d'Alcatar ni de Velsharoon, mais plusieurs ennemis habituels. Le Zhentarim et Manshoun (Château-Zhentil) servent de modèle pour un adversaire politique, avec soldats noirs, mages en conseil et espions partout.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (285, ch. 1–17, 19–24); Sharantyr (205, ch. 2–10, 12–24); Belkram (132, ch. 2–3, 5–7, 10–13, 15, 18, 20, 22–24); Itharr (110, ch. 2–3, 5–7, 10–13, 15, 18, 20, 22–24); Oragie (60, ch. 1–3, 5–7, 13, 17–18, 20, 22, 24); Caporage (60, ch. 4, 6–7, 9–10, 12–13, 16–20, 22); Manshoun (51, ch. 1, 4–5, 7–11, 16, 19–24); Longuelance (50, ch. 4, 6, 8–13, 16, 18–20, 22); Zhentilars (45, ch. 4–9, 11–20, 22); Mystra (44, ch. 1–6, 8–10, 14, 16–17, 20–24); Zhentarim (40, ch. 1, 4–5, 9–11, 13–14, 16, 18–24); Valiens (36, ch. 4, 8–9, 11–15, 17–22); Shar (35, ch. 4–6, 8, 10, 13–16, 18–22, 24); Lhaeo (29, ch. 1, 3, 6, 24); Irreph (25, ch. 12–14, 20–21); Angruin (23, ch. 4, 8–11, 13); Gedaern (23, ch. 15, 18, 20–22); Château-Zhentil (22, ch. 1–5, 8–9, 12, 16–18, 23); Valombre (22, ch. 1–5, 10, 14, 17, 19–20, 22–24); Heladar (22, ch. 8–10, 18–19); Daera (20, ch. 11, 13, 15, 19); Nordryn (19, ch. 4, 6–7, 9); Mulmar (19, ch. 8–9, 11–13, 17, 19–20); Xanther (19, ch. 9, 19–22); Nouméa (16, ch. 1, 23–24); Jhessail (15, ch. 1–2, 6, 24); Elminster de Valombre (15, ch. 2, 6, 10–12, 14–15, 19–22); Kalassyn (15, ch. 4–6, 9); Simbule (14, ch. 1–2, 6); Sembie (14, ch. 4, 8–11, 16, 21).
+
+**Chapitres** : 1. Chapitre premier brumes, étoiles et mages à genoux · 2. Chapitre II LE MYSTÈRE, LE DESTIN ET UN LONG VOYAGE · 3. Chapitre III DESTINÉ À NE PAS MARCHER SEUL · 4. Chapitre IV LE DESTIN EN PROMENADE · 5. Chapitre V ALARMES ET AVENTURE · 6. Chapitre VI LE FEU DANS LA NUIT · 7. Chapitre VII LA NUIT OÙ LA PAIX FUT ASSASSINÉE… ET APRÈS · 8. Chapitre VIII MYSTÉRIEUSES ATTAQUES ET INFÂMES OUTRAGES · 9. Chapitre IX À BAS LA TYRANNIE DES MAGES ! · 10. Chapitre X MALHEUR AU SORCIER ! · 11. Chapitre XI LA COURSE DES LOUPS · 12. Chapitre XII LE SANG COULE SUR LA PLACE DU MARCHÉ · 13. Chapitre XIII QUAND LES SORCIERS S’EN. VONT EN GUERRE · 14. Chapitre XIV LE DESTIN FRAPPE À LA PORTE DU HAUT CHÂTEAU · 15. Chapitre XV BRÈVE RECHERCHE DE LA MORT · 16. Chapitre XVI L’HUMOUR DE CAPORAGE · 17. Chapitre XVII ATTENTION AUX DAMES QUI MANIENT L’ACIER · 18. Chapitre XVIII OBÉISSANCE AVEUGLE AUX SORCIERS · 19. Chapitre XIX COMMENT LE HAUT VAL CHANGEA DE MAINS · 20. Chapitre XX LA FÊTE, LE FEU ET LA FUREUR · 21. Chapitre XXI LA MORT GUETTE DERRIÈRE LE PORTAIL-LICHE · 22. Chapitre XXII HYPOTHÉTIQUE MAGIE · 23. Chapitre XXIII JUSQU’À CE QUE LA MAGIE NOUS SÉPARE · 24. Chapitre XXIV LE VIDE, L’AMOUR ET LE DESTIN.
+:::

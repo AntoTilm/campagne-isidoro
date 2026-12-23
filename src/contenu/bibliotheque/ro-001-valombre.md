@@ -113,3 +113,19 @@ Dans le temple de Lathandre, Elminster fait réciter à Minuit des rites qu'elle
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Shadowdale (The Avatar Trilogy, 1)* · Scott Ciencin · cycle : Avatar
+
+**Où et quand** : Cormyr, Arabel, Tilverton, Valombre ; 1358 CV.
+
+**L'histoire** : Le début du Temps des Troubles : Ao chasse les dieux du ciel, qui errent sur Faerûn sous forme d'avatars depuis le vol des Tablettes du Destin. Une magicienne, Minuit, reçoit une part du pouvoir de Mystra, tuée par Heaum à l'Escalier Céleste. Avec Kelemvor, Cyric et Adon, elle traverse le Cormyr jusqu'à Valombre, que Baine et les Zhentilars de Château-Zhentil attaquent.
+
+**Pour la campagne** : Fort : la naissance des dieux actuels (Cyric, Kelemvor, la nouvelle Mystra) ; un temple de Lathandre à Valombre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Kelemvor (426, ch. 3–16); Minuit (306, ch. 2, 4–16); Cyric (306, ch. 3–16); Adon (198, ch. 3–16); Baine (196, ch. 1–2, 5–10, 12–16); Mystra (138, ch. 1–2, 4–12, 14–16); Valombre (100, ch. 8–16); Caitlan (71, ch. 3–9, 14); Thurbrand (52, ch. 4, 12–14); Elminster (51, ch. 2, 8–10, 14–16); Sunie (48, ch. 1, 3–11, 13–15); Heaum (40, ch. 1, 8–9, 12, 14–16); Château-Zhentil (37, ch. 2, 5–7, 9–15); Pontchevalier (36, ch. 3–6, 9–10, 13, 15–16); Marek (36, ch. 3–5, 7, 11, 13–15); Arabel (35, ch. 2–6, 10–11, 13–15); Noirépine (32, ch. 5–6, 9–10, 12–13); Zhentilars (32, ch. 15–16); Tymora (30, ch. 2–4, 6, 8, 10, 13–16); Château Kilgrave (28, ch. 5–11, 15–16); Tilverton (26, ch. 10–14); Myrkul (25, ch. 1, 5, 8–10, 12, 15–16); Trystemine (25, ch. 14–16); Hawksguard (24, ch. 14–16); Quicksal (21, ch. 7).
+
+**Chapitres** : 1. Prologue · 2. Éveils · 3. Appel · 4. Convergence · 5. La nature s'affole · 6. La promenade en arcades · 7. Nouvel achéron · 8. Mystra · 9. Pas toujours humain · 10. L'embuscade · 11. Tilverton · 12. La passe des ombres · 13. Le bois des araignées · 14. Valombre · 15. Rumeurs de guerre · 16. La bataille.
+:::

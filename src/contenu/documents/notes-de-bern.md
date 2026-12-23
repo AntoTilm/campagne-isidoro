@@ -2,6 +2,7 @@
 titre: Les notes de Bern sur l'opération Mintar
 sous-titre: « Information recueillie par Bern »
 ordre: 8
+groupe: Les Bridgestone et la compagnie de Théodoric
 auteur: Bern, roublard de la compagnie de Théodoric
 periode: Avant le 15 Tarsakh 1373 CV
 provenance: Page imprimée, photographiée le 23 août 2026. Seule la première page est disponible.

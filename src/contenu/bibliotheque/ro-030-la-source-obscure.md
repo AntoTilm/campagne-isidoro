@@ -106,3 +106,19 @@ Tristan et Robyn se réconcilient et se marient à Yule. La forteresse d'Allisyn
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Darkwell* · Douglas Niles · cycle : Sélénæ
+
+**Où et quand** : Îles Sélénæ (Gwynneth, royaume de Corwell, vallée du Loch Myr, Oman, Norland), Royaume-fée ; année non donnée dans le roman (un an après la guerre du Coureur des Ténèbres ; vers 1345-1346 CV, hors du roman, à confirmer).
+
+**L'histoire** : Tristan Kendrick vient d'être fait Haut Roi des Sélénæ, mais le dieu Bhaal s'est installé au cœur de l'île de Gwynneth. Avec la druidesse Robyn, qu'il aime et qu'il a blessée, et quelques compagnons, il marche sur la Source Obscure tandis qu'une armée d'hommes-poissons et de noyés ravage les côtes. L'enjeu dépasse le royaume : la Déesse Mère des îles est en train de mourir.
+
+**Pour la campagne** : Lien faible : ni le Lac de Vapeur, ni liches, ni phylactères, ni Lathandre, ni Ombre. Les Sélénæ sont très loin de la région de jeu.
+
+**Noms principaux** (nombre de mentions, chapitres) : Tristan (351, ch. 2–20); Robyn (277, ch. 2–21); Tavish (123, ch. 4–20); Bhaal (95, ch. 2–10, 13–20); Pawldo (91, ch. 3–20); Daryth (85, ch. 3–14, 16–17, 19–20); Hobarth (70, ch. 2–4, 7–11, 13, 15–17, 19–20); Canthus (68, ch. 3, 6, 8–20); Grunnarch (67, ch. 2–6, 8, 11, 15–21); Newt (51, ch. 3–4, 6, 8–21); Genna (49, ch. 2–5, 15, 17–20); Corwell (46, ch. 2–5, 8–9, 12–21); Randolph (46, ch. 4–5, 9, 12, 14, 16–20); Koll (44, ch. 9–14, 17, 19–20); Pontswain (39, ch. 3–5, 9, 12, 14, 16–19); Yazilliclick (37, ch. 3, 6, 8–20); Sélénae (36, ch. 1–5, 8–12, 14–17, 19–21); Gwen (29, ch. 9–14, 17, 20); Loch Myr (26, ch. 2–6, 8–10, 12–15, 17, 21); Chauntea (26, ch. 2, 10–12, 15, 17, 20–21); Brigit (25, ch. 16–17, 19–21); Yssalla (21, ch. 4, 7, 9–11, 13, 17, 19); Gwynneth (20, ch. 2–5, 8–11, 13, 16–18); Norland (19, ch. 3, 7–8, 11–12, 14–16, 18); Caer Corwell (17, ch. 3–4, 6–7, 9–10, 16–17, 19–21); Cymrych Hugh (17, ch. 3, 7, 10, 14, 16, 19–21); Yaz (17, ch. 3, 8, 11, 13, 15–16, 18–19); Kamerynn (16, ch. 5, 8–9, 12–13, 19–20); Shantu (15, ch. 4, 6–7, 10–11, 15–16, 19); Colleen (15, ch. 16–20).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Épilogue.
+:::

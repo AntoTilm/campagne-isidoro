@@ -100,3 +100,19 @@ Voyant le monstre près de mourir, Kiva vole à son secours : elle l'a elle-mêm
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Magehound* · Elaine Cunningham · cycle : Les conseillers et les rois
+
+**Où et quand** : Halruaa, Halarahh, Khaerbaal, Collège des Jordaini, Marais de Kilmaruu, Marais d'Akhlaur ; année non donnée dans le roman (du printemps à l'approche des pluies d'été).
+
+**L'histoire** : En Halruaa, royaume gouverné par les sorciers, les jordaini sont des conseillers choisis pour leur absence de magie et leur résistance aux sorts. Matteo, l'un des plus doués, voit son meilleur ami Andris abattu sur l'accusation d'une inquisitrice d'Azuth, Kiva, surnommée la Tueuse de Mages. Sa rencontre avec Tzigone, une jeune voleuse sans passé, lui fait découvrir ce que son ordre et son royaume cachent. Tout converge vers le Marais d'Akhlaur et le laraken, une créature qui boit la magie.
+
+**Pour la campagne** : Le lien est réel pour Halruaa, mais nul avec le Lac de Vapeur, Lathandre, Amaunator, Velsharoon, Alcatar ou le Zhentarim. Thay n'est que cité parmi les ennemis du royaume.
+
+**Noms principaux** (nombre de mentions, chapitres) : Matteo (506, ch. 2–3, 5–7, 9–15, 17–23); Tzigone (308, ch. 4–15, 17–23); Kiva (183, ch. 1–3, 5, 7, 9–11, 14–16, 18–23); Andris (145, ch. 2–3, 5, 7, 9–11, 16–17, 19–23); Procopio (113, ch. 2, 10, 12–15); Cassia (74, ch. 5, 12–15, 17–20, 23); Halruaa (60, ch. 1–5, 7, 10–16, 22–23); Mbatu (51, ch. 1, 3, 5–7, 9–11, 18, 21–23); Zalathorn (38, ch. 2, 4–5, 10–12, 14–15); Beatrix (38, ch. 5, 12–15, 23); Zilgorn (31, ch. 1); Basel (25, ch. 2, 10); Akhlaur (23, ch. 1, 11, 15–16, 19–21, 23); Frando (20, ch. 12–14); Mystra (19, ch. 1–5, 9, 12, 14, 16, 19, 21); Halarahh (19, ch. 2, 10, 12–14, 17, 23); Themo (18, ch. 3, 5, 9); Keturah (18, ch. 7, 11, 14–15, 20); Khaerbaal (16, ch. 3–7, 10, 19); Chalzaster (15, ch. 1); Vishna (15, ch. 3, 5, 10); Procopio Septus (14, ch. 2, 10, 12, 14, 19, 23); Dimidis (14, ch. 3, 10); Cyric (14, ch. 5–6, 10, 12, 19); Basel Indoulur (12, ch. 2, 10, 14, 23); Azuth (12, ch. 3, 7, 9, 14, 19, 22–23); Xavierlyn (11, ch. 12–14); Marais d’Akhlaur (10, ch. 1, 16, 19–20, 23); Serpent des Etoiles (10, ch. 2, 10, 12, 15); Iago (10, ch. 2, 11, 16).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII.
+:::

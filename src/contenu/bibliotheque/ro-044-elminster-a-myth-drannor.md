@@ -97,3 +97,19 @@ Pour tisser le mythal, une cinquantaine de volontés forment un cercle autour de
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elminster: The Making of a Mage* · Ed Greenwood · cycle : Elminster
+
+**Où et quand** : Cormanthor, forêt de Cormanthor, Athalantar, Elturel et rapides de Berdusk, Cormyr ; Année non donnée dans le roman (environ vingt-deux ans d'histoire de Cormanthor, jusqu'à la naissance du mythal de Myth Drannor).
+
+**L'histoire** : Elminster d'Athalantar, tout jeune mage et Élu de Mystra, reçoit de sa déesse l'ordre de se rendre à Cormanthor, le royaume des elfes, sans qu'on lui dise pourquoi. Il y arrive déguisé en elfe, rapporte la gemme d'une famille noble et devient, contre toute attente, citoyen du royaume. Le Couronnal Eltargrim veut ouvrir ses frontières aux autres peuples, et les grandes Maisons elfiques sont prêtes à le tuer pour l'en empêcher. Le livre s'achève avec la création du mythal, le bouclier magique qui fait de Cormanthor la cité de Myth Drannor. L'époque est très ancienne, bien avant le Temps des Troubles.
+
+**Pour la campagne** : Le lien est faible : le livre se passe loin de la rive nord du Lac de Vapeur, bien avant 1373 CV, et ne traite ni de Lathandre, ni de Velsharoon, ni d'Alcatar.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (365, ch. 2–14, 16–21); Couronnal (153, ch. 1, 4, 6–12, 14–21); Cormanthor (130, ch. 1–21); Srinshee (102, ch. 7–12, 14–18, 20–21); Mystra (70, ch. 2–10, 12–14, 16–19, 21); Starym (60, ch. 1, 4, 6, 8–9, 12, 14, 16, 20–21); Symrustar (49, ch. 9, 11–14, 16, 18, 21); Eltargrim (41, ch. 1, 7–8, 10–12, 14–15, 19–21); Mythanthar (37, ch. 11, 15–18, 20–21); Athalantar (30, ch. 2–5, 7, 10–12, 14, 17–19, 21); Earynspieir (28, ch. 6, 10–14); Ilimitar (24, ch. 10–11); Naeryndam (23, ch. 5–6, 12); Ithrythra (23, ch. 8, 21); Delmuth (21, ch. 9–10, 12); Amaranthae (20, ch. 9, 11–12); Nacacia (19, ch. 18–21); Iymbryl (18, ch. 3–7); Ornthalas (18, ch. 3–6, 12); Oluevaera (17, ch. 7, 10, 12, 16); Alastrarra (16, ch. 3–6, 8, 12); Namyriitha (16, ch. 5–6); Duilya (16, ch. 8, 15); Uldreiyn Starym (16, ch. 12, 21); Uldreiyn (15, ch. 12, 21); Élu de Mystra (14, ch. 2–7, 10–11, 21); Sylmae (14, ch. 8, 13, 16, 21); Galan (14, ch. 9–10, 13, 21); Ildilyntra (13, ch. 1, 12); Filaurel (13, ch. 5–6).
+
+**Chapitres** : 1. Prologue · 2. Pistes et sceptres sauvages · 3. Mort et joyaux · 4. Magie déchue et belle cité · 5. Le chasseur est encore de retour · 6. Pour invoquer le couronnal · 7. Le caveau des âges · 8. À chaque étang sa fête · 9. L’usage d’un humain… · 10. Duel de jour, festivites de nuit · 11. L’amour souvent s’egare · 12. Chasse a l’homme · 13. Le cerf aux abois · 14. À la dérive · 15. Colere a la cour · 16. Un mythal, peut-etre · 17. Des mages sous le masque · 18. Retour sur les chemins de l’apprentissage · 19. Dans la toile · 20. Grondements de colere a la cour · 21. Tornade de sorts a la cour.
+:::

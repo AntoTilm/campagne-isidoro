@@ -104,3 +104,19 @@ La Simbule incendie la demeure, au prix de la vie de deux servantes, puis part e
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Silverfall, Stories of the Seven Sisters* · Ed Greenwood
+
+**Où et quand** : Scornubel, Eau Profonde, Port au Crâne, Sylverymoon, Padhiver, Aglarond, Thay, Valombre ; Année du Gantelet et les mois qui suivent (1369 CV, hors du roman, à confirmer).
+
+**L'histoire** : À Scornubel, des elfes noirs prennent l'apparence d'humains et remplacent des maisons marchandes entières. Colombe Fauconnier enquête, puis passe le relais à ses sœurs, les Sept Sœurs aux cheveux d'argent, Élues de Mystra. Chaque récit fait avancer la même affaire d'un cran. Au bout de la piste se trouvent un réseau criminel, des Sorciers Rouges de Thay, des fidèles de Shar et Halaster Capenoire, dont la déesse de la Nuit s'est emparée de l'esprit.
+
+**Pour la campagne** : Lien géographique faible : rien ne se passe autour du Lac de Vapeur. Les thèmes en revanche servent : Thay, Zhentarim, Shar, Mystra, Ménestrels, Elminster et Khelben.
+
+**Noms principaux** (nombre de mentions, chapitres) : Qilué (129, ch. 2–5, 7, 9–10); Laérale (108, ch. 3–5, 7, 9); Alustriel (98, ch. 5–9); Labraster (83, ch. 4–8, 10); Oragie (59, ch. 8–10); Mirt (58, ch. 1–5, 10); Simbule (47, ch. 8–10); Auvrarn Labraster (36, ch. 4–8, 10); Élue de Mystra (34, ch. 1–3, 5–10); Scornubel (34, ch. 1–5, 7, 9–10); Mystra (30, ch. 1–10); Sylverymoon (28, ch. 5–7); Syluné (28, ch. 7–10); Thone (28, ch. 9–10); Meira (27, ch. 7); Oscalar (26, ch. 5–6); Sarltan (25, ch. 2); Taern (25, ch. 5–7); Thaltar (23, ch. 7–9); Namra (22, ch. 2–3); Mrilla (21, ch. 4–5); Eilistraee (20, ch. 2–4, 10); Muirtree (20, ch. 5–6); Shar (20, ch. 7–8, 10); Iylinvyx (18, ch. 2); Halaster (18, ch. 5, 10); Thay (18, ch. 7–10); Maervidal (18, ch. 9); Aglarond (17, ch. 8–9); Murpeth (17, ch. 9).
+
+**Chapitres** : 1. Partie 1/10 · 2. Partie 2/10 · 3. Partie 3/10 · 4. Partie 4/10 · 5. Partie 5/10 · 6. Partie 6/10 · 7. Partie 7/10 · 8. Partie 8/10 · 9. Partie 9/10 · 10. Partie 10/10.
+:::

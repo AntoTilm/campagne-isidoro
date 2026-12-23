@@ -89,3 +89,19 @@ Bran avoue qu’il est le père d’Arilyn et qu’il a été condamné à porte
 ::: hors-jeu
 Fiche de lecture rédigée d’après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elfshadow (The Harpers, 2)* · Elaine Cunningham · cycle : Arilyn et Danilo (1)
+
+**Où et quand** : Eau Profonde, Evereska, la Côte des Épées.
+
+**L'histoire** : Des Ménestrels sont assassinés un à un, et les soupçons se portent sur Arilyn Lamelune, demi-elfe porteuse d'une lame de lune. Danilo Thann, neveu de Khelben « Blackstaff » Arunsun, qui joue le dandy, l'accompagne. L'enquête mène à Kymil Nimesin et à un projet de portail des elfes.
+
+**Pour la campagne** : Moyen : les Ménestrels de l'intérieur ; lames de lune.
+
+**Noms principaux** (nombre de mentions, chapitres) : Arilyn (445, ch. 2–21); Danilo (360, ch. 5–21); Kymil (77, ch. 2, 6–7, 9, 14–15, 17–21); Khelben (72, ch. 5, 11–12, 16–21); Bran (48, ch. 12, 18–21); Elaith (44, ch. 9, 12–15, 19); Loene (40, ch. 10–13, 15); Eau Profonde (36, ch. 5–9, 12–17, 19, 21); Kymil Nimesin (34, ch. 2–3, 6–7, 9, 11, 14–15, 17–20); Portail des Elfes (31, ch. 15, 17, 19–21); Blackstaff (26, ch. 9–12, 17–19, 21); Evereska (25, ch. 2, 4–6, 10, 14, 17–21); Tueur de Ménestrels (23, ch. 4–10, 12–19); Danilo Thann (22, ch. 5–12, 17–18); Thann (22, ch. 6, 8–13, 17–18, 20–21); Z’beryl (20, ch. 2, 11–12, 14–16, 19–20); Elaith Craulnobur (20, ch. 9–10, 12–14, 16–18); Bran Skorlsun (19, ch. 9, 12, 17–21); Lamelune (18, ch. 3–5, 7–10, 12, 15, 17–19); Zhentilars (17, ch. 4, 6, 13–15, 18–19); Arilyn Lamelune (16, ch. 3, 6, 9–10, 12, 15, 17–19); Coril (16, ch. 15, 17); Nimesin (15, ch. 2, 6, 9, 14, 18–20); Graves (15, ch. 10–11, 13, 15); Jannaxil (15, ch. 13–14).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Épilogue.
+:::

@@ -103,3 +103,19 @@ Les ballades retrouvent leur forme, les monstres cessent leurs attaques. Calador
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elfsong (The Harpers)* · Elaine Cunningham · cycle : Arilyn et Danilo (2)
+
+**Où et quand** : Eau Profonde, la Haute Forêt.
+
+**L'histoire** : À Eau Profonde, un étrange chant elfique frappe les bardes de la ville. Danilo Thann mène l'enquête avec la naine Morgalla et l'elfe Wyn, sous l'œil de Khelben et de l'ambigu Elaith Craulnober, pendant que les Seigneurs de la cité s'inquiètent.
+
+**Pour la campagne** : Faible à moyen ; politique d'Eau Profonde, magie des bardes.
+
+**Noms principaux** (nombre de mentions, chapitres) : Danilo (282, ch. 2–3, 5–19); Elaith (125, ch. 4–19); Morgalla (97, ch. 3, 5–19); Wyn (93, ch. 1, 3, 5–11, 13–18); Khelben (89, ch. 2–3, 5–10, 12, 14–19); Vartain (76, ch. 3–15, 17, 19); Lucia (60, ch. 2–3, 5, 7–8, 10, 14–16, 18); Eau Profonde (58, ch. 2–19); Grenat (48, ch. 1, 5, 7–11, 14–15, 17, 19); Caladorn (39, ch. 2–3, 5, 10, 15–19); Hhune (38, ch. 5, 7, 9–10, 14–18); Thione (34, ch. 2–3, 5, 7–9, 14–19); Chevaliers du Bouclier (30, ch. 5, 9–10, 12–16, 18); Laérale (29, ch. 2–3, 6, 12, 14–15, 17, 19); Grimnosh (28, ch. 1–2, 7–12, 16–17); Tethyr (27, ch. 2–3, 5, 10, 15–18); Khelben Arunsun (24, ch. 2, 5–10, 13–17); Balindar (18, ch. 4, 6–11); Piergeiron (18, ch. 6, 10, 16–18); Elaith Craulnober (14, ch. 3–4, 6, 8, 12–13, 15–19); Sundabar (13, ch. 9–11); Halambar (12, ch. 3, 9, 11–12, 14); Festival du Solstice (12, ch. 7–12, 14, 16–17); Grimnoshtadrano (11, ch. 1–3, 5, 8, 10, 17); Sélénæ (11, ch. 2–3, 7–8, 10–11).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Épilogue.
+:::

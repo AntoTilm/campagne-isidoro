@@ -98,3 +98,19 @@ Algorind poursuit encore l'enfant dans la tour. Bronwyn retire les anneaux : la 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Thornhold* · Elaine Cunningham · cycle : Arilyn et Danilo (4)
+
+**Où et quand** : Garde-Épine, Eau Profonde, la Côte des Épées.
+
+**L'histoire** : Bronwyn, chasseuse de trésors liée aux Ménestrels, découvre sa famille : un père paladin de Tyr et un demi-frère, Dag Zoreth, prêtre de Cyric au service des Zhentarim. Ceux-ci s'emparent de la forteresse côtière de Garde-Épine.
+
+**Pour la campagne** : Moyen : paladins de Tyr, clergé de Cyric, méthodes des Zhentarim.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bronwyn (238, ch. 2–21); Dag (87, ch. 2–3, 5–10, 12–13, 16–17, 19–20); Ebenezer (68, ch. 4–9, 11–12, 14–20); Cara (65, ch. 12–16, 18–21); Samular (64, ch. 1–5, 7–10, 12–21); Malchior (63, ch. 2–6, 9–10, 12–13); Tyr (62, ch. 2–10, 12–16, 18–21); Algorind (58, ch. 4–5, 8, 10, 12–16, 18–21); Garde-Epine (56, ch. 3–10, 12, 14–15, 17–21); Danilo (53, ch. 3, 5–6, 9–10, 12–14, 16, 18–19, 21); Zhentarim (50, ch. 2–10, 12, 14, 19–21); Gareth (49, ch. 3–5, 7–8, 10, 12–15); Hronulf (48, ch. 3–5, 7–12, 15, 17–18, 20); Khelben (44, ch. 0, 3, 5–6, 9–10, 12, 14, 16, 18, 21); Cyric (42, ch. 2–8, 12–14, 16, 19–21); Zoreth (32, ch. 2–3, 5–9, 12–14, 16–17, 19–20); Dag Zoreth (31, ch. 2–3, 5–8, 10, 12–14, 16–20); Eau Profonde (28, ch. 3, 5–13, 15, 17, 19–20); Piergeiron (23, ch. 10, 13–15, 18, 21); Zhentilars (19, ch. 5–8, 10, 12, 19–21); Alice (18, ch. 3, 5–6, 9, 12, 14, 18); Summit Hall (15, ch. 4–5, 7, 9–10, 14–15, 17–18); Garde-Noire (13, ch. 2–3, 5, 8, 19); Laharin (13, ch. 4, 10, 15); Blackstaff (12, ch. 3, 5–6, 9, 14–18).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Épilogue.
+:::

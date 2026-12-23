@@ -98,3 +98,19 @@ Le doyen confie à Cadderly une quête d'un an : comprendre cette malédiction. 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Canticle* · R. A. Salvatore · cycle : La pentalogie du Clerc
+
+**Où et quand** : Monts-Flocons, Édifiante Bibliothèque, Château-Trinité, Grand Glacier ; Environ deux ans après le Temps des Troubles (année non donnée dans le roman ; 1361 CV hors du roman, à confirmer).
+
+**L'histoire** : Cadderly, vingt et un ans, est un prêtre de Dénéir plus savant et inventeur que dévot. Il vit à l'Édifiante Bibliothèque, un grand centre d'étude des Monts-Flocons. Une confrérie maléfique, installée à Château-Trinité, y répand la Malédiction du Chaos, une fumée qui pousse chacun à obéir à ses désirs jusqu'à la folie. Avec la moine Danica, les nains Ivan et Pikel et le druide Newander, Cadderly doit refermer la bouteille avant que la maison ne s'effondre.
+
+**Pour la campagne** : Lien faible : ni les lieux, ni les dieux, ni les ennemis de la campagne n'apparaissent. Pas de liche, pas de phylactère. Restent les morts-vivants, la nécromancie et le portrait d'un prêtre cloîtré.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (476, ch. 2, 4–5, 7, 9–27); Barjin (235, ch. 3, 5–11, 13–15, 17–20, 22–27); Danica (227, ch. 2, 4, 7, 11–18, 20, 22–27); Ivan (199, ch. 5, 7, 9, 12–17, 19, 21, 23–24, 26–27); Newander (144, ch. 2, 8, 12–16, 18, 20, 22–27); Pikel (136, ch. 5, 7, 9, 12–17, 19, 21–27); Druzil (113, ch. 1, 3, 5–7, 13–15, 17, 19–20, 22–23, 25–26); Aballister (95, ch. 1, 3, 5–7, 11, 13–15, 17, 22–23, 26); Rufo (60, ch. 2, 7, 9–13, 16, 18, 25–26); Percival (43, ch. 2, 8, 12–13, 15–16, 18, 20, 22–23, 26); Avery (43, ch. 2, 4, 7, 9, 11–16, 18, 26); Talona (41, ch. 1, 3, 5–7, 10, 13, 23, 25–27); Mullivy (36, ch. 7–8, 12, 14–15, 17–18, 20, 23–25); Arcite (28, ch. 2, 8, 12–13, 15, 22, 24, 26); Ragnor (27, ch. 3, 5–7, 26); Cléo (20, ch. 2, 8, 13, 15, 22, 24, 26); Kierkan Rufo (18, ch. 2, 5, 9, 11–13, 16, 18, 23, 25–26); Thobicus (16, ch. 2, 9, 12–13, 15, 26); Château-Trinité (15, ch. 3, 5–6, 11, 13, 25–26); Dénéir (14, ch. 2, 4–5, 10–12, 15, 26); Haverly (14, ch. 3, 11); Khalif (14, ch. 6, 8, 17, 20–22, 25); Tuanta Quiro Miancay (11, ch. 3, 6–7, 10, 23, 25); Silvanus (10, ch. 2, 8, 22, 24, 26); Dorigène (10, ch. 3, 6–7, 13–14); Pénélope (9, ch. 5, 9); Chanteclair (9, ch. 5, 12–13); Histra (8, ch. 2, 12, 14, 16); Grand Maître Penpahg d’Ahn (8, ch. 4, 7, 12, 20, 22); Oghma (7, ch. 2, 4–5, 12, 15).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV · 26. Chapitre XXV · 27. Épilogue.
+:::

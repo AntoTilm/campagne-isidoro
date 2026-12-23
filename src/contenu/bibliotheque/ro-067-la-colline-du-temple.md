@@ -102,3 +102,19 @@ Environ deux mois plus tard, Corin et Lhasha ont refondé les Boucliers Blancs. 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Temple Hill* · Drew Karpyshyn · cycle : La séquence des cités
+
+**Où et quand** : Elversult, Côte du Dragon, souterrains d'Elversult ; 1370 CV (prologue), puis 1372 CV, à partir du mois d'alturiak.
+
+**L'histoire** : Corin, ancien mercenaire, a perdu une main, ses compagnons et sa réputation dans une embuscade. Deux ans plus tard, en 1372 CV, il devient le garde du corps de Lhasha, une voleuse demi-elfe menacée par la guilde locale. Un cambriolage truqué les jette au milieu d'une guerre secrète entre le Culte du Dragon et un mystérieux Xiliath. C'est un récit urbain, avec au cœur la vengeance et la reconstruction d'un homme.
+
+**Pour la campagne** : Le lien est faible. L'histoire reste à Elversult, loin du Lac de Vapeur, et ne touche ni Alcatar, ni Velsharoon, ni les Sombrespoir.
+
+**Noms principaux** (nombre de mentions, chapitres) : Corin (660, ch. 1, 3–13, 15–17, 19–29); Lhasha (366, ch. 2–13, 15–17, 19–29); Fendel (200, ch. 2–10, 12–13, 19–29); Azlar (101, ch. 6, 14, 17–20, 23–26, 28); Fhazail (95, ch. 1, 6, 14–20, 24); Graal (89, ch. 1, 6, 14, 16, 18–19, 23–25, 27); Xiliath (86, ch. 6, 14, 18–26, 28); Elversult (56, ch. 1–7, 9–10, 13, 15–20, 22, 24–29); Yanseldara (20, ch. 2–4, 6, 10, 13–14, 20, 25); Igland (18, ch. 1, 6, 15–16, 27); Lathandre (18, ch. 4, 6, 10, 15, 19, 28); Vaerana (11, ch. 6, 20, 25, 28); Cormyr (8, ch. 9, 13, 15–16); Herbie (7, ch. 7–8); Gareth (6, ch. 2–3); Tebia (5, ch. 5); Vaerana Hawklyn (5, ch. 6, 19, 28–29); Kayla (4, ch. 2); Waukeen (4, ch. 4, 28); Forgeur de Merveilles (4, ch. 4, 9, 20, 25); Olear (4, ch. 5).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Chapitre XXIV · 25. Chapitre XXV · 26. Chapitre XXVI · 27. Chapitre XXVII · 28. Chapitre XXVIII · 29. Chapitre XXIX.
+:::

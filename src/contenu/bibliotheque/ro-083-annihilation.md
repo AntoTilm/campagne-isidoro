@@ -100,3 +100,19 @@ Lolth revient. Ses fidèles retrouvent leurs sorts. Quenthel entend un appel à 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Annihilation (War of the Spider Queen, 5)* · Philip Athans · cycle : La guerre de la Reine Araignée
+
+**Où et quand** : Les Abysses, Menzoberranzan.
+
+**L'histoire** : L'expédition s'enfonce dans les Abysses vers Lloth, tandis qu'à Menzoberranzan Gromph Baenre affronte la liche Dyrr. Les rivalités internes du groupe éclatent.
+
+**Pour la campagne** : Moyen : combat d'archimage contre une liche, phylactère et Abysses.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pharaun (248, ch. 2–6, 8–13, 15, 17–18, 21–27); Gromph (239, ch. 1, 3, 6–7, 11, 14, 17, 19, 22–24, 26–27); Danifae (228, ch. 3–5, 7–11, 13, 15–27); Quenthel (175, ch. 2–5, 9–13, 15–19, 21–27); Ryld (168, ch. 2–4, 9–10, 13, 15–20, 24); Halisstra (163, ch. 2–4, 8–10, 13, 15–16, 18–19, 21–22, 24–25); Jeggred (140, ch. 2–3, 5, 8–10, 12–13, 15–27); Valas (110, ch. 3–5, 7, 10–11, 13, 15, 18, 21–27); Lolth (109, ch. 1–4, 6–11, 13, 15–19, 21–27); Dyrr (98, ch. 1, 6–7, 11, 14, 17, 19, 22–24, 26–27); Menzoberranzan (97, ch. 1–4, 6–8, 11, 14–15, 17–27); Nimor (80, ch. 4, 6–7, 11, 19, 22–24, 27); Sorcere (77, ch. 1, 3, 5–6, 8–15, 18, 21–27); Abysses (69, ch. 2–3, 6, 8, 10, 12–16, 18, 21–27); Aliisza (65, ch. 6, 8–9, 12, 15, 17–18, 21–23); Nauzhror (47, ch. 11, 14, 17, 19, 22, 24, 26–27); Raashub (38, ch. 2–3, 9–10, 12–13); Triel (32, ch. 1, 3, 6, 26); Féliane (32, ch. 2, 4, 22, 24–25); Prath (25, ch. 1, 11, 14, 19, 22, 24, 27); Uluyara (24, ch. 2, 22, 24–25); Baenre (23, ch. 1, 4, 6–7, 10–12, 14, 17, 22, 24, 26); Reine Araignée (23, ch. 3–4, 6–8, 10, 15, 18–19, 23–27); Dietr (20, ch. 17); Bregan (18, ch. 3–7, 13, 21, 23, 25–26).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre 2 · 3. Chapitre 3 · 4. Chapitre 4 · 5. Chapitre 5 · 6. Chapitre 6 · 7. Chapitre 7 · 8. Chapitre 8 · 9. Chapitre 9 · 10. Chapitre 10 · 11. Chapitre 11 · 12. Chapitre 12 · 13. Chapitre 13 · 14. Chapitre 14 · 15. Chapitre 15 · 16. Chapitre 16 · 17. Chapitre 17 · 18. Chapitre 18 · 19. Chapitre 19 · 20. Chapitre 20 · 21. Chapitre 21 · 22. Chapitre 22 · 23. Chapitre 23 · 24. Chapitre 24 · 25. Chapitre 25 · 26. Chapitre 26 · 27. Chapitre 27 · 28. Chapitre premier · 29. Chapitre 2 · 30. Chapitre 3 · 31. Chapitre 4 · 32. Chapitre 5 · 33. Chapitre 6 · 34. Chapitre 7 · 35. Chapitre 8 · 36. Chapitre 9 · 37. Chapitre 10 · 38. Chapitre 11 · 39. Chapitre 12 · 40. Chapitre 13 · 41. Chapitre 14 · 42. Chapitre 15 · 43. Chapitre 16 · 44. Chapitre 17 · 45. Chapitre 18 · 46. Chapitre 19 · 47. Chapitre 20 · 48. Chapitre 21 · 49. Chapitre 22 · 50. Chapitre 23 · 51. Chapitre 24 · 52. Chapitre 25 · 53. Chapitre 26 · 54. Chapitre 27.
+:::

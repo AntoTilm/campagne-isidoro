@@ -95,3 +95,19 @@ Les cinq survivants, dont le moine Afafrenfere, rallié de force, gagnent la sal
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Charon's Claw* · R. A. Salvatore · cycle : Padhiver
+
+**Où et quand** : Padhiver, bois de Padhiver, Gontelgrime, Menzoberranzan, Gisombre ; 1463 CV, Année du Héros Ressuscité, à la fin de l'automne.
+
+**L'histoire** : Troisième volet des aventures de Drizzt autour de Padhiver, le roman se déroule en 1463 CV, dans un monde bouleversé par le fléau magique. Le drow, Dahlia et Artémis Entreri veulent abattre Herzgo Alegni, seigneur de guerre tieffelin au service de l'empire de Nétheril. Alegni détient la Griffe de Charon, une épée douée de volonté qui tient Entreri en esclavage. En parallèle, une expédition drow de la Maison Xorlarrin investit Gontelgrime pour y fonder une cité.
+
+**Pour la campagne** : Lien faible : l'époque est trop tardive et la côte des Épées est loin du Lac de Vapeur. Alcatar, Velsharoon, les Sombrespoir et le Zhentarim n'apparaissent pas.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (729, ch. 2, 5, 7, 9, 11–13, 15, 17, 19–22, 24–28); Dahlia (608, ch. 1–3, 5, 7–9, 11–15, 17, 19–22, 24–27); Entreri (545, ch. 1–2, 5, 7, 9, 11–13, 15, 17, 19–22, 24–27); Ravel (335, ch. 1, 4, 6, 10, 14, 16, 18, 22–23, 27–28); Alegni (324, ch. 1–3, 5, 7–9, 11–15, 17, 19–22, 24–27); Tiago (208, ch. 1, 4, 6, 10, 14, 16, 18, 21–23, 27–28); Effron (203, ch. 2–3, 5, 8–9, 11–12, 14–15, 17, 19, 21–22, 24–27); Berellip (173, ch. 1, 4, 6, 10, 14, 16, 18, 21–23, 27–28); Brack’thal (161, ch. 1, 4, 6, 10, 16, 18, 22–23, 27–28); Herzgo Alegni (144, ch. 1–3, 5, 7–9, 11–15, 17, 19–22, 24–27); Arunika (133, ch. 3, 8–9, 11–13, 15, 17, 28); Jearth (131, ch. 1, 4, 6, 10, 16, 18, 21–23, 28); Padhiver (115, ch. 1–3, 5, 7–9, 11–15, 17, 19, 26, 28); Artémis Entreri (110, ch. 1–2, 5, 7, 9, 11–15, 17, 19, 21–22, 24–27); Ambregris (90, ch. 2, 5, 12–13, 17, 19, 22, 24–27); Gol’fanin (69, ch. 1, 4, 10, 14, 16, 18, 22–23, 27–28); Draygo Quick (69, ch. 2–3, 8, 12, 14–15, 17, 19, 25, 27); Menzoberranzan (67, ch. 1–2, 4, 6–7, 9–10, 13–14, 16, 18–19, 21–24, 28); Guenhwyvar (64, ch. 5, 7, 9, 11–13, 15, 17, 20, 24); Gontelgrime (63, ch. 1–2, 4, 6–7, 10, 13–23, 27–28); Saribel (61, ch. 1, 4, 6, 10, 16, 18, 22–23, 28); Barrabus (60, ch. 2–3, 5, 8–9, 11–15, 17, 19, 21, 24–25); Xorlarrin (57, ch. 1, 4, 6, 10, 14, 16, 18, 22–23, 27–28); Griffe de Charon (57, ch. 5, 7–9, 11–15, 17, 19, 21, 24, 26–28); Jermander (55, ch. 2–3, 5, 8); Glorfathel (54, ch. 8, 11–12, 17, 19, 22, 24–25, 27); Baenre (51, ch. 1, 4, 6, 10, 14, 18, 21–23, 27–28); Anthus (50, ch. 3, 8–9, 11–12); Afafrenfere (48, ch. 2, 5, 17, 19, 22, 24–27); Maison Xorlarrin (46, ch. 1, 4, 6, 10, 14, 16, 18, 21–23).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Épilogue.
+:::

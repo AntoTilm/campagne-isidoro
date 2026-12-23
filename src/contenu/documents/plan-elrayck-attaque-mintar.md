@@ -2,6 +2,7 @@
 titre: Le plan d'Elrayck pour l'attaque de Mintar
 sous-titre: « Les directives de Mintar — le plan commando d'Elrayck »
 ordre: 2
+groupe: Les Bridgestone et la compagnie de Théodoric
 auteur: Elrayck Bridgestone, annoté à l'encre rouge
 periode: Conçu en 1365 CV, avertissements mis à jour avant 1373 CV
 provenance: Parchemin de plans tactiques ; le commando de Théodoric s'en est servi pour l'assaut du 15 Tarsakh 1373.

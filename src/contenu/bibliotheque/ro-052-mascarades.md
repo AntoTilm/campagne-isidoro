@@ -98,3 +98,19 @@ Victor s'échappe et force Chardon à ouvrir le portail. Le demi-plan, pavé d'o
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Masquerades* · Kate Novak et Jeff Grubb · cycle : Les Ménestrels
+
+**Où et quand** : Port-Ponant (Westgate), Côte de la Mer Intérieure ; année non donnée dans le roman ; vers 1368 CV d'après ses repères et le canon (hors du roman, à confirmer).
+
+**L'histoire** : Alias, guerrière née de la magie, et Chair-à-dragon, paladin saurial, ne venaient à Port-Ponant que pour échanger un bâton magique. Un incendie criminel les jette dans la guerre contre les Masques de la Nuit, qui rançonnent la ville depuis une quinzaine d'années. Le croamarkh, chef élu des marchands, engage Alias pour abattre Anonyme, le maître masqué de la guilde. C'est une enquête urbaine, faite de complots, d'illusions et de faux visages, avec un trésor royal au bout.
+
+**Pour la campagne** : Le lien est faible : l'action reste à Port-Ponant, loin du Lac de Vapeur. Aucune liche agissante, ni phylactère, ni culte de Velsharoon.
+
+**Noms principaux** (nombre de mentions, chapitres) : Victor (342, ch. 5–8, 10–25); Chair-à-dragon (270, ch. 1–20, 23–25); Olive (253, ch. 6, 9, 11–25); Jamal (159, ch. 1–14, 16–20, 22–25); Mintassan (110, ch. 1, 3–5, 7–11, 13–14, 16, 18–20, 23–25); Durgar (100, ch. 7–12, 14–20, 23–25); Port-Ponant (75, ch. 1–18, 20–25); Kimbel (75, ch. 5–6, 9–10, 12, 16–25); Melman (58, ch. 11–12, 14–17, 19, 23); Verovan (48, ch. 6, 10, 12, 15–16, 20, 22–25); Cœurhiver (41, ch. 20–23); Nettel (30, ch. 4–6, 9, 12, 17–18, 20–21, 24–25); Victor Dhostar (26, ch. 5–8, 11, 13, 15, 17–25); Kel (24, ch. 11, 13, 16, 20, 22, 25); Trouveur (19, ch. 1–3, 6, 8, 11, 13–14, 16–18, 25); Cassana (17, ch. 3, 11, 13–14); Luer Dhostar (17, ch. 5, 7, 10–12, 16–17, 19); Samovar (16, ch. 3, 6, 12, 15, 20, 22–23, 25); Luer (15, ch. 7, 10, 12–13, 16–17, 19); Petitou (14, ch. 8–9); Mercy (12, ch. 5, 8, 12, 17, 20, 25); Edna (12, ch. 8); Grypht (11, ch. 1, 3, 5, 13); Urdo (11, ch. 3, 5, 7, 10, 12, 20); Rodney (10, ch. 7, 10); Timmy (10, ch. 8–9); Haztor Urdo (10, ch. 10, 12, 18); Olive Samovar (9, ch. 5, 9, 11, 17, 20–22, 25); Gleason (9, ch. 11–13, 16, 22); Vhammos (8, ch. 4, 20, 22, 24–25).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Chapitre XXIV · 25. Chapitre XXV.
+:::

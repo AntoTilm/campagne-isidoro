@@ -2,6 +2,8 @@
 titre: Les carnets de Mirel
 sous-titre: « Les carnets de cuir noir de Mirel d'Alvarin »
 ordre: 11
+groupe: Alcatar, son dieu et ses serviteurs
+en-main: oui
 auteur: Mirel d'Alvarin, nécromancien de la Sombre Académie de Lunargent, tué par Isidoro et Lucas rue des Tanneurs
 periode: 14 Flamerule 1366 – 20 Ches 1373 CV
 provenance: « Retrouvé dans la cave du 6, rue des Tanneurs, Saelmur, au milieu des décombres et des cendres de l'atelier. » Isidoro en connaissait déjà l'essentiel par les notes de Mirel lues au début de l'aventure 4 ; le MJ en a donné le texte intégral après la séance.

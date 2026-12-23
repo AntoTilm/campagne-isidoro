@@ -102,3 +102,19 @@ La bataille contre le Mulhorand se gagne à coups de prodiges : une armée de ch
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Floodgate* · Elaine Cunningham · cycle : Les conseillers et les rois
+
+**Où et quand** : Halruaa (Halarahh, le Nath, Jungles de Mhair, Marais d'Akhlaur), plan élémentaire de l'Eau, frontière mulhorandie ; Année non donnée dans le roman (un été, quelques lunes après la victoire sur le laraken).
+
+**L'histoire** : L'elfe Kiva, ancienne Tueuse de Mages, s'est échappée et poursuit une vengeance vieille de deux siècles contre Akhlaur et contre tout l'ordre d'Halruaa. Matteo, un jordain (conseiller insensible à la magie), la traque, tandis que son amie Tzigone, ancienne voleuse devenue apprentie sorcière, cherche la trace de sa mère. Leurs enquêtes mènent à une invasion, à des secrets sur les jordaini et à une reine accusée de trahison. Le roman se déroule entièrement en Halruaa ou autour de ses frontières.
+
+**Pour la campagne** : Le lien est réel par le lieu : tout se passe en Halruaa, l'une des régions de la campagne. Il n'y a en revanche ni Alcatar, ni Velsharoon, ni Lathandre, Amaunator ou Tymora de manière notable, ni l'Ombre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Matteo (490, ch. 1–3, 5–9, 11–25); Kiva (308, ch. 1–4, 6–25); Tzigone (294, ch. 1–3, 5, 7–9, 12–13, 15–25); Andris (246, ch. 1–3, 6–11, 14–19, 21–24); Procopio (145, ch. 5, 8–9, 11–18, 20, 22–25); Basel (128, ch. 5, 9, 12–13, 17, 19–20, 22–25); Keturah (103, ch. 2, 5, 9, 12–13, 17–20, 22–23, 25); Halruaa (94, ch. 1–11, 13–20, 22–25); Akhlaur (76, ch. 1–2, 4, 7, 9, 11, 14, 18–19, 21, 23–24); Dhamari (72, ch. 9, 13, 17, 19–24); Zalathorn (64, ch. 2, 5, 7–8, 11, 14, 16–17, 20, 22–25); Themo (56, ch. 6, 8, 16–19, 21–22); Iago (53, ch. 6, 8, 14, 16–17, 19–23); Azuth (43, ch. 1–3, 5–11, 13–15, 18–19, 22, 24); Sinestra (41, ch. 9, 12, 18, 20); Shanair (40, ch. 4, 11, 14, 19, 23); Unseelie (33, ch. 19–25); Mystra (30, ch. 1–3, 5, 7–9, 11, 13, 15, 17–25); Béatrix (29, ch. 1, 3, 8–9, 14–15, 17–18, 22–23, 25); Marais d’Akhlaur (26, ch. 1–3, 5–6, 9, 11, 13–14, 18–19, 21, 23); Procopio Septus (26, ch. 1, 5–6, 8–9, 11–14, 16, 18, 20–22, 25); Halarahh (22, ch. 1, 3, 5, 8, 11, 13–14, 18, 20, 22–25); Basel Indoulur (21, ch. 5, 8–9, 12–13, 17, 19–20, 22–23, 25); Dhamari Exchelsor (20, ch. 9, 12–13, 15, 17–20); Nath (19, ch. 4, 14, 18–21, 24); Cassia (15, ch. 2, 5, 8–9, 15, 25); Ferris Grail (15, ch. 2–3, 16, 18, 22); Ameer (14, ch. 11, 24); Nadage (13, ch. 7, 10, 21, 23); Vishna (9, ch. 3).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV.
+:::

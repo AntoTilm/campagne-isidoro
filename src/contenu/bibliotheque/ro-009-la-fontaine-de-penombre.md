@@ -105,3 +105,19 @@ Au solstice d'hiver, Kern rend le Marteau au temple. Shal est sauvée, Tarl rest
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Pool of Twilight* · James M. Ward et Anne K. Brown · cycle : Les héros de Phlan
+
+**Où et quand** : Phlan, Mer de Lune, ruines de la tour rouge, Montagnes de l'Épine Dorsale du Monde, Vallée des Chutes ; Année de la Magie Déchaînée, de l'automne au solstice d'hiver, treize ans après le Temps des Conflits (1372 CV hors du roman, à confirmer).
+
+**L'histoire** : Vingt-deux ans après que Phlan a échappé au Sorcier Rouge Marcus, la ville pourrit : le Marteau de Tyr a disparu et ses prêtres meurent. Kern Desanea, fils du prêtre Tarl et de l'enchanteresse Shal, est désigné pour le reprendre. La fille de Marcus, Sirana, veut la relique, sa vengeance et une place parmi les dieux. La quête mène de la tour rouge à la Fontaine de Pénombre, une source de magie chaotique plus vieille que le jour et la nuit.
+
+**Pour la campagne** : Lien moyen : ni liche, ni phylactère, ni culte de Velsharoon, et rien sur le Lac de Vapeur. Les ponts sont les morts-vivants en masse, Thay (Marcus), Baine et Cyric, et la Mer de Lune.
+
+**Noms principaux** (nombre de mentions, chapitres) : Kern (413, ch. 1–3, 5–20); Listle (219, ch. 1–3, 5–10, 12–20); Evaine (139, ch. 5, 7, 9–11, 13–14, 17–20); Sirana (130, ch. 3–4, 6, 8–10, 12–13, 16–19); Daile (121, ch. 7, 9–10, 12–13, 15, 17–20); Miltiades (118, ch. 1–3, 8–20); Tyr (96, ch. 1–10, 12–15, 17–20); Tarl (85, ch. 1–3, 5–10, 12–13, 15, 18–20); Gamaliel (80, ch. 5, 7, 9, 11, 14, 17–20); Phlan (68, ch. 1–10, 12–13, 16–20); Shal (64, ch. 1–3, 5–6, 8–9, 13, 15, 17, 20); Troupier (60, ch. 14–20); Ren (54, ch. 5, 7, 9–13, 17, 19–20); Anton (53, ch. 2–3, 5–6, 8–9, 13, 15, 18–19); Primul (36, ch. 6–8, 16, 20); Sifahir (31, ch. 6, 15–16, 18, 20); Marteau de Tyr (27, ch. 1–6, 8–10, 12, 14–15, 18–19); Baine (19, ch. 1–4, 9, 12, 18); Sendara (16, ch. 2, 13, 15, 18–19); Féérune (14, ch. 2, 4, 6, 11–12, 16–18, 20); Brookwine (13, ch. 6, 16, 20); Epine Dorsale du Monde (12, ch. 4–5, 7–9, 11, 13, 17); Rialad (11, ch. 3); Hoag (11, ch. 4, 8, 10); Winebrook (11, ch. 6, 16, 20); Denlor (9, ch. 1–2, 8–9, 20); Gam (9, ch. 5, 11, 17, 19); Listle Onopordum (8, ch. 2, 6, 8–9, 16, 19); Dameron (6, ch. 2, 13); Kern Desanea (6, ch. 3, 8–9, 19–20).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX.
+:::

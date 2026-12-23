@@ -99,3 +99,19 @@ Le lien est faible. Aucun lieu de la campagne n'apparaît. Lathandre, Amaunator,
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Last Threshold* · R. A. Salvatore · cycle : Padhiver
+
+**Où et quand** : Padhiver, Port Llast, côte des Épées, Gisombre, Valbise ; 1463 à 1484 CV.
+
+**L'histoire** : Privé de ses vieux amis, Drizzt Do'Urden s'entoure de compagnons douteux et tente de se redonner une raison d'agir. Il aide une ville portuaire abandonnée, puis attaque le château du sorcier Draygo Quick, qui détient sa panthère. Le roman se déroule bien après 1373 CV. Il raconte surtout la fin d'une époque pour le rôdeur drow.
+
+**Pour la campagne** : Le lien est faible. Aucun lieu de la campagne n'apparaît. Lathandre, Amaunator, Tymora, Bane et Cyric ne jouent aucun rôle. Aucune liche à phylactère n'est au cœur de l'histoire. L'époque est trop tardive pour reprendre les événements tels quels. Un MJ peut néanmoins emprunter plusieurs idées.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (1028, ch. 1, 3, 5–10, 12–17, 19–24, 26–35); Dahlia (665, ch. 1–20, 22, 24–26, 29–32, 34–35); Effron (417, ch. 1, 3–6, 8, 10, 13–20, 22, 24–27, 29–32, 34–35); Jarlaxle (350, ch. 7, 9, 12–13, 19, 21, 23, 26–31, 33); Entreri (336, ch. 2–3, 5–17, 20–22, 24–26, 29–32, 34–35); Draygo Quick (238, ch. 1, 4, 6, 8, 10, 13–15, 17, 20–22, 24–31, 33–35); Ambregris (236, ch. 2–3, 5, 7–8, 10, 12–14, 16–20, 22, 24–27, 29–32, 34–35); Afafrenfere (203, ch. 2–3, 5, 7–8, 10, 13–14, 16–20, 22, 24–26, 29–32, 34–35); Tiago (156, ch. 9, 12, 19, 23, 26–27, 30, 32–34); Luskan (112, ch. 2–3, 7–19, 22–26, 29–31, 33, 35); Kimmuriel (109, ch. 9, 12–13, 19, 21, 23, 26–29); Artémis Entreri (106, ch. 2–3, 5–9, 11–26, 29–32, 34); Drizzt Do’Urden (100, ch. 1–16, 18, 20–28, 30–35); Port Llast (97, ch. 7–8, 10–13, 15–16, 18–19, 22, 26, 30); Guenhwyvar (87, ch. 1, 3–6, 8–9, 12–13, 17–20, 22, 24–30, 35); Draygo (79, ch. 1, 4–6, 8, 10, 20, 22, 24, 26–30, 34); Gontelgrime (73, ch. 1–6, 8–9, 11–12, 16–21, 23, 26–27, 29–33); Athrogate (71, ch. 5, 9, 21, 23, 26, 28–30); Beniago (68, ch. 8, 12–13, 16, 19, 22–23, 26); Padhiver (67, ch. 3–8, 10–13, 16, 18, 21, 29–30); Bregan (60, ch. 9, 12–13, 16, 19, 21, 23, 26–29, 33); Menzoberranzan (55, ch. 2–3, 5, 9, 12, 14, 21, 23–24, 26–29, 32–34); Stuyles (55, ch. 2–3, 10–12, 18); Gisombre (49, ch. 1, 3–4, 6–8, 10, 12–14, 16–17, 19–23, 26–28, 30, 33–35); Parise (42, ch. 1, 21, 23, 27); Dorwyllan (40, ch. 7–8, 10, 12); Herzgo Alegni (38, ch. 1, 3, 8, 10–18, 22, 24, 29, 35); Porte de Baldur (37, ch. 7, 9, 12–18, 29); Catti-Brie (35, ch. 3, 13–14, 18, 24, 27, 29–32, 34–35); Lolth (34, ch. 6, 12, 19, 21, 23–24, 26–28, 33).
+
+**Chapitres** : 1. Prologue · 2. Interlude · 3. Chapitre 1 · 4. Chapitre 2 · 5. Chapitre 3 · 6. Chapitre 4 · 7. Chapitre 5 · 8. Chapitre 6 · 9. Chapitre 7 · 10. Chapitre 8 · 11. Interlude · 12. Chapitre 9 · 13. Chapitre 10 · 14. Chapitre 11 · 15. Chapitre 12 · 16. Chapitre 13 · 17. Chapitre 14 · 18. Interlude · 19. Chapitre 15 · 20. Chapitre 16 · 21. Chapitre 17 · 22. Chapitre 18 · 23. Chapitre 19 · 24. Chapitre 20 · 25. Interlude · 26. Chapitre 21 · 27. Chapitre 22 · 28. Chapitre 23 · 29. Chapitre 24 · 30. Chapitre 25 · 31. Chapitre 26 · 32. Chapitre 27 · 33. Chapitre 28 · 34. Chapitre 29 · 35. Épilogue.
+:::

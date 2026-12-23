@@ -105,3 +105,19 @@ Entreri trahit alors Drizzt. Il enlève Régis, s'empare du rubis et de la figur
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Streams of Silver* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Valbise, Luskan, Longueselle, Nesme, landes Éternelles, Lunargent, fort du Héraut, Castelmithral, plan des Ombres ; Un printemps et un été, année non donnée dans le roman (vers 1357 CV, hors du roman, à confirmer).
+
+**L'histoire** : Bruenor Marteaudeguerre veut retrouver Castelmithral, les salles d'argent d'où son clan fut chassé il y a environ deux siècles. Il entraîne avec lui l'elfe noir Drizzt Do'Urden, le jeune barbare Wulfgar et le halfelin Régis. Deux chasses se greffent sur la quête : un assassin de Portcalim veut Régis, et un mage de Luskan veut Drizzt, qu'il croit détenir un puissant artefact. Le voyage traverse le Nord et s'achève sous la montagne, face au dragon Ombreflet.
+
+**Pour la campagne** : Lien faible. Le livre se passe dans le Nord, très loin du Lac de Vapeur, sans liche, sans Velsharoon, sans Zhentarim ni clergé de Lathandre. La suite de la traque vise Portcalim, au sud, mais elle n'est pas dans ce tome.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bruenor (687, ch. 1–26); Drizzt (628, ch. 1–9, 11, 13–26); Wulfgar (497, ch. 1–4, 6–11, 13–21, 23–26); Régis (379, ch. 1–4, 6–9, 11, 13–26); Entreri (351, ch. 2, 5, 8, 10–12, 15–16, 18–26); Catti-Brie (263, ch. 2, 5–6, 8, 10–12, 16, 18–21, 23–26); Sydney (185, ch. 5, 8, 10–12, 16, 18–21, 23, 26); Dendybar (169, ch. 5, 8, 10–12, 16, 20–21, 23, 26); Jierdan (126, ch. 3–5, 8, 10, 12, 16, 18–19); Castelmithral (84, ch. 2, 5–6, 8–9, 11, 14–26); Luskan (77, ch. 1–10, 12, 16, 18–19); Morkai (63, ch. 5, 10–11, 16, 20, 26); Harkle (61, ch. 9–11, 26); Dix-Cités (48, ch. 1–3, 5–6, 8–11, 15, 18–19, 26); Lunargent (45, ch. 6, 9–13, 15–18, 20); Drizzt Do’Urden (40, ch. 1–6, 8, 10, 13, 15–16, 19–22, 24); Valbise (38, ch. 1–11, 15, 18, 22, 24); Longueselle (35, ch. 6–7, 9–12, 15, 26); Alustriel (31, ch. 9, 14–18, 20); Ombreflet (28, ch. 1, 22–24); Guenhwyvar (23, ch. 3–4, 7, 13–14, 22, 25); Harpell (23, ch. 6, 9, 11, 15, 26); Roy (22, ch. 9); Valric (21, ch. 7); Marteaudeguerre (20, ch. 1, 5, 8, 17, 19–24, 26); Nesme (20, ch. 11–13, 15–18); Gardefeu (18, ch. 2); Torlin (17, ch. 7); Défilé de Garumn (17, ch. 20–26); Ventre-à-Pattes (16, ch. 3, 6, 9, 11, 13–14, 19, 21, 24).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Épilogue.
+:::

@@ -96,3 +96,19 @@ Moandre a cessé d'exister. Elminster revient avec les apprentis de Grypht, et l
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Song of the Saurials* · Kate Novak et Jeff Grubb · cycle : La Pierre du trouveur
+
+**Où et quand** : Valombre, les Vaux, Forêt des Araignées, Vallée Perdue aux lisières de l'Anauroch, Tartare et Abysses ; Année non donnée dans le roman ; l'été qui suit le Temps des Troubles (vers 1359 CV, hors du roman, à confirmer).
+
+**L'histoire** : À Valombre, les Ménestrels révisent le procès du Barde Sans Nom, créateur de la guerrière Alias, exilé deux siècles plus tôt. Un saurial surgit en plein tribunal et annonce le retour de Moandre, dieu de la corruption, qui se fabrique un nouveau corps avec le travail de son peuple asservi. Alias, le paladin saurial Chair-à-dragon, le mage turmish Akabar et la halfeline Olive affrontent le dieu, tandis que Sans Nom doit choisir entre son œuvre et les siens. Le roman se déroule peu après le Temps des Troubles.
+
+**Pour la campagne** : Le lien est faible : ni Lathandre, ni Alcatar, ni Velsharoon, ni liche, ni le Lac de Vapeur. Restent Tymora, les Ménestrels, Elminster et le bord de l'Anauroch.
+
+**Noms principaux** (nombre de mentions, chapitres) : Akabar (240, ch. 2–6, 8–21); Trouveur (217, ch. 1, 3–5, 7–9, 11–21); Olive (211, ch. 1, 3–4, 6–21); Grypht (207, ch. 3–8, 10–19, 21); Chair-à-dragon (154, ch. 1–8, 10–21); Moandre (147, ch. 1–2, 4–5, 8, 10–21); Breck (129, ch. 1, 3, 6, 8, 10–11, 13–17, 21); Kyre (115, ch. 1, 3–8, 10–13, 15, 21); Zhara (101, ch. 2, 4–6, 8, 10–16, 18–19, 21); Elminster (91, ch. 1–9, 11–13, 15–17, 21); Morala (68, ch. 1, 3–4, 6, 8–9, 11, 13, 15, 17, 21); Trystemyne (58, ch. 2–4, 6, 8, 10, 13–14, 21); Coral (43, ch. 5, 13, 15–19); Xaran (38, ch. 9, 11–15, 17–19); Valombre (37, ch. 1–6, 8–11, 13, 15–17, 21); Flattery (27, ch. 7, 9, 11, 15, 17, 20–21); Pierre du Trouveur (26, ch. 1, 3, 8–9, 11–15, 19); Phactis (16, ch. 1, 3, 7, 10–13, 15, 19–20); Tymora (15, ch. 1–3, 5, 7–8, 11–12, 14–15); Akabar Bel Akash (15, ch. 2, 4, 6, 8–9, 12, 19–20); Maryje (13, ch. 6–7, 9, 17, 20); Kirkson (11, ch. 7, 9, 17, 20); Samovar (10, ch. 1, 4, 6, 8–9, 19, 21); Cassana (10, ch. 1, 4, 6, 8, 11–12, 21); Thurbal (10, ch. 3–4, 6, 8); Ménestrelle (10, ch. 4, 6, 9, 13); Breck Pourfendeur (8, ch. 1, 6, 8, 10, 13, 16, 21); Olive Samovar (8, ch. 1–2, 5–6, 11); Cormyr (8, ch. 1–2, 4, 6, 8, 14); Bouche de Moandre (8, ch. 5, 13, 15, 18–19).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI.
+:::

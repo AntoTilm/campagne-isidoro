@@ -101,3 +101,19 @@ Ched Nasad est en ruine. Aliisza retourne auprès de Vhok et lui révèle le Sil
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Insurrection* · Thomas M. Reid · cycle : La guerre de la Reine Araignée
+
+**Où et quand** : Outreterre, Ched Nasad, Ammarindar, Menzoberranzan ; année non donnée dans le roman (1372 CV hors du roman, à confirmer).
+
+**L'histoire** : Depuis des semaines, la déesse drow Lolth se tait et ses prêtresses ont perdu leurs sorts. La haute prêtresse Quenthel Baenre, le mage Pharaun Mizzrym et leurs compagnons quittent les tunnels de l'Outreterre pour Ched Nasad, la Cité des toiles chatoyantes, afin d'enquêter et de récupérer des objets magiques. Ils y trouvent une ville au bord de l'émeute et des intrigues de Maisons qui finissent en guerre ouverte. Le roman se déroule entièrement chez les drows et leurs voisins souterrains.
+
+**Pour la campagne** : Lien faible : ni Alcatar, ni phylactère, ni culte de Velsharoon, ni Lathandre ou Tymora, et rien près du Lac de Vapeur. Le mort-vivant à retenir est un illithid du tome précédent, lié aux bombes incendiaires et seulement évoqué.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pharaun (743, ch. 3–21); Quenthel (462, ch. 3–11, 13–21); Ryld (380, ch. 3–21); Halisstra (293, ch. 9–21); Valas (259, ch. 3–21); Faeryl (226, ch. 3–7, 9–11, 13–14, 18–19); Jeggred (170, ch. 2–7, 9–11, 13–21); Danifae (164, ch. 10–21); Aliisza (118, ch. 2–5, 7–10, 12–13, 16, 19, 21); Maison Melarn (106, ch. 3, 6, 9–21); Ssipriina (87, ch. 6–7, 9–15, 17–20); Ched Nasad (79, ch. 2–21); Menzoberranzan (72, ch. 2–15, 17, 19–20); Khorrl (54, ch. 4–5, 11, 15, 17–18, 20); Triel (53, ch. 2–3, 5, 7, 9–11, 14, 17); Zammzt (52, ch. 2, 4–5, 9–13, 17–18, 21); Lolth (49, ch. 2–4, 6–11, 13–16, 18, 21); Sorcere (48, ch. 3, 5–14, 16–21); Gromph (47, ch. 7, 9, 14, 17, 19); Maison Zauvirr (41, ch. 3, 5–7, 9–15, 18–20); Melarn (34, ch. 5–7, 9–10, 13–16, 18–21); Pourfendeuse (32, ch. 3, 6, 8, 11–13, 16–18, 20–21); Outreterre (30, ch. 2–9, 14, 17, 21); Ssipriina Zauvirr (29, ch. 6–7, 9–15, 17–18, 20); Kaanyr (27, ch. 2, 4–5, 8–9); Drisinil (26, ch. 6, 9–11, 13, 15–16, 18); Baenre (23, ch. 3, 6–7, 9–15, 18); Maison Baenre (20, ch. 2–3, 5, 7, 9–11, 13–14); Vhok (19, ch. 2–5, 21); Kaanyr Vhok (16, ch. 2–4, 8–10, 21).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20.
+:::

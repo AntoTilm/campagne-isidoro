@@ -97,3 +97,19 @@ L'épilogue laisse une menace ouverte. Le démon Druzil, familier d'Aballister, 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Fallen Fortress* · R. A. Salvatore · cycle : La pentalogie du Clerc
+
+**Où et quand** : Monts-Flocons, Édifiante Bibliothèque, Carradoon, lac Impresk, mont Feu Nocturne, Château-Trinité, plans extra-dimensionnels ; année non donnée dans le roman, au début de l'hiver (1361 CV hors du roman, à confirmer).
+
+**L'histoire** : Château-Trinité, alliance de sorciers, de guerriers et de prêtres de Talona, a perdu ses premières batailles mais reste une menace pour toute la région. Cadderly, jeune prêtre de Dénéir aux pouvoirs grandissants, décide de porter la guerre chez l'ennemi avec Danica, Shayleigh, les nains Ivan et Pikel et le firbolg Vander. En chemin, il doit faire détruire le Ghearufu, un objet qui vole les corps. Au bout de la route l'attend Aballister, et un secret de famille.
+
+**Pour la campagne** : Lien faible : le roman se passe loin du Lac de Vapeur et ne touche ni Velsharoon, ni Lathandre, ni l'Ombre, ni les ennemis de la compagnie.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (597, ch. 1–25); Danica (305, ch. 2–20, 22–24); Ivan (157, ch. 2–6, 8–20, 22–24); Aballister (150, ch. 1, 4–7, 11, 14–17, 19–25); Shayleigh (139, ch. 3–6, 8–20, 22–24); Vander (102, ch. 1–6, 8–17, 20, 22–24); Pikel (102, ch. 2–6, 8–13, 15–20, 22–24); Dorigène (97, ch. 4–6, 11, 14–15, 17, 19–20, 22–25); Fyrentennimar (62, ch. 6–7, 9–14); Druzil (53, ch. 4, 7–8, 10–11, 14–15, 17, 25); Dénéir (48, ch. 1, 3–5, 8–9, 11–17, 19, 21, 23–24); Château-Trinité (45, ch. 1, 3–7, 11–15, 17, 19–24); Ghearufu (42, ch. 2–3, 6, 9–11, 13–14, 20); Thobicus (35, ch. 2–4, 6, 14, 23–24); Fyren (30, ch. 9–10, 12–14, 16, 20–21); Shilmista (20, ch. 1–6, 12, 14, 17–19, 23–24); Carradoon (19, ch. 1–2, 6, 14–15, 20–21, 23–24); Pertélope (15, ch. 3–4, 23); Barjin (13, ch. 1–2, 19, 21, 23); Monts-Flocons (11, ch. 1, 3–4, 11, 13–15, 25); Bonadieu (7, ch. 19–20, 23); Talona (6, ch. 1, 15–16, 18–19, 21); Larmoire (6, ch. 15–16, 18–19); Bogo Rath (5, ch. 1, 4); Bogo (5, ch. 1, 4); Belago (5, ch. 2); Histra (5, ch. 2); Avery (4, ch. 2, 4, 14, 23).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Épilogue.
+:::

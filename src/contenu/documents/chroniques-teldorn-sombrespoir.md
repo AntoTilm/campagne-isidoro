@@ -2,6 +2,8 @@
 titre: Les chroniques de Teldorn Sombrespoir
 sous-titre: « Les chroniques du vicaire Teldorn Sombrespoir », trois volumes
 ordre: 4
+groupe: La Main Noire de Mintar
+en-main: oui
 auteur: Teldorn Sombrespoir, vicaire de la Main Noire, maître de Mintar
 periode: Jusqu'en 1365 CV, puis 1372 – 1373 CV
 provenance: Volume I consigné dans les cryptes du Grand Temple de Mintar ; volume III retrouvé dans les décombres de la chapelle privée. Récupérés par le commando dans le sac de Bern. À la table d'Isidoro, Nour et Roland les remettent à Isidoro et Lucas à la Pinte sans Fond (aventure 4).

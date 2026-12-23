@@ -19,6 +19,7 @@ import { VOCABULAIRE, ancrerFrise, lireNomsRomans, lirePassages, sansEtiquettes 
 import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, pageDossier, rassembler } from './dossiers.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
+import { lireThemes, listeRomans } from './romans.mjs';
 import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
 import { adresseJour, creerCalendrier, daterFrise, lireDates } from './calendrier.mjs';
 
@@ -278,6 +279,24 @@ function onglets(rubrique, actif, r) {
     `<li><a href="${r}${href}"${actif === href ? ' aria-current="page"' : ''}>${typo(echapper(label))}</a></li>`).join('') + `</ul></nav>`;
 }
 
+// Sur un téléphone, un tableau de trois colonnes ou plus ne tient pas en largeur. S'il a du texte, chaque ligne se lit comme
+// une fiche, où chaque case dit sa colonne (data-t, .tableau--lignes dans site.css) ; s'il n'a que des chiffres, il se resserre.
+function preparerTableaux(html) {
+  return html.replace(/<div class="tableau([^"]*)">\s*<table([^>]*)>([\s\S]*?)<\/table>\s*<\/div>/g, (tout, classe, attributs, corps) => {
+    const colonnes = [...(corps.match(/<thead>([\s\S]*?)<\/thead>/) || ['', ''])[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => texteBrut(m[1]).trim());
+    if (colonnes.length < 3) return tout;
+    const cases = [...corps.replace(/<thead>[\s\S]*?<\/thead>/, '').matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => texteBrut(m[1]).length);
+    if (Math.max(...cases) < 26 && colonnes.length < 6) return `<div class="tableau tableau--serre${classe}"><table${attributs}>${corps}</table></div>`;
+    // Une première colonne de numéros (« 1 », « 2-3 ») se lit avec la case suivante : « Étape 1 · Ankhapur ».
+    const numeros = [...corps.matchAll(/<tr[^>]*>\s*<td[^>]*>([\s\S]*?)<\/td>/g)].every((m) => texteBrut(m[1]).trim().length <= 7);
+    const lignes = corps.replace(/<tr([^>]*)>([\s\S]*?)<\/tr>/g, (tr, a, l) => {
+      let i = 0;
+      return `<tr${a}>${l.replace(/<td([^>]*)>/g, (td, b) => { const t = colonnes[i++]; return (i > 1 || numeros) && t && !/colspan/.test(b) ? `<td${b} data-t="${echapper(t)}">` : td; })}</tr>`;
+    });
+    return `<div class="tableau tableau--lignes${numeros ? ' tableau--numeros' : ''}${classe}"><table${attributs}>${lignes}</table></div>`;
+  });
+}
+
 function gabarit({ chemin, titre, description, corps, classe = '', rubrique = '', actif = '', scripts = [], styles = [] }) {
   const prof = chemin.split('/').length - 1;
   const r = prof ? '../'.repeat(prof) : '';
@@ -316,7 +335,7 @@ ${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/cs
 </header>
 <main id="contenu">
 ${onglets(rubrique, actif, r)}
-${corps}
+${preparerTableaux(corps)}
 </main>
 <footer class="pied">
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
@@ -328,8 +347,8 @@ ${['site.js', ...scripts].map((f) => `<script src="${r}assets/js/${f}?v=${versio
 `;
 }
 
-function enteteDePage({ rubrique, rubriqueHref, titre, sousTitre, r }) {
-  const fil = rubrique ? `<p class="fil"><a href="${r}${rubriqueHref}">${rubrique}</a></p>` : '';
+function enteteDePage({ rubrique, rubriqueHref, titre, sousTitre, temps = '', r }) {
+  const fil = rubrique ? `<p class="fil"><a href="${r}${rubriqueHref}">${rubrique}</a>${temps ? ` <span class="fil__temps">${temps}</span>` : ''}</p>` : '';
   return `<div class="entete">${fil}<h1>${typo(echapper(titre))}</h1>${sousTitre ? `<p class="entete__sous">${enLigne(sousTitre)}</p>` : ''}</div>`;
 }
 
@@ -392,6 +411,8 @@ function extraireEssentiel(corps) {
   return { essentiel: lignes.slice(debut + 1, fin).join('\n'), reste: [...lignes.slice(0, debut), ...lignes.slice(fin + 1)].join('\n') };
 }
 const partenaire = (nom, ordre) => (collections[nom] || []).find((x) => x.meta.ordre !== undefined && +x.meta.ordre === +ordre);
+// Temps de lecture d'un texte en Markdown, à 220 mots par minute
+const duree = (corps) => `${Math.max(1, Math.round(String(corps).replace(/<!--[\s\S]*?-->|<[^>]+>|\]\([^)]*\)/g, ' ').split(/\s+/).length / 220))}\u00A0min`;
 const points = (m) => String(m.points || '').split('|').map((p) => p.trim()).filter(Boolean);
 
 function chargerCollection(nom) {
@@ -489,12 +510,13 @@ for (const [nom, items] of Object.entries(collections)) {
         if (seance) tete = `<a class="retour-seance" href="../${seance.url}">← L’essentiel de la séance</a>`;
       }
     }
+    const temps = nom === 'seances' ? `L’essentiel en ${duree(extraireEssentiel(it.corps).essentiel)}` : `${duree(it.corps)} de lecture`;
     const prec = items[k - 1], suiv = items[k + 1];
     const suite = `<nav class="suite" aria-label="Pages voisines">${prec ? `<a class="suite__prec" href="${prec.nom}.html"><span>Précédent</span>${echapper(prec.meta.titre)}</a>` : '<span></span>'}${suiv ? `<a class="suite__suiv" href="${suiv.nom}.html"><span>Suivant</span>${echapper(suiv.meta.titre)}</a>` : ''}</nav>`;
     const cote = (nom === 'documents' ? ficheProvenance(it.meta, r) : nom === 'bibliotheque' ? ficheLivre(it.meta) : '') + sommaire(titres);
     const lienPdf = nom !== 'documents' && it.meta.pdf ? `<p class="original"><a href="${r}assets/pdf/${it.meta.pdf}">Ouvrir le document d'origine (PDF)</a></p>` : '';
     const corps = `<article class="lecture lecture--${nom}">
-${enteteDePage({ rubrique: col.titre, rubriqueHref: col.index, titre: it.meta.titre, sousTitre: it.meta['sous-titre'], r })}
+${enteteDePage({ rubrique: col.titre, rubriqueHref: col.index, titre: it.meta.titre, sousTitre: it.meta['sous-titre'], temps, r })}
 ${nom !== 'bibliotheque' ? voirTrajets(etapesDe(TRAJETS, it.url), r) : ''}
 ${nom === 'journal' ? `<p class="telecharger">${tete}<button type="button" class="telecharger__bouton" data-imprimer>Télécharger en PDF</button></p>` : ''}
 <div class="lecture__grille">
@@ -511,33 +533,35 @@ ${suite}
 }
 
 // Listes générées, insérées dans les fragments par <!-- liste:nom -->
+const titrePiece = (it, niveau = 3) => `<h${niveau} class="piece__titre"><a href="${it.url}">${typo(echapper(it.meta.titre))}</a></h${niveau}>`;
+
+// Séances : la dernière jouée d'abord, une liste par table (« campagne: » dans l'en-tête).
 function listeSeances() {
-  return `<ol class="registre-liste registre-liste--seances">` + collections.seances.map((it) => {
-    const m = it.meta;
-    const journal = partenaire('journal', m.ordre);
-    const pts = points(m);
+  const une = (it) => {
+    const m = it.meta, journal = partenaire('journal', m.ordre), pts = points(m), reste = extraireEssentiel(it.corps).reste.trim();
+    const [, jouee = '', avec = ''] = String(m['sous-titre'] || '').match(/^Séance du (\d+(?:er)? \S+ \d{4})(?:, (.*))?$/) || [];
+    const [surCarte] = etapesDe(TRAJETS, it.url);
     const liens = [`<a href="${it.url}">L’essentiel</a>`];
-    if (journal) liens.push(`<a href="${journal.url}"${attrSavoir(lireSavoir(journal.meta.savoir, journal.url))}>Journal d’Isidoro</a>`);
-    if (extraireEssentiel(it.corps).reste.trim()) liens.push(`<a href="${it.url}#deroule">Déroulé complet</a>`);
-    const etiquette = m.campagne || '';
-    return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
-      (etiquette ? `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` : '') +
-      (m.periode ? `<p class="registre-liste__details"><span>${enLigne(m.periode)}</span></p>` : '') +
-      (pts.length ? `<ul class="registre-liste__points">${pts.map((p) => `<li>${enLigne(p)}</li>`).join('')}</ul>` : `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>`) +
-      `<p class="registre-liste__liens">${liens.join('')}</p></li>`;
-  }).join('') + `</ol>`;
+    if (journal) liens.push(`<a href="${journal.url}"${attrSavoir(lireSavoir(journal.meta.savoir, journal.url))}>Journal d’Isidoro</a> <small>${duree(journal.corps)}</small>`);
+    if (reste) liens.push(`<a href="${it.url}#deroule">Déroulé complet</a> <small>${duree(reste)}</small>`);
+    if (surCarte) liens.push(`<a href="${adresseTrajet(surCarte.trajet, surCarte.etape && surCarte.etape.n)}">Sur la carte</a>`);
+    return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><p class="piece__date">${jouee ? `<b>${typo(jouee)}</b>` : ''}${m.periode ? `<span>${enLigne(m.periode)}</span>` : ''}</p><div>${titrePiece(it)}` +
+      (jouee ? (avec ? `<p class="piece__reperes">${enLigne(avec[0].toUpperCase() + avec.slice(1))}</p>` : '') : m['sous-titre'] ? `<p class="piece__reperes">${enLigne(m['sous-titre'])}</p>` : '') +
+      (pts.length ? `<ul class="piece__points">${pts.map((p) => `<li>${enLigne(p)}</li>`).join('')}</ul>` : `<p>${enLigne(m.resume || '')}</p>`) +
+      `<p class="piece__liens">${liens.map((l) => `<span>${l}</span>`).join('')}</p></div></li>`;
+  };
+  const tables = new Map();
+  for (const it of [...collections.seances].reverse()) { const t = it.meta.campagne || 'Séances'; if (!tables.has(t)) tables.set(t, []); tables.get(t).push(it); }
+  return [...tables].map(([t, items]) => `<h2 id="${slug(t)}">${typo(echapper(t))}</h2><ol class="pieces pieces--seances" reversed>${items.map(une).join('')}</ol>`).join('\n');
 }
 
 // Journal : chaque chapitre de la campagne se referme sur un Livre (« livre: oui »), qui sert d'entrée au chapitre ;
 // ses entrées (même « chapitre: N ») sont repliées dessous. Un chapitre sans Livre (en cours) les montre dépliées.
 function elementJournal(it) {
-  const m = it.meta;
-  const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(d)}</span>`).join('');
-  const etiquette = m.campagne || m.aventure || '';
-  return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
-    (etiquette ? `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` : '') +
-    `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>` +
-    (details ? `<p class="registre-liste__details">${details}</p>` : '');
+  const m = it.meta, seance = partenaire('seances', m.ordre);   // une entrée porte le titre de sa séance
+  const details = [seance ? '' : m.aventure, m.periode, duree(it.corps)].filter(Boolean).map((d) => `<span>${enLigne(d)}</span>`).join('');
+  return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper((seance || it).meta.titre))}</span></a>` +
+    `<p class="registre-liste__details">${details}</p><p class="registre-liste__resume">${enLigne(m.resume || '')}</p>`;
 }
 function listeJournal() {
   const chapitres = new Map();
@@ -557,50 +581,30 @@ function listeJournal() {
   }).join('') + `</ol>`;
 }
 
-// Bibliothèque : une section repliée par série (dans l'ordre de la collection), et la liste des livres liés à la campagne.
-function elementLivre(it) {
-  const m = it.meta;
-  const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(String(d))}</span>`).join('');
-  const lien = String(m['lien-campagne'] || '').trim().toLowerCase();
-  const etiquette = `n° ${m.ordre}` + (lien === 'fort' || lien === 'moyen' ? ` · lien ${lien} avec la campagne` : '');
-  return `<li><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
-    `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` +
-    `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>` +
-    (details ? `<p class="registre-liste__details">${details}</p>` : '') + `</li>`;
-}
-function listeBibliotheque() {
-  const series = new Map();
-  for (const it of collections.bibliotheque) {
-    const s = String(it.meta.serie || '').trim() || 'Romans isolés';
-    if (!series.has(s)) series.set(s, []);
-    series.get(s).push(it);
+// Documents : rangés selon qui les a écrits (« groupe: »), en signalant ceux qu'Isidoro a déjà (« en-main: oui »).
+const GROUPES = ['Alcatar, son dieu et ses serviteurs', 'La Main Noire de Mintar', 'Les Bridgestone et la compagnie de Théodoric'];
+function listeDocuments() {
+  const groupes = new Map(GROUPES.map((g) => [g, []]));
+  for (const it of collections.documents) {
+    const g = it.meta.groupe || 'Autres pièces';
+    if (!groupes.has(g)) groupes.set(g, []);
+    groupes.get(g).push(it);
   }
-  return [...series.entries()].map(([s, items]) => {
-    const n = items.length;
-    return `<details class="repli repli--h3"><summary><h3 id="serie-${slug(s)}">${typo(echapper(s))}</h3><span class="repli__compte">${n} livre${n > 1 ? 's' : ''}</span></summary><div class="repli__corps"><ol class="registre-liste registre-liste--livres">${items.map(elementLivre).join('')}</ol></div></details>`;
-  }).join('');
-}
-function listeBibliothequeCampagne() {
-  const lien = (it) => String(it.meta['lien-campagne'] || '').trim().toLowerCase();
-  const forts = [...collections.bibliotheque.filter((it) => lien(it) === 'fort'), ...collections.bibliotheque.filter((it) => lien(it) === 'moyen')];
-  return forts.length ? `<ol class="registre-liste registre-liste--livres">${forts.map(elementLivre).join('')}</ol>` : '<p>Les fiches sont en cours de rédaction.</p>';
+  const un = (it) => {
+    const m = it.meta;
+    return `<li>${titrePiece(it)}<p class="piece__tete">${[m['en-main'] ? '<b>Isidoro l’a</b>' : '', enLigne(m.periode || ''), duree(it.corps)].filter(Boolean).join(' · ')}</p>` +
+      `<p>${enLigne(m.resume || '')}</p><p class="piece__reperes">${enLigne(m.auteur || '')}.${m.regard ? ` <i>${enLigne(m.regard)}</i>` : ''}</p></li>`;
+  };
+  return [...groupes].filter(([, items]) => items.length).map(([g, items]) => `<h2 id="${slug(g)}">${typo(echapper(g))}</h2><ol class="pieces pieces--deux">${items.map(un).join('')}</ol>`).join('\n');
 }
 
 function liste(nom) {
   if (nom === 'dossiers') return listeDossiers(DOSSIERS);
-  if (nom === 'bibliotheque') return listeBibliotheque();
-  if (nom === 'bibliothequecampagne') return listeBibliothequeCampagne();
+  if (nom === 'romans') return listeRomans(collections.bibliotheque, lireThemes(readFileSync(join(CONTENU, 'romans-themes.txt'), 'utf8'), collections.bibliotheque), enLigne);
   if (nom === 'seances') return listeSeances();
   if (nom === 'journal') return listeJournal();
-  return `<ol class="registre-liste">` + collections[nom].map((it) => {
-    const m = it.meta;
-    const details = [m.periode, m.auteur].filter(Boolean).map((d) => `<span>${enLigne(d)}</span>`).join('');
-    const etiquette = m.campagne || m.aventure || '';
-    return `<li${attrSavoir(lireSavoir(m.savoir, it.url))}><a href="${it.url}"><span class="registre-liste__titre">${typo(echapper(m.titre))}</span></a>` +
-      (etiquette ? `<span class="registre-liste__etiquette">${echapper(etiquette)}</span>` : '') +
-      `<p class="registre-liste__resume">${enLigne(m.resume || '')}</p>` +
-      (details ? `<p class="registre-liste__details">${details}</p>` : '') + `</li>`;
-  }).join('') + `</ol>`;
+  if (nom === 'documents') return listeDocuments();
+  throw new Error(`Liste inconnue : <!-- liste:${nom} -->`);
 }
 
 // ---------------------------------------------------------------- fiches des personnages

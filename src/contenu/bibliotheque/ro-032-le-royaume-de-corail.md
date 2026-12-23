@@ -104,3 +104,19 @@ Talos livre alors à Deirdre le vrai nom de son ancien maître. Elle se télépo
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Coral Kingdom* · Douglas Niles · cycle : La terre des Druides
+
+**Où et quand** : Îles Sélénæ (Moonshae), Synnoria, Eternelle-Rencontre (Evermeet), Mer Inviolée, Royaume de Corail ; année non donnée dans le roman, en été, vingt ans après la guerre du Coureur des Ténèbres (milieu des années 1360 CV, hors du roman, à confirmer).
+
+**L'histoire** : Tristan Kendrick, Haut Roi des Sélénæ, a disparu dans un naufrage. Des émissaires monstrueux révèlent qu'il est vivant, détenu au Royaume de Corail, et exigent une rançon inacceptable. La reine Robyn et la princesse Alicia montent une expédition qui les mène à Synnoria, puis à l'île elfique d'Eternelle-Rencontre, et enfin sous la mer. Derrière les ravisseurs se tiennent deux dieux mauvais, Talos et Malar.
+
+**Pour la campagne** : Le lien est faible : ni Lac de Vapeur, ni morts-vivants, ni liche, ni Lathandre ou Amaunator, ni Ombre. L'action reste dans l'ouest maritime.
+
+**Noms principaux** (nombre de mentions, chapitres) : Alicia (248, ch. 2–19); Brigit (148, ch. 2–9, 11–19); Robyn (129, ch. 2–19); Brandon (129, ch. 2–19); Keane (108, ch. 2–19); Tristan (86, ch. 2–4, 7–19); Deirdre (79, ch. 2–3, 5–10, 12, 16, 18–19); Sélénæ (74, ch. 2–4, 6–19); Hanrald (71, ch. 2–10, 12–19); Synnoria (46, ch. 2–7, 11, 13–15); Eternelle-Rencontre (42, ch. 2–3, 6–9, 11–17); Tavish (31, ch. 2–3, 5, 8–9, 11–12, 14–19); Trillhalla (28, ch. 12–15); Pawldo (27, ch. 2–5, 8); Palentor (26, ch. 12–15); Corwell (25, ch. 2, 4–5, 8–9); Knaff (24, ch. 9, 11–12, 14, 16–19); Talos (23, ch. 2–8, 12, 16, 18–20); Marqillor (23, ch. 14–19); Fey-Alamtine (22, ch. 2–7, 9, 11, 13); Sythissal (21, ch. 4–6, 9–11, 13, 16–17, 19–20); Malar (20, ch. 1–4, 7, 16, 20); Krell-Bane (20, ch. 5–6, 9–11, 13–16, 20); Gnarhelm (19, ch. 2, 7–9, 11–12, 14–19); Iytak-Ortheel (18, ch. 1, 3, 5–7, 13); Myra (17, ch. 3, 6); Erashanoor (17, ch. 3, 7–8, 11); Sinioth (17, ch. 4–7, 9–12, 14–17, 20); Chrysalis (15, ch. 2–4, 6–8); Colleen (15, ch. 4, 6–7).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Épilogue.
+:::

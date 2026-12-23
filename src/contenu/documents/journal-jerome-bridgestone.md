@@ -2,6 +2,7 @@
 titre: Le journal de Jérôme Bridgestone
 sous-titre: « Chroniques du Pont de Fer »
 ordre: 3
+groupe: Les Bridgestone et la compagnie de Théodoric
 auteur: Jérôme Bridgestone, fils d'Elrayck, régent de Bridgestone pour Mintar
 periode: 4 Ches 1364 – 25 Ches 1373 CV
 provenance: Registre de cuir noir frappé du symbole de la Main Noire. Le document ne dit pas comment il a été récupéré.

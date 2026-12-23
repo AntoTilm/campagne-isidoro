@@ -2,6 +2,8 @@
 titre: Le carnet d'Urth
 sous-titre: « Le livre néthérisien des puits d'ombre »
 ordre: 10
+groupe: Alcatar, son dieu et ses serviteurs
+en-main: oui
 auteur: Trois générations d'elfes sauvages de la forêt de Qurth : Gaelenath, son fils Urth, puis son petit-fils Urth le Jeune, Grand Prêtre d'Ankharia
 periode: Vers −350 CV – Nuiteuse 1372 CV
 provenance: Trouvé par Isidoro et Lucas dans l'atelier de Mirel, rue des Tanneurs, à Saelmur, dans un emballage cacheté portant un mot signé Kaelen. Lu par Isidoro au camp de Torm, le 21 Ches 1373. Isidoro garde l'original.

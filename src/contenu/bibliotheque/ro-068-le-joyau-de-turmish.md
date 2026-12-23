@@ -99,3 +99,19 @@ Les zombies retournent à la mer. Klosk n'est pas vraiment détruit : le Cercle 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Jewel of Turmish* · Mel Odom · cycle : La séquence des cités
+
+**Où et quand** : Turmish, Alaghôn, Allonge de Vilhon, île d'Ilighôn, îles Whamite, Mer des Étoiles Déchues ; peu après la guerre sérôsienne (année non donnée dans le roman ; vers 1370 CV hors du roman, à confirmer).
+
+**L'histoire** : Haarn ChêneBrillant, druide demi-elfe de Silvanus, n'a jamais mis les pieds dans une ville. La traque d'un loup mangeur d'hommes l'oblige à faire équipe avec Druz Talimsir, une mercenaire de vingt-cinq ans. Au même moment, à Alaghôn, une pièce maudite de Malar mène un jeune voleur jusqu'à la prison de Borran Klosk, un mohrg qui menaça jadis toute l'Allonge de Vilhon. Le monstre revient pour achever sa vengeance contre les vivants et contre l'Enclave d'Émeraude.
+
+**Pour la campagne** : Lien moyen, par les thèmes seulement : morts-vivants, nécromanciens, mal ancien scellé faute d'avoir été détruit. Rien ne se passe près du Lac de Vapeur, et ni Alcatar, ni Velsharoon, ni les autres ennemis n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Haarn (394, ch. 1, 4–5, 7–8, 10, 12–13, 15–18, 20, 22–24); Druz (248, ch. 1–2, 4–5, 7–8, 10, 12–13, 15–18, 20, 22–24); Cerril (138, ch. 3, 6–7); Borran Klosk (120, ch. 7, 9, 11–24); Klosk (98, ch. 7, 9, 11–17, 19, 21–24); Tohl (93, ch. 9, 11–12); Malar (61, ch. 1, 3–4, 6–7, 9, 11–17, 21–24); Allis (58, ch. 14–15, 17–19, 21–24); Alaghôn (56, ch. 1–3, 5–7, 9, 13–19, 21–24); Grand-Pied (48, ch. 1, 4–5, 7–8, 10, 12, 16–18, 20, 22–24); Eldath (45, ch. 6–7, 9, 11–16); Hekkel (43, ch. 3, 6–7); Deux-Doigts (42, ch. 3, 6–7); Ettrian (38, ch. 1, 10, 18, 20, 22–24); Silvanus (36, ch. 1, 4–6, 8–10, 12, 14, 16–17, 20, 22–24); Tethys (26, ch. 1–2); Shinthala (26, ch. 16); Effrim (24, ch. 9, 11–12); Allonge de Vilhon (23, ch. 2–7, 9, 12–16, 24); Arvis (22, ch. 2); Druz Talimsir (19, ch. 2, 4–5, 7–8, 10, 12–13, 15–16, 18, 20, 23–24); Vhoror (19, ch. 11–12); Barnaby (19, ch. 19); Kord (17, ch. 2); Forras (16, ch. 1–2); Whamite (15, ch. 1, 5–6, 11, 15–16, 21, 23–24); Essaim de Taraketh (14, ch. 14–15, 21, 23–24); Talia (14, ch. 17–19, 21–22); Ridnow (11, ch. 19); Brugar (10, ch. 4–5).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Chapitre XXIV.
+:::

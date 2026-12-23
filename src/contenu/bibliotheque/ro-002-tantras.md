@@ -105,3 +105,19 @@ L'épilogue montre un cratère, un rivage vitrifié et une zone morte pour la ma
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Tantras (The Avatar Trilogy, 2)* · Scott Ciencin · cycle : Avatar
+
+**Où et quand** : Valombre, la Mer de Lune, Tantras ; 1358 CV.
+
+**L'histoire** : Accusés de la mort d'Elminster, Minuit et ses compagnons fuient Valombre pour retrouver une Tablette du Destin cachée à Tantras. Baine marche sur la ville, défendue par l'avatar de Torm. Les tensions entre Cyric et le reste du groupe s'aggravent.
+
+**Pour la campagne** : Fort : suite directe du Temps des Troubles ; clergés de Lathandre et de Torm, Zhentarim (Fzoul).
+
+**Noms principaux** (nombre de mentions, chapitres) : Minuit (370, ch. 1–10); Cyric (271, ch. 1–10); Kelemvor (270, ch. 1–10); Adon (244, ch. 1–10); Baine (227, ch. 1–10); Torm (146, ch. 7–10); Tantras (89, ch. 2–10); Valbalafre (83, ch. 3–7, 9–10); Valombre (79, ch. 1–10); Yarbro (76, ch. 3–5, 7); Elminster (73, ch. 1–4, 9–10); Varden (73, ch. 5–7); Durrock (72, ch. 3–9); Trystemine (64, ch. 1–4); Zhentilars (60, ch. 1–7, 9–10); Tyzack (50, ch. 4–7, 10); Myrkul (45, ch. 1, 3–5, 8–10); Mystra (41, ch. 1–10); Mikkel (39, ch. 3–6); Tenwealth (37, ch. 9–10); Tablette du Destin (34, ch. 3–10); Château-Zhentil (33, ch. 1, 3–7, 10); Fzoul (33, ch. 2–3, 5, 7, 9); Slater (33, ch. 4–6); Faerûn (29, ch. 1, 3, 6–10).
+
+**Chapitres** : 1. Partie 1/10 · 2. Partie 2/10 · 3. Partie 3/10 · 4. Partie 4/10 · 5. Partie 5/10 · 6. Partie 6/10 · 7. Partie 7/10 · 8. Partie 8/10 · 9. Partie 9/10 · 10. Partie 10/10.
+:::

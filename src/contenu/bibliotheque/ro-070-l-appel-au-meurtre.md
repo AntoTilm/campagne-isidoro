@@ -101,3 +101,19 @@ Peu après, Wulgreth attaque le groupe dans la caverne de la Pierre, et Melegaun
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Summoning* · Troy Denning · cycle : Le retour des Archimages
+
+**Où et quand** : Evereska, Sharaedim, Anauroch, Gris Manteaux, Haute Forêt (Karse), Eau Profonde, Valombre, Demi-Plan de l'Ombre ; 20 nuital 1371 CV (Calendrier des Vaux) au 1er marteau 1372 CV (année de la Magie Sauvage).
+
+**L'histoire** : Galaeron Nihmedu, gardien des nécropoles d'Evereska, arrête de prétendus pilleurs de tombes sous l'Anauroch. Leur chef est un archimage venu d'Ombre, Melegaunt Tanthul. Le combat qui s'ensuit ouvre une brèche dans le Mur des Sharns et libère les phaerimms, des monstres qui dévorent la magie. Le roman suit la fuite de Galaeron, de Melegaunt et d'une guerrière humaine, Vala, jusqu'à Karse, la cité morte de Karsus. L'action se déroule en hiver 1371-1372 CV. Les Élus de Mystra, Khelben et Elminster, entrent dans la guerre.
+
+**Pour la campagne** : Moyen ; Liches et phylactères : Wulgreth et son Vaisseau sont un bon modèle de liche dont le phylactère est un objet monumental. On peut s'en inspirer pour Alcatar. La demi-liche et le rubis qui retient une âme sont des idées de scénario.
+
+**Noms principaux** (nombre de mentions, chapitres) : Galaeron (904, ch. 1–13, 15–23); Melegaunt (487, ch. 1–13, 15–16, 18–23); Vala (341, ch. 1–13, 15–16, 18–20, 22–23); Takari (196, ch. 1–5, 7, 13, 15–16, 18–20, 22–23); Malik (163, ch. 10–12, 15–16, 18–20, 22–23); Evereska (130, ch. 1–13, 15–23); Khelben (118, ch. 5, 8, 10, 13–14, 17, 21–22); Aubric (108, ch. 4–5, 7, 10, 13, 17–19); Aris (104, ch. 11–13, 15–16, 18–19, 22–23); Elminster (99, ch. 10, 13, 15–16, 18–23); Jhingleshod (96, ch. 16, 18–20, 22–23); Imesfor (70, ch. 4, 6–10, 12–13); Wulgreth (69, ch. 12, 16, 18–23); Kiinyon (59, ch. 3–5, 7–8, 19); Keya (45, ch. 4–6, 8, 16, 19); Duirsar (41, ch. 3–5, 19); Pierre de Karse (34, ch. 20, 22–23); Turlang (30, ch. 12–13, 15–16); Laérale (28, ch. 8, 10, 13, 21–22); Morgwais (26, ch. 5, 13, 15, 17–18); Ryence (22, ch. 13–14); Rhydwych (22, ch. 17); Ehamond (21, ch. 1–5); Kelda (20, ch. 11–12, 15–16, 20, 22–23); Rocnid (19, ch. 17, 21–22); Karsus (18, ch. 10, 16, 18–21); Sharaedim (16, ch. 2, 4–6, 8, 10, 17, 19, 22); Rheitheillaethor (16, ch. 13, 15, 22); Kiinyon Colbathin (15, ch. 1–5, 7, 19); Dynod (14, ch. 2–4).
+
+**Chapitres** : 1. nuital, année de la Harpe Sans Corde · 2. nuital, année de la Harpe Sans Corde · 3. nuital, année de la Harpe Sans Corde · 4. nuital, année de la Harpe Sans Corde · 5. nuital, année de la Harpe Sans Corde · 6. nuital année de la Harpe Sans Corde · 7. nuital, année de la Harpe Sans Corde · 8. nuital, année de la Harpe Sans Corde · 9. nuital, année de la Harpe Sans Corde · 10. nuital, année de la Harpe Sans Corde · 11. nuital, année de la Harpe Sans Corde · 12. nuital, année de la Harpe Sans Corde · 13. nuital, année de la Harpe Sans Corde · 14. nuital, année de la Harpe Sans Corde · 15. nuital, année de la Harpe Sans Corde · 16. nuital, année de la Harpe Sans Corde · 17. nuital, année de la Harpe Sans Corde · 18. nuital, année de la Harpe Sans Corde · 19. nuital, année de la Harpe Sans Corde · 20. nuital, année de la Harpe Sans Corde · 21. nuital, année de la Harpe Sans Corde · 22. nuital, année de la Harpe Sans Corde · 23. Chapitre XXIII.
+:::

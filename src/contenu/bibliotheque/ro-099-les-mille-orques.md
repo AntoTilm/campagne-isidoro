@@ -100,3 +100,19 @@ Depuis l'autre côté du ravin, Drizzt avait vu s'écrouler la tour avec, au som
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Thousand Orcs* · R. A. Salvatore · cycle : Les lames du chasseur
+
+**Où et quand** : Frontière Sauvage, Épine dorsale du Monde, Mirabar, Haut-Fond, Boilune, col des Trépassés, abords de Castelmithral ; année non donnée dans le roman, de la fin de l'hiver à l'été (1370 CV, hors du roman, à confirmer).
+
+**L'histoire** : Gandalug Marteaudeguerre est mort et Bruenor quitte le Valbise pour reprendre le trône de Castelmithral, avec Drizzt, Catti-Brie, Wulfgar et Régis. En chemin, il préfère traquer les orques qui ont massacré des voyageurs nains plutôt que de rentrer. Cette bande annonce en fait une alliance entre le roi orque Obould et la géante Gerti, encouragée en secret par quatre drows. Le roman raconte aussi le départ fracassant des nains de Mirabar et s'achève sur une guerre qui commence à peine.
+
+**Pour la campagne** : Le lien est faible. L'action se passe loin au nord, sans liche, sans Velsharoon, sans Lathandre ni Amaunator, sans Netheril. Seul Drizzt parle de l'aube comme d'un symbole spirituel.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bruenor (434, ch. 1–30); Drizzt (340, ch. 3, 5–6, 8, 10, 12–14, 17–19, 21–30); Catti-Brie (321, ch. 1, 3, 6, 8–10, 12, 14–15, 17–22, 24–30); Wulfgar (233, ch. 3, 6, 8, 10, 12, 14, 17, 19–22, 24–30); Régis (207, ch. 3, 6, 8, 10, 12, 14, 17, 19, 21, 24–30); Castelmithral (204, ch. 1–10, 12–27, 29–30); Torgar (172, ch. 3, 5, 7–9, 14, 16, 19, 23, 29); Tred (167, ch. 1, 4, 6–8, 10, 12, 21, 25, 28–29); Mirabar (166, ch. 2–3, 5–9, 14, 16, 19, 21, 23, 29); Ivan (162, ch. 9, 11, 15, 18, 20, 22, 26, 29); Pikel (150, ch. 9, 11, 15, 18, 20, 22, 26, 29); Agrathan (134, ch. 5, 14, 16, 19, 23); Dagnabbit (110, ch. 1, 3, 6, 8, 10, 12, 14, 22, 24–28); Tarathiel (107, ch. 11, 15, 18, 20, 27, 29); Elastul (105, ch. 3, 5, 7–9, 16, 19, 23, 29); Haut-Fond (101, ch. 1, 4, 12, 14, 17, 19, 21–30); Shoudra (95, ch. 5, 7, 9, 16, 19, 23, 29); Obould (94, ch. 2, 7, 13, 21, 26, 28); Nikwillig (75, ch. 1, 4, 6–8, 10); Innovindil (73, ch. 11, 15, 18, 20, 27, 29); Gerti (65, ch. 2, 13, 21); Gaspard (47, ch. 1, 3, 6, 8, 10, 12, 14–15, 25–26, 28–29); Urlgen (46, ch. 2, 7, 13, 21, 26, 28); Djaffar (44, ch. 5, 16, 19, 23); Nanfoodle (44, ch. 9, 16, 19, 29); Drizzt Do’Urden (43, ch. 1, 3, 5–6, 8–9, 12–15, 18–22, 24–28, 30); Guenhwyvar (41, ch. 3, 6, 10, 12, 19, 22, 25–28, 30); Marteaudeguerre (34, ch. 1, 3–7, 9, 12, 14, 16, 25, 28–29); Withegroo (34, ch. 21–22, 24–28); Bruenor Marteaudeguerre (33, ch. 3, 5–8, 10, 14, 16, 18–19, 21, 26, 28–30).
+
+**Chapitres** : 1. Prologue · 2. Alliance · 3. Un accueil peu enthousiaste · 4. De la retraite à la victoire · 5. Loyautés conflictuelles · 6. Où rôdent les fantômes · 7. Un orque plutôt malin · 8. Les inconvénients de la royauté · 9. Aux abords de la catastrophe · 10. Parce que c’est comme ça qu’on fait · 11. Des nains pas vraiment bienvenus · 12. Sur le champ de bataille de leur choix · 13. Inquiétudes · 14. Voilà, c’est dit… · 15. Ils pensaient avoir tout vu · 16. Intolérance · 17. Le héros · 18. L’approbation de Mailikki · 19. Un citoyen important · 20. Virage serré · 21. L’aura d’un roi · 22. Un avertissement trop évident · 23. Affrontements · 24. Une défense étonnamment efficace · 25. Un halfelin bien protégé · 26. Destins croisés · 27. Quand l’espoir s’éteint · 28. Un dieu trompeur · 29. Quand des routes se croisent et d’autres se séparent · 30. Épilogue.
+:::

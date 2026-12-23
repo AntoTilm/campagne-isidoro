@@ -94,3 +94,19 @@ La vision finale révèle tout : la momie est Amenstar, qui a dû veiller sur sa
 ::: hors-jeu
 Fiche de lecture rédigée d’après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Star of Cursrah* · Clayton Emery · cycle : Les empires perdus
+
+**Où et quand** : Calimshan, Memnon, désert de Calim, vallée de Cursrah, Monts de la Marche, fleuve Agis ; 1369 CV (Année du Gantelet) pour l’intrigue présente ; 6048 ans avant le calendrier des Vaux (383e anniversaire de la Grande Arrivée, soit 7417 ans plus tôt) pour les visions.
+
+**L'histoire** : En 1369 CV, trois amis de Memnon, la fille d’un clan d’esclavagistes, un fils de marchand de tapis et un petit voleur orphelin, s’égarent dans le désert de Calimshan. Ils réveillent par accident la cité perdue de Cursrah, ensevelie sous le sable depuis plus de sept mille ans. Une tiare enchantée leur fait revivre, de nuit en nuit, les derniers jours de la princesse Amenstar. Le roman alterne la quête du trio, traqué par une bande de brigands, et le récit de la chute de Cursrah, privée d’eau par une guerre entre cités.
+
+**Pour la campagne** : Le lien est faible : Calimshan est loin du Lac de Vapeur, et le roman ne cite ni Alcatar, ni Velsharoon, ni Thay, ni les Sombrespoir.
+
+**Noms principaux** (nombre de mentions, chapitres) : Hakiim (260, ch. 1, 3, 5, 7, 9, 11, 13, 15, 17); Reiver (256, ch. 1, 3, 5, 7, 9, 11, 13, 15, 17); Star (186, ch. 2, 4, 6, 8, 10, 12–14, 16); Amenstar (157, ch. 2, 4, 6, 8–17); Cursrah (136, ch. 2–4, 6–17); Tafir (127, ch. 2, 4, 6, 8–12, 15–17); Gheqet (115, ch. 2, 4, 6, 8–12, 15–17); Pallaton (73, ch. 6, 8, 10–12, 14, 17); Oxonsis (24, ch. 6, 8, 10, 12, 14); Grand Calim (20, ch. 2–4, 8–11, 14, 17); Zubat (19, ch. 6, 8, 10, 12, 14); Memnon (18, ch. 1, 3, 7, 11, 15, 17); Vrinda (17, ch. 4, 6, 10, 12); Nagid (16, ch. 6, 8, 10); Calimshan (15, ch. 1, 3–4, 8, 10, 16–17); Hak (15, ch. 3, 5, 7, 9, 11, 13, 15); Coramshan (15, ch. 6, 8, 10, 12, 14); Calim (14, ch. 3–5, 10–12, 14, 16–17); Anhur (12, ch. 2, 4, 6, 8, 12); Shar (9, ch. 4–5, 12–13, 16); Séluné (9, ch. 4, 12–14, 16); Rosy (7, ch. 2); Bitrabi (7, ch. 4, 10, 12); Bhaelros (7, ch. 5, 10, 12, 14–15); Téthyr (6, ch. 1, 3, 9, 17); Nallojal (5, ch. 1, 11); Taf (5, ch. 2, 4, 8); Ibrandul (4, ch. 3, 14); Ère du Ciel-de-Feu (4, ch. 3–5); Berceau de Calim (4, ch. 4, 9, 14).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII.
+:::

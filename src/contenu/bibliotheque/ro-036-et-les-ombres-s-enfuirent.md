@@ -98,3 +98,19 @@ Tout converge à Valombre. Khelben et Laeral arrivent d'Eau Profonde, et une ém
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*All Shadows Fled* · Ed Greenwood · cycle : La trilogie des ombres
+
+**Où et quand** : Valombre, Val de la Dague, Val de la Brume, Val des Batailles, Sembie, Eau Profonde, Château des Ombres (demi-plan des Ombres) ; Année des Ombres, 20 kythorn puis 15 flamerule jusqu'à l'été (Temps des Troubles, 1358 CV hors du roman, à confirmer).
+
+**L'histoire** : Dernier volet de la Trilogie des Ombres. Les Malaugryms, métamorphes du demi-plan des Ombres, ont perdu beaucoup des leurs face à Sharantyr, Belkram et Itharr. Leurs survivants se répandent dans les Royaumes, alors que Château-Zhentil lance quatre armées contre Valombre. Le roman se déroule en plein Temps des Troubles : la magie est instable, les dieux marchent sur le monde et Elminster paraît mort.
+
+**Pour la campagne** : Lien moyen. Les Zhentils (Fzoul y est cité), Fléau/Baine et les mages thayens sont de vieux ennemis de la campagne. Les liches ne figurent pas dans le roman.
+
+**Noms principaux** (nombre de mentions, chapitres) : Oragie (129, ch. 3, 6–7, 10–12, 14–17, 19–20); Elminster (121, ch. 1–3, 6–7, 9–20); Syluné (118, ch. 2–12, 14, 16, 19–20); Sharantyr (115, ch. 1–2, 4–14, 16–20); Belkram (112, ch. 2, 4–12, 14, 16–20); Torm (98, ch. 2–10, 12); Valombre (97, ch. 2–3, 5–12, 15–20); Itharr (90, ch. 1–2, 4–12, 14, 16–20); Amglar (57, ch. 4–9); Trystemine (57, ch. 6–7, 10–12, 14, 16–18, 20); Florin (55, ch. 2, 4, 8–10, 12, 20); Argast (53, ch. 11, 13–14, 16–19); Shaerl (52, ch. 6–7, 10, 12, 16–18, 20); Amdramnar (47, ch. 11, 13–14, 16–19); Jhessail (43, ch. 3, 6, 8–10, 12, 19–20); Bralatar (39, ch. 2, 9, 11–14, 16, 18); Lorgyn (39, ch. 2, 9, 11–14, 16, 18–19); Illistyl (35, ch. 3, 6, 8–10, 12, 19–20); Kuthe (35, ch. 3–6, 9–10); Shar (30, ch. 2, 4–5, 9, 12, 16–20); Château-Zhentil (26, ch. 2, 4–8, 10, 12, 15, 17–18, 20); Laeral (24, ch. 17, 19–20); Thuldoum (23, ch. 5–8); Irendue (23, ch. 14, 16–18, 20); Rathan (22, ch. 4–6, 8–10, 12); Nelyssa (21, ch. 4–5, 9–10); Chevaliers de Myth Drannor (19, ch. 1–2, 4, 6, 8–12, 14, 17–20); Myarvuk (19, ch. 4–7); Ménestrelle (19, ch. 5, 11–12, 14–15, 20); Ahorga (18, ch. 2–3, 11–13, 15–16, 20).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier tout commence avec une flamme · 3. Chapitre II DES CORPS, FRAIS ET MOINS FRAIS · 4. Chapitre III LES MORTS CHEVAUCHENT COMME LES VIVANTS · 5. Chapitre IV LE CALME AVANT LA TEMPÊTE · 6. Chapitre V LES VICTOIRES ÉCLATANTES ? DES CHOSES INSAISISSABLES… · 7. Chapitre VI LA GUERRE EST DÉCLARÉE AU VAL DE LA BRUME · 8. Chapitre VII LA MORT S’IMPATIENTE · 9. flamerule · 10. Chapitre IX MÊME LES SORCIERS DOIVENT MOURIR · 11. Chapitre X IL EST TEMPS D’ÊTRE DE VRAIES HÉROÏNES · 12. Chapitre XI IL Y A TOUJOURS LA VENGEANCE · 13. Chapitre XII SIFFLOTANT, LE SORCIER TROUVA LA MORT · 14. Chapitre XIII HORS DES OMBRES · 15. Chapitre XIV HAUT BANQUET À BASSE RYTHRYN · 16. Chapitre XV VOYAGER LOIN, VOIR DU PAYS…… ET SURVIVRE · 17. Chapitre XVI DES OMBRES SI VIVES · 18. Chapitre XVII TROP DE MAGIE · 19. Chapitre XVIII RASSEMBLEMENT À VALOMBRE · 20. Chapitre XIX NOUS, LES TROIS SAUVEURS.
+:::

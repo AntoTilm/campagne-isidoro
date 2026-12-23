@@ -99,3 +99,19 @@ Menzoberranzan reprend sa vie ordinaire. La démone Aliisza retrouve le doigt de
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Resurrection* · Paul S. Kemp · cycle : La guerre de la Reine Araignée
+
+**Où et quand** : Fosses démoniaques, Menzoberranzan (Outreterre), plan Astral, Faille de Sang ; après 1358 CV ; année non donnée dans le roman (1372 CV hors du roman, à confirmer).
+
+**L'histoire** : Dernier tome de la série. Lolth est sur le point de renaître et il lui faut une Élue, la Yor'thae, choisie entre Quenthel Baenre, Danifae Yauntyrr et Halisstra Melarn. Halisstra, convertie à Eilistraée, est pourtant venue pour tuer la déesse. Pendant ce temps, à Menzoberranzan, l'Archimage Gromph doit achever une liche vaincue mais pas détruite.
+
+**Pour la campagne** : Le lien est faible. Aucun lieu, héros ou ennemi de la campagne n'apparaît, et ni Lathandre, ni Velsharoon, ni l'Ombre d'Anauroch ne jouent de rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pharaun (589, ch. 4–10, 12–14, 16, 19–22, 24); Quenthel (513, ch. 3–4, 6–8, 10–14, 16, 18–23); Danifae (477, ch. 3–4, 6–8, 10–14, 16–24); Halisstra (463, ch. 3, 7, 9, 11–14, 16, 18, 20, 22–23); Gromph (452, ch. 5–10, 12–13, 15–19, 23); Lolth (436, ch. 1–20, 22–24); Jeggred (286, ch. 4, 6–8, 10–14, 17, 19–20, 22–24); Inthracis (160, ch. 2, 8, 11, 19, 21, 24); Yasraena (137, ch. 5–6, 9–10, 12–13, 15–19); Uluyara (133, ch. 3, 7, 9, 11–14, 16); Féliane (129, ch. 3, 7, 9, 11–14, 16); Nimor (115, ch. 6, 8–9, 16); Prath (105, ch. 5, 9–10, 13, 15, 23); Nauzhror (99, ch. 5, 9, 13, 15, 23); Eilistraée (92, ch. 3, 7, 9, 11, 13–14, 16, 18–20, 23); Yor’thae (75, ch. 1–4, 6–11, 13, 16–20, 22–23); Maison Agrach Dyrr (65, ch. 5–6, 9–10, 12–13, 15, 17–19, 23–24); Vhaeraun (62, ch. 2, 4, 8, 11, 19, 21, 24); Larikal (59, ch. 5–6, 9–10, 13, 15–19, 23); Sorcere (58, ch. 4–10, 12–15, 19–24); Dyrr (58, ch. 5–6, 8–10, 12–13, 15–19, 23–24); Menzoberranzan (53, ch. 4–10, 12, 15, 17, 19, 23–24); Baenre (50, ch. 4–11, 13–15, 18, 20, 22–23); Vhok (48, ch. 6, 8–9); Lame-Croissant (42, ch. 3, 7, 9, 11, 13–14, 16, 18, 20, 22); Xorlarrin (42, ch. 5–6, 9–10, 12–13, 15, 17, 19, 23); Défilé du Dévorâme (41, ch. 10–14, 16–23); Quenthel Baenre (32, ch. 2, 4, 11–14, 20, 22, 24); Geremis (30, ch. 5–6, 9–10, 13, 15, 18); Aliisza (30, ch. 6, 8, 24).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Épilogue.
+:::

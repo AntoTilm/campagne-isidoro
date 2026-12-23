@@ -99,3 +99,19 @@ Les elfes des bois brisent l’assaut que les Trens préparaient contre les Than
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Dream Spheres* · Elaine Cunningham · cycle : Arilyn et Danilo (5)
+
+**Où et quand** : Eau Profonde, Port-au-Crâne.
+
+**L'histoire** : Des sphères qui vendent des rêves circulent dans la noblesse d'Eau Profonde. Arilyn et Danilo remontent la filière jusqu'au mage Oth Eltorchul, et Elaith Craulnober doit choisir son camp.
+
+**Pour la campagne** : Faible ; noblesse et magie marchande d'Eau Profonde.
+
+**Noms principaux** (nombre de mentions, chapitres) : Arilyn (193, ch. 2–22); Danilo (179, ch. 2–22); Elaith (128, ch. 2–10, 12–22); Lilly (79, ch. 1, 9–17, 22); Thann (64, ch. 1–8, 10–17, 19, 21–22); Trens (63, ch. 2–14, 16, 19, 21–22); Isabeau (51, ch. 1, 3–6, 9–10, 12, 14, 18, 22); Eltorchul (46, ch. 2–3, 5–10, 12, 14, 16–19, 21–22); Cassandra (42, ch. 2–5, 8, 10–12, 14–17, 19, 22); Eau Profonde (37, ch. 1–3, 5–12, 14–17, 19); Gundwynd (37, ch. 2, 4, 7–8, 12–14, 16, 18–19); Craulnober (36, ch. 3–8, 10, 12, 14–17, 20, 22); Oth (35, ch. 2–3, 5–8, 14, 16–17, 19, 21); Tren (34, ch. 4–9, 12, 16, 19, 21); Bronwyn (32, ch. 6–9, 12–14); Mhaorkiira (21, ch. 8–10, 13–14, 16, 18–22); Elaith Craulnober (19, ch. 2–4, 6–8, 11–13, 16–17, 20, 22); Rhep (18, ch. 7–8, 10, 15); Ilzimmer (17, ch. 2, 7–8, 13–14, 16, 19, 21); Regnet (16, ch. 2–3, 16–17, 19, 22); Téthyr (15, ch. 3–4, 9, 12, 14, 18–19, 22); Sylverymoon (14, ch. 7–9, 12, 16); Myrna (13, ch. 2–3, 13, 17–18); Khelben (12, ch. 2, 5, 8, 13, 19); Port au Crâne (12, ch. 4, 6, 9–11, 13–14, 16–18).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Épilogue.
+:::

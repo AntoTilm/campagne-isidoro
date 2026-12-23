@@ -96,3 +96,19 @@ Gheevy tente alors un sort capable de tout détruire autour de lui, en se servan
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Murder in Halruaa* · Richard S. Meyers · cycle : La trilogie des mystères
+
+**Où et quand** : Halruaa (Lallor, Mont Talath), ciel d'Halruaa ; après le Temps des Troubles, au début de l'automne ; année non donnée dans le roman.
+
+**L'histoire** : Pryx Covington, coursier et prestidigitateur, arrive à Lallor, la cité la plus fermée d'Halruaa, et trouve deux cadavres devant ses murs. Parce qu'il a emprunté la cape de l'un d'eux, toute la ville le prend pour Darlington Lamm, apprenti secret du Premier Mage Geerling Chantambre. Or usurper l'identité d'un mage est ici puni de mort. Pour sauver sa peau, Pryx doit démasquer le meurtrier. C'est un roman policier complet, situé quelques années au moins après le Temps des Troubles.
+
+**Pour la campagne** : Lien moyen : le roman se passe entièrement en Halruaa, région de la campagne, et montre bien ses mœurs. Il ne touche ni à Alcatar, ni à Velsharoon, ni à Lathandre ou Amaunator.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pryx (756, ch. 1–15); Gheevy (187, ch. 4–5, 7–15); Darlington Lamm (166, ch. 2–15); Dearlyn (166, ch. 3, 5–15); Lallor (91, ch. 1–9, 11–15); Geerling Chantambre (85, ch. 2–7, 9–15); Berridge (80, ch. 2–3, 6, 8, 11–13); Cunningham (73, ch. 4–5, 7–9, 14–15); Pryx Covington (68, ch. 1–15); Fullmer (67, ch. 3–4, 7–13); Gamor (55, ch. 1–2, 4–5, 7, 11–14); Gamor Turkal (48, ch. 1–5, 7–8, 11–15); Lamm (43, ch. 2–9, 11–14); Chantambre (36, ch. 3, 5–9, 11–15); Berridge Lymwich (33, ch. 2, 4–8, 11–13); Geerling (33, ch. 2–3, 5–6, 9, 11, 13–14); Schreders (29, ch. 2–3, 5, 7–9, 11–13, 15); Teddington Fullmer (28, ch. 3, 5, 7–14); Hartov (28, ch. 3–4, 8, 11–13); Sheyrhen (27, ch. 3–4, 8, 11–13); Inquisitrices (25, ch. 2, 4–9, 11–12, 14–15); Azzoparde (25, ch. 2–4, 7–8, 11–12, 14); Dearlyn Chantambre (23, ch. 3, 5–9, 12–15); Matthaunin (22, ch. 2, 9, 11, 13); Gheevy Wotfirr (18, ch. 3–5, 7, 9, 11–12, 14–15); Halruaa (17, ch. 1–4, 6–7, 12–15); Matthaunin Witterstaet (16, ch. 2–3, 9, 11–14); Azzoparde Schreders (16, ch. 2–5, 8–9, 11–13); Darling (16, ch. 3–4, 8, 15); Teddington (16, ch. 3, 7, 10, 12, 14).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV.
+:::

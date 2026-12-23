@@ -102,3 +102,19 @@ Un épilogue écrit par Drizzt, bien plus tard, le montre auprès de son ami, le
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Sojourn* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Montagnes au nord de Sundabar, Maldobar, col de l'Orque défunt, Longue Route, Mirabar, Valbise et les Dix-Cités ; Année non donnée dans le roman ; plus de sept ans après l'arrivée de Drizzt à la surface (vers les années 1340 CV, hors du roman, à confirmer).
+
+**L'histoire** : Drizzt Do'Urden, un drow qui a renié Menzoberranzan et le culte de Lolth, découvre le soleil et les humains. Des barghests venus de Géhenne massacrent une famille de fermiers et lui font porter le crime. Traqué par un chasseur de primes, instruit par un vieux rôdeur aveugle, rejeté presque partout, il finit par s'établir près des Dix-Cités. Le livre raconte comment un paria devient rôdeur de Mailikki et se fait ses premiers amis en surface.
+
+**Pour la campagne** : Le lien est faible. L'action se déroule dans le Nord, loin du Lac de Vapeur. Alcatar, Velsharoon, le Zhentarim, Thay, Lathandre et Tymora n'y jouent aucun rôle. L'Anauroch n'est cité qu'à propos des dragons de Morueme.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (1274, ch. 1–6, 8–26); Montolio (387, ch. 11–12, 14–22); Férul (351, ch. 5, 7, 9–11, 16–17, 19–23, 25–26); Guenhwyvar (218, ch. 1–3, 5–6, 8, 10–15, 17–22, 24–26); Bruenor (121, ch. 24–27); Ulgulu (109, ch. 1–2, 4–6, 8–9, 14, 20, 22); Tephanis (109, ch. 4–6, 8–9, 14–17, 19–23); Catti-Brie (105, ch. 24–27); Graugn (102, ch. 12–14, 16–20); Kellindil (82, ch. 10–12, 14, 18–20); Héphaïstos (73, ch. 22–23); Gabriel (52, ch. 7, 9–11); Mateus (51, ch. 21–23); Kempfana (49, ch. 4–5, 8–9, 14, 20); Connor (47, ch. 4–6, 10); Maldobar (44, ch. 5–12, 14–21, 24–26); Poildechardon (39, ch. 4–6, 9–11, 16, 21, 25–26); Outreterre (38, ch. 1–4, 8, 11–18, 21, 26); Mooshie (34, ch. 16–17, 19–23, 25, 27); Jankin (34, ch. 21–23); Férul Mc (31, ch. 5, 7, 9, 11, 16, 18–23, 25–26); Drizzt Do’Urden (28, ch. 1, 3, 6, 9, 11, 13–17, 20, 23–25, 27); Eleni (28, ch. 4–5); Cassius (26, ch. 23–25); Liam (25, ch. 4–5); Bartholomée (25, ch. 5–6, 9); Menzoberranzan (23, ch. 2–3, 6, 12–18, 22); Sundabar (23, ch. 5, 7, 9, 11–12, 15, 18, 21, 25); Caroak (22, ch. 14, 16–17, 19–20, 22); Zaknafein (20, ch. 2, 4, 6, 11, 15–16, 27).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Épilogue.
+:::

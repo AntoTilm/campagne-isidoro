@@ -92,3 +92,19 @@ Un receleur doppelganger conduit le groupe au repaire des Invisibles. En chemin,
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Double Diamond Triangle Saga (8)* · Richard Baker · cycle : Double diamant
+
+**Où et quand** : L'Est Ultime, Port-au-Crâne, Eau Profonde.
+
+**L'histoire** : Court roman. La fausse Eidola, démasquée, ne vise rien de moins que Piergeiron, seigneur d'Eau Profonde. Belgin, Miltiades et Jacob tentent de déjouer le complot.
+
+**Pour la campagne** : Faible ; Eau Profonde et ses seigneurs.
+
+**Noms principaux** (nombre de mentions, chapitres) : Belgin (182, ch. 2–4, 6–8); Miltiades (159, ch. 2–8); Jacob (81, ch. 2–4, 6–8); Bagouze (77, ch. 2–4, 6, 8); Eidola (52, ch. 2–8); Tyr (30, ch. 2–3, 6–8); Aleena (27, ch. 7–8); Noph (21, ch. 1–3, 6–8); Marks (13, ch. 7–8); Port-au-Crâne (12, ch. 6–8); Eau Profonde (8, ch. 1–3, 6); Piergeiron (8, ch. 1–2, 8); Trandon (7, ch. 2, 8); Invisibles (7, ch. 7–8); Entreri (6, ch. 2–3, 7–8); Kern (6, ch. 2–3, 8); Cinq Royaumes (6, ch. 2–3, 7–8); Montprofont (6, ch. 5–8); Doegan (5, ch. 2–3, 7–8); Jarin (5, ch. 5, 8).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Interlude · 6. Chapitre IV · 7. Chapitre V · 8. Chapitre VI · 9. Épilogue.
+:::

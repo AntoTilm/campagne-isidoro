@@ -100,3 +100,19 @@ La nuit suivante, Drizzt entonne malgré lui un chant et lance des rais de lumi�
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Vengeance of the Iron Dwarf* · R. A. Salvatore · cycle : Le codex des Compagnons
+
+**Où et quand** : Marches d'Argent, Outreterre, Épine dorsale du Monde ; 1484-1485 CV.
+
+**L'histoire** : À la fin de l'an 1484 CV, les hordes du royaume des Flèches ont détruit Sundabar et assiègent Lunargent et les trois citadelles naines. Bruenor Marteaudeguerre, revenu dans un nouveau corps, retrouve Drizzt Do'Urden et les Compagnons du Hall pour briser les sièges. Derrière les orques, les elfes noirs et deux dragons blancs jouent leur propre partie. La guerre s'achève en 1485 CV, année de la Vengeance du Nain de Fer.
+
+**Pour la campagne** : Le lien est faible. Le roman se passe très loin au nord du Lac de Vapeur et plus d'un siècle après 1373. Ni Alcatar, ni les liches, ni Velsharoon, ni Thay, ni les Zhentarim n'y jouent un rôle. Lathandre et Amaunator sont hors de l'intrigue.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bruenor (382, ch. 1–11, 13–16, 18–27); Drizzt (374, ch. 1–5, 7, 9, 11–16, 18–27); Tiago (260, ch. 1–2, 4, 10, 12–13, 15–16, 18–19, 21–25, 27); Castelmithral (191, ch. 1–16, 18–27); Catti-Brie (167, ch. 1, 4–5, 7–9, 11, 14–16, 18–27); Hartusk (153, ch. 1–2, 9, 12–14, 16, 18–20, 23–27); Régis (138, ch. 1, 3, 5–7, 10, 13, 16–18, 20–21, 23–24, 26–27); Connerad (135, ch. 1, 4–5, 7, 9, 11, 18–25, 27); Felbarr (119, ch. 1–9, 12, 14–16, 18–21, 23–27); Emerus (118, ch. 1, 4–8, 14–16, 18–19, 21–23, 25, 27); Wulfgar (110, ch. 1, 3, 5–7, 10, 13, 15–18, 20–21, 23, 26); Adbar (109, ch. 1–5, 7–9, 12–16, 18, 20–21, 23–27); Sinnafain (105, ch. 2, 6, 8–9, 11, 14–16, 19, 23–25, 27); Jarlaxle (98, ch. 9, 14–16, 18–19, 23–25, 27); Harnoth (93, ch. 1, 3, 5, 14–16, 18–21, 23, 25, 27); Saribel (93, ch. 1–2, 4, 13, 16, 19–20, 23, 25); Lunargent (88, ch. 1–2, 4–6, 8, 10, 12–13, 15–16, 18–20, 23, 26); Afafrenfere (87, ch. 8–9, 11–12, 14–15, 18–23, 26); Ravel (85, ch. 2, 4, 10, 12–13, 16, 19–20, 23–24, 27); Surbrin (84, ch. 1–6, 8–9, 11, 15–16, 18–27); Aleina (76, ch. 7, 10, 13, 16–17, 20, 26); Tazmikella (75, ch. 11, 15–16, 18–23, 26); Menzoberranzan (74, ch. 1–2, 4, 9–13, 15–16, 18–20, 23–25, 27); Gromph (71, ch. 2, 4, 12–13, 15–16, 18–19, 23–25, 27); Athrogate (70, ch. 1, 4–5, 7, 9, 11, 14, 18–19, 21, 23, 26); Arauthator (67, ch. 1–2, 4, 9, 12–13, 16, 18–19, 21–23, 26); Everlund (65, ch. 1–2, 4–5, 10, 12–13, 16, 18–20, 23–26); Ilnezhara (63, ch. 11, 14–16, 18–23, 26); Mickey (59, ch. 9, 14–15); Xorlarrin (50, ch. 1–2, 4, 10, 12–13, 16, 19–20, 23–25).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Mirtul, an 1485 CV · 18. Chapitre 16 · 19. Chapitre 17 · 20. Prélude · 21. Chapitre 19 · 22. Chapitre 20 · 23. Chapitre 21 · 24. Chapitre 22 · 25. Chapitre 23 · 26. Chapitre 24 · 27. Épilogue.
+:::

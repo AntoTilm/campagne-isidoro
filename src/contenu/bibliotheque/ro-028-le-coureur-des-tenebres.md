@@ -106,3 +106,19 @@ Le combat final a lieu à la Source Obscure. Keren y est désintégré par le so
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Darkwalker on Moonshae* · Douglas Niles · cycle : Sélénæ
+
+**Où et quand** : Îles Sélénæ (Gwynneth, Corwell, Loch Myr, forêt de Llyrath, Oman) ; Un printemps et un été dans les îles Sélénæ ; année non donnée dans le roman.
+
+**L'histoire** : La Déesse de la Terre, qui veille sur les îles Sélénæ, s'affaiblit. Une de ses sources sacrées est souillée et la Bête Kazgoroth en sort. Elle pousse les Nordiques à une guerre d'extermination contre le Ppeuple, les insulaires d'origine. Tristan Kendrick, prince insouciant de Corwell, doit devenir un chef, aux côtés de Robyn, pupille du roi, d'un voleur calishite et d'un barde célèbre.
+
+**Pour la campagne** : Lien faible : les îles Sélénæ sont très loin du Lac de Vapeur. Ni Lathandre, ni Amaunator, ni Velsharoon, ni l'Ombre n'apparaissent. Les seuls ponts directs sont Calimshan et, pour le thème, des morts-vivants.
+
+**Noms principaux** (nombre de mentions, chapitres) : Tristan (359, ch. 2–24); Robyn (244, ch. 2–24); Daryth (100, ch. 2–13, 15, 17, 19–24); Keren (79, ch. 6–24); Pawldo (68, ch. 2–6, 8–13, 15, 17, 20–24); Laric (64, ch. 6, 11–13, 15–16, 19–24); Canthus (58, ch. 2, 4–5, 7–8, 11–12, 14, 16–24); Grunnarch (58, ch. 2, 6–8, 11–16, 19, 22); Corwell (55, ch. 2–9, 11–15, 17–18, 20–23); Kazgoroth (51, ch. 2–4, 6, 8–9, 11, 13, 15, 18, 20–24); Newt (45, ch. 8–9, 11, 21–24); Erian (42, ch. 2–6, 9, 11, 14, 18–20); Loch Myr (39, ch. 3–8, 11–15, 18, 21–23); Kendrick (35, ch. 3–4, 6–8, 11–13, 16–21, 23); Kamerynn (35, ch. 5–7, 9–13, 16–17, 20, 22–24); Arien (34, ch. 2, 4–6, 15, 18); Sélénæ (31, ch. 2–4, 6, 8–13, 17–18, 21, 23–24); Gavin (31, ch. 12–13, 15–17, 19, 21–22); Caer Corwell (28, ch. 2, 4–8, 17–24); Thelgaar (26, ch. 2, 6–8, 11–12, 15, 17, 19–22); Gwynneth (22, ch. 2–3, 6–8, 11, 22); Brigit (22, ch. 13–19, 23); Cymrych Hugh (21, ch. 3, 6, 9–10, 12, 18–24); Finellen (20, ch. 10–11, 14–15, 17, 19, 21–23); Aileen (20, ch. 14–17, 19–20); Thelgaar Main de Fer (14, ch. 2, 6–8, 13, 17, 20, 22); Avalon (14, ch. 13–19, 23); Nolan (12, ch. 3, 6, 18–20, 22); Llyrath (12, ch. 4–6, 9, 12, 17); Trahem (11, ch. 4, 8, 13–15, 24).
+
+**Chapitres** : 1. Prologue · 2. Chapitre I · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII.
+:::

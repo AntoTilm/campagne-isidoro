@@ -98,3 +98,19 @@ Azouth emmène Elminster, qui est dépouillé de sa magie. Dans le noir, il subi
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elminster: The Temptation of Elminster* · Ed Greenwood · cycle : Elminster
+
+**Où et quand** : Myth Drannor, Cormanthor, Galadorna (Nethrar), Langalos (Mantétoile, Port-Ponant, Ondulepierre), Côte des Épées ; 759 à environ 764 CV (Calendrier des Vaux) pour la première partie, puis 767 CV (Année de l'Éveil du dracosire) pour la seconde.
+
+**L'histoire** : Elminster sort d'un long piège magique dans une tombe de Myth Drannor. Il découvre que Mystra ne lui répond plus et que le monde a changé. Le dieu Azouth lui impose de vivre presque sans magie, puis la déesse l'oriente vers une sorcière cruelle, Dasumia, qui sert Baine. La seconde partie, huit ans plus tard, se passe en quelques jours : une entité qui dévore les vivants attire Elminster dans un piège de Karsus, pendant que Mystra disparaît et que les sorts déraillent partout.
+
+**Pour la campagne** : Lien moyen : le roman parle de Mystra, d'Azouth, de Shar, de Baine, de Karsus, des Ménestrels et d'un esprit mort-vivant qui se nourrit de victimes, thèmes proches de la campagne. Ni Lathandre, ni Amaunator, ni Tymora, ni les liches de la campagne n'y apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (266, ch. 1–21); Mystra (112, ch. 1–9, 11–14, 16–21); Tabarast (81, ch. 5–8, 10, 13, 15, 18, 20–21); Dasumia (80, ch. 3–4, 7–11); Beldrune (74, ch. 5–8, 10, 13, 15, 18, 20–21); Azouth (59, ch. 2–4, 6, 8–9, 12–13, 15, 17, 20–21); Elryn (55, ch. 17–21); Caladaster (43, ch. 14–15, 18, 20–21); Immeira (35, ch. 3, 21); Umbregard (33, ch. 13, 16, 19, 21); Ilbryn (30, ch. 7, 10, 12, 15–16, 18, 20); Nuressa (29, ch. 1, 20); Galadorna (29, ch. 9–13, 15); Karsus (28, ch. 13, 19–20); Faerûn (27, ch. 1–3, 5–7, 12, 16–17, 19–21); Myth Drannor (27, ch. 1–2, 4–7, 12–14, 16, 20–21); Saeraede (27, ch. 17, 19–20); Shar (25, ch. 16–21); Daluth (25, ch. 18–21); Ardelnar (24, ch. 2); Nasmaerae (23, ch. 4, 20); Amandarn (22, ch. 1, 20); Mardasper (22, ch. 6–8); Femter (22, ch. 18–21); Athalantar (21, ch. 1–2, 4–5, 7–8, 14, 19–21); Baerdagh (21, ch. 14–15, 18); Arunder (20, ch. 4, 20); Vaelam (19, ch. 19–21); Starn (17, ch. 3, 21); Felmorel (17, ch. 4, 20).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20.
+:::

@@ -104,3 +104,19 @@ Jarlaxle relâche Drizzt et Régis avec la plupart de leurs biens. Il nie avoir 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Pirate King* · R. A. Salvatore · cycle : Transition
+
+**Où et quand** : Luskan, côte des Épées, Marches d'Argent, Longueselle, Valbise ; Année non donnée dans le roman ; vers 1376-1377 CV (hors du roman, à confirmer).
+
+**L'histoire** : Le capitaine Deudermont, chasseur de pirates, découvre que la Tour des Arcanes de Luskan protège ceux qu'il traque. Avec un jeune seigneur d'Eauprofonde et son ami Drizzt Do'Urden, il soulève la cité contre la liche Arklem Greeth. La liche tombe, mais la famine et les intrigues des hauts capitaines détruisent l'œuvre du nouveau gouverneur. En parallèle, Drizzt et Régis partent au Valbise à la recherche de Wulfgar.
+
+**Pour la campagne** : Le lien est indirect : ni le Lac de Vapeur, ni Lathandre, ni les ennemis de la compagnie n'apparaissent. L'intérêt vient surtout de la liche, de son phylactère et des morts-vivants.
+
+**Noms principaux** (nombre de mentions, chapitres) : Deudermont (634, ch. 1–2, 4, 8–19, 21, 23, 25–35); Drizzt (602, ch. 3, 5, 7, 9–15, 17–20, 22, 26, 28–29, 31–35); Régis (407, ch. 1, 3, 5, 7, 9–13, 15, 18–20, 22, 26, 28–29, 31–35); Robillard (291, ch. 2, 4, 8, 11–19, 21, 23, 25, 28–29, 31–35); Kensidan (283, ch. 1–2, 6, 10, 13–14, 16, 19, 21, 23, 25, 27, 29–35); Luskan (279, ch. 1–4, 6–19, 21–23, 25–35); Arklem Greeth (242, ch. 1–2, 4, 6, 8, 10–19, 21, 23, 25–26, 28–29, 31–35); Suljack (159, ch. 1–2, 10, 13–14, 16, 19, 21, 23, 25, 27–35); Kurth (156, ch. 1, 10–11, 13–14, 16, 19, 23, 25, 27, 30–33, 35); Baiederoncier (133, ch. 1, 4, 8, 10–18, 21, 23, 25, 28, 30–31, 35); Maimun (131, ch. 1–2, 17–18, 25, 27, 34–35); Wulfgar (115, ch. 1, 5–7, 10, 19–20, 22, 26, 28); Bruenor (95, ch. 1, 3, 5, 7, 9–10, 13, 16, 19–20, 22, 26, 28, 35); Arabeth (94, ch. 1–3, 12–14, 16–18, 21, 23, 29, 34–35); Baram (92, ch. 10, 13–14, 16, 19, 21, 23, 25, 27, 29–33, 35); Rethnor (90, ch. 1–2, 6, 10, 13, 16, 19, 23, 25, 27, 29–31, 33–34); Taerl (84, ch. 13–14, 16, 19, 21, 23, 25, 27, 29–33, 35); Valindra (82, ch. 1, 6, 12, 14, 17, 21, 25, 29, 35); Valbise (81, ch. 5–7, 9–10, 19–22, 24, 26, 28); Morik (76, ch. 6, 16, 19, 25, 31, 34–35); Eauprofonde (69, ch. 1, 4, 7–8, 10, 12–19, 21, 23, 26–29, 31–33, 35); Obould (64, ch. 3, 5, 9–10, 12, 15, 19, 22, 26); Catti-Brie (61, ch. 1, 3, 5, 7, 9–10, 15, 19, 22, 26, 28); Flotte Rethnor (56, ch. 1, 10, 13, 16, 19, 23, 25, 27, 29–31, 33–34); Greeth (53, ch. 1, 4, 8, 12–14, 16–17, 19, 21, 29, 31–32, 34); Castelmithral (49, ch. 1, 3, 5, 7, 9–10, 12, 16, 18–20, 22, 26, 28); Guenhwyvar (39, ch. 9, 11, 15, 17–20, 26, 33–35); Mirabar (37, ch. 1–3, 5, 7, 9–13, 16–17, 21, 23, 26, 28, 35); Garderapprochée (33, ch. 1, 11, 13–14, 16–17, 19, 21, 25, 27, 29, 31, 33); Torgar (33, ch. 3, 7).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29 · 31. Chapitre 30 · 32. Chapitre 31 · 33. Chapitre 32 · 34. Chapitre 33 · 35. Épilogue.
+:::

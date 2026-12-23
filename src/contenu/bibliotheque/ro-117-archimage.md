@@ -96,3 +96,19 @@ Le 15 nuiteuse, Bruenor proclame Connerad premier roi de Gontelgrime, à titre p
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Archmage* · R. A. Salvatore · cycle : Retour à Gauntlgrym
+
+**Où et quand** : Gontelgrime, Menzoberranzan, Outreterre, Abysses, Marches d'Argent, Mirabar, Longueselle, Padhiver (Neverwinter), Luskan, côte des Épées ; de la fin 1485 CV au 15 nuiteuse 1486 CV.
+
+**L'histoire** : En 1486 CV, le roi nain Bruenor Marteaudeguerre lance une armée pour reprendre l'antique forteresse de Gontelgrime (Gauntlgrym), occupée par la Maison drow Xorlarrin. Drizzt Do'Urden et Catti-Brie l'accompagnent. À Menzoberranzan, la Mère Matrone Baenre lâche des démons dans sa propre cité, et son frère l'archimage Gromph apprend un art nouveau auprès du psion Kimmuriel. Derrière tout cela, la déesse Lolth prépare une catastrophe.
+
+**Pour la campagne** : Le lien est faible. L'action se déroule au nord-ouest de Faerûn et sous terre, loin du lac de Vapeur, et plus d'un siècle plus tard. Ni Alcatar, ni Velsharoon, ni les Sombrespoir n'y paraissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bruenor (476, ch. 1–2, 4, 6, 8–11, 13, 16, 18, 20–23, 25–26); Drizzt (290, ch. 1–2, 4, 6, 8–13, 15, 17–18, 22–26); Catti-Brie (269, ch. 1–2, 4, 6, 8–9, 11, 13, 15, 17–18, 21–23, 25–26); Gromph (247, ch. 1, 3–5, 7–8, 10, 12, 14–15, 17–19, 23–26); Emerus (177, ch. 2, 4, 6, 8–9, 11, 13, 18, 20–23, 25–26); Gontelgrime (155, ch. 1–2, 4, 6, 8–11, 13, 16, 18–26); Tiago (147, ch. 1, 4–6, 8, 10–12, 15, 17); Jarlaxle (142, ch. 2–4, 7–8, 10, 14–18, 22–26); Quenthel (135, ch. 1, 3–5, 7–8, 10, 12, 14–16, 18, 24); Connerad (132, ch. 2, 4, 6, 8–9, 11, 13, 18–22, 25–26); Lolth (128, ch. 1, 3–5, 7, 10, 12, 14, 16–18, 23–25); Kimmuriel (128, ch. 3–5, 7–8, 10, 14–15, 17, 22–26); Menzoberranzan (118, ch. 1–12, 14–19, 24–26); Doum’wielle (110, ch. 1, 4, 6, 8, 11–13, 15, 17, 25); Pénélope (93, ch. 8–9, 13, 18, 21–23, 25–26); Baenre (91, ch. 1, 3–8, 10–12, 14–18, 25–26); Kipper (91, ch. 8–9, 13, 21–22, 25–26); Xorlarrin (86, ch. 1, 3, 6, 8, 10–11, 14–16, 18–19, 22, 24–25); Athrogate (86, ch. 2, 4, 6, 9, 11, 16, 18–19, 21–23, 25); Castelmithral (81, ch. 2, 4–6, 8–9, 11, 13, 18–23, 26); Zeerith (80, ch. 1, 3, 8, 10–11, 14, 16–17, 19, 23–26); Harpell (60, ch. 8–9, 13, 18–19, 21–23, 25–26); Felbarr (59, ch. 2, 4, 6, 8–9, 11, 13, 20–23); Khazid’hea (53, ch. 4, 6, 8, 11, 13, 15, 17); Errtu (52, ch. 1, 3, 5, 7–8, 10, 26); Ambregris (52, ch. 2, 4, 6, 9, 11, 13, 16, 18, 21–23, 25); Adbar (50, ch. 2, 4, 6, 8–9, 11, 18, 20, 22–23); Mez’Barris (49, ch. 1, 5, 10, 12, 14, 18, 24); Mirabar (45, ch. 2, 6, 9, 18, 20, 22); Régis (45, ch. 2, 6, 8–9, 21).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Épilogue.
+:::

@@ -101,3 +101,19 @@ Dans la bataille entre les deux clans, Bruenor affronte Grguch, le bras cassé e
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Orc King* · R. A. Salvatore · cycle : Transition
+
+**Où et quand** : Marches d'Argent, Castelmithral, la Surbrin, Boilune, Royaume des Flèches, Nesmé, Auckney, Valbise ; Année de la Magie sauvage, fin de l'hiver et début du printemps (1372 CV, hors du roman, à confirmer) ; prologue et épilogue un siècle plus tard.
+
+**L'histoire** : Après l'invasion des orques, l'hiver a figé le front autour de Castelmithral. Le roi Obould ne veut plus conquérir : il veut garder ses terres et en faire une nation. Des chamans fidèles aux vieilles voies de Gruumsh font venir des profondeurs le chef Grguch pour rallumer la guerre. Bruenor Marteaudeguerre et Drizzt Do'Urden, l'elfe noir, vont devoir décider quel orque mérite de survivre.
+
+**Pour la campagne** : Le lien est faible. L'action se passe très au nord du Lac de Vapeur, et aucun ennemi de la campagne n'y paraît : ni Alcatar, ni Velsharoon, ni le Zhentarim.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (669, ch. 1–2, 4–17, 19, 23–24, 26–33); Bruenor (600, ch. 1–10, 12–17, 19–21, 24–33); Obould (513, ch. 1–11, 13–21, 23–33); Wulfgar (387, ch. 2, 4–5, 7–9, 13, 15–16, 22, 24, 27, 31–32); Catti-Brie (326, ch. 1–2, 4–7, 9, 13, 15–17, 19–20, 24, 26–27, 32); Tos’un (297, ch. 6, 8, 11, 15–17, 23, 26, 28–32); Grguch (296, ch. 3, 6, 8, 11, 15, 17–21, 25–26, 28–33); Alustriel (193, ch. 2, 9, 13, 15–16, 19–21, 24, 26, 29, 32); Dnark (185, ch. 3, 6, 8, 11, 15, 17–18, 21, 23, 25, 28–31); Régis (181, ch. 2, 4, 7, 10, 12–17, 20–21, 24, 26–28, 30–32); Castelmithral (174, ch. 1–5, 7–11, 13–17, 19–21, 23–32); Hralien (167, ch. 1, 11, 16–17, 19–20, 24, 26, 28, 30–33); Colson (122, ch. 2, 4–5, 7, 9, 13, 15–16, 22, 27); Karuck (118, ch. 3, 6, 8, 11, 15, 17–21, 25–26, 28–32); Hakuun (116, ch. 3, 8, 11, 17, 19, 25, 28–29, 31); Toogwik Tuk (101, ch. 3, 6, 8, 11, 15, 17–19, 21, 25, 28–29, 31); Cordio (96, ch. 4, 7, 10, 12, 14–16, 20–21, 24, 26, 28, 30–32); Jack (93, ch. 3, 8, 11, 17, 19, 25, 28–29, 31–32); Ung-thol (92, ch. 3, 6, 8, 11, 15, 17–18, 21, 25, 28–29, 31); Torgar (87, ch. 7, 10, 12, 14–16, 21, 24, 26, 28, 30–32); Khazid’hea (82, ch. 2, 5–6, 8, 17, 19, 23, 26, 28, 30–31); Lunargent (75, ch. 1–2, 4, 7, 9, 13, 15–16, 19–21, 25–26); Nukkels (70, ch. 3, 5, 18, 20–21, 25, 29, 32); Surbrin (66, ch. 2, 4–9, 11, 13, 15–20, 24–26, 28); Gruumsh (60, ch. 1, 3, 6, 8, 11, 14, 17–21, 25, 28–29, 31, 33); Boilune (59, ch. 1–2, 6, 8, 11, 15–18, 20, 23–24, 26, 28–29, 31–33); Gontelgrime (57, ch. 4–5, 7–8, 10, 12–16, 24, 29); Innovindil (49, ch. 1–2, 11, 16, 21, 23, 28–31); Nesmé (48, ch. 1, 9, 13, 15, 20, 24, 26, 29); Nanfoodle (48, ch. 2, 16, 21, 24, 32).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29 · 31. Chapitre 30 · 32. Chapitre 31 · 33. Épilogue.
+:::

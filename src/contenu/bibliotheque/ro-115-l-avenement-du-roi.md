@@ -99,3 +99,19 @@ Le tome se termine mal. Tiago fond sur Nesmé avec Arauthator. Le rempart cède 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Rise of the King* · R. A. Salvatore · cycle : Le codex des Compagnons
+
+**Où et quand** : Marches d'Argent, Outreterre, Menzoberranzan, côte des Épées, Damarie ; 1484 CV, de la fin du printemps à l'automne.
+
+**L'histoire** : En 1484 CV, un voile de ténèbres couvre les Marches d'Argent (Silver Marches, ou Luruar). Le royaume orque des Flèches, poussé en sous-main par les drows de Menzoberranzan, assiège les cités humaines et naines. Drizzt Do'Urden et ses amis revenus à la vie, les Compagnons du Hall, se jettent dans la guerre. Ils remportent des victoires, mais ne peuvent arrêter la marée.
+
+**Pour la campagne** : Le lien est faible. Ni le Lac de Vapeur, ni le Shaar, ni Halruaa, ni les ennemis de la campagne n'apparaissent. Thay, Velsharoon et le Zhentarim ne jouent aucun rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (362, ch. 3, 5, 7–18, 21–23, 25–26); Bruenor (339, ch. 1–3, 6–8, 10–13, 15–19, 21–23, 26); Régis (288, ch. 3, 7–8, 10–11, 13, 15–17, 21–23, 26); Wulfgar (225, ch. 3, 7–8, 10–11, 13, 15–17, 21–24, 26); Catti-Brie (210, ch. 1, 3, 7–8, 10–11, 13, 15–18, 21–23, 26); Nesmé (173, ch. 6, 8–13, 15–17, 21, 25–26); Jarlaxle (155, ch. 5, 7, 9, 12–14, 17–18, 20, 23, 25); Gromph (116, ch. 1, 4–5, 9, 18, 25); Castelmithral (115, ch. 1–4, 6–9, 11–13, 15, 17, 21–23, 25–26); Tiago (114, ch. 1, 3–5, 15–16, 18–19, 25); Connerad (108, ch. 1–2, 4, 6–8, 12, 19, 21–23, 26); Kimmuriel (107, ch. 5, 9, 18); Athrogate (105, ch. 7, 12–13, 15–17, 21–23, 26); Hartusk (97, ch. 1, 4, 8–9, 15–16, 21, 25); Afafrenfere (87, ch. 3, 7, 12, 14, 20, 25); Sundabar (85, ch. 2, 6, 9, 12, 15, 17, 19, 21, 25); Bromm (68, ch. 1–2, 4, 6, 9); Effron (60, ch. 3, 7, 9, 12); Ravel (56, ch. 1, 4, 15, 18, 25); Giselle (56, ch. 8, 10–11, 13, 15, 26); Ambregris (52, ch. 3, 7, 12, 14, 20, 25); Jolen Firth (52, ch. 13, 15–17, 21, 25–26); Dahlia (50, ch. 1, 3, 5, 7, 14, 18); Adbar (49, ch. 1–2, 4, 6, 9, 12, 17, 25); Innanig (49, ch. 11, 13, 15); Felbarr (46, ch. 1–2, 4, 6, 9, 12, 17, 19, 23, 25); Lunargent (46, ch. 2, 6, 8–9, 12, 15–17, 19, 21, 25); Obould (42, ch. 1–4, 6, 8–9, 15–16, 21, 23, 25); Baenre (39, ch. 1, 3, 5, 15, 18–19, 25); Luruar (38, ch. 1–2, 4, 6, 8–10, 13, 15, 17, 21, 25).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Épilogue.
+:::

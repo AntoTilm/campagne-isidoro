@@ -101,3 +101,19 @@ Elle est libre. Les copies s'évanouissent et une rose bleue apparaît sur son p
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Azure Bonds* · Kate Novak et Jeff Grubb · cycle : La Pierre du trouveur
+
+**Où et quand** : Cormyr, Passe des Ombres, Valombre, Yulash, Forêt Elfique, Port-Ponant, Citadelle de l'Exil Blanc ; À partir du 7 mirtul, année non donnée dans le roman (1357 CV, hors du roman, à confirmer).
+
+**L'histoire** : Alias, guerrière rousse, se réveille dans une auberge de Suzail sans souvenir des derniers mois. Des sceaux bleus vivants sont incrustés sous la peau de son bras et la poussent parfois à tuer. Avec le mage-marchand Akabar, la barde Olive Samovar et un reptile silencieux surnommé Chair-à-dragon, elle remonte la piste de chaque symbole. Elle découvre qu'elle n'est pas née : elle a été fabriquée.
+
+**Pour la campagne** : Lien faible. Ni Alcatar, ni Velsharoon, ni le Lac de Vapeur, ni Lathandre n'interviennent. Les points de contact sont Tymora, les Ménestrels, les Zhentils, le Trône de Fer et Thay, tous brièvement.
+
+**Noms principaux** (nombre de mentions, chapitres) : Akabar (249, ch. 4–9, 11–15, 17–19, 21–24, 26–32); Olive (181, ch. 6–15, 17, 19–24, 26–32); Chair-à-dragon (167, ch. 2–9, 11–13, 15, 17–24, 26–32); Cassana (65, ch. 8, 12–14, 16–17, 26–31); Moandre (58, ch. 8, 14, 17–18, 21–29, 31–32); Phactis (46, ch. 15–16, 20–21, 26–32); Samovar (42, ch. 3–8, 10, 13, 19–20, 23–24, 26, 28–29, 32); Port-Ponant (36, ch. 1, 3, 8–10, 12, 14, 16, 21–27, 29); Dimswart (36, ch. 2–4, 6–8, 10, 13–14, 19, 23); Yulash (32, ch. 8–10, 14, 16–19, 21–23, 26–27); Elminster (30, ch. 13–15, 17, 19, 31–32); Valombre (26, ch. 8, 11, 13–18, 21, 23, 27–28, 32); Sans-Nom (25, ch. 12, 16, 28–32); Suzail (23, ch. 1–4, 7–10, 12, 32); Kalmari (21, ch. 12–15, 17, 27, 30); Azoun (19, ch. 1, 7–8, 10, 14, 16); Cormyr (17, ch. 1, 3, 5, 7–9, 11, 14, 21, 23, 25–26, 32); Giogi (17, ch. 7–8, 10, 25); Zrie Prakis (16, ch. 8, 17, 27–30); Olive Samovar (15, ch. 6–8, 10, 15, 17, 19, 27–29); Giogioni (14, ch. 8, 10, 16); Vangerdahast (12, ch. 7–8, 10); Tymora (10, ch. 1–3, 9–10, 15, 18); Akabar Bel Akash (10, ch. 1, 3, 5, 17, 28–29, 32); Akash (10, ch. 3, 8, 23–24, 28, 30, 32); Myth Drannor (8, ch. 8–9, 20–21, 23); Montéloy (8, ch. 8, 14, 17, 19, 23); Syluné (8, ch. 13–14, 27); Zrie (8, ch. 14, 16, 27–28, 31); Pierre du Trouveur (8, ch. 14, 17–18, 23, 26).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Chapitre XXIV · 25. Chapitre XXV · 26. Chapitre XXVI · 27. Chapitre XXVII · 28. Chapitre XXVIII · 29. Chapitre XXIX · 30. Chapitre XXX · 31. Chapitre XXXI · 32. Chapitre XXXII.
+:::

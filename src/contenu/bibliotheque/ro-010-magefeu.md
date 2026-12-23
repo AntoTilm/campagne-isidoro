@@ -104,3 +104,19 @@ La dernière menace est Shargrailar le Sombre, la plus puissante des dracoliches
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Spellfire* · Ed Greenwood · cycle : La saga de Shandril
+
+**Où et quand** : Valprofond, Valombre, Myth Drannor, Pics du Tonnerre, Château-Zhentil, Sembie ; à partir d'un mois de Flammerige, année non donnée (1356 CV hors du roman, à confirmer).
+
+**L'histoire** : Shandril Shessair, orpheline employée à la Lune montante, une auberge de Valprofond, part avec une compagnie d'aventuriers. Captive, puis sauvée, elle absorbe une créature mangeuse de magie et libère le magefeu, assez puissant pour détruire une dracoliche. Protégée par les chevaliers de Myth Drannor et par Elminster, elle épouse le jeune mage Narm. Tous deux doivent ensuite fuir des ennemis qui veulent s'emparer de son don ou la tuer.
+
+**Pour la campagne** : Lien moyen : rien ne touche le Lac de Vapeur, Alcatar, Velsharoon, Lathandre ou Amaunator. En revanche, Fzoul, Baine, le Zhentarim et Tymora sont au cœur du récit.
+
+**Noms principaux** (nombre de mentions, chapitres) : Shandril (363, ch. 1–7, 9–16); Narm (281, ch. 1–16); Elminster (151, ch. 2–3, 6–16); Torm (85, ch. 4–7, 9–16); Rathan (75, ch. 4–7, 9–16); Gorstag (70, ch. 1–3, 5–7, 10–11, 13–16); Florin (57, ch. 2, 6–15); Jhessail (54, ch. 2, 5–7, 9–16); Myth Drannor (47, ch. 1–7, 9–16); Lureene (40, ch. 1–2, 5, 11, 13, 16); Delg (40, ch. 1–3, 16); Tymora (40, ch. 2–5, 10, 12–16); Valombre (38, ch. 1–4, 6–7, 9–11, 13–16); Burlane (37, ch. 1–3, 5, 16); Manshoon (36, ch. 8–11, 13–16); Sememmon (34, ch. 13–15); Mérith (33, ch. 2, 6–15); Trystemine (32, ch. 3–4, 10, 12–14); Korvan (31, ch. 1, 5, 10–11, 13, 15–16); Marimmar (31, ch. 1–4, 10, 12–14, 16); Oragie (26, ch. 4, 10–11, 13, 15–16); Fzoul (26, ch. 9–10, 13, 15); Illistyl (25, ch. 3, 10–15); Lanseril (24, ch. 3, 6–7, 9–16); Rymel (22, ch. 1–3, 5, 16); Rauglothgor (22, ch. 4–7, 10, 13–16); Malark (22, ch. 10–11, 14–16); Lhaeo (21, ch. 12, 14–15); Baine (20, ch. 4, 9–10, 12–13, 15–16); Château-Zhentil (19, ch. 4, 8–16).
+
+**Chapitres** : 1. À l’enseigne de la lune montante · 2. Errance dans la brume · 3. Les portes du destin · 4. Bien des rencontres · 5. La grotte de la dracoliche · 6. La mort dans le noir · 7. Face au danger flamboyant · 8. La grande destruction · 9. Une bataille jamais livree · 10. Des cruches pleines · 11. Poussière de sorts · 12. Les ombres gagnent du terrain · 13. Etre invisible · 14. Vains caquetages n’ecartent pas le danger · 15. Une âme broyée · 16. Coucher de soleil sur la lune montante.
+:::

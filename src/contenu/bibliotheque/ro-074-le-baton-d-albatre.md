@@ -98,3 +98,19 @@ Kehrsyn feint de le supplier et échange discrètement le vrai bâton contre la 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Alabaster Staff (Rogues)* · Edward Bolme · cycle : Les forbans
+
+**Où et quand** : Messemprar (Unther), le Vieil Empire.
+
+**L'histoire** : Kehrsyn, jeune voleuse de Messemprar, se retrouve entre les fidèles de Tiamat, les Zhentarim et un bâton de nécromancien très convoité, dans une Unther affaiblie par la mort de son dieu-roi Gilgeam.
+
+**Pour la campagne** : Moyen : nécromancie, cultes et artefacts ; contrecoups du Temps des Troubles.
+
+**Noms principaux** (nombre de mentions, chapitres) : Kehrsyn (387, ch. 2–26); Démok (158, ch. 9, 11–13, 15, 17, 19–26); Gilgeam (92, ch. 1, 6–9, 11–12, 14–18, 20–26); Massédar (79, ch. 11–12, 15–24); Tiglath (75, ch. 7, 11, 13–14, 16, 22, 24–26); Tiamatais (61, ch. 11, 13–17, 20, 24–25); Ahegi (45, ch. 8–9, 11, 15, 17–20, 22); Messemprar (40, ch. 2, 4–5, 7–9, 11–15, 17, 19, 22, 24–26); Tiamat (37, ch. 1, 4, 7, 14–17, 20–22, 25); Zimrilim (34, ch. 1, 23–24); Eileph (27, ch. 8, 10–12, 15–17); Zhentarims (24, ch. 3–6, 14–18, 20, 22, 24); Furifax (20, ch. 1, 4, 12–17, 21–22); Zhents (19, ch. 4–6, 20–22, 24); Tharrad (19, ch. 12–15); Ekur (19, ch. 15, 19–23); Ruzzara (17, ch. 6, 12); Cour du Chacal (11, ch. 2, 5, 8, 11, 20, 26); Sorciers du Nord (11, ch. 3–4, 7, 11, 14, 22–23); Fléauistes (10, ch. 4, 7, 17, 22–24); Bâton du Nécromancien (10, ch. 10, 14–15, 17); Jaldi (9, ch. 2, 7); Sorciers Rouges (8, ch. 8, 10, 13–15, 17); Untherites (7, ch. 2, 15, 22, 26); Mulhorandis (7, ch. 2, 11, 17, 21–22).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV · 26. Épilogue.
+:::

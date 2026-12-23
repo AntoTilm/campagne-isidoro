@@ -101,3 +101,19 @@ Yvonnel veut pourtant briser son héros. Elle le met au supplice et exige qu'il 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Maestro* · R. A. Salvatore · cycle : Retour à Gauntlgrym
+
+**Où et quand** : Menzoberranzan et Outreterre, Gontelgrime, Luskan, Nétheril ; 1487 CV.
+
+**L'histoire** : L'histoire se déroule durant l'hiver 1487 du Calendrier des Vaux. Des seigneurs démons sont sortis des Abysses et Démogorgon menace la cité drow de Menzoberranzan. Drizzt, Jarlaxle et Entreri s'y glissent pour arracher Dahlia à ses geôliers, tandis qu'une jeune drow, Yvonnel, prend le pouvoir en coulisses. En surface, Catti-Brie doit rebâtir la tour des Arcanes, faute de quoi le primordial emprisonné sous Gontelgrime se libérera.
+
+**Pour la campagne** : Le lien est faible. Le roman se déroule un siècle plus tard, loin du lac de Vapeur. Ni les liches, ni Velsharoon, ni Lathandre n'y jouent de rôle. Il ne faut pas reprendre ses événements comme actuels en 1373.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (511, ch. 2–4, 6–16, 18–24); Jarlaxle (446, ch. 1–16, 18–20, 22–24); Catti-Brie (358, ch. 1–2, 4, 6–8, 10, 12–13, 15–19, 21–24); Yvonnel (289, ch. 1, 3, 5, 7–9, 11, 14, 16, 18–20, 22–24); Gromph (212, ch. 1–8, 10–13, 15–24); Tiago (185, ch. 1, 3, 5–7, 9, 14–15, 17, 19–22, 24); Entreri (179, ch. 4, 6–8, 11, 13–14, 16, 18–20, 22–24); Menzoberranzan (153, ch. 1–15, 17–20, 22–24); Kiriy (143, ch. 3, 5, 9, 13–14, 16–17, 19–20); Quenthel (124, ch. 1–3, 5–9, 11, 13–14, 19–20, 22–24); Dahlia (108, ch. 3–4, 6–17, 19–20, 22–24); Baenre (102, ch. 1–3, 5–9, 11, 13–17, 19–21, 23–24); Lolth (96, ch. 1, 3, 5–16, 18–20, 22–24); Braelin (95, ch. 1, 3, 9, 13–14, 18, 24); Maison Do’Urden (95, ch. 1, 3, 5–7, 9, 11, 13–14, 16–20); Saribel (87, ch. 1, 3, 5, 9, 14, 17, 19); Zhindia (84, ch. 5, 9, 13–14, 16, 18); Xorlarrin (82, ch. 1, 3–9, 11, 13–20); Bruenor (73, ch. 1–4, 6–7, 10–12, 16, 19, 22, 24); Gontelgrime (64, ch. 1–7, 10–13, 15, 20–21, 24); Do’Urden (62, ch. 1, 3, 5–6, 9, 14, 16–20, 22); Kimmuriel (57, ch. 2–3, 6, 8, 11–12, 22–24); Melarn (55, ch. 3, 5, 9, 13–14, 16–19, 22); Bregan (54, ch. 1–3, 5–11, 13–16, 18–19, 22, 24); Zeerith (54, ch. 3, 5–7, 9, 11, 14); Pénélope (52, ch. 2, 12, 15); Démogorgon (50, ch. 1–3, 5, 8–9, 11–12, 17, 22–24); Minolin (50, ch. 1, 3, 5, 7–9, 11, 14); Avelyere (48, ch. 10, 12, 15, 21); Ravel (45, ch. 1, 3, 5, 9, 14, 16–17, 19).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Épilogue.
+:::

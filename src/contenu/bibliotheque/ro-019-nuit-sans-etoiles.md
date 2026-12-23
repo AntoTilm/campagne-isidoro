@@ -102,3 +102,19 @@ Jarlaxle les attend plus loin. Il reprend le masque, rend à Drizzt le pendentif
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Starless Night* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Castelmithral, Lunargent, Outreterre, Blingdenpierre, Menzoberranzan ; année non donnée dans le roman, du début de l'été à l'approche de l'hiver (vers 1357-1358 CV hors du roman, à confirmer).
+
+**L'histoire** : Après la mort de Wulfgar et un premier assaut drow contre Castelmithral, Drizzt Do'Urden quitte la surface en secret. Il veut mettre fin à la menace, quitte à se livrer. Pendant ce temps, Matrone Baenre, maîtresse de la première Maison de Menzoberranzan, rassemble une alliance pour conquérir le royaume nain. Catti-Brie part à la recherche de son ami, et la délivrance passe par leur pire ennemi.
+
+**Pour la campagne** : Lien faible : ni Lathandre, ni Amaunator, ni liche, ni le Lac de Vapeur. L'action se passe très loin au nord et sous terre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (662, ch. 1, 3–29); Catti-Brie (509, ch. 1, 3, 5–7, 9–13, 15–29); Entreri (235, ch. 3, 5, 12–14, 16, 19–29); Jarlaxle (232, ch. 2, 4–5, 8, 12, 14, 16, 19–24, 28–29); Dantrag (126, ch. 4, 8, 20–22, 24–28); Guenhwyvar (123, ch. 1, 3, 5–7, 9–11, 13, 15–19, 21–22, 24–29); Matrone Baenre (117, ch. 2, 4, 8, 15–16, 20–23, 25–26, 28); Régis (114, ch. 1, 3, 5, 7, 9, 11–13, 18–19, 24–25, 28–29); Bruenor (105, ch. 1, 3, 5–7, 9–13, 18, 21–22, 24, 28–29); Menzoberranzan (99, ch. 1–5, 7–8, 11–12, 14–25, 28–29); Triel (93, ch. 2, 4, 16, 20–21, 23, 28); Castelmithral (91, ch. 1–9, 11–14, 19–23, 25, 28–29); Drizzt Do’Urden (83, ch. 1–4, 6–8, 11–25, 27–29); Baenre (82, ch. 2, 4, 8, 15–16, 20–21, 23–28); Alustriel (67, ch. 3, 5–7, 10–11, 13, 17, 22); Outreterre (54, ch. 2–7, 9–15, 17, 21, 23); Wulfgar (51, ch. 1, 3, 5–7, 9, 11, 13–14, 17–18, 23, 29); Maison Baenre (47, ch. 2, 4, 8, 16–17, 20–26, 28); Berg’inyon (38, ch. 4, 8, 15, 20–21, 25–27); Vendes (37, ch. 20–22, 24–25); Lolth (36, ch. 1–2, 4, 6–7, 11, 13–14, 20–26); Artémis Entreri (30, ch. 1, 3, 6, 9, 12–14, 16, 18, 20–23, 25, 28–29); Firble (30, ch. 14, 17); Belwar (29, ch. 14–15, 17); Blingdenpierre (28, ch. 2, 11, 14–17, 20, 28); Lunargent (27, ch. 1, 3, 5–7, 9–10, 12, 17); Bregan (27, ch. 2, 4, 8, 12, 14, 17–18, 20–22, 28); Gromph (22, ch. 4, 16, 22, 24–25, 28); Khareesa (22, ch. 17–18, 21); Tarathiel (21, ch. 7).
+
+**Chapitres** : 1. Prélude · 2. L’ambitieux · 3. Mystères et adieux · 4. Le bluff de Baenre · 5. Le feu dans ses yeux · 6. Par-delà les années · 7. Signe divin · 8. Une mission à terminer · 9. Ne pas être à sa place · 10. L’entrée des ténèbres · 11. De vieux amis · 12. C’est inutile · 13. Se montrer à la hauteur · 14. Une déesse affamée · 15. Camouflage · 16. Masques · 17. Menzoberranzan · 18. Intervention de l’ennemi · 19. Un échec plein de bravoure · 20. Faux orgueil · 21. À chacun son programme · 22. Buts dévoilés · 23. Intrusion · 24. Duk-Tak · 25. La tête la première · 26. La fuite désespérée · 27. La surprise de Catti-Brie · 28. Résolution des problèmes · 29. Épilogue.
+:::

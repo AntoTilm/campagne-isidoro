@@ -1,0 +1,14 @@
+# Thèmes des romans : le filtre « Thème » de la page Romans (bibliotheque.html).
+# Une ligne par thème, avec le numéro des romans dans la collection. Une précision entre parenthèses s'affiche sous le livre.
+
+Halruaa : 54, 62, 63, 64
+Thay et Szass Tam : 76, 42, 9, 98
+Liches, nécromancie et phylactères : 59, 103, 109, 110, 94, 107, 70, 92, 104, 14, 80 (la liche Dyrr), 83 (la liche Dyrr), 74
+Morts-vivants vus par un prêtre : 26, 68, 49
+Zhentarim, Fzoul et Cyric : 10, 14, 34, 36, 40, 56, 105, 106
+Le Temps des Troubles et les dieux d'aujourd'hui : 1, 2, 3, 21, 77
+L'Ombre, Shar et Nétheril : 71, 72, 97, 75
+Mystra et ses Élus : 27, 69, 35
+Le Trône de Fer : 53
+Les Ménestrels : 41, 46, 50, 51, 56
+Elfes et drows : 45, 38, 39, 78

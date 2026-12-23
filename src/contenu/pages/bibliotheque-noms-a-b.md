@@ -14,629 +14,629 @@ Autres lettres : [A-B](bibliotheque-noms-a-b.html) · [C-E](bibliotheque-noms-c-
 ::: repli
 ## A
 
-- **Aardvark** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 10, 14
-- **Aballister** : [n°22](bibliotheque.html#n-22-la-pentalogie-du-clerc-i-cantique) ch. 1, 3, 5–7, 11, 13–15, 17, 22–23, 26; [n°23](bibliotheque.html#n-23-la-pentalogie-du-clerc-ii-a-l-ombre-des-forets) ch. 4–5, 8, 10, 15, 26; [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 4–5, 12, 14, 21; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 1, 4–7, 11, 14–17, 19–25; [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 2–4, 11, 13, 17, 20, 22
-- **Aber-Toril** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 12, 15–16, 29
-- **Able** : [n°86](bibliotheque.html#n-86-double-diamant-ii-les-paladins) ch. 3–6
-- **Abysses** : [n°38](bibliotheque.html#n-38-le-monde-d-ombre-terre-i-la-fille-du-sorcier-drow) ch. 2, 7, 13; [n°39](bibliotheque.html#n-39-le-monde-d-ombre-terre-ii-l-etreinte-de-l-araignee) ch. 2, 5, 9, 18, 22–23; [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 1, 6, 10, 12, 24, 29; [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 1–3, 5–6, 11–13, 17, 20; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 1, 14, 17–20; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 2–3, 6, 8, 10, 12–16, 18, 21–27
-- **Acelya** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 11, 18, 20, 22, 24, 28
-- **Achnib** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 6, 12, 15, 26
-- **Achtel** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 5, 7, 10–11
-- **Acquafondais** : [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2, 6, 8
-- **Ad’non** : [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 2, 13, 21, 26; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 4, 7, 11, 14–15, 17, 19, 25; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 19, 29–30
-- **Ad’non Kareese** : [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 2, 7, 13, 21; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 4, 7, 17
-- **Adamar** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 24
-- **Adbar** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 18, 20, 23; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 9, 15, 18, 26; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 9, 12, 29; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 3, 9; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 1, 3, 11, 14; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 3–5, 10–11, 14–16, 20, 27; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 4, 16, 20, 32; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1, 19, 23; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 8, 12–13, 19, 22, 26; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 3, 7–8, 26; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 5, 20; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1–2, 4, 6, 9, 12, 17, 25; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1–5, 7–9, 12–16, 18, 20–21, 23–27; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 4, 6, 8–9, 11, 18, 20, 22–23
-- **Adelard** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1
-- **Adnama** : [n°76](bibliotheque.html#n-76-la-sequence-des-forbans-iii-l-or-ecarlate) ch. 1, 9, 11, 14
-- **Adon** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 3–16; [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 1–10; [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 1–20; [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 3, 8–9, 18; [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 4, 11, 16, 18, 20, 22, 25, 27–28, 30–31, 37, 39–41, 44, 49–50
-- **Aelburn** : [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 6, 14
-- **Aerdrië** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 5–6
-- **Aerilée** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 29–31
-- **Aeron** : [n°75](bibliotheque.html#n-75-la-sequence-des-forbans-ii-le-bouquet-noir) ch. 1–4, 6–19
-- **Aetheric** : [n°88](bibliotheque.html#n-88-double-diamant-iv-misericorde) ch. 2–7; [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 3–4, 7, 10–12, 15; [n°91](bibliotheque.html#n-91-double-diamant-vii-alliances) ch. 1–3, 6; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2, 5–6
-- **Afafrenfere** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 2, 5, 17, 19, 22, 24–27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 2–3, 5, 7–8, 10, 13–14, 16–20, 22, 24–26, 29–32, 34–35; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 5, 8, 10, 13, 15, 17, 22, 25–29; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 3, 7, 12, 14, 20, 25; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 8–9, 11–12, 14–15, 18–23, 26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 13; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1, 13–14, 17, 19, 21, 23, 25, 29
-- **Agannor** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 11–16, 18–19, 23–26
-- **Agatha** : [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 2, 4–5
-- **Agenor** : [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 7
-- **Aghazstamn** : [n°10](bibliotheque.html#n-10-la-saga-de-shandril-i-magefeu) ch. 7–8, 14–16
-- **Aglarel** : [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 2–3, 7, 9; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 13–14
-- **Aglarond** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 1–2, 6; [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 1–2, 5, 7, 9, 19; [n°42](bibliotheque.html#n-42-la-sequence-des-harpistes-iii-magie-rouge) ch. 1–2, 4, 6–9, 12–14, 16; [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 8–9; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 4–5, 7, 12, 16–18, 20, 23, 25; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 9, 18, 21, 27, 29; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 8; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1–2, 8, 10, 14, 18, 20, 24–25, 29
-- **Agorwal** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 9, 18, 21–22, 26–27
-- **Agorwal de Termalaine** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 9, 11, 21
-- **Agrach Dyrr** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 4–6, 9, 11, 13–19; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 8, 37; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 6–7, 14; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 5, 9–10, 12, 19
-- **Agrathan** : [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 5, 14, 16, 19, 23
-- **Agrathan Rudemarteau** : [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 5, 14, 16
-- **Ahdania** : [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 8–11, 13
-- **Ahdania Soulez** : [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 1, 8–11
-- **Ahegi** : [n°74](bibliotheque.html#n-74-la-sequence-des-forbans-i-le-baton-d-albatre) ch. 8–9, 11, 15, 17–20, 22
-- **Ahghairon** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 11, 14
-- **Ahn** : [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 10, 22
-- **Ahorga** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 17, 19, 21; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 2–3, 11–13, 15–16, 20
-- **Ahskahala** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 19–20
-- **Aiglefin** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 3, 5, 9
-- **Aiguille de Kozah** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 2, 5–6, 10, 12, 14, 22–23, 25; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 5, 7–10, 12, 15, 18–19; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 7, 9, 11, 13, 15, 19–21, 24; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 3, 7, 15, 20, 22, 34; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 5, 13, 22, 27, 29; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 17
-- **Aile-de-Faucon** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 9, 12, 14–15, 17–18
-- **Aileen** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 14–17, 19–20
-- **Ailétoile** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 16, 20–21, 29
-- **Ajaman** : [n°40](bibliotheque.html#n-40-la-sequence-des-harpistes-i-la-mer-assoiffee) ch. 1–2, 4–6, 10, 15, 18
-- **Ajhalanda** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 8, 16
-- **Akabar** : [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 4–9, 11–15, 17–19, 21–24, 26–32; [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 2–6, 8–21
-- **Akabar Bel Akash** : [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 1, 3, 5, 17, 28–29, 32; [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 2, 4, 6, 8–9, 12, 19–20
-- **Akar Kessell** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 2, 5, 10, 12, 15, 17, 20–23, 27–28, 30–35; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 2–3, 5, 8, 11, 19; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 12, 18, 21, 27
-- **Akash** : [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 3, 8, 23–24, 28, 30, 32
-- **Akène** : [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 5–8, 12
-- **Akhlaur** : [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 1, 11, 15–16, 19–21, 23; [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 1–2, 4, 7, 9, 11, 14, 18–19, 21, 23–24; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 1–2, 5, 7–9, 11–15, 18, 20–21
-- **Aksel** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 12
-- **Al’Aif** : [n°40](bibliotheque.html#n-40-la-sequence-des-harpistes-i-la-mer-assoiffee) ch. 4–7, 9
-- **Al Dimeneira** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 1
-- **Al’maren** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 3–5, 10
-- **Alaghôn** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 1–3, 5–7, 9, 13–19, 21–24
-- **Alaglossa** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 8, 21
-- **Alaglossa Tornglara** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 8, 21
-- **Alais** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 12, 15, 21
-- **Alaithe** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 7–8
-- **Alaphondar** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 6; [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 9, 15, 21–22; [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 6, 17, 27–28; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 14–15, 17, 19, 21–22, 25
-- **Alaron** : [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 3–7, 10–11, 13–17, 19, 21; [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 2–3, 5–6, 8, 11–17, 19
-- **Alassra** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 1, 3–4, 20–21, 24
-- **Alassra Maindargent** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 5, 7, 20–21
-- **Alastrarra** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 3–6, 8, 12
-- **Alban Onire** : [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 1, 18
-- **Albeir** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 3
-- **Albondiel** : [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 6, 8, 11, 16, 26
-- **Albrath** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 10
-- **Alden** : [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 5, 9–10, 13–15, 19, 21
-- **Alden McGregor** : [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 9, 13, 20–21
-- **Aldus** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 16
-- **Alduvar** : [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 1
-- **Aleena** : [n°86](bibliotheque.html#n-86-double-diamant-ii-les-paladins) ch. 1–7; [n°88](bibliotheque.html#n-88-double-diamant-iv-misericorde) ch. 3–6; [n°92](bibliotheque.html#n-92-double-diamant-viii-trahisons) ch. 7–8; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 10–11
-- **Aleena Paladinstar** : [n°86](bibliotheque.html#n-86-double-diamant-ii-les-paladins) ch. 1–3; [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 1, 6–7, 13
-- **Alegni** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 4, 7, 9–10, 12, 19; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 2, 6, 8, 11, 13, 15–17, 20; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1–3, 5, 7–9, 11–15, 17, 19–22, 24–27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 3, 8, 14, 16–17, 20
-- **Aleina** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 9, 19; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 7, 10, 13, 16–17, 20, 26
-- **Aleina Vivelance** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 9, 19; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 7, 10, 13, 16, 20, 23, 26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2
-- **Alenuath** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 12, 22, 24–26
-- **Alexei** : [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 3, 7, 11–12, 16–22
-- **Algorind** : [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 4–5, 8, 10, 12–16, 18–21
-- **Alhabara** : [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 22
-- **Alias de Port-Ponant** : [n°12](bibliotheque.html#n-12-la-pierre-du-trouveur-ii-l-eperon-de-wiverne) ch. 3, 7, 13, 16; [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 1–2, 4, 6
-- **Alice** : [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 3, 5–6, 9, 12, 14, 18
-- **Alicia** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 3, 5–21; [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 2–19; [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 2–12, 14–17
-- **Aliisza** : [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 2–5, 7–10, 12–13, 16, 19, 21; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 3, 7–8, 12, 14, 17, 19; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 8, 14, 37; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 6, 8–9, 12, 15, 17–18, 21–23; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 6, 8, 24
-- **Allafel** : [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 8
-- **Allian** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 3–4, 6
-- **Allis** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 14–15, 17–19, 21–24
-- **Allisynn** : [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 5–6, 10–11, 15, 18
-- **Allonge de Vilhon** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 2–7, 9, 12–16, 24
-- **Alnyskavver** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 14, 18
-- **Alorth** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 4
-- **Alpirs** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 1, 10, 13
-- **Alrik** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 3
-- **Alsarra** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 3, 5
-- **Alton** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 2, 4, 8, 10, 12, 14, 16, 19–20, 22, 25, 27, 29–30
-- **Alton De** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 2, 4, 8, 10, 12, 14, 16, 19, 22, 25, 27, 29–30
-- **Alura Durshavin** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 11, 13, 16, 18, 21, 24
-- **Alusair** : [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 12–16; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 1, 6; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 6; [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 5, 8–11, 13, 15–16, 20–22; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 3–7, 9–10, 31; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 2, 4, 8–9, 11–13, 15–20, 24–25
-- **Alusair Nacacia Obarskyr** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 3, 5, 7, 9
-- **Alustriel** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 3–4, 22; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 9, 14–18, 20; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 9, 12–13; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 3, 5–7, 10–11, 13, 17, 22; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 3, 9–10, 14, 19, 22–25, 27, 29–30; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 2, 13, 16; [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 5–9; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 3, 6–7, 9–14; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 4, 12–13; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 11, 19, 23–24; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 8–9, 13, 15–16, 19–20, 23, 27, 29, 31; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 2, 9, 13, 15–16, 19–21, 24, 26, 29, 32; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 3, 5, 9, 26; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 3, 5, 10, 17, 28, 31; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 6, 19, 31
-- **Alustriel de Lunargent** : [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 5–6, 9, 16, 27
-- **Alustriel Maindargent** : [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 3, 6, 11–12
-- **Amalrae** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 9
-- **Amandarn** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 1, 20
-- **Amanthan** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 27–28
-- **Amaranthae** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 9, 11–12
-- **Amararl** : [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 10–11
-- **Amarauna** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 20, 23
-- **Amarillis** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 10, 14–15, 21, 24
-- **Amber Lynn Thoden** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 4, 12–14
-- **Ambre Lagrise** : [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 2–3, 7, 26, 31; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 6, 16, 28–29; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 4, 11, 16
-- **Ambregris** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 2, 5, 12–13, 17, 19, 22, 24–27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 2–3, 5, 7–8, 10, 12–14, 16–20, 22, 24–27, 29–32, 34–35; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 5, 10, 13, 16–17, 19, 22, 25, 27–29; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 3, 7, 12, 14, 20, 25; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 8–9, 11, 14–15, 21, 23, 26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 4, 6, 9, 11, 13, 16, 18, 21–23, 25; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 4, 7, 12, 21
-- **Ambrur** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 7–10, 12–13, 15, 18–19
-- **Amcathra** : [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 3, 9, 16, 19
-- **Âmdébon** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 18, 21, 24, 29, 31; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 6, 14–15, 20, 25; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 2, 5, 8
-- **Amdramnar** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 5, 15–20; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 11, 13–14, 16–19
-- **Amdranna** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 21–22
-- **Amedahast** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 6
-- **Ameer** : [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 11, 24
-- **Amenstar** : [n°61](bibliotheque.html#n-61-les-empires-perdus-iii-l-etoile-de-cursrah) ch. 2, 4, 6, 8–17
-- **Amevide** : [n°59](bibliotheque.html#n-59-les-empires-perdus-i-la-bibliotheque-perdue-de-cormanth) ch. 8, 11–12, 15, 19–20, 22–23, 26–29
-- **Amglar** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 4–9
-- **Amiasunta** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 12
-- **Amlaruil** : [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 11, 13–15; [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 1, 6–7, 12–13, 17, 19–30; [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 2–3, 6–7, 13, 17, 19, 25
-- **Ammaratha** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 18, 20, 22
-- **Ammarindar** : [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 2–5, 10, 19; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 7, 12
-- **Amn** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 3–5; [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 3, 7; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 3, 7–9; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 7–8, 12, 24
-- **Amnestria** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 12, 16–17, 19; [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 6–7, 12, 27–29; [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 6, 8, 21–22
-- **Amoncecuiller** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 18, 23, 28–29
-- **Amruthar** : [n°42](bibliotheque.html#n-42-la-sequence-des-harpistes-iii-magie-rouge) ch. 1–15
-- **Amrythale** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 3–4, 19
-- **Anarzee** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 14
-- **Anauroch** : [n°40](bibliotheque.html#n-40-la-sequence-des-harpistes-i-la-mer-assoiffee) ch. 1–4, 7–9, 12, 16–18; [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 1–2, 4–7, 9, 20–21; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 2–9, 15; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 1–2, 9, 14–15, 21; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 9, 21, 23; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 1, 7, 10
-- **Andahar** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1, 3, 10–11; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 1, 3, 7, 9–10, 12, 14, 19–20; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 5, 7, 13, 20; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 5, 7–8, 10, 12, 25, 29–32, 34; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 9; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 8, 15–17; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 6, 9; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 2, 6–7, 10, 24
-- **Andemel** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 15
-- **Ander** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 15
-- **Anders** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 1–2, 6–8, 10, 13
-- **Andoralson** : [n°8](bibliotheque.html#n-8-les-heros-de-phlan-ii-les-fontaines-de-tenebres) ch. 7, 10–11, 13–14, 16–17, 19, 21–22
-- **Andris** : [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 2–3, 5, 7, 9–11, 16–17, 19–23; [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 1–3, 6–11, 14–19, 21–24; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 5–8, 11, 14–21
-- **Andros** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 6, 9, 11, 20
-- **Andrus** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 14, 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 3, 11, 15, 24, 28
-- **Andzrel** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 13–18; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 14, 27, 37; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 6; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 23; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 9, 32; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 4, 12, 15, 18, 29
-- **Andzrel Baenre** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 13–15, 17; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 4, 12, 29
-- **Angharad** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 10, 17
-- **Angharradh** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 6, 11, 13, 17
-- **Anglond** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 25, 27–31
-- **Angruin** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 4, 8–11, 13
-- **Angruin Caporage** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 4, 9, 12–13, 15, 18–19
-- **Angruin Myrvult** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 10, 13, 19–20
-- **Angus** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 4–5
-- **Anhur** : [n°61](bibliotheque.html#n-61-les-empires-perdus-iii-l-etoile-de-cursrah) ch. 2, 4, 6, 8, 12
-- **Anival** : [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 5–6, 17, 23
-- **Anja** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 3
-- **Anlaervrith** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 3
-- **Annuwynn** : [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 17–19
-- **Anonyme Cormaeril** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 2–3
-- **Ansith** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 11
-- **Anthus** : [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 8, 11; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 3, 8–9, 11–12
-- **Anton** : [n°7](bibliotheque.html#n-7-les-heros-de-phlan-i-la-fontaine-de-lumiere) ch. 2, 4–6, 9–12; [n°8](bibliotheque.html#n-8-les-heros-de-phlan-ii-les-fontaines-de-tenebres) ch. 2, 7, 10, 12; [n°9](bibliotheque.html#n-9-les-heros-de-phlan-iii-la-fontaine-de-penombre) ch. 2–3, 5–6, 8–9, 13, 15, 18–19
-- **Anya** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 14, 17–19
-- **Arabel** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 2–6, 10–11, 13–15; [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 1–3; [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 1–3, 5, 8–12, 15, 17, 19–20, 23–24; [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 5, 18, 23; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 4–5, 12–14; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 4–6, 9, 13; [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 29, 32; [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 9, 11, 13, 15–16, 19–20, 22; [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 6–8, 10–11, 13, 18–29; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 2–12, 14–15, 26–27, 29, 31; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 3–4, 13, 21–22
-- **Arabeth** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 1–3, 12–14, 16–18, 21, 23, 29, 34–35
-- **Arabeth Raurym** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 1–2, 4, 12–14, 16–17, 23, 25, 31, 34
-- **Arach Tinileth** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 2, 10, 17
-- **Arach-Tinilith** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 2, 9–11, 13–21; [n°38](bibliotheque.html#n-38-le-monde-d-ombre-terre-i-la-fille-du-sorcier-drow) ch. 3, 5–7, 9–12, 14; [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 2–3, 5–6, 8, 10, 12, 14–15, 17, 23, 25–26; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 8, 14–15, 18–19, 21, 25, 37; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 5–6, 8, 10, 16–17, 24; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 2, 4, 7; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 5, 18; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 5, 12; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1, 3, 9, 18
-- **Aragath** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 1
-- **Araignée Paraffine** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 15, 18, 27; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 3, 7, 11; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 10, 20; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1–2, 5, 10, 14, 18
-- **Araignée Pericolo Topolino** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 24, 27
-- **Araignée Topolino** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 27–29
-- **Aran** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 6
-- **Arashta** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 5
-- **Arashta Sourcilthar** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 5, 7
-- **Araumycos** : [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 2–4
-- **Araunilcaurak** : [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 13
-- **Araushnee** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 2–6, 10, 23
-- **Arauthator** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1, 4, 19–20, 25; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1–2, 4, 9, 12–13, 16, 18–19, 21–23, 26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1, 4, 17
-- **Archimage de Menzoberranzan** : [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 9, 14–15, 22, 37; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 5–6, 8–9, 12, 15, 18
-- **Arcite** : [n°22](bibliotheque.html#n-22-la-pentalogie-du-clerc-i-cantique) ch. 2, 8, 12–13, 15, 22, 24, 26
-- **Arcouronne** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 8, 11, 27, 29
-- **Ardeep** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 2–3
-- **Ardelnar** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 2
-- **Areld** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 13
-- **Aremag** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 5
-- **Arganth** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 5, 7, 10–11, 19, 21, 23, 25, 27, 31
-- **Arganth Grrogne** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 5, 7, 10, 13, 23, 25
-- **Argast** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 11, 13–14, 16–19
-- **Argen-Tellirynd** : [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 3, 6–7, 11, 13
-- **Argentnoir** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 20, 22–25, 27
-- **Argith** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 6, 9, 18, 23, 25; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 3–4, 8, 10, 13, 18–20; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 3, 17–18, 20–21
-- **Argus Sélérat** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 2, 4, 33
-- **Argut** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 8
-- **Ariast** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 2–3
-- **Arien** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 2, 4–6, 15, 18
-- **Arilyn** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 2–21; [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 0, 6–7, 24, 30; [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 2, 5, 7; [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 3–15, 17–26; [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 2–22
-- **Arilyn Lamelune** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 3, 6, 9–10, 12, 15, 17–19; [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 3, 12–13, 18, 25
-- **Aris** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 11–13, 15–16, 18–19, 22–23; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 2–4, 6–10, 12–14, 16; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 4, 6–7, 9–17, 19–20
-- **Aristomancien** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 12–14
-- **Aristomanciens** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 3–4, 6, 12
-- **Arklem** : [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 2, 4
-- **Arklem Greeth** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 1–2, 4, 6, 8, 10–19, 21, 23, 25–26, 28–29, 31–35; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 5, 8, 10, 15–16, 18, 20–21; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 2, 11, 19
-- **Arklin** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 14
-- **Arlos** : [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 2, 9
-- **Armaukran** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 10, 13, 19, 21, 24–25
-- **Armeld** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 3
-- **Armes** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 2, 6–7, 15, 19
-- **Armgo** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2, 8, 15, 18, 26–27; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 4, 7, 12, 15, 17–18, 24, 29; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 4, 12, 23; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 5, 12, 15, 17
-- **Arpents Verts** : [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 14, 17
-- **Arr** : [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 3, 16
-- **Arrayan** : [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 5, 7, 9, 11–23; [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 3–5, 11–15, 17
-- **Artemis** : [n°91](bibliotheque.html#n-91-double-diamant-vii-alliances) ch. 1–2, 4
-- **Artémis** : [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 1–10, 12–16, 18, 20, 22, 26–27; [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 1, 16, 21, 23; [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 1, 4, 8–9, 11–18, 21–22, 24–26; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 5, 7, 9, 11–13, 15, 17
-- **Artemis Entreri** : [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 2–3, 5, 9–10; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2, 6
-- **Artémis Entreri** : [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 2, 5, 8, 10, 16, 19–20, 22, 25; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 1, 3–4, 7, 10–11, 14–15, 17–24, 27–28; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 3, 8, 11, 13–14, 17, 19, 21–22, 24–25; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 1, 3, 6, 9, 12–14, 16, 18, 20–23, 25, 28–29; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21, 23–25; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 1–4, 6–27; [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 1, 3, 6–10, 12–13, 15–24; [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 1–15, 17–18, 20–26; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 1, 7–8, 24; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 10, 16, 18–20; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1–2, 5, 7, 9, 11–15, 17, 19, 21–22, 24–27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 2–3, 5–9, 11–26, 29–32, 34; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 1, 6–7, 21–22; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 1, 5, 8, 10, 13, 15, 17, 19–20, 22, 25, 27–29; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1, 3, 5, 7, 9, 12, 14, 20; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 4, 6–8, 11, 13–14, 16, 18, 20, 22, 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 4, 13–14, 17, 19, 21, 23, 25–29
-- **Artur** : [n°8](bibliotheque.html#n-8-les-heros-de-phlan-ii-les-fontaines-de-tenebres) ch. 13
-- **Artus** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 1–5, 7–19
-- **Artus Cimber** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 1, 4, 7, 10–11, 18
-- **Arumn** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 13, 15, 18, 20; [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 2, 4, 6, 8, 10, 27; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 9; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 3, 8, 15–16, 30; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 10, 27; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 17
-- **Arumn Gardpeck** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 13, 15, 18, 20; [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 2, 4, 6, 8, 10, 27; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 8, 10, 13–16
-- **Arunder** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 4, 20
-- **Arunika** : [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 4, 6, 8, 11, 13, 17, 19–20; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 3, 8–9, 11–13, 15, 17, 28; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 3, 5, 10
-- **Arunsun** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 1, 17; [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 2–3, 10, 12, 14–15; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 3, 10, 14, 21; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2, 5, 8
-- **Arvandor** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 1–6, 9, 11, 29–30
-- **Arvas** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 12
-- **Arvis** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 2
-- **Aryvandaar** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 12, 17, 27
-- **Asa Havel** : [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 19
-- **Ascarle** : [n°39](bibliotheque.html#n-39-le-monde-d-ombre-terre-ii-l-etreinte-de-l-araignee) ch. 5, 9–11, 16, 22–23; [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 1, 3, 5, 7
-- **Asche** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 3, 11–13
-- **Asche Hartov** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 3, 8, 11–13
-- **Asglyn** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 12–13
-- **Ashaba** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 2, 8, 10, 20; [n°10](bibliotheque.html#n-10-la-saga-de-shandril-i-magefeu) ch. 1, 3, 10, 13, 15; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 6, 10, 15–16, 18
-- **Ashabenford** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 4–5, 9
-- **Ashane** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 11, 15
-- **Ashemmi** : [n°10](bibliotheque.html#n-10-la-saga-de-shandril-i-magefeu) ch. 13; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 5
-- **Asher** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 12, 14–15, 19
-- **Ashgrove** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 1, 7, 14–15
-- **Asmodée** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 3, 14, 18–20, 22, 24; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 6–7, 9, 12, 14, 21, 23; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 2, 4, 6, 8, 13
-- **Asp** : [n°42](bibliotheque.html#n-42-la-sequence-des-harpistes-iii-magie-rouge) ch. 1, 3, 5, 7, 9–12, 14
-- **Asper** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 8, 10–11, 19; [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 1
-- **Assante** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 5, 19–20
-- **Astolpho** : [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 6–7
-- **Astral** : [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 3, 15, 18, 21, 23–25
-- **Astriphie** : [n°50](bibliotheque.html#n-50-les-menestrels-iv-les-soldats-de-glace) ch. 2–4, 12, 21
-- **At’ar** : [n°40](bibliotheque.html#n-40-la-sequence-des-harpistes-i-la-mer-assoiffee) ch. 2–5, 7, 12–16, 19; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 7, 13, 22
-- **Atarl** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 2–3, 7, 9, 11
-- **Ate’Niah** : [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 7
-- **Athalantar** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 2–7, 9–11, 13–19; [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 2–5, 7, 10–12, 14, 17–19, 21; [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 1–2, 4–5, 7–8, 14, 19–21; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 5, 20, 23, 25
-- **Athalgard** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 3, 6, 17–19
-- **Atherton Tonnelier** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 4, 15, 20
-- **Athrogate** : [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 2, 4, 7, 9–10, 12–23; [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 2–5, 7, 9–10, 12, 17–18, 21–26; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 34–35; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 2, 5, 7, 9–10, 12, 14, 18, 20, 23–24, 26, 29–31; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 6, 8–9, 13, 15–26; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 5, 7; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 5, 9, 21, 23, 26, 28–30; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 7, 12–13, 15–17, 21–23, 26; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 4–5, 7, 9, 11, 14, 18–19, 21, 23, 26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 4, 6, 9, 11, 16, 18–19, 21–23, 25; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 2, 7, 12, 21, 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 4, 19
-- **Athtar** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 9–10, 13
-- **Atorrnash** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 9–10
-- **Atreus** : [n°60](bibliotheque.html#n-60-les-empires-perdus-ii-cette-beaute-que-la-laideur-nous-) ch. 1–18
-- **Atreus Eleint** : [n°60](bibliotheque.html#n-60-les-empires-perdus-ii-cette-beaute-que-la-laideur-nous-) ch. 1–2, 7
-- **Attricus** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 8, 10
-- **Auberge Blais** : [n°52](bibliotheque.html#n-52-les-menestrels-vi-mascarades) ch. 5, 9, 11, 16, 18, 20, 25
-- **Aubric** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 4–5, 7, 10, 13, 17–19
-- **Auck** : [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 3, 5, 9, 11, 13, 16, 18, 20–21, 23–24, 26
-- **Auckney** : [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 3, 5, 7, 9, 13, 16, 18, 20–26; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 3, 8, 18, 20–21, 24; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 2, 5, 13, 22, 27; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 26, 28; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 25, 27–28
-- **Auglamyr** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 8–9, 11–13, 16
-- **Aulauthar Orbryn** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 21
-- **Auluua** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 21, 23
-- **Aumark** : [n°39](bibliotheque.html#n-39-le-monde-d-ombre-terre-ii-l-etreinte-de-l-araignee) ch. 12–13, 20, 22
-- **Aumrune** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 9–11
-- **Aumrune Trantor** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 9–10
-- **Aumun Bezrar** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 6, 10, 15, 21
-- **Aumun Tholant Bezrar** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 5, 9, 15–16, 22–23
-- **Aunrae** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 9, 24; [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 5, 11
-- **Aunsible Durn** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 5, 12–13, 18
-- **Aurbangras** : [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 2, 16, 19–24; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1, 4, 6
-- **Auro’pol** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 26–28
-- **Auro’pol Dyrr** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 26, 28, 30
-- **Auvrarn Labraster** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 4–8, 10
-- **Auzkovyn** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 12, 14
-- **Ava** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 12, 15
-- **Ava Fleur-de-Lune** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 12, 14–15
-- **Avaerl** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 21–22
-- **Avalon** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 13–19, 23; [n°30](bibliotheque.html#n-30-selen-iii-la-source-obscure) ch. 5–6, 8–10, 14, 16
-- **Avdis** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 6
-- **Avelyere** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 10, 13, 16, 19, 22, 25, 28, 31; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 10, 12, 15, 21
-- **Avernus** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 2–3, 5–7, 11, 14–15, 17–22, 24–25
-- **Avery** : [n°22](bibliotheque.html#n-22-la-pentalogie-du-clerc-i-cantique) ch. 2, 4, 7, 9, 11–16, 18, 26; [n°23](bibliotheque.html#n-23-la-pentalogie-du-clerc-ii-a-l-ombre-des-forets) ch. 1, 3–4, 7, 17, 26; [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 5–6, 8–12, 14–16, 18, 20–22, 24, 26; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 2, 4, 14, 23
-- **Avner** : [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 13, 25, 28, 36, 42, 44
-- **Avner de Hartsvale** : [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 13, 36
-- **Avroana** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 16–21
-- **Aymeric** : [n°59](bibliotheque.html#n-59-les-empires-perdus-i-la-bibliotheque-perdue-de-cormanth) ch. 9, 12–15
-- **Azar** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 5, 11, 19
-- **Azariah** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 18–19
-- **Azhir** : [n°76](bibliotheque.html#n-76-la-sequence-des-forbans-iii-l-or-ecarlate) ch. 10, 12
-- **Azhir Kren** : [n°76](bibliotheque.html#n-76-la-sequence-des-forbans-iii-l-or-ecarlate) ch. 3, 11–13
-- **Azimandre** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 22–23
-- **Azlar** : [n°67](bibliotheque.html#n-67-la-sequence-des-cites-ii-la-colline-du-temple) ch. 6, 14, 17–20, 23–26, 28
-- **Azmyrandyr** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 6, 8–9
-- **Azmyrandyr des Douze Griffes** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 8
-- **Aznar Thrul** : [n°76](bibliotheque.html#n-76-la-sequence-des-forbans-iii-l-or-ecarlate) ch. 10–13
-- **Azoun** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 1, 4–5, 8; [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 1, 7–8, 10, 14, 16; [n°12](bibliotheque.html#n-12-la-pierre-du-trouveur-ii-l-eperon-de-wiverne) ch. 1–4, 12, 15, 19; [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 1, 3, 5, 8, 10, 14, 16; [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 1, 8, 13, 19; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 7, 18, 20; [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 2, 4, 10, 12, 19; [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 1–2, 5–6, 19, 26–27, 29–30; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 6, 15, 19; [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 10, 15, 18, 20–22; [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 2–3, 5–7, 9–12, 14–17, 19, 24, 27; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 2, 6–7, 9, 12–13, 18–20, 22, 24–25, 28–31; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 2–3, 9, 11, 17–18, 21–22, 25
-- **Azouth** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 2–4, 6, 8–9, 12–13, 15, 17, 20–21; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 2, 4, 6, 14, 24; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 11, 15, 18, 21, 23
-- **Azuth** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 1, 4, 23; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 11, 20; [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 3, 7, 9, 14, 19, 22–23; [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 1–3, 5–11, 13–15, 18–19, 22, 24; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 4, 7, 14, 21
-- **Azzo** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 3, 8, 11
-- **Azzoparde** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 2–4, 7–8, 11–12, 14
-- **Azzoparde Schreders** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 2–5, 8–9, 11–13
+- **Aardvark** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 10, 14
+- **Aballister** : [n°22](bibliotheque/ro-022-cantique.html#noms-et-chapitres) ch. 1, 3, 5–7, 11, 13–15, 17, 22–23, 26; [n°23](bibliotheque/ro-023-a-l-ombre-des-forets.html#noms-et-chapitres) ch. 4–5, 8, 10, 15, 26; [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 4–5, 12, 14, 21; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 1, 4–7, 11, 14–17, 19–25; [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 2–4, 11, 13, 17, 20, 22
+- **Aber-Toril** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 12, 15–16, 29
+- **Able** : [n°86](bibliotheque/ro-086-les-paladins.html#noms-et-chapitres) ch. 3–6
+- **Abysses** : [n°38](bibliotheque/ro-038-la-fille-du-sorcier-drow.html#noms-et-chapitres) ch. 2, 7, 13; [n°39](bibliotheque/ro-039-l-etreinte-de-l-araignee.html#noms-et-chapitres) ch. 2, 5, 9, 18, 22–23; [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 1, 6, 10, 12, 24, 29; [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 1–3, 5–6, 11–13, 17, 20; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 1, 14, 17–20; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 2–3, 6, 8, 10, 12–16, 18, 21–27
+- **Acelya** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 11, 18, 20, 22, 24, 28
+- **Achnib** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 6, 12, 15, 26
+- **Achtel** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 5, 7, 10–11
+- **Acquafondais** : [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2, 6, 8
+- **Ad’non** : [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 2, 13, 21, 26; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 4, 7, 11, 14–15, 17, 19, 25; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 19, 29–30
+- **Ad’non Kareese** : [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 2, 7, 13, 21; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 4, 7, 17
+- **Adamar** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 24
+- **Adbar** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 18, 20, 23; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 9, 15, 18, 26; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 9, 12, 29; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 3, 9; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 1, 3, 11, 14; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 3–5, 10–11, 14–16, 20, 27; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 4, 16, 20, 32; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1, 19, 23; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 8, 12–13, 19, 22, 26; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 3, 7–8, 26; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 5, 20; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1–2, 4, 6, 9, 12, 17, 25; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1–5, 7–9, 12–16, 18, 20–21, 23–27; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 4, 6, 8–9, 11, 18, 20, 22–23
+- **Adelard** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1
+- **Adnama** : [n°76](bibliotheque/ro-076-l-or-ecarlate.html#noms-et-chapitres) ch. 1, 9, 11, 14
+- **Adon** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 3–16; [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 1–10; [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 1–20; [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 3, 8–9, 18; [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 4, 11, 16, 18, 20, 22, 25, 27–28, 30–31, 37, 39–41, 44, 49–50
+- **Aelburn** : [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 6, 14
+- **Aerdrië** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 5–6
+- **Aerilée** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 29–31
+- **Aeron** : [n°75](bibliotheque/ro-075-le-bouquet-noir.html#noms-et-chapitres) ch. 1–4, 6–19
+- **Aetheric** : [n°88](bibliotheque/ro-088-misericorde.html#noms-et-chapitres) ch. 2–7; [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 3–4, 7, 10–12, 15; [n°91](bibliotheque/ro-091-alliances.html#noms-et-chapitres) ch. 1–3, 6; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2, 5–6
+- **Afafrenfere** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 2, 5, 17, 19, 22, 24–27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 2–3, 5, 7–8, 10, 13–14, 16–20, 22, 24–26, 29–32, 34–35; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 5, 8, 10, 13, 15, 17, 22, 25–29; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 3, 7, 12, 14, 20, 25; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 8–9, 11–12, 14–15, 18–23, 26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 13; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1, 13–14, 17, 19, 21, 23, 25, 29
+- **Agannor** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 11–16, 18–19, 23–26
+- **Agatha** : [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 2, 4–5
+- **Agenor** : [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 7
+- **Aghazstamn** : [n°10](bibliotheque/ro-010-magefeu.html#noms-et-chapitres) ch. 7–8, 14–16
+- **Aglarel** : [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 2–3, 7, 9; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 13–14
+- **Aglarond** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 1–2, 6; [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 1–2, 5, 7, 9, 19; [n°42](bibliotheque/ro-042-magie-rouge.html#noms-et-chapitres) ch. 1–2, 4, 6–9, 12–14, 16; [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 8–9; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 4–5, 7, 12, 16–18, 20, 23, 25; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 9, 18, 21, 27, 29; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 8; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1–2, 8, 10, 14, 18, 20, 24–25, 29
+- **Agorwal** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 9, 18, 21–22, 26–27
+- **Agorwal de Termalaine** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 9, 11, 21
+- **Agrach Dyrr** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 4–6, 9, 11, 13–19; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 8, 37; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 6–7, 14; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 5, 9–10, 12, 19
+- **Agrathan** : [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 5, 14, 16, 19, 23
+- **Agrathan Rudemarteau** : [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 5, 14, 16
+- **Ahdania** : [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 8–11, 13
+- **Ahdania Soulez** : [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 1, 8–11
+- **Ahegi** : [n°74](bibliotheque/ro-074-le-baton-d-albatre.html#noms-et-chapitres) ch. 8–9, 11, 15, 17–20, 22
+- **Ahghairon** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 11, 14
+- **Ahn** : [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 10, 22
+- **Ahorga** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 17, 19, 21; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 2–3, 11–13, 15–16, 20
+- **Ahskahala** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 19–20
+- **Aiglefin** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 3, 5, 9
+- **Aiguille de Kozah** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 2, 5–6, 10, 12, 14, 22–23, 25; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 5, 7–10, 12, 15, 18–19; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 7, 9, 11, 13, 15, 19–21, 24; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 3, 7, 15, 20, 22, 34; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 5, 13, 22, 27, 29; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 17
+- **Aile-de-Faucon** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 9, 12, 14–15, 17–18
+- **Aileen** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 14–17, 19–20
+- **Ailétoile** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 16, 20–21, 29
+- **Ajaman** : [n°40](bibliotheque/ro-040-la-mer-assoiffee.html#noms-et-chapitres) ch. 1–2, 4–6, 10, 15, 18
+- **Ajhalanda** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 8, 16
+- **Akabar** : [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 4–9, 11–15, 17–19, 21–24, 26–32; [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 2–6, 8–21
+- **Akabar Bel Akash** : [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 1, 3, 5, 17, 28–29, 32; [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 2, 4, 6, 8–9, 12, 19–20
+- **Akar Kessell** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 2, 5, 10, 12, 15, 17, 20–23, 27–28, 30–35; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 2–3, 5, 8, 11, 19; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 12, 18, 21, 27
+- **Akash** : [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 3, 8, 23–24, 28, 30, 32
+- **Akène** : [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 5–8, 12
+- **Akhlaur** : [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 1, 11, 15–16, 19–21, 23; [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 1–2, 4, 7, 9, 11, 14, 18–19, 21, 23–24; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 1–2, 5, 7–9, 11–15, 18, 20–21
+- **Aksel** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 12
+- **Al’Aif** : [n°40](bibliotheque/ro-040-la-mer-assoiffee.html#noms-et-chapitres) ch. 4–7, 9
+- **Al Dimeneira** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 1
+- **Al’maren** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 3–5, 10
+- **Alaghôn** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 1–3, 5–7, 9, 13–19, 21–24
+- **Alaglossa** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 8, 21
+- **Alaglossa Tornglara** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 8, 21
+- **Alais** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 12, 15, 21
+- **Alaithe** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 7–8
+- **Alaphondar** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 6; [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 9, 15, 21–22; [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 6, 17, 27–28; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 14–15, 17, 19, 21–22, 25
+- **Alaron** : [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 3–7, 10–11, 13–17, 19, 21; [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 2–3, 5–6, 8, 11–17, 19
+- **Alassra** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 1, 3–4, 20–21, 24
+- **Alassra Maindargent** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 5, 7, 20–21
+- **Alastrarra** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 3–6, 8, 12
+- **Alban Onire** : [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 1, 18
+- **Albeir** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 3
+- **Albondiel** : [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 6, 8, 11, 16, 26
+- **Albrath** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 10
+- **Alden** : [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 5, 9–10, 13–15, 19, 21
+- **Alden McGregor** : [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 9, 13, 20–21
+- **Aldus** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 16
+- **Alduvar** : [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 1
+- **Aleena** : [n°86](bibliotheque/ro-086-les-paladins.html#noms-et-chapitres) ch. 1–7; [n°88](bibliotheque/ro-088-misericorde.html#noms-et-chapitres) ch. 3–6; [n°92](bibliotheque/ro-092-trahisons.html#noms-et-chapitres) ch. 7–8; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 10–11
+- **Aleena Paladinstar** : [n°86](bibliotheque/ro-086-les-paladins.html#noms-et-chapitres) ch. 1–3; [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 1, 6–7, 13
+- **Alegni** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 4, 7, 9–10, 12, 19; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 2, 6, 8, 11, 13, 15–17, 20; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1–3, 5, 7–9, 11–15, 17, 19–22, 24–27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 3, 8, 14, 16–17, 20
+- **Aleina** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 9, 19; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 7, 10, 13, 16–17, 20, 26
+- **Aleina Vivelance** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 9, 19; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 7, 10, 13, 16, 20, 23, 26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2
+- **Alenuath** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 12, 22, 24–26
+- **Alexei** : [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 3, 7, 11–12, 16–22
+- **Algorind** : [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 4–5, 8, 10, 12–16, 18–21
+- **Alhabara** : [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 22
+- **Alias de Port-Ponant** : [n°12](bibliotheque/ro-012-l-eperon-de-wiverne.html#noms-et-chapitres) ch. 3, 7, 13, 16; [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 1–2, 4, 6
+- **Alice** : [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 3, 5–6, 9, 12, 14, 18
+- **Alicia** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 3, 5–21; [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 2–19; [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 2–12, 14–17
+- **Aliisza** : [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 2–5, 7–10, 12–13, 16, 19, 21; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 3, 7–8, 12, 14, 17, 19; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 8, 14, 37; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 6, 8–9, 12, 15, 17–18, 21–23; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 6, 8, 24
+- **Allafel** : [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 8
+- **Allian** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 3–4, 6
+- **Allis** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 14–15, 17–19, 21–24
+- **Allisynn** : [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 5–6, 10–11, 15, 18
+- **Allonge de Vilhon** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 2–7, 9, 12–16, 24
+- **Alnyskavver** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 14, 18
+- **Alorth** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 4
+- **Alpirs** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 1, 10, 13
+- **Alrik** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 3
+- **Alsarra** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 3, 5
+- **Alton** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 2, 4, 8, 10, 12, 14, 16, 19–20, 22, 25, 27, 29–30
+- **Alton De** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 2, 4, 8, 10, 12, 14, 16, 19, 22, 25, 27, 29–30
+- **Alura Durshavin** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 11, 13, 16, 18, 21, 24
+- **Alusair** : [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 12–16; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 1, 6; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 6; [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 5, 8–11, 13, 15–16, 20–22; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 3–7, 9–10, 31; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 2, 4, 8–9, 11–13, 15–20, 24–25
+- **Alusair Nacacia Obarskyr** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 3, 5, 7, 9
+- **Alustriel** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 3–4, 22; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 9, 14–18, 20; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 9, 12–13; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 3, 5–7, 10–11, 13, 17, 22; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 3, 9–10, 14, 19, 22–25, 27, 29–30; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 2, 13, 16; [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 5–9; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 3, 6–7, 9–14; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 4, 12–13; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 11, 19, 23–24; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 8–9, 13, 15–16, 19–20, 23, 27, 29, 31; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 2, 9, 13, 15–16, 19–21, 24, 26, 29, 32; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 3, 5, 9, 26; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 3, 5, 10, 17, 28, 31; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 6, 19, 31
+- **Alustriel de Lunargent** : [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 5–6, 9, 16, 27
+- **Alustriel Maindargent** : [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 3, 6, 11–12
+- **Amalrae** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 9
+- **Amandarn** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 1, 20
+- **Amanthan** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 27–28
+- **Amaranthae** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 9, 11–12
+- **Amararl** : [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 10–11
+- **Amarauna** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 20, 23
+- **Amarillis** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 10, 14–15, 21, 24
+- **Amber Lynn Thoden** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 4, 12–14
+- **Ambre Lagrise** : [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 2–3, 7, 26, 31; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 6, 16, 28–29; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 4, 11, 16
+- **Ambregris** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 2, 5, 12–13, 17, 19, 22, 24–27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 2–3, 5, 7–8, 10, 12–14, 16–20, 22, 24–27, 29–32, 34–35; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 5, 10, 13, 16–17, 19, 22, 25, 27–29; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 3, 7, 12, 14, 20, 25; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 8–9, 11, 14–15, 21, 23, 26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 4, 6, 9, 11, 13, 16, 18, 21–23, 25; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 4, 7, 12, 21
+- **Ambrur** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 7–10, 12–13, 15, 18–19
+- **Amcathra** : [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 3, 9, 16, 19
+- **Âmdébon** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 18, 21, 24, 29, 31; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 6, 14–15, 20, 25; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 2, 5, 8
+- **Amdramnar** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 5, 15–20; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 11, 13–14, 16–19
+- **Amdranna** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 21–22
+- **Amedahast** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 6
+- **Ameer** : [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 11, 24
+- **Amenstar** : [n°61](bibliotheque/ro-061-letoile-de-cursrah.html#noms-et-chapitres) ch. 2, 4, 6, 8–17
+- **Amevide** : [n°59](bibliotheque/ro-059-la-bibliotheque-perdue-de-cormanthyr.html#noms-et-chapitres) ch. 8, 11–12, 15, 19–20, 22–23, 26–29
+- **Amglar** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 4–9
+- **Amiasunta** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 12
+- **Amlaruil** : [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 11, 13–15; [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 1, 6–7, 12–13, 17, 19–30; [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 2–3, 6–7, 13, 17, 19, 25
+- **Ammaratha** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 18, 20, 22
+- **Ammarindar** : [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 2–5, 10, 19; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 7, 12
+- **Amn** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 3–5; [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 3, 7; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 3, 7–9; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 7–8, 12, 24
+- **Amnestria** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 12, 16–17, 19; [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 6–7, 12, 27–29; [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 6, 8, 21–22
+- **Amoncecuiller** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 18, 23, 28–29
+- **Amruthar** : [n°42](bibliotheque/ro-042-magie-rouge.html#noms-et-chapitres) ch. 1–15
+- **Amrythale** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 3–4, 19
+- **Anarzee** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 14
+- **Anauroch** : [n°40](bibliotheque/ro-040-la-mer-assoiffee.html#noms-et-chapitres) ch. 1–4, 7–9, 12, 16–18; [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 1–2, 4–7, 9, 20–21; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 2–9, 15; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 1–2, 9, 14–15, 21; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 9, 21, 23; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 1, 7, 10
+- **Andahar** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1, 3, 10–11; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 1, 3, 7, 9–10, 12, 14, 19–20; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 5, 7, 13, 20; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 5, 7–8, 10, 12, 25, 29–32, 34; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 9; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 8, 15–17; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 6, 9; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 2, 6–7, 10, 24
+- **Andemel** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 15
+- **Ander** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 15
+- **Anders** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 1–2, 6–8, 10, 13
+- **Andoralson** : [n°8](bibliotheque/ro-008-les-fontaines-de-tenebres.html#noms-et-chapitres) ch. 7, 10–11, 13–14, 16–17, 19, 21–22
+- **Andris** : [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 2–3, 5, 7, 9–11, 16–17, 19–23; [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 1–3, 6–11, 14–19, 21–24; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 5–8, 11, 14–21
+- **Andros** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 6, 9, 11, 20
+- **Andrus** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 14, 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 3, 11, 15, 24, 28
+- **Andzrel** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 13–18; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 14, 27, 37; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 6; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 23; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 9, 32; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 4, 12, 15, 18, 29
+- **Andzrel Baenre** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 13–15, 17; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 4, 12, 29
+- **Angharad** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 10, 17
+- **Angharradh** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 6, 11, 13, 17
+- **Anglond** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 25, 27–31
+- **Angruin** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 4, 8–11, 13
+- **Angruin Caporage** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 4, 9, 12–13, 15, 18–19
+- **Angruin Myrvult** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 10, 13, 19–20
+- **Angus** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 4–5
+- **Anhur** : [n°61](bibliotheque/ro-061-letoile-de-cursrah.html#noms-et-chapitres) ch. 2, 4, 6, 8, 12
+- **Anival** : [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 5–6, 17, 23
+- **Anja** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 3
+- **Anlaervrith** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 3
+- **Annuwynn** : [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 17–19
+- **Anonyme Cormaeril** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 2–3
+- **Ansith** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 11
+- **Anthus** : [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 8, 11; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 3, 8–9, 11–12
+- **Anton** : [n°7](bibliotheque/ro-007-la-fontaine-de-lumiere.html#noms-et-chapitres) ch. 2, 4–6, 9–12; [n°8](bibliotheque/ro-008-les-fontaines-de-tenebres.html#noms-et-chapitres) ch. 2, 7, 10, 12; [n°9](bibliotheque/ro-009-la-fontaine-de-penombre.html#noms-et-chapitres) ch. 2–3, 5–6, 8–9, 13, 15, 18–19
+- **Anya** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 14, 17–19
+- **Arabel** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 2–6, 10–11, 13–15; [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 1–3; [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 1–3, 5, 8–12, 15, 17, 19–20, 23–24; [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 5, 18, 23; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 4–5, 12–14; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 4–6, 9, 13; [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 29, 32; [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 9, 11, 13, 15–16, 19–20, 22; [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 6–8, 10–11, 13, 18–29; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 2–12, 14–15, 26–27, 29, 31; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 3–4, 13, 21–22
+- **Arabeth** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 1–3, 12–14, 16–18, 21, 23, 29, 34–35
+- **Arabeth Raurym** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 1–2, 4, 12–14, 16–17, 23, 25, 31, 34
+- **Arach Tinileth** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 2, 10, 17
+- **Arach-Tinilith** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 2, 9–11, 13–21; [n°38](bibliotheque/ro-038-la-fille-du-sorcier-drow.html#noms-et-chapitres) ch. 3, 5–7, 9–12, 14; [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 2–3, 5–6, 8, 10, 12, 14–15, 17, 23, 25–26; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 8, 14–15, 18–19, 21, 25, 37; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 5–6, 8, 10, 16–17, 24; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 2, 4, 7; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 5, 18; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 5, 12; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1, 3, 9, 18
+- **Aragath** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 1
+- **Araignée Paraffine** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 15, 18, 27; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 3, 7, 11; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 10, 20; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1–2, 5, 10, 14, 18
+- **Araignée Pericolo Topolino** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 24, 27
+- **Araignée Topolino** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 27–29
+- **Aran** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 6
+- **Arashta** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 5
+- **Arashta Sourcilthar** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 5, 7
+- **Araumycos** : [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 2–4
+- **Araunilcaurak** : [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 13
+- **Araushnee** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 2–6, 10, 23
+- **Arauthator** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1, 4, 19–20, 25; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1–2, 4, 9, 12–13, 16, 18–19, 21–23, 26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1, 4, 17
+- **Archimage de Menzoberranzan** : [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 9, 14–15, 22, 37; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 5–6, 8–9, 12, 15, 18
+- **Arcite** : [n°22](bibliotheque/ro-022-cantique.html#noms-et-chapitres) ch. 2, 8, 12–13, 15, 22, 24, 26
+- **Arcouronne** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 8, 11, 27, 29
+- **Ardeep** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 2–3
+- **Ardelnar** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 2
+- **Areld** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 13
+- **Aremag** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 5
+- **Arganth** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 5, 7, 10–11, 19, 21, 23, 25, 27, 31
+- **Arganth Grrogne** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 5, 7, 10, 13, 23, 25
+- **Argast** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 11, 13–14, 16–19
+- **Argen-Tellirynd** : [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 3, 6–7, 11, 13
+- **Argentnoir** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 20, 22–25, 27
+- **Argith** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 6, 9, 18, 23, 25; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 3–4, 8, 10, 13, 18–20; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 3, 17–18, 20–21
+- **Argus Sélérat** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 2, 4, 33
+- **Argut** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 8
+- **Ariast** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 2–3
+- **Arien** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 2, 4–6, 15, 18
+- **Arilyn** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 2–21; [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 0, 6–7, 24, 30; [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 2, 5, 7; [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 3–15, 17–26; [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 2–22
+- **Arilyn Lamelune** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 3, 6, 9–10, 12, 15, 17–19; [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 3, 12–13, 18, 25
+- **Aris** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 11–13, 15–16, 18–19, 22–23; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 2–4, 6–10, 12–14, 16; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 4, 6–7, 9–17, 19–20
+- **Aristomancien** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 12–14
+- **Aristomanciens** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 3–4, 6, 12
+- **Arklem** : [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 2, 4
+- **Arklem Greeth** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 1–2, 4, 6, 8, 10–19, 21, 23, 25–26, 28–29, 31–35; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 5, 8, 10, 15–16, 18, 20–21; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 2, 11, 19
+- **Arklin** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 14
+- **Arlos** : [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 2, 9
+- **Armaukran** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 10, 13, 19, 21, 24–25
+- **Armeld** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 3
+- **Armes** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 2, 6–7, 15, 19
+- **Armgo** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2, 8, 15, 18, 26–27; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 4, 7, 12, 15, 17–18, 24, 29; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 4, 12, 23; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 5, 12, 15, 17
+- **Arpents Verts** : [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 14, 17
+- **Arr** : [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 3, 16
+- **Arrayan** : [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 5, 7, 9, 11–23; [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 3–5, 11–15, 17
+- **Artemis** : [n°91](bibliotheque/ro-091-alliances.html#noms-et-chapitres) ch. 1–2, 4
+- **Artémis** : [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 1–10, 12–16, 18, 20, 22, 26–27; [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 1, 16, 21, 23; [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 1, 4, 8–9, 11–18, 21–22, 24–26; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 5, 7, 9, 11–13, 15, 17
+- **Artemis Entreri** : [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 2–3, 5, 9–10; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2, 6
+- **Artémis Entreri** : [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 2, 5, 8, 10, 16, 19–20, 22, 25; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 1, 3–4, 7, 10–11, 14–15, 17–24, 27–28; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 3, 8, 11, 13–14, 17, 19, 21–22, 24–25; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 1, 3, 6, 9, 12–14, 16, 18, 20–23, 25, 28–29; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21, 23–25; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 1–4, 6–27; [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 1, 3, 6–10, 12–13, 15–24; [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 1–15, 17–18, 20–26; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 1, 7–8, 24; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 10, 16, 18–20; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1–2, 5, 7, 9, 11–15, 17, 19, 21–22, 24–27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 2–3, 5–9, 11–26, 29–32, 34; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 1, 6–7, 21–22; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 1, 5, 8, 10, 13, 15, 17, 19–20, 22, 25, 27–29; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1, 3, 5, 7, 9, 12, 14, 20; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 4, 6–8, 11, 13–14, 16, 18, 20, 22, 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 4, 13–14, 17, 19, 21, 23, 25–29
+- **Artur** : [n°8](bibliotheque/ro-008-les-fontaines-de-tenebres.html#noms-et-chapitres) ch. 13
+- **Artus** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 1–5, 7–19
+- **Artus Cimber** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 1, 4, 7, 10–11, 18
+- **Arumn** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 13, 15, 18, 20; [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 2, 4, 6, 8, 10, 27; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 9; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 3, 8, 15–16, 30; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 10, 27; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 17
+- **Arumn Gardpeck** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 13, 15, 18, 20; [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 2, 4, 6, 8, 10, 27; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 8, 10, 13–16
+- **Arunder** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 4, 20
+- **Arunika** : [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 4, 6, 8, 11, 13, 17, 19–20; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 3, 8–9, 11–13, 15, 17, 28; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 3, 5, 10
+- **Arunsun** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 1, 17; [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 2–3, 10, 12, 14–15; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 3, 10, 14, 21; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2, 5, 8
+- **Arvandor** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 1–6, 9, 11, 29–30
+- **Arvas** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 12
+- **Arvis** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 2
+- **Aryvandaar** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 12, 17, 27
+- **Asa Havel** : [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 19
+- **Ascarle** : [n°39](bibliotheque/ro-039-l-etreinte-de-l-araignee.html#noms-et-chapitres) ch. 5, 9–11, 16, 22–23; [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 1, 3, 5, 7
+- **Asche** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 3, 11–13
+- **Asche Hartov** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 3, 8, 11–13
+- **Asglyn** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 12–13
+- **Ashaba** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 2, 8, 10, 20; [n°10](bibliotheque/ro-010-magefeu.html#noms-et-chapitres) ch. 1, 3, 10, 13, 15; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 6, 10, 15–16, 18
+- **Ashabenford** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 4–5, 9
+- **Ashane** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 11, 15
+- **Ashemmi** : [n°10](bibliotheque/ro-010-magefeu.html#noms-et-chapitres) ch. 13; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 5
+- **Asher** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 12, 14–15, 19
+- **Ashgrove** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 1, 7, 14–15
+- **Asmodée** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 3, 14, 18–20, 22, 24; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 6–7, 9, 12, 14, 21, 23; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 2, 4, 6, 8, 13
+- **Asp** : [n°42](bibliotheque/ro-042-magie-rouge.html#noms-et-chapitres) ch. 1, 3, 5, 7, 9–12, 14
+- **Asper** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 8, 10–11, 19; [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 1
+- **Assante** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 5, 19–20
+- **Astolpho** : [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 6–7
+- **Astral** : [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 3, 15, 18, 21, 23–25
+- **Astriphie** : [n°50](bibliotheque/ro-050-les-soldats-de-glace.html#noms-et-chapitres) ch. 2–4, 12, 21
+- **At’ar** : [n°40](bibliotheque/ro-040-la-mer-assoiffee.html#noms-et-chapitres) ch. 2–5, 7, 12–16, 19; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 7, 13, 22
+- **Atarl** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 2–3, 7, 9, 11
+- **Ate’Niah** : [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 7
+- **Athalantar** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 2–7, 9–11, 13–19; [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 2–5, 7, 10–12, 14, 17–19, 21; [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 1–2, 4–5, 7–8, 14, 19–21; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 5, 20, 23, 25
+- **Athalgard** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 3, 6, 17–19
+- **Atherton Tonnelier** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 4, 15, 20
+- **Athrogate** : [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 2, 4, 7, 9–10, 12–23; [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 2–5, 7, 9–10, 12, 17–18, 21–26; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 34–35; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 2, 5, 7, 9–10, 12, 14, 18, 20, 23–24, 26, 29–31; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 6, 8–9, 13, 15–26; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 5, 7; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 5, 9, 21, 23, 26, 28–30; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 7, 12–13, 15–17, 21–23, 26; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 4–5, 7, 9, 11, 14, 18–19, 21, 23, 26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 4, 6, 9, 11, 16, 18–19, 21–23, 25; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 2, 7, 12, 21, 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 4, 19
+- **Athtar** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 9–10, 13
+- **Atorrnash** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 9–10
+- **Atreus** : [n°60](bibliotheque/ro-060-cette-beaute-que-la-laideur-nous-cache.html#noms-et-chapitres) ch. 1–18
+- **Atreus Eleint** : [n°60](bibliotheque/ro-060-cette-beaute-que-la-laideur-nous-cache.html#noms-et-chapitres) ch. 1–2, 7
+- **Attricus** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 8, 10
+- **Auberge Blais** : [n°52](bibliotheque/ro-052-mascarades.html#noms-et-chapitres) ch. 5, 9, 11, 16, 18, 20, 25
+- **Aubric** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 4–5, 7, 10, 13, 17–19
+- **Auck** : [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 3, 5, 9, 11, 13, 16, 18, 20–21, 23–24, 26
+- **Auckney** : [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 3, 5, 7, 9, 13, 16, 18, 20–26; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 3, 8, 18, 20–21, 24; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 2, 5, 13, 22, 27; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 26, 28; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 25, 27–28
+- **Auglamyr** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 8–9, 11–13, 16
+- **Aulauthar Orbryn** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 21
+- **Auluua** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 21, 23
+- **Aumark** : [n°39](bibliotheque/ro-039-l-etreinte-de-l-araignee.html#noms-et-chapitres) ch. 12–13, 20, 22
+- **Aumrune** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 9–11
+- **Aumrune Trantor** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 9–10
+- **Aumun Bezrar** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 6, 10, 15, 21
+- **Aumun Tholant Bezrar** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 5, 9, 15–16, 22–23
+- **Aunrae** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 9, 24; [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 5, 11
+- **Aunsible Durn** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 5, 12–13, 18
+- **Aurbangras** : [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 2, 16, 19–24; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1, 4, 6
+- **Auro’pol** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 26–28
+- **Auro’pol Dyrr** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 26, 28, 30
+- **Auvrarn Labraster** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 4–8, 10
+- **Auzkovyn** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 12, 14
+- **Ava** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 12, 15
+- **Ava Fleur-de-Lune** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 12, 14–15
+- **Avaerl** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 21–22
+- **Avalon** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 13–19, 23; [n°30](bibliotheque/ro-030-la-source-obscure.html#noms-et-chapitres) ch. 5–6, 8–10, 14, 16
+- **Avdis** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 6
+- **Avelyere** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 10, 13, 16, 19, 22, 25, 28, 31; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 10, 12, 15, 21
+- **Avernus** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 2–3, 5–7, 11, 14–15, 17–22, 24–25
+- **Avery** : [n°22](bibliotheque/ro-022-cantique.html#noms-et-chapitres) ch. 2, 4, 7, 9, 11–16, 18, 26; [n°23](bibliotheque/ro-023-a-l-ombre-des-forets.html#noms-et-chapitres) ch. 1, 3–4, 7, 17, 26; [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 5–6, 8–12, 14–16, 18, 20–22, 24, 26; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 2, 4, 14, 23
+- **Avner** : [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 13, 25, 28, 36, 42, 44
+- **Avner de Hartsvale** : [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 13, 36
+- **Avroana** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 16–21
+- **Aymeric** : [n°59](bibliotheque/ro-059-la-bibliotheque-perdue-de-cormanthyr.html#noms-et-chapitres) ch. 9, 12–15
+- **Azar** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 5, 11, 19
+- **Azariah** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 18–19
+- **Azhir** : [n°76](bibliotheque/ro-076-l-or-ecarlate.html#noms-et-chapitres) ch. 10, 12
+- **Azhir Kren** : [n°76](bibliotheque/ro-076-l-or-ecarlate.html#noms-et-chapitres) ch. 3, 11–13
+- **Azimandre** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 22–23
+- **Azlar** : [n°67](bibliotheque/ro-067-la-colline-du-temple.html#noms-et-chapitres) ch. 6, 14, 17–20, 23–26, 28
+- **Azmyrandyr** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 6, 8–9
+- **Azmyrandyr des Douze Griffes** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 8
+- **Aznar Thrul** : [n°76](bibliotheque/ro-076-l-or-ecarlate.html#noms-et-chapitres) ch. 10–13
+- **Azoun** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 1, 4–5, 8; [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 1, 7–8, 10, 14, 16; [n°12](bibliotheque/ro-012-l-eperon-de-wiverne.html#noms-et-chapitres) ch. 1–4, 12, 15, 19; [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 1, 3, 5, 8, 10, 14, 16; [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 1, 8, 13, 19; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 7, 18, 20; [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 2, 4, 10, 12, 19; [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 1–2, 5–6, 19, 26–27, 29–30; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 6, 15, 19; [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 10, 15, 18, 20–22; [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 2–3, 5–7, 9–12, 14–17, 19, 24, 27; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 2, 6–7, 9, 12–13, 18–20, 22, 24–25, 28–31; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 2–3, 9, 11, 17–18, 21–22, 25
+- **Azouth** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 2–4, 6, 8–9, 12–13, 15, 17, 20–21; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 2, 4, 6, 14, 24; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 11, 15, 18, 21, 23
+- **Azuth** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 1, 4, 23; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 11, 20; [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 3, 7, 9, 14, 19, 22–23; [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 1–3, 5–11, 13–15, 18–19, 22, 24; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 4, 7, 14, 21
+- **Azzo** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 3, 8, 11
+- **Azzoparde** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 2–4, 7–8, 11–12, 14
+- **Azzoparde Schreders** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 2–5, 8–9, 11–13
 
 :::
 
 ::: repli
 ## B
 
-- **Ba’sula** : [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 14
-- **Baatlrap** : [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 2–8, 10–12, 15, 17
-- **Baccio** : [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 1, 16, 19–20
-- **Backar** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 16–18
-- **Baedelkar** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 5
-- **Baeford** : [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 23
-- **Baeltimazifas** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 21–23
-- **Baenre** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 2, 5, 10, 13–14, 19; [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 2, 24, 26; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 6, 8, 17, 26; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 2, 4, 8, 15–16, 20–21, 23–28; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2, 5, 7–12, 15–16, 18, 21–22, 25–30; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 11, 14–15; [n°38](bibliotheque.html#n-38-le-monde-d-ombre-terre-i-la-fille-du-sorcier-drow) ch. 1–3, 5–6, 8, 12, 14, 16, 20; [n°39](bibliotheque.html#n-39-le-monde-d-ombre-terre-ii-l-etreinte-de-l-araignee) ch. 1, 5–6, 9, 14, 21–23; [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 7, 10, 14, 19; [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 2–3, 5, 7–10, 12–20, 23–26; [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 3, 6–7, 9–15, 18; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 1–20; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 3, 6, 8, 11, 14, 16, 21, 24–25, 27, 32, 37; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 4–5, 19, 25; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 1, 4, 6–7, 10–12, 14, 17, 22, 24, 26; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 4–11, 13–15, 18, 20, 22–23; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 4, 6, 10, 14, 18, 21–23, 27–28; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 9, 12, 23, 30, 32–33; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 1–2, 4, 7–10, 12–13, 15, 17–19, 21–24, 29; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1, 3, 5, 15, 18–19, 25; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1–2, 4, 12–13, 19, 21–25, 27; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1, 3–8, 10–12, 14–18, 25–26; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1–3, 5–9, 11, 13–17, 19–21, 23–24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 4, 6, 9, 16, 19, 21, 25–27, 30
-- **Baerast** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 6–8, 10
-- **Baerdagh** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 14–15, 18
-- **Baerem** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 24
-- **Baërent** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 12
-- **Baërent Ornéperon** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 12
-- **Baergasra** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 8–10
-- **Baergil** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 3, 9
-- **Baergrim** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 15
-- **Baerimgrim** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 9
-- **Baerista** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 13
-- **Baerithryn** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 10, 16, 18
-- **Baerold** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 4
-- **Baerusin** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 15
-- **Bagouze** : [n°87](bibliotheque.html#n-87-double-diamant-iii-les-mercenaires) ch. 3–9; [n°89](bibliotheque.html#n-89-double-diamant-v-bonne-aubaine) ch. 1–8; [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 2, 5–6, 8, 10, 14; [n°92](bibliotheque.html#n-92-double-diamant-viii-trahisons) ch. 2–4, 6, 8; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 6
-- **Bahari** : [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 8
-- **Baie de Lallor** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 5, 7–8, 11
-- **Baiederoncier** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 1, 4, 8, 10–18, 21, 23, 25, 28, 30–31, 35
-- **Baine** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 1–2, 5–10, 12–16; [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 1–10; [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 1, 4–5, 7–8, 10–12, 17–20; [n°8](bibliotheque.html#n-8-les-heros-de-phlan-ii-les-fontaines-de-tenebres) ch. 1–2, 5, 8, 11–13, 15, 23–24; [n°9](bibliotheque.html#n-9-les-heros-de-phlan-iii-la-fontaine-de-penombre) ch. 1–4, 9, 12, 18; [n°10](bibliotheque.html#n-10-la-saga-de-shandril-i-magefeu) ch. 4, 9–10, 12–13, 15–16; [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 5, 7, 9, 14, 16, 18–21; [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 3–4, 6–11, 17–18; [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 7–8, 24; [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 8, 10–11, 16; [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 11, 20, 26; [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 1, 11, 13, 16–17, 19; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 3, 13–14, 18–19
-- **Baiser** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 10, 16, 26
-- **Bakar** : [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 2
-- **Bakar Dalsoritan** : [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 2, 4, 17
-- **Balatar** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 12–13
-- **Balik** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 3–6, 9, 11–12, 19, 26
-- **Balindar** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 4, 6–11
-- **Balleyho** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 12
-- **Balrik** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 3
-- **Balt** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 9–11, 14–15
-- **Balthazar** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 2, 6, 26; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 4, 9, 11; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 4, 9, 18–19, 22–23
-- **Balthazar Beigne** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 2, 6, 26; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 4, 9, 11, 14, 16, 18, 21, 23–25; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 4, 9, 11, 16, 18–19, 22–23, 25
-- **Banak** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 3–6, 8–9, 12–14, 16–18, 20, 22, 24, 26, 28–32; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 3, 5, 8, 18, 20, 22, 31; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 7, 21, 24, 32; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1, 3, 23; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 9
-- **Banak Lenclume** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 3–6, 8, 12, 16, 18, 20, 22, 24, 26, 28–32; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 2–3, 5, 8, 15–16, 18, 20; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 2, 7, 21, 24; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1
-- **Bangor** : [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 19, 21, 23; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1
-- **Bankenfuere** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 6, 22, 24, 27, 30; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 12, 20
-- **Banner** : [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 8, 10, 12, 14
-- **Baram** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 10, 13–14, 16, 19, 21, 23, 25, 27, 29–33, 35
-- **Barbe-Blonde** : [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 14
-- **Barbe-Grise** : [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 13
-- **Barbe-Noire** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 13, 22
-- **Barbe-Verte** : [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 14
-- **Barberousse** : [n°87](bibliotheque.html#n-87-double-diamant-iii-les-mercenaires) ch. 1–3, 6, 9; [n°89](bibliotheque.html#n-89-double-diamant-v-bonne-aubaine) ch. 1–2, 8; [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 5
-- **Barde de Valombre** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 10–12, 14–15, 17, 19; [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 9–10; [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 4, 11–12
-- **Barde Masquée** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 6, 10
-- **Barde Sans-Nom** : [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 28, 30
-- **Bardoun** : [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 8
-- **Bareskar** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 23, 25; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 6, 14
-- **Barilenbois** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 24
-- **Barjin** : [n°22](bibliotheque.html#n-22-la-pentalogie-du-clerc-i-cantique) ch. 3, 5–11, 13–15, 17–20, 22–27; [n°23](bibliotheque.html#n-23-la-pentalogie-du-clerc-ii-a-l-ombre-des-forets) ch. 1, 3–5, 7–8, 10–11, 13, 15, 22, 26; [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 11, 13, 16–17, 21; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 1–2, 19, 21, 23; [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 2, 8
-- **Barnaby** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 19
-- **Barrabus** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 4, 7, 10, 12, 14, 19; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 2, 4, 6, 8, 11, 13, 15–20; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 2–3, 5, 8–9, 11–15, 17, 19, 21, 24–25; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 5–6, 10, 15
-- **Barrison** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2, 8, 15, 18, 26–27
-- **Barrison Del’Armgo** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 3, 10, 14–15; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 4; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 2, 4, 7, 15, 17–18, 22, 24; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 2, 4, 13, 23; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1, 5, 10, 12, 14, 18, 24; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1, 3, 5, 8–9, 19
-- **Barth** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 6; [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 13–14
-- **Barthelm** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 5–6, 8, 14–16, 18–19, 23, 28–33
-- **Barthelm Brockprairie** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 5, 12, 14, 23, 26–30
-- **Bartholomée** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 5–6, 9
-- **Bartholomée Poildechardon** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 4–6, 16, 25–26
-- **Bartholomew** : [n°8](bibliotheque.html#n-8-les-heros-de-phlan-ii-les-fontaines-de-tenebres) ch. 7
-- **Barundryn Harbright** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 4, 20
-- **Bas-Fonds** : [n°75](bibliotheque.html#n-75-la-sequence-des-forbans-ii-le-bouquet-noir) ch. 3–5, 7–11, 13–16, 18
-- **Basadoni** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21–22, 25; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 1–2, 4–9, 11–12, 14–15
-- **Basel** : [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 2, 10; [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 5, 9, 12–13, 17, 19–20, 22–25; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 5–11, 13–20
-- **Basel Indoulur** : [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 2, 10, 14, 23; [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 5, 8–9, 12–13, 17, 19–20, 22–23, 25; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 5, 7–11, 13, 15–20
-- **Bastion-Minauth** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 10, 14, 16–20
-- **Bathunk** : [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 4, 22, 25
-- **Bâton du Nécromancien** : [n°74](bibliotheque.html#n-74-la-sequence-des-forbans-i-le-baton-d-albatre) ch. 10, 14–15, 17
-- **Bauthwaf** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 4–7, 16, 18, 21, 24
-- **Bawr** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 4–5, 7
-- **Baylee** : [n°59](bibliotheque.html#n-59-les-empires-perdus-i-la-bibliotheque-perdue-de-cormanth) ch. 2–7, 9–10, 12–30
-- **Baylee Arnvold** : [n°59](bibliotheque.html#n-59-les-empires-perdus-i-la-bibliotheque-perdue-de-cormanth) ch. 2, 7, 9–15, 17, 19–20, 22–23, 26, 28–29
-- **Beaknod** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 14–15, 17–18
-- **Beardmere** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 8
-- **Beatrix** : [n°62](bibliotheque.html#n-62-les-conseillers-et-les-rois-i-la-tueuse-de-mages) ch. 5, 12–15, 23; [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 3, 5, 9, 13–15, 17–21
-- **Béatrix** : [n°63](bibliotheque.html#n-63-les-conseillers-et-les-rois-ii-les-chemins-de-la-vengea) ch. 1, 3, 8–9, 14–15, 17–18, 22–23, 25
-- **Beauté** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 1–2, 7–9
-- **Becil** : [n°85](bibliotheque.html#n-85-double-diamant-i-le-rapt) ch. 4; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2–3, 6
-- **Beealtimatuche** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 21, 23–25
-- **Belago** : [n°22](bibliotheque.html#n-22-la-pentalogie-du-clerc-i-cantique) ch. 2, 16; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 2; [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 1, 18–20, 22–23
-- **Belajoon** : [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 7, 13, 17
-- **Bélantra** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 9
-- **Belarla** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 18–21
-- **Belarran** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 8
-- **Belaur** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 3, 5–6, 8, 13, 18–19
-- **Beldos Margaster** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 2, 28–29, 31
-- **Beldrune** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 5–8, 10, 13, 15, 18, 20–21
-- **Belgin** : [n°87](bibliotheque.html#n-87-double-diamant-iii-les-mercenaires) ch. 3–8; [n°89](bibliotheque.html#n-89-double-diamant-v-bonne-aubaine) ch. 1–8; [n°90](bibliotheque.html#n-90-double-diamant-vi-conspiration) ch. 2, 5, 8, 10–11, 14; [n°92](bibliotheque.html#n-92-double-diamant-viii-trahisons) ch. 2–4, 6–8; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 6
-- **Belhuar Thantarth** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 4, 6, 9, 23
-- **Beliarge** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 15–16
-- **Belinda** : [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 16, 19; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 10
-- **Belisarius** : [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 8, 10, 12–13, 19
-- **Belk** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 3, 11, 14, 16, 19
-- **Belkram** : [n°34](bibliotheque.html#n-34-la-trilogie-des-ombres-i-les-ombres-de-l-apocalypse) ch. 2–3, 5–7, 10–13, 15, 18, 20, 22–24; [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 1, 3–4, 6–8, 10, 12, 14–21; [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 2, 4–12, 14, 16–20
-- **Bella** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 14, 20, 24, 30
-- **Bellany** : [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 1, 4, 7, 12, 15–16, 18, 22, 25, 27, 29–30; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 6, 25, 34
-- **Bellard** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 3
-- **Bellecime** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 3, 6–7, 9–10, 14–17, 21–22; [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 2, 5, 8, 13, 16, 18–19; [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 5, 11–14, 17
-- **Bellig** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 2
-- **Bellophat** : [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 11, 20–23
-- **Belmer** : [n°87](bibliotheque.html#n-87-double-diamant-iii-les-mercenaires) ch. 3–10; [n°89](bibliotheque.html#n-89-double-diamant-v-bonne-aubaine) ch. 1–8
-- **Belrigger** : [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 1, 24
-- **Belshazu** : [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 4–6, 16, 18, 32, 34; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 8, 24–25
-- **Belstram** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 21–22
-- **Belthondre** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 21
-- **Belundrar** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 9
-- **Belurastra** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 4
-- **Belwar** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 23–24; [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 7–9, 11–23, 25, 27; [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 4, 15–16, 27; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 14–15, 17; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 3, 6, 13, 18–19, 21, 27, 29–30
-- **Belwar Dissengulp** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 23; [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 7–12, 15, 17, 21; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 3, 13, 18–19, 27, 29–30
-- **Bénéghast** : [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 5–7
-- **Bénélaius** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 2–5, 7–19, 21–37
-- **Beniago** : [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 5, 7, 9–10, 14, 16; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 8, 12–13, 16, 19, 22–23, 26; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 27; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 8–9, 24; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 5, 7, 9, 13; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 19; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 8; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1, 7, 15, 24
-- **Benn** : [n°64](bibliotheque.html#n-64-les-conseillers-et-les-rois-iii-la-guerre-des-sorciers) ch. 14–16
-- **Benson Delmo** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 5, 9
-- **Beorg** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 4, 8–9, 29
-- **Beorjan** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1
-- **Beornegar** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 16, 24–25, 29, 34; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 7, 15, 26; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 2, 4, 25; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 4, 6, 17; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 1, 3, 8, 11, 18; [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 1–2, 14, 17, 26; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 3, 14, 17, 20, 26, 28; [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 8, 12, 17, 19; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 5, 10, 19, 29; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 2, 4, 13, 32; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 6, 22, 24, 26
-- **Béradax** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 2, 7
-- **Berceau de Calim** : [n°61](bibliotheque.html#n-61-les-empires-perdus-iii-l-etoile-de-cursrah) ch. 4, 9, 14
-- **Berdole** : [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 4
-- **Berdusk** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 4, 7, 10, 13–15, 19; [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 6, 10
-- **Berellip** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 4, 6, 10, 14, 16, 18, 21–23, 27–28; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 30, 32; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 1, 12–13, 15–16, 19, 21–23, 25, 29; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 3, 5, 14
-- **Berellip Xorlarrin** : [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 1, 12–13, 15, 22, 25, 29
-- **Bérengaria** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 4
-- **Beresford** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 5, 8
-- **Berg’inyon** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 13–15, 19; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 4, 8, 15, 20–21, 25–27; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2, 7, 9–11, 15–16, 18, 21, 25–30; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 17; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 3, 5, 9, 11–12, 14–15, 19–21, 24–25
-- **Berg’inyon Baenre** : [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 4, 8, 25–26; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 7, 11, 22, 25, 27, 29–30; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 3, 5, 7, 14–15, 19, 21, 25
-- **Berkthgar** : [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 9, 13; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2–4, 6, 17, 19, 22, 24–25, 27, 29–30; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 1, 7–8, 11–12, 18, 20–21, 23–26, 29; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 1, 3; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 22, 26
-- **Bernezan** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 4, 8–9
-- **Berridge** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 2–3, 6, 8, 11–13
-- **Berridge Lymwich** : [n°54](bibliotheque.html#n-54-la-trilogie-des-mysteres-ii-assassinat-a-halruaa) ch. 2, 4–8, 11–13
-- **Besnell** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 19, 22, 24–25, 27, 29–30
-- **Bêtes** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 1, 3, 7, 14, 26, 28
-- **Beune Lyonsbane** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 7, 15
-- **Bévis** : [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 3, 5–6
-- **Bey** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 11–16, 18–19, 21, 23–26
-- **Bey Mantelibre** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 11, 13–15, 21
-- **Bez** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 6, 15
-- **Beze** : [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 3
-- **Bezrar** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 5–7, 10, 15–16, 21–23
-- **Bhaal** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 8–9; [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 3–6, 8–12, 14, 16–18, 20; [n°21](bibliotheque.html#n-21-avatar-iv-le-prince-des-mensonges) ch. 2–4, 6, 9, 11, 17; [n°29](bibliotheque.html#n-29-selen-ii-les-sorciers-noirs) ch. 1–8, 10–12, 14, 16–18, 20–22; [n°30](bibliotheque.html#n-30-selen-iii-la-source-obscure) ch. 2–10, 13–20; [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 3–4, 12–13, 16
-- **Bhadla** : [n°40](bibliotheque.html#n-40-la-sequence-des-harpistes-i-la-mer-assoiffee) ch. 3, 7–8, 12–13, 17–19
-- **Bhaelros** : [n°61](bibliotheque.html#n-61-les-empires-perdus-iii-l-etoile-de-cursrah) ch. 5, 10, 12, 14–15
-- **Bharat** : [n°60](bibliotheque.html#n-60-les-empires-perdus-ii-cette-beaute-que-la-laideur-nous-) ch. 3–6
-- **Bhaskar** : [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 18, 20, 22
-- **Bheloris** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 3–5, 7, 9, 18–19, 21
-- **Bhuraelae** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 16
-- **Biaste** : [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 5, 9, 11, 13, 16, 20–21
-- **Biaste Ganderlay** : [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 5, 9, 13, 16, 20–21
-- **Bidderdoo Harpell** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 20–21, 26, 30
-- **Bigby** : [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 10
-- **Biggrin** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 15, 17, 20–22, 25
-- **Bilwhr** : [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 7, 10
-- **Bishop** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 16
-- **Bitrabi** : [n°61](bibliotheque.html#n-61-les-empires-perdus-iii-l-etoile-de-cursrah) ch. 4, 10, 12
-- **Bizmatec** : [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 22, 24, 27; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 1, 3
-- **Bjorn** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 7; [n°39](bibliotheque.html#n-39-le-monde-d-ombre-terre-ii-l-etreinte-de-l-araignee) ch. 3–4, 8
-- **Blackstaff** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 12–13, 16; [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 9–12, 17–19, 21; [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 3–5; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 3, 5–6, 9, 14–18; [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 3–6, 9, 12; [n°85](bibliotheque.html#n-85-double-diamant-i-le-rapt) ch. 2, 4–6, 8; [n°86](bibliotheque.html#n-86-double-diamant-ii-les-paladins) ch. 1–2; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2–3, 5–6, 8
-- **Bladen’Kerst** : [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 4; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 10–11, 16, 26, 28–29
-- **Bladuid** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 13–14
-- **Blanchesvoiles** : [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 16
-- **Blandras** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 7
-- **Blandras Nuin** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 7
-- **Blaskar** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 1–2; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 14
-- **Blaskyn** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 17–18
-- **Blaunel** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 10
-- **Blazidon** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 13
-- **Ble** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 2, 5
-- **Blethis** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 1, 17
-- **Bleu** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 11
-- **Bleys Delaeyn** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 22
-- **Blingdenpierre** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 23–24; [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 5, 7–16, 27; [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 3, 6, 20; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 2, 11, 14–17, 20, 28; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 3, 8, 13, 18–19, 21, 27, 30
-- **Bloog** : [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 4, 22, 25, 27–28
-- **Blundyth** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 23
-- **Boarskyr** : [n°85](bibliotheque.html#n-85-double-diamant-i-le-rapt) ch. 2, 4; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2–3
-- **Boarsvic** : [n°88](bibliotheque.html#n-88-double-diamant-iv-misericorde) ch. 4, 7
-- **Bodeau** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 2, 6, 8, 10, 14
-- **Bogo** : [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 4–5, 9–10, 12, 14, 16, 18, 20–21; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 1, 4
-- **Bogo Rath** : [n°23](bibliotheque.html#n-23-la-pentalogie-du-clerc-ii-a-l-ombre-des-forets) ch. 4, 26; [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 4–5, 9–10, 12–13, 16, 18, 21, 23, 26; [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 1, 4
-- **Boiluisant** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 2, 4, 6, 9, 18; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 2, 4–6, 8–9, 11–12, 14, 18, 20, 22–23, 25
-- **Boilune** : [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 6–7; [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 1–2, 11, 15, 18, 20, 22, 27, 29; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 7, 9–11, 15, 19, 23–24; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 3–5, 14, 17, 19–20, 22–23, 26–28, 31; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 1–2, 6, 8, 11, 15–18, 20, 23–24, 26, 28–29, 31–33; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 15, 24; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 2, 4, 8; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 6, 8–9, 14, 16, 18–19, 23
-- **Bois des Araignées** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 12–14
-- **Boisdecendre** : [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 6, 13, 17–19
-- **Boisété** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 19, 30–31
-- **BoisLéger** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 2, 7, 9, 14
-- **Boîte** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 5–6, 9
-- **Bolifar** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 6
-- **Bon-Hydromel** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 9–11, 22, 27, 30, 33–34
-- **Bonadieu** : [n°25](bibliotheque.html#n-25-la-pentalogie-du-clerc-iv-la-forteresse-dechue) ch. 19–20, 23
-- **Bonaduce** : [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 4, 6, 8, 11, 25, 31
-- **Bonnego** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 23
-- **Bonnerbas** : [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 2, 6
-- **Borcolline** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 8–10
-- **Boreskyr** : [n°3](bibliotheque.html#n-3-avatar-iii-eauprofonde) ch. 11–12, 16, 20; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1
-- **Borlann** : [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 5–6, 8; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 5, 7
-- **Borold** : [n°97](bibliotheque.html#n-97-elminster-iv-la-damnation-d-elminster) ch. 7
-- **Borran Klosk** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 7, 9, 11–24
-- **Bortas** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 14, 16, 18, 23, 30
-- **Borwald** : [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 7, 10
-- **Boscot** : [n°105](bibliotheque.html#n-105-les-chevaliers-de-myth-drannor-i-les-epees-de-soiretoi) ch. 3–4, 11–12, 14, 24–25; [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 8, 19–20, 23
-- **Bosun** : [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 10
-- **Bouche de Moandre** : [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 5, 13, 15, 18–19
-- **Bouclier** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 18–19, 22, 26
-- **Bouquet Noir** : [n°75](bibliotheque.html#n-75-la-sequence-des-forbans-ii-le-bouquet-noir) ch. 4, 9–19
-- **Bowdiek** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 11–12
-- **Boyko** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 14
-- **Brack’thal** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 4, 6, 10, 16, 18, 22–23, 27–28
-- **Braelin** : [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 8–9; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1, 3, 9, 13–14, 18, 24
-- **Braelin Janquay** : [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 8–9; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1, 3, 7, 9, 13, 24
-- **Braer** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 10–11, 14, 16–18
-- **Braerindra** : [n°44](bibliotheque.html#n-44-elminster-ii-elminster-a-myth-drannor) ch. 6
-- **Braeryn** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 2, 5, 7, 11–14, 18, 24; [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 4, 10, 17
-- **Bralatar** : [n°36](bibliotheque.html#n-36-la-trilogie-des-ombres-iii-et-les-ombres-s-enfuirent) ch. 2, 9, 11–14, 16, 18
-- **Brammur** : [n°35](bibliotheque.html#n-35-la-trilogie-des-ombres-ii-le-manteau-des-ombres) ch. 6–8
-- **Bran** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 12, 18–21
-- **Bran Skorlsun** : [n°41](bibliotheque.html#n-41-sequence-des-harpistes-ii-l-ombre-de-l-elfe) ch. 9, 12, 17–21
-- **Brand** : [n°88](bibliotheque.html#n-88-double-diamant-iv-misericorde) ch. 4
-- **Brandebar** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 14–15
-- **Brandebourg** : [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 23, 25–26
-- **Brandon** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 7–8, 10–21; [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 2–19; [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 3, 7–9, 12, 14–15, 17
-- **Brandon Olafsson** : [n°31](bibliotheque.html#n-31-la-terre-des-druides-i-le-prophete-des-selen) ch. 7–8, 10, 13–14
-- **Brann** : [n°14](bibliotheque.html#n-14-la-saga-de-shandril-ii-la-couronne-de-feu) ch. 1
-- **Braum** : [n°53](bibliotheque.html#n-53-la-trilogie-des-mysteres-i-meurtre-au-cormyr) ch. 10–12, 14, 19, 27
-- **Bravran** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 20–21, 24
-- **Bravran Mérendil** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 20–24
-- **Brèche de Dougan** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 9, 11, 22, 27, 30, 33–34
-- **Breck** : [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 1, 3, 6, 8, 10–11, 13–17, 21
-- **Breck Pourfendeur** : [n°13](bibliotheque.html#n-13-la-pierre-du-trouveur-iii-le-chant-des-saurials) ch. 1, 6, 8, 10, 13, 16, 21
-- **Breena** : [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 26, 28
-- **Bregan** : [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 2, 6, 12, 24, 26; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 1–2, 6, 8, 19–20; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 2, 4, 8, 12, 14, 17–18, 20–22, 28; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 2, 5, 8, 10–12, 16, 21, 26–27, 30; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 13–14, 17, 21, 23–24; [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 2, 7, 16, 18–19, 24–26; [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 2–3, 6, 13, 18–19; [n°80](bibliotheque.html#n-80-la-guerre-de-la-reine-araignee-iii-condamnation) ch. 4–10, 12, 14, 16, 20; [n°81](bibliotheque.html#n-81-la-guerre-de-la-reine-araignee-iv-extinction) ch. 4, 11, 13, 22, 24, 29; [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 1, 3–16, 18, 21–24, 26; [n°83](bibliotheque.html#n-83-la-guerre-de-la-reine-araignee-v-annihilation) ch. 3–7, 13, 21, 23, 25–26; [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 9, 24; [n°95](bibliotheque.html#n-95-mercenaires-iii-la-route-du-patriarche) ch. 3, 6, 11, 14–18, 20–21, 25; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 2, 5, 7, 22–23, 25, 27; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 7–8, 13, 15–16, 18, 22; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 3, 5, 7, 16; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 4, 21–22, 24, 28; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 9, 12–13, 16, 19, 21, 23, 26–29, 33; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 3, 13, 27–29; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 2, 4, 7–9, 13, 15, 17–19, 24; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 5, 9, 12, 18; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 18–20; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1–4, 8, 10, 14, 16–17; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1–3, 5–11, 13–16, 18–19, 22, 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 4, 9, 19
-- **Bregnan** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 9
-- **Bregnan Prus** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 9, 12
-- **Brehnan** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 2, 4
-- **Breldurn** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 19
-- **Brelma** : [n°49](bibliotheque.html#n-49-histoires-des-sept-soeurs) ch. 3–4
-- **Bremen** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 11, 22, 27, 30–31, 33, 35; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 1, 3; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 2, 5, 11; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 28–29
-- **Brenna** : [n°42](bibliotheque.html#n-42-la-sequence-des-harpistes-iii-magie-rouge) ch. 2–6, 8–9, 11–16
-- **Brennan** : [n°24](bibliotheque.html#n-24-la-pentalogie-du-clerc-iii-les-masques-de-la-nuit) ch. 2, 5, 12–15, 18–20, 22
-- **Brennus** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 21; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 2–3, 5, 15
-- **Brent** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 7, 27, 33–34
-- **Brerest** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 4
-- **Bresmer** : [n°69](bibliotheque.html#n-69-elminster-iii-la-tentation-d-elminster) ch. 15
-- **Brian** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 2, 6; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 12, 14, 18; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 2, 7
-- **Briar** : [n°82](bibliotheque.html#n-82-mercenaires-i-serviteur-du-cristal) ch. 20
-- **Briarhult** : [n°106](bibliotheque.html#n-106-les-chevaliers-de-myth-drannor-ii-les-epees-du-dragon-) ch. 24
-- **Bricker** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 2
-- **Brickers** : [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 11–12
-- **Briesa** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 1–2, 7, 10
-- **Brigit** : [n°28](bibliotheque.html#n-28-selen-i-le-coureur-des-tenebres) ch. 13–19, 23; [n°30](bibliotheque.html#n-30-selen-iii-la-source-obscure) ch. 16–17, 19–21; [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 2–9, 11–19; [n°33](bibliotheque.html#n-33-la-terre-des-druides-iii-la-pretresse-devint-reine) ch. 5–7, 9, 11–17
-- **Brigit Cu’Lyrran** : [n°32](bibliotheque.html#n-32-la-terre-des-druides-ii-le-royaume-de-corail) ch. 2–3, 7, 12–13, 16, 18–19
-- **Brimble** : [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 23
-- **Brindarry** : [n°45](bibliotheque.html#n-45-eternelle-rencontre-le-berceau-des-elfes) ch. 15–16
-- **Brindlor** : [n°73](bibliotheque.html#n-73-le-monde-d-ombre-terre-iii-le-masque-de-lumiere) ch. 4, 6–7, 10–11, 16, 18
-- **Brindra** : [n°87](bibliotheque.html#n-87-double-diamant-iii-les-mercenaires) ch. 4–9; [n°89](bibliotheque.html#n-89-double-diamant-v-bonne-aubaine) ch. 1–8
-- **Brion** : [n°1](bibliotheque.html#n-1-avatar-i-valombre) ch. 13–14
-- **Brise-Bouclier** : [n°60](bibliotheque.html#n-60-les-empires-perdus-ii-cette-beaute-que-la-laideur-nous-) ch. 1, 10–11, 14, 17
-- **Brise-genoux** : [n°94](bibliotheque.html#n-94-mercenaires-ii-la-promesse-du-roi-sorcier) ch. 6–7, 10
-- **Brisecrâne** : [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 7, 20, 22, 26; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 5, 10, 19, 25, 28; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 21
-- **Brisés** : [n°75](bibliotheque.html#n-75-la-sequence-des-forbans-ii-le-bouquet-noir) ch. 5, 7–8
-- **Brister** : [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 5
-- **Briza** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 2–7, 9–11, 18, 22, 25–26, 28, 30; [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 2, 4–7, 16, 22, 25–26; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 6, 12, 15; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 24
-- **Broarn** : [n°27](bibliotheque.html#n-27-elminster-i-la-jeunesse-d-un-mage) ch. 5
-- **Brokka** : [n°50](bibliotheque.html#n-50-les-menestrels-iv-les-soldats-de-glace) ch. 6–9
-- **Bromm** : [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1–2, 4, 6, 9; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 3, 8, 12–14, 16
-- **Bron** : [n°48](bibliotheque.html#n-48-les-menestrels-iii-la-crypte-du-roi-obscur) ch. 1–2, 4, 23; [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 14, 20; [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 34
-- **Bron Turman** : [n°26](bibliotheque.html#n-26-la-pentalogie-du-clerc-v-chaos-cruel) ch. 1, 3, 5, 7–10
-- **Bronwyn** : [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 2–21; [n°57](bibliotheque.html#n-57-le-chant-de-l-epee-iii-le-prix-des-reves) ch. 6–9, 12–14
-- **Brookwine** : [n°9](bibliotheque.html#n-9-les-heros-de-phlan-iii-la-fontaine-de-penombre) ch. 6, 16, 20
-- **Broos** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 2
-- **Brorm** : [n°98](bibliotheque.html#n-98-elminster-v-la-fille-d-elminster) ch. 16
-- **Brorn** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 3–4, 7–8, 11–12, 16, 19, 21, 23, 25
-- **Brorn Hallomond** : [n°107](bibliotheque.html#n-107-les-chevaliers-de-myth-drannor-iii-l-epee-qui-ne-dort-) ch. 8, 11, 14–17, 19–21, 23–24
-- **Brouchee** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 14–17, 20; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 7, 18
-- **Bruck** : [n°5](bibliotheque.html#n-5-la-legende-de-drizzt-ii-terre-d-exil) ch. 11
-- **Bruenor** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 24–27; [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 1, 3, 6–11, 13–14, 16–23, 25–27, 30, 32–35; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 1–26; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 1, 3, 5–9, 12–17, 19, 21–29; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 1–13, 15–17, 19–21, 23–27; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 1, 3, 5–7, 9–13, 18, 21–22, 24, 28–29; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 1–4, 6–7, 9–10, 12, 14, 17, 19–30; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 1, 3, 7–9, 11–12, 14, 18–29; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 1, 3, 5, 7–9, 11, 13, 16, 19, 21–25; [n°65](bibliotheque.html#n-65-la-legende-de-drizzt-xii-l-epine-dorsale-du-monde) ch. 2, 7–8, 14–15, 17, 20, 23, 25; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 1–5, 7, 10–12, 14–16, 18–21, 23–24, 26–30; [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 1–30; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 1–13, 17–21, 23, 26–32; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 1–5, 7–8, 10–11, 14–20, 22–31; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 1–10, 12–17, 19–21, 24–33; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 1, 3, 5, 7, 9–10, 13, 16, 19–20, 22, 26, 28, 35; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 3–5, 7, 9–10, 12, 14, 17–18, 20–24, 26, 28–32; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1, 3–4, 7, 10–11, 13, 15–26; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 1, 7, 9, 14, 16, 18; [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1–2, 9, 12–13, 17, 19, 26–27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 2–3, 5–7, 10–11, 18, 26, 30–31, 34–35; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 1–2, 4–5, 8–12, 14, 16–20, 22–23, 25–31; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 1, 3, 6, 8–9, 11, 14, 16, 20–23, 25–29; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 1–3, 6–8, 10–13, 15–19, 21–23, 26; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1–11, 13–16, 18–27; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1–2, 4, 6, 8–11, 13, 16, 18, 20–23, 25–26; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 1–4, 6–7, 10–12, 16, 19, 22, 24; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1–5, 7, 9, 13, 16, 19–20, 23, 25, 29
-- **Bruenor Marteaudeguerre** : [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 1, 3, 6, 11, 23, 34; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 1–3, 5, 8, 10, 12, 14, 16, 23–24; [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 1, 3, 5–6, 9, 12, 14, 25–26, 29; [n°18](bibliotheque.html#n-18-la-legende-de-drizzt-vii-l-heritage) ch. 2–5, 9, 16, 20, 24; [n°19](bibliotheque.html#n-19-la-legende-de-drizzt-viii-nuit-sans-etoiles) ch. 1, 3, 5–6, 9–10, 13, 20, 27; [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 1–2, 6–7, 19, 27–30; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 7, 11–12, 14, 23, 26; [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 5, 13, 19, 25; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 1–5, 7–8, 11, 14–15, 21, 26–30; [n°99](bibliotheque.html#n-99-les-lames-du-chasseur-i-les-mille-orques) ch. 3, 5–8, 10, 14, 16, 18–19, 21, 26, 28–30; [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 1–8, 11–13, 23, 26–27, 30; [n°101](bibliotheque.html#n-101-les-lames-du-chasseur-iii-les-deux-epees) ch. 3–4, 6, 8, 10, 14–16, 18–20, 28; [n°102](bibliotheque.html#n-102-transition-i-le-roi-orque) ch. 1, 8, 13–14, 25, 29–33; [n°104](bibliotheque.html#n-104-transition-iii-le-roi-fantome) ch. 5, 7, 18, 23; [n°109](bibliotheque.html#n-109-padhiver-i-gauntlgrym) ch. 1, 3–4, 7–8, 10, 16, 18–20, 22, 25–26; [n°110](bibliotheque.html#n-110-padhiver-ii-neverwinter) ch. 1–2, 9, 14, 16; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 2, 5, 8, 11, 14, 17, 19–20, 23, 25, 29–30; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 3, 9, 16, 22; [n°115](bibliotheque.html#n-115-le-codex-des-compagnons-ii-l-avenement-du-roi) ch. 6–7, 13, 15; [n°116](bibliotheque.html#n-116-le-codex-des-compagnons-iii-la-vengeance-du-nain) ch. 1, 8–9, 16, 18, 21, 23, 25–26; [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 2, 4, 6, 8–9, 18–19, 21–22, 25–26; [n°119](bibliotheque.html#n-119-retour-a-gauntlgrym-iii-heros) ch. 1, 5, 19, 28
-- **Brugar** : [n°68](bibliotheque.html#n-68-la-sequence-des-cites-iii-le-joyau-de-turmish) ch. 4–5
-- **Bruherd** : [n°78](bibliotheque.html#n-78-la-guerre-de-la-reine-araignee-i-la-cite-des-araignees) ch. 18
-- **Brumedhiver** : [n°51](bibliotheque.html#n-51-les-menestrels-v-la-chanson-de-l-elfe) ch. 12–13, 17–18
-- **Brumes** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 3, 7
-- **Bruminarperadnacles** : [n°11](bibliotheque.html#n-11-la-pierre-du-trouveur-i-les-liens-d-azur) ch. 5, 19–20
-- **Brunn** : [n°66](bibliotheque.html#n-66-sequence-des-cites-i-le-nid-des-corbeaux) ch. 6, 8, 10, 13
-- **Brunner** : [n°52](bibliotheque.html#n-52-les-menestrels-vi-mascarades) ch. 5–6
-- **Brusco** : [n°100](bibliotheque.html#n-100-les-lames-du-chasseur-ii-le-drow-solitaire) ch. 14, 22
-- **Bryn Shander** : [n°6](bibliotheque.html#n-6-la-legende-de-drizzt-iii-terre-promise) ch. 23–25; [n°15](bibliotheque.html#n-15-la-legende-de-drizzt-iv-l-eclat-de-cristal) ch. 3, 6–11, 16–18, 21–22, 25–28, 30–35; [n°16](bibliotheque.html#n-16-la-legende-de-drizzt-v-les-torrents-d-argent) ch. 1–3; [n°37](bibliotheque.html#n-37-la-legende-de-drizzt-x-une-aube-nouvelle) ch. 7, 18, 21, 27–28; [n°96](bibliotheque.html#n-96-la-legende-de-drizzt-xiii-la-mer-des-epees) ch. 2, 5, 10–11; [n°103](bibliotheque.html#n-103-transition-ii-le-roi-pirate) ch. 20, 22, 28; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 30–34; [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 27–29; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 6, 9–10, 23
-- **Bryunn** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 8
-- **Bryunn Argut** : [n°113](bibliotheque.html#n-113-le-codex-des-compagnons-0-les-compagnons) ch. 8
-- **Bubonis** : [n°84](bibliotheque.html#n-84-la-guerre-de-la-reine-araignee-vi-resurrection) ch. 2
-- **Bullard** : [n°85](bibliotheque.html#n-85-double-diamant-i-le-rapt) ch. 4; [n°93](bibliotheque.html#n-93-double-diamant-ix-le-diamant) ch. 2–3
-- **Bumpo** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 19, 22–24
-- **Bumpo Frappefoudre** : [n°43](bibliotheque.html#n-43-la-legende-de-drizzt-xi-lame-furtive) ch. 19, 22–23
-- **Bungo** : [n°17](bibliotheque.html#n-17-la-legende-de-drizzt-vi-le-joyau-du-halfelin) ch. 5
-- **Bunlap** : [n°55](bibliotheque.html#n-55-le-chant-de-l-epee-i-les-larmes-d-acier) ch. 4, 6–7, 10–11, 15, 17, 19, 21–24, 26
-- **Buorstag** : [n°77](bibliotheque.html#n-77-avatar-v-le-proces-de-cyric-le-fou) ch. 32, 34
-- **Burgell** : [n°75](bibliotheque.html#n-75-la-sequence-des-forbans-ii-le-bouquet-noir) ch. 6, 8–9, 11, 13, 16
-- **Burke** : [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 1–2, 4–8, 11, 18–20, 23
-- **Burlane** : [n°10](bibliotheque.html#n-10-la-saga-de-shandril-i-magefeu) ch. 1–3, 5, 16
-- **Burlen** : [n°70](bibliotheque.html#n-70-le-retour-des-archimages-i-l-appel-au-meurtre) ch. 3, 7–8, 10; [n°71](bibliotheque.html#n-71-le-retour-des-archimages-ii-le-cri-des-justes) ch. 5, 10–11, 14; [n°72](bibliotheque.html#n-72-le-retour-des-archimages-iii-le-silence-des-innocents) ch. 8, 12, 15–17, 19–20
-- **Bursus** : [n°2](bibliotheque.html#n-2-avatar-ii-tantras) ch. 3–4
-- **Buster Bracelet** : [n°20](bibliotheque.html#n-20-la-legende-de-drizzt-ix-l-invasion-des-tenebres) ch. 3, 10, 21
-- **Byok** : [n°111](bibliotheque.html#n-111-padhiver-iii-la-griffe-de-charon) ch. 1, 4, 22, 27; [n°112](bibliotheque.html#n-112-padhiver-iv-le-dernier-seuil) ch. 32–33
-- **Byorn** : [n°56](bibliotheque.html#n-56-le-chant-de-l-epee-ii-le-sang-des-menestrels) ch. 2, 6–7
-- **Byrne** : [n°46](bibliotheque.html#n-46-les-menestrels-i-les-freres-de-la-nuit) ch. 11
-- **Byrt** : [n°47](bibliotheque.html#n-47-les-menestrels-ii-l-anneau-de-l-hiver) ch. 10–19
-- **Byrtyn** : [n°79](bibliotheque.html#n-79-la-guerre-de-la-reine-araignee-ii-insurrection) ch. 2; [n°114](bibliotheque.html#n-114-le-codex-des-compagnons-i-la-nuit-du-chasseur) ch. 4; [n°118](bibliotheque.html#n-118-retour-a-gauntlgrym-ii-maestro) ch. 5, 7
-- **Byrtyn Fey** : [n°117](bibliotheque.html#n-117-retour-a-gauntlgrym-i-archimage) ch. 1, 3, 5, 12, 18
-- **Bythnara** : [n°38](bibliotheque.html#n-38-le-monde-d-ombre-terre-i-la-fille-du-sorcier-drow) ch. 3
-- **Byuchyuch** : [n°4](bibliotheque.html#n-4-la-legende-de-drizzt-i-terre-natale) ch. 11
+- **Ba’sula** : [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 14
+- **Baatlrap** : [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 2–8, 10–12, 15, 17
+- **Baccio** : [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 1, 16, 19–20
+- **Backar** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 16–18
+- **Baedelkar** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 5
+- **Baeford** : [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 23
+- **Baeltimazifas** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 21–23
+- **Baenre** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 2, 5, 10, 13–14, 19; [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 2, 24, 26; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 6, 8, 17, 26; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 2, 4, 8, 15–16, 20–21, 23–28; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2, 5, 7–12, 15–16, 18, 21–22, 25–30; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 11, 14–15; [n°38](bibliotheque/ro-038-la-fille-du-sorcier-drow.html#noms-et-chapitres) ch. 1–3, 5–6, 8, 12, 14, 16, 20; [n°39](bibliotheque/ro-039-l-etreinte-de-l-araignee.html#noms-et-chapitres) ch. 1, 5–6, 9, 14, 21–23; [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 7, 10, 14, 19; [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 2–3, 5, 7–10, 12–20, 23–26; [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 3, 6–7, 9–15, 18; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 1–20; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 3, 6, 8, 11, 14, 16, 21, 24–25, 27, 32, 37; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 4–5, 19, 25; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 1, 4, 6–7, 10–12, 14, 17, 22, 24, 26; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 4–11, 13–15, 18, 20, 22–23; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 4, 6, 10, 14, 18, 21–23, 27–28; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 9, 12, 23, 30, 32–33; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 1–2, 4, 7–10, 12–13, 15, 17–19, 21–24, 29; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1, 3, 5, 15, 18–19, 25; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1–2, 4, 12–13, 19, 21–25, 27; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1, 3–8, 10–12, 14–18, 25–26; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1–3, 5–9, 11, 13–17, 19–21, 23–24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 4, 6, 9, 16, 19, 21, 25–27, 30
+- **Baerast** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 6–8, 10
+- **Baerdagh** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 14–15, 18
+- **Baerem** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 24
+- **Baërent** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 12
+- **Baërent Ornéperon** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 12
+- **Baergasra** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 8–10
+- **Baergil** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 3, 9
+- **Baergrim** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 15
+- **Baerimgrim** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 9
+- **Baerista** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 13
+- **Baerithryn** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 10, 16, 18
+- **Baerold** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 4
+- **Baerusin** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 15
+- **Bagouze** : [n°87](bibliotheque/ro-087-les-mercenaires.html#noms-et-chapitres) ch. 3–9; [n°89](bibliotheque/ro-089-bonne-aubaine.html#noms-et-chapitres) ch. 1–8; [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 2, 5–6, 8, 10, 14; [n°92](bibliotheque/ro-092-trahisons.html#noms-et-chapitres) ch. 2–4, 6, 8; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 6
+- **Bahari** : [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 8
+- **Baie de Lallor** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 5, 7–8, 11
+- **Baiederoncier** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 1, 4, 8, 10–18, 21, 23, 25, 28, 30–31, 35
+- **Baine** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 1–2, 5–10, 12–16; [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 1–10; [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 1, 4–5, 7–8, 10–12, 17–20; [n°8](bibliotheque/ro-008-les-fontaines-de-tenebres.html#noms-et-chapitres) ch. 1–2, 5, 8, 11–13, 15, 23–24; [n°9](bibliotheque/ro-009-la-fontaine-de-penombre.html#noms-et-chapitres) ch. 1–4, 9, 12, 18; [n°10](bibliotheque/ro-010-magefeu.html#noms-et-chapitres) ch. 4, 9–10, 12–13, 15–16; [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 5, 7, 9, 14, 16, 18–21; [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 3–4, 6–11, 17–18; [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 7–8, 24; [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 8, 10–11, 16; [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 11, 20, 26; [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 1, 11, 13, 16–17, 19; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 3, 13–14, 18–19
+- **Baiser** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 10, 16, 26
+- **Bakar** : [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 2
+- **Bakar Dalsoritan** : [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 2, 4, 17
+- **Balatar** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 12–13
+- **Balik** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 3–6, 9, 11–12, 19, 26
+- **Balindar** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 4, 6–11
+- **Balleyho** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 12
+- **Balrik** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 3
+- **Balt** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 9–11, 14–15
+- **Balthazar** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 2, 6, 26; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 4, 9, 11; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 4, 9, 18–19, 22–23
+- **Balthazar Beigne** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 2, 6, 26; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 4, 9, 11, 14, 16, 18, 21, 23–25; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 4, 9, 11, 16, 18–19, 22–23, 25
+- **Banak** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 3–6, 8–9, 12–14, 16–18, 20, 22, 24, 26, 28–32; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 3, 5, 8, 18, 20, 22, 31; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 7, 21, 24, 32; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1, 3, 23; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 9
+- **Banak Lenclume** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 3–6, 8, 12, 16, 18, 20, 22, 24, 26, 28–32; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 2–3, 5, 8, 15–16, 18, 20; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 2, 7, 21, 24; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1
+- **Bangor** : [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 19, 21, 23; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1
+- **Bankenfuere** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 6, 22, 24, 27, 30; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 12, 20
+- **Banner** : [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 8, 10, 12, 14
+- **Baram** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 10, 13–14, 16, 19, 21, 23, 25, 27, 29–33, 35
+- **Barbe-Blonde** : [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 14
+- **Barbe-Grise** : [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 13
+- **Barbe-Noire** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 13, 22
+- **Barbe-Verte** : [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 14
+- **Barberousse** : [n°87](bibliotheque/ro-087-les-mercenaires.html#noms-et-chapitres) ch. 1–3, 6, 9; [n°89](bibliotheque/ro-089-bonne-aubaine.html#noms-et-chapitres) ch. 1–2, 8; [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 5
+- **Barde de Valombre** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 10–12, 14–15, 17, 19; [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 9–10; [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 4, 11–12
+- **Barde Masquée** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 6, 10
+- **Barde Sans-Nom** : [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 28, 30
+- **Bardoun** : [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 8
+- **Bareskar** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 23, 25; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 6, 14
+- **Barilenbois** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 24
+- **Barjin** : [n°22](bibliotheque/ro-022-cantique.html#noms-et-chapitres) ch. 3, 5–11, 13–15, 17–20, 22–27; [n°23](bibliotheque/ro-023-a-l-ombre-des-forets.html#noms-et-chapitres) ch. 1, 3–5, 7–8, 10–11, 13, 15, 22, 26; [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 11, 13, 16–17, 21; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 1–2, 19, 21, 23; [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 2, 8
+- **Barnaby** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 19
+- **Barrabus** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 4, 7, 10, 12, 14, 19; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 2, 4, 6, 8, 11, 13, 15–20; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 2–3, 5, 8–9, 11–15, 17, 19, 21, 24–25; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 5–6, 10, 15
+- **Barrison** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2, 8, 15, 18, 26–27
+- **Barrison Del’Armgo** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 3, 10, 14–15; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 4; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 2, 4, 7, 15, 17–18, 22, 24; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 2, 4, 13, 23; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1, 5, 10, 12, 14, 18, 24; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1, 3, 5, 8–9, 19
+- **Barth** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 6; [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 13–14
+- **Barthelm** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 5–6, 8, 14–16, 18–19, 23, 28–33
+- **Barthelm Brockprairie** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 5, 12, 14, 23, 26–30
+- **Bartholomée** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 5–6, 9
+- **Bartholomée Poildechardon** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 4–6, 16, 25–26
+- **Bartholomew** : [n°8](bibliotheque/ro-008-les-fontaines-de-tenebres.html#noms-et-chapitres) ch. 7
+- **Barundryn Harbright** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 4, 20
+- **Bas-Fonds** : [n°75](bibliotheque/ro-075-le-bouquet-noir.html#noms-et-chapitres) ch. 3–5, 7–11, 13–16, 18
+- **Basadoni** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 2, 4, 6, 8, 10, 12–14, 17, 19, 21–22, 25; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 1–2, 4–9, 11–12, 14–15
+- **Basel** : [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 2, 10; [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 5, 9, 12–13, 17, 19–20, 22–25; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 5–11, 13–20
+- **Basel Indoulur** : [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 2, 10, 14, 23; [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 5, 8–9, 12–13, 17, 19–20, 22–23, 25; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 5, 7–11, 13, 15–20
+- **Bastion-Minauth** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 10, 14, 16–20
+- **Bathunk** : [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 4, 22, 25
+- **Bâton du Nécromancien** : [n°74](bibliotheque/ro-074-le-baton-d-albatre.html#noms-et-chapitres) ch. 10, 14–15, 17
+- **Bauthwaf** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 4–7, 16, 18, 21, 24
+- **Bawr** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 4–5, 7
+- **Baylee** : [n°59](bibliotheque/ro-059-la-bibliotheque-perdue-de-cormanthyr.html#noms-et-chapitres) ch. 2–7, 9–10, 12–30
+- **Baylee Arnvold** : [n°59](bibliotheque/ro-059-la-bibliotheque-perdue-de-cormanthyr.html#noms-et-chapitres) ch. 2, 7, 9–15, 17, 19–20, 22–23, 26, 28–29
+- **Beaknod** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 14–15, 17–18
+- **Beardmere** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 8
+- **Beatrix** : [n°62](bibliotheque/ro-062-la-tueuse-de-mages.html#noms-et-chapitres) ch. 5, 12–15, 23; [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 3, 5, 9, 13–15, 17–21
+- **Béatrix** : [n°63](bibliotheque/ro-063-les-chemins-de-la-vengeance.html#noms-et-chapitres) ch. 1, 3, 8–9, 14–15, 17–18, 22–23, 25
+- **Beauté** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 1–2, 7–9
+- **Becil** : [n°85](bibliotheque/ro-085-le-rapt.html#noms-et-chapitres) ch. 4; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2–3, 6
+- **Beealtimatuche** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 21, 23–25
+- **Belago** : [n°22](bibliotheque/ro-022-cantique.html#noms-et-chapitres) ch. 2, 16; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 2; [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 1, 18–20, 22–23
+- **Belajoon** : [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 7, 13, 17
+- **Bélantra** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 9
+- **Belarla** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 18–21
+- **Belarran** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 8
+- **Belaur** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 3, 5–6, 8, 13, 18–19
+- **Beldos Margaster** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 2, 28–29, 31
+- **Beldrune** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 5–8, 10, 13, 15, 18, 20–21
+- **Belgin** : [n°87](bibliotheque/ro-087-les-mercenaires.html#noms-et-chapitres) ch. 3–8; [n°89](bibliotheque/ro-089-bonne-aubaine.html#noms-et-chapitres) ch. 1–8; [n°90](bibliotheque/ro-090-conspiration.html#noms-et-chapitres) ch. 2, 5, 8, 10–11, 14; [n°92](bibliotheque/ro-092-trahisons.html#noms-et-chapitres) ch. 2–4, 6–8; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 6
+- **Belhuar Thantarth** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 4, 6, 9, 23
+- **Beliarge** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 15–16
+- **Belinda** : [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 16, 19; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 10
+- **Belisarius** : [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 8, 10, 12–13, 19
+- **Belk** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 3, 11, 14, 16, 19
+- **Belkram** : [n°34](bibliotheque/ro-034-les-ombres-de-l-apocalypse.html#noms-et-chapitres) ch. 2–3, 5–7, 10–13, 15, 18, 20, 22–24; [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 1, 3–4, 6–8, 10, 12, 14–21; [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 2, 4–12, 14, 16–20
+- **Bella** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 14, 20, 24, 30
+- **Bellany** : [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 1, 4, 7, 12, 15–16, 18, 22, 25, 27, 29–30; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 6, 25, 34
+- **Bellard** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 3
+- **Bellecime** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 3, 6–7, 9–10, 14–17, 21–22; [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 2, 5, 8, 13, 16, 18–19; [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 5, 11–14, 17
+- **Bellig** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 2
+- **Bellophat** : [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 11, 20–23
+- **Belmer** : [n°87](bibliotheque/ro-087-les-mercenaires.html#noms-et-chapitres) ch. 3–10; [n°89](bibliotheque/ro-089-bonne-aubaine.html#noms-et-chapitres) ch. 1–8
+- **Belrigger** : [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 1, 24
+- **Belshazu** : [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 4–6, 16, 18, 32, 34; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 8, 24–25
+- **Belstram** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 21–22
+- **Belthondre** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 21
+- **Belundrar** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 9
+- **Belurastra** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 4
+- **Belwar** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 23–24; [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 7–9, 11–23, 25, 27; [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 4, 15–16, 27; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 14–15, 17; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 3, 6, 13, 18–19, 21, 27, 29–30
+- **Belwar Dissengulp** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 23; [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 7–12, 15, 17, 21; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 3, 13, 18–19, 27, 29–30
+- **Bénéghast** : [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 5–7
+- **Bénélaius** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 2–5, 7–19, 21–37
+- **Beniago** : [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 5, 7, 9–10, 14, 16; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 8, 12–13, 16, 19, 22–23, 26; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 27; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 8–9, 24; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 5, 7, 9, 13; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 19; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 8; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1, 7, 15, 24
+- **Benn** : [n°64](bibliotheque/ro-064-la-guerre-des-sorciers.html#noms-et-chapitres) ch. 14–16
+- **Benson Delmo** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 5, 9
+- **Beorg** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 4, 8–9, 29
+- **Beorjan** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1
+- **Beornegar** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 16, 24–25, 29, 34; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 7, 15, 26; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 2, 4, 25; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 4, 6, 17; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 1, 3, 8, 11, 18; [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 1–2, 14, 17, 26; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 3, 14, 17, 20, 26, 28; [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 8, 12, 17, 19; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 5, 10, 19, 29; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 2, 4, 13, 32; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 6, 22, 24, 26
+- **Béradax** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 2, 7
+- **Berceau de Calim** : [n°61](bibliotheque/ro-061-letoile-de-cursrah.html#noms-et-chapitres) ch. 4, 9, 14
+- **Berdole** : [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 4
+- **Berdusk** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 4, 7, 10, 13–15, 19; [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 6, 10
+- **Berellip** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 4, 6, 10, 14, 16, 18, 21–23, 27–28; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 30, 32; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 1, 12–13, 15–16, 19, 21–23, 25, 29; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 3, 5, 14
+- **Berellip Xorlarrin** : [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 1, 12–13, 15, 22, 25, 29
+- **Bérengaria** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 4
+- **Beresford** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 5, 8
+- **Berg’inyon** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 13–15, 19; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 4, 8, 15, 20–21, 25–27; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2, 7, 9–11, 15–16, 18, 21, 25–30; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 17; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 3, 5, 9, 11–12, 14–15, 19–21, 24–25
+- **Berg’inyon Baenre** : [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 4, 8, 25–26; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 7, 11, 22, 25, 27, 29–30; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 3, 5, 7, 14–15, 19, 21, 25
+- **Berkthgar** : [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 9, 13; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2–4, 6, 17, 19, 22, 24–25, 27, 29–30; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 1, 7–8, 11–12, 18, 20–21, 23–26, 29; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 1, 3; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 22, 26
+- **Bernezan** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 4, 8–9
+- **Berridge** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 2–3, 6, 8, 11–13
+- **Berridge Lymwich** : [n°54](bibliotheque/ro-054-assassinat-a-halruaa.html#noms-et-chapitres) ch. 2, 4–8, 11–13
+- **Besnell** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 19, 22, 24–25, 27, 29–30
+- **Bêtes** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 1, 3, 7, 14, 26, 28
+- **Beune Lyonsbane** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 7, 15
+- **Bévis** : [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 3, 5–6
+- **Bey** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 11–16, 18–19, 21, 23–26
+- **Bey Mantelibre** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 11, 13–15, 21
+- **Bez** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 6, 15
+- **Beze** : [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 3
+- **Bezrar** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 5–7, 10, 15–16, 21–23
+- **Bhaal** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 8–9; [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 3–6, 8–12, 14, 16–18, 20; [n°21](bibliotheque/ro-021-le-prince-des-mensonges.html#noms-et-chapitres) ch. 2–4, 6, 9, 11, 17; [n°29](bibliotheque/ro-029-les-sorciers-noirs.html#noms-et-chapitres) ch. 1–8, 10–12, 14, 16–18, 20–22; [n°30](bibliotheque/ro-030-la-source-obscure.html#noms-et-chapitres) ch. 2–10, 13–20; [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 3–4, 12–13, 16
+- **Bhadla** : [n°40](bibliotheque/ro-040-la-mer-assoiffee.html#noms-et-chapitres) ch. 3, 7–8, 12–13, 17–19
+- **Bhaelros** : [n°61](bibliotheque/ro-061-letoile-de-cursrah.html#noms-et-chapitres) ch. 5, 10, 12, 14–15
+- **Bharat** : [n°60](bibliotheque/ro-060-cette-beaute-que-la-laideur-nous-cache.html#noms-et-chapitres) ch. 3–6
+- **Bhaskar** : [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 18, 20, 22
+- **Bheloris** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 3–5, 7, 9, 18–19, 21
+- **Bhuraelae** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 16
+- **Biaste** : [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 5, 9, 11, 13, 16, 20–21
+- **Biaste Ganderlay** : [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 5, 9, 13, 16, 20–21
+- **Bidderdoo Harpell** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 20–21, 26, 30
+- **Bigby** : [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 10
+- **Biggrin** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 15, 17, 20–22, 25
+- **Bilwhr** : [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 7, 10
+- **Bishop** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 16
+- **Bitrabi** : [n°61](bibliotheque/ro-061-letoile-de-cursrah.html#noms-et-chapitres) ch. 4, 10, 12
+- **Bizmatec** : [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 22, 24, 27; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 1, 3
+- **Bjorn** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 7; [n°39](bibliotheque/ro-039-l-etreinte-de-l-araignee.html#noms-et-chapitres) ch. 3–4, 8
+- **Blackstaff** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 12–13, 16; [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 9–12, 17–19, 21; [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 3–5; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 3, 5–6, 9, 14–18; [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 3–6, 9, 12; [n°85](bibliotheque/ro-085-le-rapt.html#noms-et-chapitres) ch. 2, 4–6, 8; [n°86](bibliotheque/ro-086-les-paladins.html#noms-et-chapitres) ch. 1–2; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2–3, 5–6, 8
+- **Bladen’Kerst** : [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 4; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 10–11, 16, 26, 28–29
+- **Bladuid** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 13–14
+- **Blanchesvoiles** : [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 16
+- **Blandras** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 7
+- **Blandras Nuin** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 7
+- **Blaskar** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 1–2; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 14
+- **Blaskyn** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 17–18
+- **Blaunel** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 10
+- **Blazidon** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 13
+- **Ble** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 2, 5
+- **Blethis** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 1, 17
+- **Bleu** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 11
+- **Bleys Delaeyn** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 22
+- **Blingdenpierre** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 23–24; [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 5, 7–16, 27; [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 3, 6, 20; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 2, 11, 14–17, 20, 28; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 3, 8, 13, 18–19, 21, 27, 30
+- **Bloog** : [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 4, 22, 25, 27–28
+- **Blundyth** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 23
+- **Boarskyr** : [n°85](bibliotheque/ro-085-le-rapt.html#noms-et-chapitres) ch. 2, 4; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2–3
+- **Boarsvic** : [n°88](bibliotheque/ro-088-misericorde.html#noms-et-chapitres) ch. 4, 7
+- **Bodeau** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 2, 6, 8, 10, 14
+- **Bogo** : [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 4–5, 9–10, 12, 14, 16, 18, 20–21; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 1, 4
+- **Bogo Rath** : [n°23](bibliotheque/ro-023-a-l-ombre-des-forets.html#noms-et-chapitres) ch. 4, 26; [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 4–5, 9–10, 12–13, 16, 18, 21, 23, 26; [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 1, 4
+- **Boiluisant** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 2, 4, 6, 9, 18; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 2, 4–6, 8–9, 11–12, 14, 18, 20, 22–23, 25
+- **Boilune** : [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 6–7; [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 1–2, 11, 15, 18, 20, 22, 27, 29; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 7, 9–11, 15, 19, 23–24; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 3–5, 14, 17, 19–20, 22–23, 26–28, 31; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 1–2, 6, 8, 11, 15–18, 20, 23–24, 26, 28–29, 31–33; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 15, 24; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 2, 4, 8; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 6, 8–9, 14, 16, 18–19, 23
+- **Bois des Araignées** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 12–14
+- **Boisdecendre** : [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 6, 13, 17–19
+- **Boisété** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 19, 30–31
+- **BoisLéger** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 2, 7, 9, 14
+- **Boîte** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 5–6, 9
+- **Bolifar** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 6
+- **Bon-Hydromel** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 9–11, 22, 27, 30, 33–34
+- **Bonadieu** : [n°25](bibliotheque/ro-025-la-forteresse-dechue.html#noms-et-chapitres) ch. 19–20, 23
+- **Bonaduce** : [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 4, 6, 8, 11, 25, 31
+- **Bonnego** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 23
+- **Bonnerbas** : [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 2, 6
+- **Borcolline** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 8–10
+- **Boreskyr** : [n°3](bibliotheque/ro-003-eauprofonde.html#noms-et-chapitres) ch. 11–12, 16, 20; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1
+- **Borlann** : [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 5–6, 8; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 5, 7
+- **Borold** : [n°97](bibliotheque/ro-097-la-damnation-d-elminster.html#noms-et-chapitres) ch. 7
+- **Borran Klosk** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 7, 9, 11–24
+- **Bortas** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 14, 16, 18, 23, 30
+- **Borwald** : [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 7, 10
+- **Boscot** : [n°105](bibliotheque/ro-105-les-epees-de-soiretoile.html#noms-et-chapitres) ch. 3–4, 11–12, 14, 24–25; [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 8, 19–20, 23
+- **Bosun** : [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 10
+- **Bouche de Moandre** : [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 5, 13, 15, 18–19
+- **Bouclier** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 18–19, 22, 26
+- **Bouquet Noir** : [n°75](bibliotheque/ro-075-le-bouquet-noir.html#noms-et-chapitres) ch. 4, 9–19
+- **Bowdiek** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 11–12
+- **Boyko** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 14
+- **Brack’thal** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 4, 6, 10, 16, 18, 22–23, 27–28
+- **Braelin** : [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 8–9; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1, 3, 9, 13–14, 18, 24
+- **Braelin Janquay** : [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 8–9; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1, 3, 7, 9, 13, 24
+- **Braer** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 10–11, 14, 16–18
+- **Braerindra** : [n°44](bibliotheque/ro-044-elminster-a-myth-drannor.html#noms-et-chapitres) ch. 6
+- **Braeryn** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 2, 5, 7, 11–14, 18, 24; [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 4, 10, 17
+- **Bralatar** : [n°36](bibliotheque/ro-036-et-les-ombres-s-enfuirent.html#noms-et-chapitres) ch. 2, 9, 11–14, 16, 18
+- **Brammur** : [n°35](bibliotheque/ro-035-le-manteau-des-ombres.html#noms-et-chapitres) ch. 6–8
+- **Bran** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 12, 18–21
+- **Bran Skorlsun** : [n°41](bibliotheque/ro-041-lombre-de-lelfe.html#noms-et-chapitres) ch. 9, 12, 17–21
+- **Brand** : [n°88](bibliotheque/ro-088-misericorde.html#noms-et-chapitres) ch. 4
+- **Brandebar** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 14–15
+- **Brandebourg** : [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 23, 25–26
+- **Brandon** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 7–8, 10–21; [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 2–19; [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 3, 7–9, 12, 14–15, 17
+- **Brandon Olafsson** : [n°31](bibliotheque/ro-031-le-prophete-des-selen.html#noms-et-chapitres) ch. 7–8, 10, 13–14
+- **Brann** : [n°14](bibliotheque/ro-014-la-couronne-de-feu.html#noms-et-chapitres) ch. 1
+- **Braum** : [n°53](bibliotheque/ro-053-meurtre-au-cormyr.html#noms-et-chapitres) ch. 10–12, 14, 19, 27
+- **Bravran** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 20–21, 24
+- **Bravran Mérendil** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 20–24
+- **Brèche de Dougan** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 9, 11, 22, 27, 30, 33–34
+- **Breck** : [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 1, 3, 6, 8, 10–11, 13–17, 21
+- **Breck Pourfendeur** : [n°13](bibliotheque/ro-013-le-chant-des-saurials.html#noms-et-chapitres) ch. 1, 6, 8, 10, 13, 16, 21
+- **Breena** : [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 26, 28
+- **Bregan** : [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 2, 6, 12, 24, 26; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 1–2, 6, 8, 19–20; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 2, 4, 8, 12, 14, 17–18, 20–22, 28; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 2, 5, 8, 10–12, 16, 21, 26–27, 30; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 13–14, 17, 21, 23–24; [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 2, 7, 16, 18–19, 24–26; [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 2–3, 6, 13, 18–19; [n°80](bibliotheque/ro-080-condamnation.html#noms-et-chapitres) ch. 4–10, 12, 14, 16, 20; [n°81](bibliotheque/ro-081-extinction.html#noms-et-chapitres) ch. 4, 11, 13, 22, 24, 29; [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 1, 3–16, 18, 21–24, 26; [n°83](bibliotheque/ro-083-annihilation.html#noms-et-chapitres) ch. 3–7, 13, 21, 23, 25–26; [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 9, 24; [n°95](bibliotheque/ro-095-la-route-du-patriarche.html#noms-et-chapitres) ch. 3, 6, 11, 14–18, 20–21, 25; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 2, 5, 7, 22–23, 25, 27; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 7–8, 13, 15–16, 18, 22; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 3, 5, 7, 16; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 4, 21–22, 24, 28; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 9, 12–13, 16, 19, 21, 23, 26–29, 33; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 3, 13, 27–29; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 2, 4, 7–9, 13, 15, 17–19, 24; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 5, 9, 12, 18; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 18–20; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1–4, 8, 10, 14, 16–17; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1–3, 5–11, 13–16, 18–19, 22, 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 4, 9, 19
+- **Bregnan** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 9
+- **Bregnan Prus** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 9, 12
+- **Brehnan** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 2, 4
+- **Breldurn** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 19
+- **Brelma** : [n°49](bibliotheque/ro-049-histoires-des-sept-soeurs.html#noms-et-chapitres) ch. 3–4
+- **Bremen** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 11, 22, 27, 30–31, 33, 35; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 1, 3; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 2, 5, 11; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 28–29
+- **Brenna** : [n°42](bibliotheque/ro-042-magie-rouge.html#noms-et-chapitres) ch. 2–6, 8–9, 11–16
+- **Brennan** : [n°24](bibliotheque/ro-024-les-masques-de-la-nuit.html#noms-et-chapitres) ch. 2, 5, 12–15, 18–20, 22
+- **Brennus** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 21; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 2–3, 5, 15
+- **Brent** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 7, 27, 33–34
+- **Brerest** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 4
+- **Bresmer** : [n°69](bibliotheque/ro-069-la-tentation-d-elminster.html#noms-et-chapitres) ch. 15
+- **Brian** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 2, 6; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 12, 14, 18; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 2, 7
+- **Briar** : [n°82](bibliotheque/ro-082-serviteur-du-cristal.html#noms-et-chapitres) ch. 20
+- **Briarhult** : [n°106](bibliotheque/ro-106-les-epees-du-dragon-de-feu.html#noms-et-chapitres) ch. 24
+- **Bricker** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 2
+- **Brickers** : [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 11–12
+- **Briesa** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 1–2, 7, 10
+- **Brigit** : [n°28](bibliotheque/ro-028-le-coureur-des-tenebres.html#noms-et-chapitres) ch. 13–19, 23; [n°30](bibliotheque/ro-030-la-source-obscure.html#noms-et-chapitres) ch. 16–17, 19–21; [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 2–9, 11–19; [n°33](bibliotheque/ro-033-la-pretresse-devint-reine.html#noms-et-chapitres) ch. 5–7, 9, 11–17
+- **Brigit Cu’Lyrran** : [n°32](bibliotheque/ro-032-le-royaume-de-corail.html#noms-et-chapitres) ch. 2–3, 7, 12–13, 16, 18–19
+- **Brimble** : [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 23
+- **Brindarry** : [n°45](bibliotheque/ro-045-eternelle-rencontre-le-berceau-des-elfes.html#noms-et-chapitres) ch. 15–16
+- **Brindlor** : [n°73](bibliotheque/ro-073-le-masque-de-lumiere.html#noms-et-chapitres) ch. 4, 6–7, 10–11, 16, 18
+- **Brindra** : [n°87](bibliotheque/ro-087-les-mercenaires.html#noms-et-chapitres) ch. 4–9; [n°89](bibliotheque/ro-089-bonne-aubaine.html#noms-et-chapitres) ch. 1–8
+- **Brion** : [n°1](bibliotheque/ro-001-valombre.html#noms-et-chapitres) ch. 13–14
+- **Brise-Bouclier** : [n°60](bibliotheque/ro-060-cette-beaute-que-la-laideur-nous-cache.html#noms-et-chapitres) ch. 1, 10–11, 14, 17
+- **Brise-genoux** : [n°94](bibliotheque/ro-094-la-promesse-du-roi-sorcier.html#noms-et-chapitres) ch. 6–7, 10
+- **Brisecrâne** : [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 7, 20, 22, 26; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 5, 10, 19, 25, 28; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 21
+- **Brisés** : [n°75](bibliotheque/ro-075-le-bouquet-noir.html#noms-et-chapitres) ch. 5, 7–8
+- **Brister** : [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 5
+- **Briza** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 2–7, 9–11, 18, 22, 25–26, 28, 30; [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 2, 4–7, 16, 22, 25–26; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 6, 12, 15; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 24
+- **Broarn** : [n°27](bibliotheque/ro-027-la-jeunesse-d-un-mage.html#noms-et-chapitres) ch. 5
+- **Brokka** : [n°50](bibliotheque/ro-050-les-soldats-de-glace.html#noms-et-chapitres) ch. 6–9
+- **Bromm** : [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1–2, 4, 6, 9; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 3, 8, 12–14, 16
+- **Bron** : [n°48](bibliotheque/ro-048-la-crypte-du-roi-obscur.html#noms-et-chapitres) ch. 1–2, 4, 23; [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 14, 20; [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 34
+- **Bron Turman** : [n°26](bibliotheque/ro-026-chaos-cruel.html#noms-et-chapitres) ch. 1, 3, 5, 7–10
+- **Bronwyn** : [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 2–21; [n°57](bibliotheque/ro-057-le-prix-des-reves.html#noms-et-chapitres) ch. 6–9, 12–14
+- **Brookwine** : [n°9](bibliotheque/ro-009-la-fontaine-de-penombre.html#noms-et-chapitres) ch. 6, 16, 20
+- **Broos** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 2
+- **Brorm** : [n°98](bibliotheque/ro-098-la-fille-d-elminster.html#noms-et-chapitres) ch. 16
+- **Brorn** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 3–4, 7–8, 11–12, 16, 19, 21, 23, 25
+- **Brorn Hallomond** : [n°107](bibliotheque/ro-107-l-epee-qui-ne-dort-jamais.html#noms-et-chapitres) ch. 8, 11, 14–17, 19–21, 23–24
+- **Brouchee** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 14–17, 20; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 7, 18
+- **Bruck** : [n°5](bibliotheque/ro-005-terre-d-exil.html#noms-et-chapitres) ch. 11
+- **Bruenor** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 24–27; [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 1, 3, 6–11, 13–14, 16–23, 25–27, 30, 32–35; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 1–26; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 1, 3, 5–9, 12–17, 19, 21–29; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 1–13, 15–17, 19–21, 23–27; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 1, 3, 5–7, 9–13, 18, 21–22, 24, 28–29; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 1–4, 6–7, 9–10, 12, 14, 17, 19–30; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 1, 3, 7–9, 11–12, 14, 18–29; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 1, 3, 5, 7–9, 11, 13, 16, 19, 21–25; [n°65](bibliotheque/ro-065-l-epine-dorsale-du-monde.html#noms-et-chapitres) ch. 2, 7–8, 14–15, 17, 20, 23, 25; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 1–5, 7, 10–12, 14–16, 18–21, 23–24, 26–30; [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 1–30; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 1–13, 17–21, 23, 26–32; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 1–5, 7–8, 10–11, 14–20, 22–31; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 1–10, 12–17, 19–21, 24–33; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 1, 3, 5, 7, 9–10, 13, 16, 19–20, 22, 26, 28, 35; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 3–5, 7, 9–10, 12, 14, 17–18, 20–24, 26, 28–32; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1, 3–4, 7, 10–11, 13, 15–26; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 1, 7, 9, 14, 16, 18; [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1–2, 9, 12–13, 17, 19, 26–27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 2–3, 5–7, 10–11, 18, 26, 30–31, 34–35; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 1–2, 4–5, 8–12, 14, 16–20, 22–23, 25–31; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 1, 3, 6, 8–9, 11, 14, 16, 20–23, 25–29; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 1–3, 6–8, 10–13, 15–19, 21–23, 26; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1–11, 13–16, 18–27; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1–2, 4, 6, 8–11, 13, 16, 18, 20–23, 25–26; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 1–4, 6–7, 10–12, 16, 19, 22, 24; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1–5, 7, 9, 13, 16, 19–20, 23, 25, 29
+- **Bruenor Marteaudeguerre** : [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 1, 3, 6, 11, 23, 34; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 1–3, 5, 8, 10, 12, 14, 16, 23–24; [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 1, 3, 5–6, 9, 12, 14, 25–26, 29; [n°18](bibliotheque/ro-018-l-heritage.html#noms-et-chapitres) ch. 2–5, 9, 16, 20, 24; [n°19](bibliotheque/ro-019-nuit-sans-etoiles.html#noms-et-chapitres) ch. 1, 3, 5–6, 9–10, 13, 20, 27; [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 1–2, 6–7, 19, 27–30; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 7, 11–12, 14, 23, 26; [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 5, 13, 19, 25; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 1–5, 7–8, 11, 14–15, 21, 26–30; [n°99](bibliotheque/ro-099-les-mille-orques.html#noms-et-chapitres) ch. 3, 5–8, 10, 14, 16, 18–19, 21, 26, 28–30; [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 1–8, 11–13, 23, 26–27, 30; [n°101](bibliotheque/ro-101-les-deux-epees.html#noms-et-chapitres) ch. 3–4, 6, 8, 10, 14–16, 18–20, 28; [n°102](bibliotheque/ro-102-le-roi-orque.html#noms-et-chapitres) ch. 1, 8, 13–14, 25, 29–33; [n°104](bibliotheque/ro-104-le-roi-fantome.html#noms-et-chapitres) ch. 5, 7, 18, 23; [n°109](bibliotheque/ro-109-gauntlgrym.html#noms-et-chapitres) ch. 1, 3–4, 7–8, 10, 16, 18–20, 22, 25–26; [n°110](bibliotheque/ro-110-neverwinter.html#noms-et-chapitres) ch. 1–2, 9, 14, 16; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 2, 5, 8, 11, 14, 17, 19–20, 23, 25, 29–30; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 3, 9, 16, 22; [n°115](bibliotheque/ro-115-l-avenement-du-roi.html#noms-et-chapitres) ch. 6–7, 13, 15; [n°116](bibliotheque/ro-116-la-vengeance-du-nain.html#noms-et-chapitres) ch. 1, 8–9, 16, 18, 21, 23, 25–26; [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 2, 4, 6, 8–9, 18–19, 21–22, 25–26; [n°119](bibliotheque/ro-119-heros.html#noms-et-chapitres) ch. 1, 5, 19, 28
+- **Brugar** : [n°68](bibliotheque/ro-068-le-joyau-de-turmish.html#noms-et-chapitres) ch. 4–5
+- **Bruherd** : [n°78](bibliotheque/ro-078-la-cite-des-araignees.html#noms-et-chapitres) ch. 18
+- **Brumedhiver** : [n°51](bibliotheque/ro-051-la-chanson-de-l-elfe.html#noms-et-chapitres) ch. 12–13, 17–18
+- **Brumes** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 3, 7
+- **Bruminarperadnacles** : [n°11](bibliotheque/ro-011-les-liens-d-azur.html#noms-et-chapitres) ch. 5, 19–20
+- **Brunn** : [n°66](bibliotheque/ro-066-le-nid-des-corbeaux.html#noms-et-chapitres) ch. 6, 8, 10, 13
+- **Brunner** : [n°52](bibliotheque/ro-052-mascarades.html#noms-et-chapitres) ch. 5–6
+- **Brusco** : [n°100](bibliotheque/ro-100-le-drow-solitaire.html#noms-et-chapitres) ch. 14, 22
+- **Bryn Shander** : [n°6](bibliotheque/ro-006-terre-promise.html#noms-et-chapitres) ch. 23–25; [n°15](bibliotheque/ro-015-l-eclat-de-cristal.html#noms-et-chapitres) ch. 3, 6–11, 16–18, 21–22, 25–28, 30–35; [n°16](bibliotheque/ro-016-les-torrents-d-argent.html#noms-et-chapitres) ch. 1–3; [n°37](bibliotheque/ro-037-une-aube-nouvelle.html#noms-et-chapitres) ch. 7, 18, 21, 27–28; [n°96](bibliotheque/ro-096-la-mer-des-epees.html#noms-et-chapitres) ch. 2, 5, 10–11; [n°103](bibliotheque/ro-103-le-roi-pirate.html#noms-et-chapitres) ch. 20, 22, 28; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 30–34; [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 27–29; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 6, 9–10, 23
+- **Bryunn** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 8
+- **Bryunn Argut** : [n°113](bibliotheque/ro-113-les-compagnons.html#noms-et-chapitres) ch. 8
+- **Bubonis** : [n°84](bibliotheque/ro-084-resurrection.html#noms-et-chapitres) ch. 2
+- **Bullard** : [n°85](bibliotheque/ro-085-le-rapt.html#noms-et-chapitres) ch. 4; [n°93](bibliotheque/ro-093-le-diamant.html#noms-et-chapitres) ch. 2–3
+- **Bumpo** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 19, 22–24
+- **Bumpo Frappefoudre** : [n°43](bibliotheque/ro-043-lame-furtive.html#noms-et-chapitres) ch. 19, 22–23
+- **Bungo** : [n°17](bibliotheque/ro-017-le-joyau-du-halfelin.html#noms-et-chapitres) ch. 5
+- **Bunlap** : [n°55](bibliotheque/ro-055-les-larmes-d-acier.html#noms-et-chapitres) ch. 4, 6–7, 10–11, 15, 17, 19, 21–24, 26
+- **Buorstag** : [n°77](bibliotheque/ro-077-le-proces-de-cyric-le-fou.html#noms-et-chapitres) ch. 32, 34
+- **Burgell** : [n°75](bibliotheque/ro-075-le-bouquet-noir.html#noms-et-chapitres) ch. 6, 8–9, 11, 13, 16
+- **Burke** : [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 1–2, 4–8, 11, 18–20, 23
+- **Burlane** : [n°10](bibliotheque/ro-010-magefeu.html#noms-et-chapitres) ch. 1–3, 5, 16
+- **Burlen** : [n°70](bibliotheque/ro-070-l-appel-au-meurtre.html#noms-et-chapitres) ch. 3, 7–8, 10; [n°71](bibliotheque/ro-071-le-cri-des-justes.html#noms-et-chapitres) ch. 5, 10–11, 14; [n°72](bibliotheque/ro-072-le-silence-des-innocents.html#noms-et-chapitres) ch. 8, 12, 15–17, 19–20
+- **Bursus** : [n°2](bibliotheque/ro-002-tantras.html#noms-et-chapitres) ch. 3–4
+- **Buster Bracelet** : [n°20](bibliotheque/ro-020-l-invasion-des-tenebres.html#noms-et-chapitres) ch. 3, 10, 21
+- **Byok** : [n°111](bibliotheque/ro-111-la-griffe-de-charon.html#noms-et-chapitres) ch. 1, 4, 22, 27; [n°112](bibliotheque/ro-112-le-dernier-seuil.html#noms-et-chapitres) ch. 32–33
+- **Byorn** : [n°56](bibliotheque/ro-056-le-sang-des-menestrels.html#noms-et-chapitres) ch. 2, 6–7
+- **Byrne** : [n°46](bibliotheque/ro-046-les-freres-de-la-nuit.html#noms-et-chapitres) ch. 11
+- **Byrt** : [n°47](bibliotheque/ro-047-l-anneau-de-l-hiver.html#noms-et-chapitres) ch. 10–19
+- **Byrtyn** : [n°79](bibliotheque/ro-079-insurrection.html#noms-et-chapitres) ch. 2; [n°114](bibliotheque/ro-114-la-nuit-du-chasseur.html#noms-et-chapitres) ch. 4; [n°118](bibliotheque/ro-118-maestro.html#noms-et-chapitres) ch. 5, 7
+- **Byrtyn Fey** : [n°117](bibliotheque/ro-117-archimage.html#noms-et-chapitres) ch. 1, 3, 5, 12, 18
+- **Bythnara** : [n°38](bibliotheque/ro-038-la-fille-du-sorcier-drow.html#noms-et-chapitres) ch. 3
+- **Byuchyuch** : [n°4](bibliotheque/ro-004-terre-natale.html#noms-et-chapitres) ch. 11
 
 :::

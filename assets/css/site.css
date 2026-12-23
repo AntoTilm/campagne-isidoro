@@ -159,7 +159,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
 .recherche__lieu b { font-weight: 400; }
 .recherche__detail { font-family: var(--capitales); font-size: .82rem; color: var(--encre-douce); margin-left: .3rem; }
 .recherche__extrait { display: block; font-size: .96rem; color: var(--encre-douce); line-height: 1.45; margin-top: .1rem; }
-.recherche__extrait mark, .croiser mark, mark.trouve { background: rgba(230, 181, 102, .45); color: inherit; padding: 0 1px; border-radius: 2px; }
+mark { background: rgba(230, 181, 102, .45); color: inherit; padding: 0 1px; border-radius: 2px; }
 .recherche__groupe { font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); margin: 0; padding: .7rem 1rem .1rem; }
 .recherche__resultats .etiquettes { margin: .25rem 0 .3rem; padding: 0 1rem; }
 .recherche__note { margin: 0; padding: .6rem 1rem .2rem; font-size: .96rem; font-style: italic; }
@@ -243,6 +243,8 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
 .fil { margin: 0 0 .4rem; font-family: var(--capitales); font-size: 1rem; }
 .fil a { text-decoration: none; }
 .fil a::before { content: "‹ "; }
+.fil__temps { font-size: .92rem; color: var(--encre-douce); }
+.fil__temps::before { content: "· "; }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; color: var(--encre); }
 .entete h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0; letter-spacing: -.005em; }
 .entete__sous { margin: .7rem 0 0; font-size: 1.2rem; font-style: italic; color: var(--encre-douce); max-width: 50ch; }
@@ -259,6 +261,7 @@ strong { font-weight: 600; }
 
 .prose { max-width: var(--mesure); }
 .page > p, .page > ul, .page > ol, .page > blockquote, .page > .registre, .page > h4 { max-width: var(--mesure); }
+.page > .note-de-page { max-width: var(--mesure); margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--filet); font-size: .98rem; color: var(--encre-douce); }
 .chapeau { font-size: 1.25rem; line-height: 1.55; max-width: 58ch; }
 
 ul.taches { list-style: none; padding-left: 0; }
@@ -347,11 +350,6 @@ td:first-child { font-weight: 600; }
 .deroule[open] .deroule__aide { display: none; }
 .retour-seance { font-family: var(--capitales); float: left; margin: .3rem 0 0; }
 .telecharger:has(.retour-seance) { display: flow-root; }
-.registre-liste__points { margin: .35rem 0 0; padding-left: 1.1rem; }
-.registre-liste .registre-liste__points li { counter-increment: none; padding: 0; border: 0; margin: .1rem 0; }
-.registre-liste .registre-liste__points li::before { content: none; }
-.registre-liste__liens { margin: .5rem 0 0; font-family: var(--capitales); font-size: .95rem; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
-.registre-liste__liens a { text-decoration: underline; text-decoration-thickness: 1px; }
 @media print { .deroule:not([open]) > .deroule__corps { display: block; } .allers { display: none; } }
 
 /* Journal d'Isidoro : page de manuscrit monastique (vélin, réglure rouge, rubriques, lettrines enluminées) */
@@ -413,7 +411,7 @@ td:first-child { font-weight: 600; }
 /* chaque autre paragraphe : capitale rubriquée */
 .page-journal .texte > p:not(h2 + p):not(:first-of-type):not(:nth-of-type(2))::first-letter { color: var(--vermillon); font-size: 1.3em; line-height: 1; }
 /* séparateur final */
-.page-journal .texte hr { border: 0; text-align: center; margin: 2.4rem 0 1.6rem; overflow: visible; height: auto; }
+.page-journal .texte hr { border: 0; background: none; text-align: center; margin: 2.4rem 0 1.6rem; overflow: visible; height: auto; }
 .page-journal .texte hr::after { content: "❧  ✠  ☙"; color: var(--dorure); font-size: 1.2rem; letter-spacing: .4em; }
 .page-journal .texte > p:last-of-type { text-align: right; }
 .page-journal .texte hr ~ p { text-align: center; }
@@ -449,7 +447,37 @@ td:first-child { font-weight: 600; }
 .suite span { display: block; font-family: var(--capitales); font-size: .9rem; color: var(--encre-douce); }
 .suite__suiv { text-align: right; grid-column: 2; }
 
-/* ---------------------------------------------------------------- listes de registre */
+/* ---------------------------------------------------------------- listes de pièces (séances, documents, romans) */
+
+.pieces, .page > .pieces { list-style: none; margin: .4rem 0 0; padding: 0; max-width: none; }
+.pieces > li { margin: 0; padding: 1rem 0 1.05rem; border-top: 1px solid var(--filet); font-size: 1.04rem; line-height: 1.55; }
+.pieces p { margin: .3rem 0 0; }
+.piece__titre { margin: 0; font-size: 1.4rem; line-height: 1.2; }
+.piece__titre a { text-decoration: none; }
+.piece__titre a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.pieces .piece__tete { margin-top: .1rem; font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); }
+.pieces :is(.piece__tete, .piece__reperes) b { font-weight: 400; color: var(--aurore); }
+.piece__reperes { font-size: .95rem; line-height: 1.45; color: var(--encre-douce); }
+.piece__points { margin: .45rem 0 0; padding-left: 1.1rem; }
+.piece__points li { margin: 0; padding: .15rem 0; break-inside: avoid; }
+.piece__date { font-family: var(--capitales); font-size: .95rem; line-height: 1.4; color: var(--encre-douce); }
+.pieces .piece__date { margin: 0 0 .15rem; }
+.piece__date b { font-weight: 400; color: var(--encre); }
+.piece__date b + span::before { content: " · "; }
+.piece__liens { display: flex; flex-wrap: wrap; gap: 0 1.3rem; font-family: var(--capitales); font-size: .98rem; }
+.piece__liens a { display: inline-block; padding: .4rem 0; }
+.piece__liens small { font-size: .84em; color: var(--encre-douce); }
+@media (min-width: 60rem) {
+  .pieces--deux { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; }
+  .pieces--seances > li { display: grid; grid-template-columns: 12rem minmax(0, 1fr); column-gap: 2.5rem; padding: 1.3rem 0 1.2rem; }
+  .pieces--seances .piece__date { padding-top: .3rem; }
+  .pieces--seances .piece__date :is(b, span) { display: block; }
+  .pieces--seances .piece__date b + span { margin-top: .2rem; }
+  .pieces--seances .piece__date b + span::before { content: none; }
+  .piece__points { columns: 2 22rem; column-gap: 2.5rem; }
+}
+
+/* ---------------------------------------------------------------- journal : les livres et leurs chapitres */
 
 .registre-liste { list-style: none; padding: 0; margin: 1rem 0 2rem; counter-reset: piece; max-width: 52rem; }
 .registre-liste li { counter-increment: piece; position: relative; padding: 1.1rem 0 1.1rem 3.2rem; border-top: 1px solid var(--filet); margin: 0; }
@@ -462,7 +490,6 @@ td:first-child { font-weight: 600; }
 .registre-liste__titre { font-family: var(--display); font-size: 1.45rem; line-height: 1.2; }
 .registre-liste li > a:first-child { line-height: 1.2; }
 .registre-liste a:hover .registre-liste__titre { text-decoration: underline; text-decoration-thickness: 1px; }
-.registre-liste__etiquette { display: inline-block; margin-left: .6rem; font-family: var(--capitales); font-size: .9rem; color: var(--encre-douce); }
 .registre-liste__resume { margin: .25rem 0 0; }
 .registre-liste__details { margin: .2rem 0 0; font-size: .95rem; color: var(--encre-douce); }
 .registre-liste__details span + span::before { content: " · "; }
@@ -642,10 +669,19 @@ td:first-child { font-weight: 600; }
 .astuce { margin-top: 1.4rem; font-size: 1rem; color: var(--encre-douce); }
 kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding: .05rem .4rem; border: 1px solid var(--filet); border-bottom-width: 2px; border-radius: 4px; background: var(--papier-2); }
 
-/* petits écrans : les tableaux larges défilent plutôt que de s'écraser ; les onglets passent à la ligne */
+/* petits écrans : un tableau large se lit ligne par ligne (preparerTableaux, dans src/build.mjs) */
 @media (max-width: 640px) {
-  .tableau table:has(th:nth-child(3)) { min-width: 34rem; }
-  .tableau table:has(th:nth-child(4)) { min-width: 42rem; }
+  .tableau--serre td, .tableau--serre th { padding-right: .5rem; }
+  .tableau--lignes :is(table, tbody, tr, td) { display: block; }
+  .tableau--lignes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tableau--lignes tr { padding: .75rem 0 .8rem; border-bottom: 1px solid var(--filet); }
+  .tableau--lignes tr:last-child { border-bottom: 0; }
+  .tableau--lignes td { padding: 0; border: 0; margin-top: .2rem; }
+  .tableau--lignes td:first-child { margin: 0; font-size: 1.06rem; }
+  .tableau--lignes td:empty { display: none; }
+  .tableau--numeros td:is(:first-child, :nth-child(2)) { display: inline; font-size: 1.06rem; font-weight: 600; }
+  .tableau--numeros td:first-child::after { content: '\A0·\A0'; }
+  .tableau--lignes td[data-t]:not(.tableau--numeros td:nth-child(2))::before { content: attr(data-t); margin-right: .5rem; font-family: var(--capitales); font-weight: 400; font-size: .86rem; letter-spacing: .03em; color: var(--encre-douce); }
   .entete h1 { font-size: 2.1rem; }
 }
 
@@ -695,6 +731,7 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding:
   .onglets li { flex: none; }
   .onglets a { white-space: nowrap; margin-bottom: 0; }
   .onglets + .page .entete, .onglets + .lecture .entete { padding-top: 1.1rem; }
+  .js .lecture__cote > .sommaire { display: none; }   /* il est dans la barre du bas */
 }
 
 /* bloc neutre étiqueté */

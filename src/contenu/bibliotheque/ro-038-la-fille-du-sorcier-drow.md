@@ -99,3 +99,19 @@ Le duo traverse Eau Profonde pendant une fête masquée et rejoint le temple de 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Daughter of the Drow (Starlight & Shadows, 1)* · Elaine Cunningham · cycle : Ombre-Terre (Liriel Baenre)
+
+**Où et quand** : Menzoberranzan, Ombre-Terre, Rashemen.
+
+**L'histoire** : Liriel Baenre, fille de l'archimage Gromph, découvre la surface grâce à une amulette qui lui garde sa magie hors de l'Ombre-Terre. Elle croise Fyodor, guerrier berserker de Rashemen, et devient la cible de Shakti Hunzrin et de Nisstyre, agent de Vhaeraun.
+
+**Pour la campagne** : Faible pour la campagne ; utile pour la société drow et Menzoberranzan.
+
+**Noms principaux** (nombre de mentions, chapitres) : Liriel (368, ch. 3, 5–25); Fyodor (113, ch. 2, 4, 7, 9–12, 18–25); Nisstyre (109, ch. 2, 4–5, 11–17, 19–24); Lloth (106, ch. 1–3, 6, 8–10, 13–18, 20–23); Shakti (82, ch. 2, 6, 8, 13–16, 22, 25); Menzoberranzan (78, ch. 1–3, 6–8, 10–11, 13–17, 20–23); Triel (44, ch. 0, 3, 5–6, 14, 16); Vhaeraun (35, ch. 2, 5, 11, 13–14, 16–17, 21, 23–24); Gromph (33, ch. 1–3, 8, 12, 14, 16); Ombre-Terre (32, ch. 2–4, 6–12, 16, 18, 20, 24); Maison Baenre (30, ch. 1–3, 5–6, 8, 11, 13–14, 16); Baenre (30, ch. 1–3, 5–6, 8, 12, 14, 16, 20); Kharza (30, ch. 3, 5, 7–8, 11, 15–16, 21, 24); Qilué (23, ch. 10, 23–24); Liriel Baenre (22, ch. 1, 6, 10–11, 13–17, 22); Zz’Pzora (22, ch. 12, 24); Gorlist (21, ch. 11, 17, 20–22, 24); Rashemi (20, ch. 4, 18, 20–25); Marcheur de Vent (20, ch. 10–12, 15, 20–25); Reine Araignée (17, ch. 1, 6, 8, 14, 16); Rashemen (17, ch. 2, 4, 9–10, 15, 19–20, 23–24); Pharx (16, ch. 24); Trésor du Dragon (15, ch. 2, 5, 11, 13–15, 23–24); Arach-Tinilith (15, ch. 3, 5–7, 9–12, 14); Shakti Hunzrin (14, ch. 2, 6, 14–17, 25).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier : Une période troublée · 3. Chapitre II : Les filles de la maison baenre · 4. Chapitre III : Fyodor de rashemen · 5. Chapitre IV : Le feu féerique · 6. Chapitre V : Arach-tinilith · 7. Chapitre VI : Autres mondes · 8. Chapitre VII : La vierge noire · 9. Chapitre VIII : Le chasseur de trésor · 10. Chapitre IX : La promenade · 11. Chapitre X : Fausses pistes · 12. Chapitre XI : Ténèbres en bouteille · 13. Chapitre XII : Shakti · 14. Chapitre XIII : Conspirations · 15. Chapitre XIV : Chasseurs · 16. Chapitre XV : Armes · 17. Chapitre XVI : La nuit-d’en-haut · 18. Chapitre XVII : Retour au point de départ · 19. Chapitre XVIII : Travail en équipe · 20. Chapitre XIX : Le marcheur de vent · 21. Chapitre XX : Le baiser de l’araignée · 22. Chapitre XXI : Chacun son chemin · 23. Chapitre XXII : Promenade · 24. Chapitre XXIII : Le trésor du dragon · 25. Chapitre XXIV : Trajectoires.
+:::

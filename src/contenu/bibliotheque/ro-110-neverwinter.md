@@ -96,3 +96,19 @@ Au retour, Dahlia apprend que le maître d'Entreri est Herzgo Alegni, l'homme qu
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Neverwinter* · R. A. Salvatore · cycle : Padhiver
+
+**Où et quand** : Padhiver (Neverwinter), bois du Padhiver, Luskan, côte des Épées ; 1463 CV, Année du Héros ressuscité (de la fin de l'été à l'automne).
+
+**L'histoire** : En 1463 CV, Drizzt Do'Urden, qui a perdu tous ses compagnons, voyage avec Dahlia, une guerrière elfe au passé sanglant. Elle veut abattre Sylora Salm, magicienne de Thay qui nourrit un Anneau de Terreur près de Padhiver. La ville, détruite par un volcan une dizaine d'années plus tôt, renaît. Elle est aussi convoitée par le seigneur nétherisse Herzgo Alegni, qui tient sous son joug un assassin nommé Barrabus le Gris.
+
+**Pour la campagne** : Lien moyen : le livre ne touche ni le Lac de Vapeur, ni Lathandre, ni Velsharoon, et il se déroule bien plus tard. Il reprend en revanche trois thèmes forts : les liches et leurs phylactères, Thay et l'Ombre de Nétheril.
+
+**Noms principaux** (nombre de mentions, chapitres) : Dahlia (702, ch. 1–3, 5–20); Drizzt (659, ch. 1, 3–5, 7, 9–10, 12, 14–16, 18–20); Sylora (359, ch. 1–4, 6, 8, 10–11, 13–20); Barrabus (295, ch. 2, 4, 6, 8, 11, 13, 15–20); Valindra (211, ch. 2, 4, 6, 8, 11, 13, 15, 17–20); Jestry (170, ch. 2, 4, 6, 8, 11, 13, 18–20); Alegni (167, ch. 2, 6, 8, 11, 13, 15–17, 20); Padhiver (132, ch. 1–2, 4–8, 10–11, 13–17, 19–20); Entreri (121, ch. 10, 16, 18–20); Effron (111, ch. 11, 13, 15, 17, 20); Beniago (108, ch. 5, 7, 9–10, 14, 16); Herzgo Alegni (91, ch. 2, 6–9, 11, 13, 15–17, 20); Arunika (87, ch. 4, 6, 8, 11, 13, 17, 19–20); Szass Tam (82, ch. 2, 4, 6, 11, 13–19); Hadencourt (75, ch. 1, 6, 10, 12–14, 17); Luskan (74, ch. 1–3, 5–7, 9–11, 14, 19); Sylora Salm (73, ch. 1–8, 10–11, 13–20); Kurth (56, ch. 5, 7, 9–10); Andahar (50, ch. 1, 3, 7, 9–10, 12, 14, 19–20); Guenhwyvar (49, ch. 1, 5, 7, 9–10, 12, 18–19); Drizzt Do’Urden (48, ch. 1–10, 12, 14–18); Jelvus Grinch (40, ch. 4, 8, 13); Aiguille de Kozah (39, ch. 5, 7–10, 12, 15, 18–19); Artémis Entreri (36, ch. 10, 16, 18–20); Jarlaxle (32, ch. 1–2, 5, 7, 10, 16, 18); Greeth (31, ch. 2, 4, 6, 11, 19); Taulmaril (30, ch. 1, 5, 7, 9–10, 12, 14, 18–19); Flotte Kurth (30, ch. 5, 7, 9–10, 12); Bruenor (25, ch. 1, 7, 9, 14, 16, 18); Flotte Rethnor (21, ch. 5, 7, 9).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Épilogue · 21. Épilogue.
+:::

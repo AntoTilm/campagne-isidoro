@@ -103,3 +103,19 @@ Le voleur rend le Bouquet à Miri et refuse de la suivre dans sa guilde. Le sorc
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Black Bouquet (Rogues)* · Richard Lee Byers · cycle : Les forbans
+
+**Où et quand** : Oeble.
+
+**L'histoire** : Aeron, voleur d'Oeble, est pris dans la guerre entre les Haches Rouges et les Lames Grises, et dans la chasse au Bouquet Noir. Le culte de Shar n'est pas loin.
+
+**Pour la campagne** : Faible ; guerre de guildes, culte de Shar.
+
+**Noms principaux** (nombre de mentions, chapitres) : Aeron (267, ch. 1–4, 6–19); Miri (180, ch. 1, 3, 5, 7–16, 18–19); Séfris (174, ch. 2, 4–5, 7–19); Kesk (156, ch. 1–4, 6, 9–19); Haches Rouges (124, ch. 1–4, 6–19); Nicos (77, ch. 2, 4, 9, 11–19); Oeble (48, ch. 1–13, 15–16, 18); Bouquet Noir (43, ch. 4, 9–19); Hache Rouge (35, ch. 3–4, 6, 10–17); Lames Grises (34, ch. 1–4, 8–13, 16–19); Bas-Fonds (34, ch. 3–5, 7–11, 13–16, 18); Burgell (21, ch. 6, 8–9, 11, 13, 16); Randal (20, ch. 1–2, 7–18); Dal (20, ch. 1–4, 6, 9–11, 18); Tharag (20, ch. 3–4, 6, 13–14); Paer (14, ch. 1–8); Shar (14, ch. 9–11, 15–18); Melder (13, ch. 3, 15, 18); Lune Noire (12, ch. 5, 9, 11–12, 14, 18); Gavath (11, ch. 1–2, 6, 10, 12); Paeraddyn (10, ch. 1–2, 4–5, 10); Guilde de la Biche Rouge (10, ch. 5, 7, 10–11, 15, 19); Heldeion (10, ch. 18–19); Naneetha (9, ch. 7–8, 13); Quwen (9, ch. 10, 12–13, 16).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX.
+:::

@@ -104,3 +104,19 @@ Shandril et Narm entrent chez les Ménestrels. Manshoun, lui, sort d'une crypte 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Crown of Fire* · Ed Greenwood · cycle : La saga de Shandril
+
+**Où et quand** : Cormyr, Rocterres, Soirétoile, Château-Zhentil, Citadelle du Corbeau, Valombre ; Année non donnée dans le roman (juste avant le Temps des Troubles ; vers 1357 CV, hors du roman, à confirmer).
+
+**L'histoire** : Shandril Shessair possède le Magefeu, une puissance capable de consumer armées, sorts et monstres. Jeune mariée et enceinte, elle veut rejoindre Sylverymoon pour apprendre à la maîtriser auprès des Ménestrels. La Fraternité zhentille, ses mages, son clergé de Baine et une créature mort-vivante se disputent ce pouvoir. Lasse de fuir, elle finit par attaquer la Citadelle du Corbeau, à une époque où la magie commence déjà à se dérégler.
+
+**Pour la campagne** : Lien moyen : ni Alcatar, ni Velsharoon (pas encore divin), ni le Lac de Vapeur. Le Zhentarim, Fzoul Chembryl et le clergé de Baine sont en revanche au premier plan.
+
+**Noms principaux** (nombre de mentions, chapitres) : Shandril (319, ch. 1–22); Mirt (212, ch. 6–22); Narm (186, ch. 1–17, 19–22); Delg (174, ch. 1–13, 15, 17, 19, 21–22); Manshoun (95, ch. 2–5, 7–8, 12–16, 18, 20–22); Elminster (89, ch. 2–4, 6–9, 12–17, 20–22); Fzoul (76, ch. 3–5, 8–9, 14–18, 20–22); Tessaril (73, ch. 12, 14–17, 19–22); Sarhthor (43, ch. 2–3, 5, 13–16, 18, 20–22); Torm (43, ch. 2, 6–7, 10, 16–17, 22); Shan (42, ch. 1–4, 6, 8, 10–13, 15–19, 21–22); Cormyr (26, ch. 1, 3, 5, 7–8, 10–11, 13, 16); Belarla (26, ch. 18–21); Gathlarue (25, ch. 3–4, 6, 9, 11–12, 15); Château-Zhentil (24, ch. 2–3, 5, 7, 12–14, 16, 22); Féérune (24, ch. 2–4, 6–7, 9, 12–14, 16, 19–22); Rocterres (24, ch. 5, 8–16); Rathan (22, ch. 2, 4, 6–7, 10, 16, 22); Soirétoile (22, ch. 12–17, 19–22); Baine (21, ch. 5, 7, 9, 14, 16, 18–21); Mairara (20, ch. 3–4, 6, 9, 11–12, 15); Ménestrelle (20, ch. 8–10, 12–13, 15, 19–20); Oelaerone (19, ch. 18–21); Azoun (18, ch. 1, 3, 5, 8, 10, 14, 16); Tespril (13, ch. 4, 11, 15); Mystra (12, ch. 1–3, 7, 9, 12–13, 15, 22); Shandril Shessair (12, ch. 2, 5–7, 15–16, 21–22); Elthaulin (12, ch. 18, 20–21); Tymora (11, ch. 2, 4, 6, 9, 12–13, 16–18); Valombre (10, ch. 2–4, 7–8, 16, 20).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier glaciale appellation · 3. Chapitre II FORCE BABILLAGES ET QUELQUES DÉCISIONS · 4. Chapitre III DES ÉPÉES RÉUNIES DANS L’OMBRE · 5. Chapitre IV CARNAGES – ET PIRE · 6. Chapitre V LE MEILLEUR HOUBLON EN FÛTS DE CHÊNE · 7. Chapitre VI TROUVER SA VOIE · 8. Chapitre VII À L’ENSEIGNE DU WIVERNE CAPRICIEUX · 9. Chapitre VIII SAVON, VAPEUR ET DOUX JURONS · 10. Chapitre IX LA MORT DERRIÈRE TOI, SES GRIFFES SUR TON ÉPAULE · 11. Chapitre X UN ENDROIT DUR ET ROCAILLEUX · 12. Chapitre XI TROP PEU DE TEMPS, TROP DE MORTS · 13. Chapitre XII INFÂME SORCELLERIE · 14. Chapitre XIII PLUS SOMBRES RÊVES QUE CEUX-CI · 15. Chapitre XIV LE CRÂNE SANS SÉPULTURE T’EN EMPÊCHE · 16. Chapitre XV LA MAISON CACHÉE · 17. Chapitre XVI SANG, LAMES ET PAROLES AMÈRES · 18. Chapitre XVII LES AFFAIRES AVANT LE PLAISIR · 19. Chapitre XVIII ÉGOUTS, ÉPÉES ET SORTILÈGES · 20. Chapitre XIX UNE MAGETEMPÊTE EN FORMATION · 21. Chapitre XX LA COURONNE DE FEU · 22. Épilogue.
+:::

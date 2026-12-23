@@ -89,3 +89,19 @@ Trandon veut détruire l'artefact. Garkim, à qui l'empereur a légué une part 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Double Diamond Triangle Saga (7)* · David Cook et Peter Archer · cycle : Double diamant
+
+**Où et quand** : Les Cinq Royaumes, l'Est Ultime.
+
+**L'histoire** : Court roman. Le paladin de Tyr Trandon, Sharessa, Kern et Noph cherchent des alliés dans les Cinq Royaumes ; Artemis Entreri y suit ses propres buts.
+
+**Pour la campagne** : Faible ; paladins de Tyr.
+
+**Noms principaux** (nombre de mentions, chapitres) : Noph (83, ch. 1–6); Kern (80, ch. 1–6); Trandon (67, ch. 1–6); Sharessa (65, ch. 1–6); Entreri (52, ch. 1–6); Garkim (43, ch. 4–6); Tyr (25, ch. 1–6); Artemis (25, ch. 1–2, 4); Ingrar (22, ch. 1–6); Temple Déchu (12, ch. 3–6); Doegan (8, ch. 1–2, 4–6); Aetheric (8, ch. 1–3, 6); Cinq Royaumes (7, ch. 2, 4–5); Toril (7, ch. 4–6); Kastonoph (5, ch. 1, 4–5); Eidola (4, ch. 1, 4).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI.
+:::

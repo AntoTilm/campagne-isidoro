@@ -97,3 +97,19 @@ Galaeron refuse le poste de Maître des Défenses : il a promis de rapporter les
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Sorceror* · Troy Denning · cycle : Le retour des Archimages
+
+**Où et quand** : Cormyr, Anauroch, Evereska et monts Sharaedim, Haut Gel, cité d'Ombre et lac d'Ombre ; Du 7 flamerule au 3 eleasias, année de la Magie Entropique (année en CV non donnée dans le roman).
+
+**L'histoire** : Les Shadovars de la cité d'Ombre font fondre le Haut Gel, et les phaerimms, libérés de leur prison, assiègent Evereska pour s'emparer de son mythal. Galaeron Nihmedu, un elfe de lune marqué par l'ombre qui l'habite, propose de faire s'écraser Ombre en détruisant son mythallar. Le livre suit ce raid, puis la bataille pour reprendre le mythal d'Evereska. L'époque est celle d'une année de crise magique (« année de la Magie Entropique »), sans date en CV dans le texte.
+
+**Pour la campagne** : Le lien est moyen : il touche les thèmes de l'Ombre (Shade, mythallar, Karsus, Anauroch, phaerimms) et de Shar, Cyric et Mystra, mais ne traite ni de la région du Lac de Vapeur ni des liches de la campagne. Pas de mention d'Alcatar, de Velsharoon, de Baine ni de Lathandre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Galaeron (640, ch. 1–2, 4–20); Takari (265, ch. 2, 4, 6, 8, 12, 15–20); Aris (248, ch. 4, 6–7, 9–17, 19–20); Vala (228, ch. 1, 4–7, 9, 11–17, 19–20); Malik (194, ch. 5–7, 9–11, 13–15); Keya (162, ch. 8, 12, 15–20); Khelben (145, ch. 2–3, 6–8, 10–18, 20); Oragie (130, ch. 3–4, 6–7, 9–17, 20); Kuhl (126, ch. 8, 12, 15–20); Telamont (105, ch. 4–5, 9–14, 16, 18, 21); Evereska (93, ch. 1–4, 6–9, 14–17, 19–20); Ruha (91, ch. 1, 4, 6–7, 10–11, 14–15); Yder (72, ch. 9–11, 13–14); Laérale (68, ch. 3, 6–7, 10–17, 20); Arr (62, ch. 3, 16); Duirsar (53, ch. 8, 12, 15–17, 20); Kiinyon (45, ch. 8, 16, 20); Alustriel (43, ch. 3, 6–7, 9–14); Burlen (40, ch. 8, 12, 15–17, 19–20); Alusair (39, ch. 1, 6); Escanor (39, ch. 1, 3, 5–6, 9, 11–12); Cyric (35, ch. 5–6, 10–11, 13–14); Malygris (30, ch. 7, 9, 21); Pierre de Karse (30, ch. 11, 13–14); Ménestrelle (27, ch. 1, 4, 6–7, 14); Dexon (23, ch. 8, 12, 17, 19–20); Amararl (21, ch. 10–11); Shar (20, ch. 10–14); Ramealaerub (19, ch. 2, 4, 8); Nombreux-Nids (18, ch. 12, 16–19).
+
+**Chapitres** : 1. flamerule, année de la Magie Entropique · 2. flamerule, année de la Magie Entropique · 3. flamerule, année de la Magie Entropique · 4. flamerule, année de la Magie Entropique · 5. flamerule, année de la Magie Entropique · 6. flamerule, année de la Magie Entropique · 7. flamerule, année de la Magie Entropique · 8. flamerule, année de la Magie Entropique · 9. flamerule, année de la Magie Entropique · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. eleasias, année de la Magie Entropique · 14. eleasias, année de la Magie Entropique · 15. eleasias, année de la Magie Entropique · 16. eleasias, année de la Magie Entropique · 17. eleasias, année de la Magie Entropique · 18. eleasias, année de la Magie Entropique · 19. eleasias, année de la Magie Entropique · 20. eleasias, année de la Magie Entropique · 21. eleasias, année de la Magie Entropique.
+:::

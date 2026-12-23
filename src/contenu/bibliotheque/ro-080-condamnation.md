@@ -102,3 +102,19 @@ Tzirik prépare un autre portail et retient les drows. Pharaun, caché, envoie u
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Condemnation (War of the Spider Queen, 3)* · Richard Baker · cycle : La guerre de la Reine Araignée
+
+**Où et quand** : Menzoberranzan, Gracklstugh, la Toile démoniaque, le Plan de l'Ombre.
+
+**L'histoire** : Menzoberranzan est assiégée par les duergars de Gracklstugh et par la maison traîtresse Agrach Dyrr, qu'aide Nimor. L'expédition, rejointe par Halisstra Melarn et Danifae, cherche un prêtre de Vhaeraun pour atteindre Lloth.
+
+**Pour la campagne** : Moyen : Lord Dyrr, liche drow, et la guerre de siège.
+
+**Noms principaux** (nombre de mentions, chapitres) : Halisstra (315, ch. 1–20); Quenthel (272, ch. 1–20); Pharaun (199, ch. 1–20); Ryld (189, ch. 1–10, 12–20); Danifae (157, ch. 1–10, 12, 14–20); Nimor (154, ch. 1, 3–4, 6–8, 10–15, 17, 19); Valas (140, ch. 1–10, 12–20); Menzoberranzan (139, ch. 1–12, 14–19); Lolth (138, ch. 1–3, 5, 8–9, 11–20); Baenre (119, ch. 1–20); Tzirik (111, ch. 1, 10, 13–14, 16–20); Ched Nasad (89, ch. 1–5, 7–12, 14–19); Jeggred (89, ch. 1–18, 20); Melarn (74, ch. 1–12, 14–20); Gracklstugh (71, ch. 3, 5–12, 14, 17, 19); Jaelre (68, ch. 9–10, 12–20); Gromph (61, ch. 2, 5, 9–10, 13, 16–17); Seyll (57, ch. 12–16, 20); Charbonneux (56, ch. 5–8); Vhaeraun (55, ch. 1–2, 10–11, 14, 17–20); Dyrr (51, ch. 4–5, 8–9, 13–14); Reine Araignée (45, ch. 1–3, 5, 8, 10, 13–17, 19–20); Menzoberranyrs (44, ch. 1–3, 5, 8, 10, 13–15, 17–20); Mères Matrones (44, ch. 1–2, 4–5, 7–11, 13–16, 18–19); Triel (41, ch. 2, 11, 15–16, 18).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre 2 · 3. Chapitre 3 · 4. Chapitre 4 · 5. Chapitre 5 · 6. Chapitre 6 · 7. Chapitre 7 · 8. Chapitre 8 · 9. Chapitre 9 · 10. Chapitre 10 · 11. Chapitre 11 · 12. Chapitre 12 · 13. Chapitre 13 · 14. Chapitre 14 · 15. Chapitre 15 · 16. Chapitre 16 · 17. Chapitre 17 · 18. Chapitre 18 · 19. Chapitre 19 · 20. Chapitre 20 · 21. Chapitre premier · 22. Chapitre 2 · 23. Chapitre 3 · 24. Chapitre 4 · 25. Chapitre 5 · 26. Chapitre 6 · 27. Chapitre 7 · 28. Chapitre 8 · 29. Chapitre 9 · 30. Chapitre 10 · 31. Chapitre 11 · 32. Chapitre 12 · 33. Chapitre 13 · 34. Chapitre 14 · 35. Chapitre 15 · 36. Chapitre 16 · 37. Chapitre 17 · 38. Chapitre 18 · 39. Chapitre 19 · 40. Chapitre 20.
+:::

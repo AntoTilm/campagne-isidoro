@@ -99,3 +99,19 @@ L'épilogue renverse la victoire. Methil retire Dahlia vivante des décombres. L
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Night of the Hunter* · R. A. Salvatore · cycle : Le codex des Compagnons
+
+**Où et quand** : Outreterre, Menzoberranzan, Gontelgrime, Valbise, Luskan, Port Llast, Longueselle, Marches d'Argent ; année non donnée dans le roman (printemps) ; 1484 CV (hors du roman, à confirmer).
+
+**L'histoire** : Drizzt Do'Urden a retrouvé Bruenor, Catti-Brie, Régis et Wulfgar, revenus à la vie. Leur première mission est de donner le repos à Gaspard Pointepique, nain devenu vampire dans l'antique Gontelgrime. La cité souterraine est désormais aux mains des drows, qui y retiennent bientôt Artémis Entreri et Dahlia, anciens compagnons de route de Drizzt. À Menzoberranzan, la matriarche Quenthel Baenre ourdit, au nom de Lolth, une vengeance contre Drizzt et une guerre en surface.
+
+**Pour la campagne** : Le lien est faible : époque très postérieure, régions éloignées, aucun des ennemis de la campagne (ni Alcatar, ni le culte de Velsharoon, ni les Sombrespoir).
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (428, ch. 3, 5–6, 8–12, 14–16, 19–29); Catti-Brie (352, ch. 1, 3, 6, 8–9, 11, 14, 16, 20, 22, 25–28); Bruenor (350, ch. 1, 3, 6, 8–9, 11, 14, 16, 20–23, 25–29); Quenthel (300, ch. 2, 4, 7–8, 12, 15, 17–18, 22, 24, 29); Régis (293, ch. 1, 3, 6, 8–9, 11, 14–16, 20, 22, 25–29); Entreri (287, ch. 1, 5, 8–10, 13, 15, 19–20, 22, 25–29); Dahlia (279, ch. 1, 5, 8–10, 13–15, 17–20, 22, 25–29); Gromph (271, ch. 1–2, 4, 7–8, 12, 15, 17–19, 21–22, 24, 29); Wulfgar (256, ch. 1, 3, 6, 9, 11, 14, 16, 20, 22, 25–29); Tiago (137, ch. 1, 4, 7–10, 12–13, 15, 17–19, 21–26, 29); Berellip (133, ch. 1, 12–13, 15–16, 19, 21–23, 25, 29); Menzoberranzan (127, ch. 1–2, 4, 7–10, 12–13, 15, 17–19, 23–25, 29); Jarlaxle (122, ch. 2–3, 5, 8–9, 12–13, 15, 17, 19–20, 22, 24); Baenre (117, ch. 1–2, 4, 7–10, 12–13, 15, 17–19, 21–24, 29); Xorlarrin (113, ch. 1–2, 4, 7–9, 12–13, 15–19, 21–25, 27, 29); Lolth (111, ch. 1–2, 4, 6–8, 12, 15–19, 21–22, 24, 27, 29); Matrone Quenthel (96, ch. 2, 4, 7–8, 12, 15, 17–18, 22–24, 29); Mez’Barris (88, ch. 4, 7, 17–18, 24); Gaspard (78, ch. 3, 6, 11, 16, 20, 25–26, 29); Stokely (71, ch. 6, 21, 23, 29); Afafrenfere (64, ch. 5, 8, 10, 13, 15, 17, 22, 25–29); Gontelgrime (60, ch. 1–4, 6–9, 11–16, 18–23, 25, 27–28); Maison Baenre (58, ch. 2, 4, 7–9, 12–13, 15, 17–19, 24, 29); Effron (58, ch. 5, 10, 13, 17, 19, 26–27); Matrone Zeerith (55, ch. 1–2, 4, 7, 12, 15, 18, 21–25, 27, 29); Doum’wielle (53, ch. 1, 12, 15); Ravel (52, ch. 1, 12, 15, 21–23, 29); Minolin (52, ch. 2, 4, 7); Tsabrak (51, ch. 1, 12, 15, 18, 22, 29); Tos’un (51, ch. 1, 12, 15, 18, 22, 24).
+
+**Chapitres** : 1. Prologue · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Épilogue.
+:::

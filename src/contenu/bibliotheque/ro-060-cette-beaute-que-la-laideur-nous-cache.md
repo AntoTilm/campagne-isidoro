@@ -91,3 +91,19 @@ Atreus comprend que la vraie source est à l'intérieur du palais. Sous la garde
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Faces of Deception* · Troy Denning · cycle : Les empires perdus
+
+**Où et quand** : Extrême-Orient (royaume d'Edenval, Monts Yehimals, Épine Dorsale du Monde, vallée cachée de Langdarma), Erlkazar, Tethyr ; Année non donnée dans le roman (quelques semaines d'automne ; voyage de quatre mois en mer puis expédition de plusieurs semaines).
+
+**L'histoire** : Atreus Eleint, un bossu au visage monstrueux élevé par des ogres, est fidèle de Sunie aux Cheveux de Feu, déesse de la Beauté. Elle lui promet de l'embellir s'il lui rapporte une fiole d'eau pétillante de la « Fontaine de la Grâce Infinie », dans une vallée mythique, Langdarma. Accompagné de son garde du corps ogre Yago et d'un guide mar peu fiable, Rishi, il part pour les Monts Yehimals, en Extrême-Orient. Le livre est une quête initiatique, à mi-chemin entre aventure et conte : on y parle de beauté, de violence et de mensonge, bien plus que de magie de combat. Aucune date n’est donnée dans le roman.
+
+**Pour la campagne** : Le lien avec la campagne est faible : aucune liche, aucun mort-vivant, aucune des factions de la campagne n'apparaît. Le livre se déroule en Extrême-Orient, loin du Lac de Vapeur.
+
+**Noms principaux** (nombre de mentions, chapitres) : Atreus (900, ch. 1–18); Rishi (422, ch. 2–18); Seema (398, ch. 7–18); Yago (359, ch. 1–18); Tarch (181, ch. 7–15); Langdarma (115, ch. 1–6, 9–16, 18); Bharat (67, ch. 3–6); Naraka (65, ch. 5–7); Sunie (60, ch. 1–16); Ysdar (27, ch. 2, 4–6, 8–9); Rosalind (23, ch. 2–5); Kumara (20, ch. 14–15); Timin (15, ch. 14–15); Yehimals (14, ch. 1–5, 9–10, 14, 16); Jyotish (12, ch. 2); Jalil (10, ch. 13–14); Edenval (9, ch. 2–5, 12); Gyatse (8, ch. 1, 5–6, 9); Erlkazar (8, ch. 2, 14–16); Atreus Eleint (7, ch. 1–2, 7); Julienne (7, ch. 1–2); Brise-Bouclier (7, ch. 1, 10–11, 14, 17); Extrême-Orient (5, ch. 2); Korox (4, ch. 2).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII.
+:::

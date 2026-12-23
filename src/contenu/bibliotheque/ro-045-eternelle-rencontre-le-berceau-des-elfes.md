@@ -106,3 +106,19 @@ En Arvandor, Amlaruil retrouve Zaor et Ilyrana. Elle piège Lloth et Malar en le
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Evermeet: Island of the Elves* · Elaine Cunningham · cycle : Hors cycle (encadré par Danilo Thann)
+
+**Où et quand** : Arvandor, Faerûn, l'île d'Éternelle-Rencontre.
+
+**L'histoire** : L'histoire du peuple elfe, des guerres divines entre Corellon et Araushnee (la future Lloth) jusqu'à la fondation et la défense d'Éternelle-Rencontre sous la reine Amlaruil. Le récit est encadré par des lettres de Danilo Thann à un érudit, datées de 1367.
+
+**Pour la campagne** : Moyen : panthéon elfe (Seldarine), origine des drows, haute magie.
+
+**Noms principaux** (nombre de mentions, chapitres) : Amlaruil (105, ch. 1, 6–7, 12–13, 17, 19–30); Zaor (92, ch. 1, 6, 13, 19–24, 26–30); Éternelle Rencontre (91, ch. 1, 7, 11–23, 25–27, 29–30); Corellon (83, ch. 2–7, 10–16, 20–21, 23, 29); Durothil (68, ch. 1, 6, 8–10, 12, 14–22); Araushnee (50, ch. 2–6, 10, 23); Sharlario (43, ch. 8–9); Lamruil (38, ch. 1, 6–7, 12–13, 17, 27, 29–30); Malar (37, ch. 1, 3–4, 7, 12–14, 16–17, 25, 29); Kymil (35, ch. 6–7, 17, 21, 29); Seldarine (32, ch. 1–2, 4–7, 9–10, 12, 14, 16–17, 20–23, 25, 27, 29); Lloth (32, ch. 7, 10–14, 24, 28–29); Amarillis (27, ch. 10, 14–15, 21, 24); Lydi’aleera (27, ch. 21–24, 26); Maura (26, ch. 12–13, 17, 24, 29–30); Gruumsh (24, ch. 2–4, 6, 16); Montagor (23, ch. 21, 24, 26); Leuthilspar (22, ch. 1, 13–15, 17, 19, 21, 24, 27, 29–30); Fleur-de-Lune (20, ch. 6–9, 12, 14, 19, 21, 24); Vhaeraun (19, ch. 4–6, 9–10, 12); Arvandor (18, ch. 1–6, 9, 11, 29–30); Nimesin (18, ch. 6–7, 13, 17, 21, 28–29); Corellon Larethian (17, ch. 2–5, 10–12, 16, 18, 23, 29); Craulnober (17, ch. 13–14, 22–24, 27); Ilyrana (16, ch. 1, 13, 17, 21–22, 24–26, 29).
+
+**Chapitres** : 1. Prélude : crépuscule · 2. Chapitre premier : Les guerres divines · 3. Chapitre II : Maître de la chasse · 4. Chapitre III : Ténébreuse tapisserie · 5. Chapitre IV : Les arbres d’arvandor · 6. Chapitre V : La fin de la bataille, la déclaration de guerre · 7. Prélude : l’avènement des ténèbres · 8. Chapitre VI : Tisser la toile (le temps des dragons) · 9. Chapitre VII : Frère contre frère · 10. Chapitre VIII : Venu des abysses · 11. Chapitre IX : Sécession · 12. Chapitre X : Retour au bercail · 13. Prélude : l’avancée du crépuscule · 14. Chapitre XI : Inviolée · 15. Chapitre XII : L’alliance ailetoile · 16. Chapitre XIII : Le vol des dragons · 17. Prélude : les ombres s’épaississent · 18. Chapitre XIV : Les lames de lune · 19. Chapitre XV : L’épée du roi · 20. Chapitre XVI : Les héritiers du destin · 21. Chapitre XVII : Dans l’intérêt du peuple · 22. Chapitre XVIII : Les tours du soleil et de la lune · 23. Chapitre XIX : Fenêtres sur le monde · 24. Chapitre XX : L’épée de zaor · 25. Prélude : crépuscule · 26. Chapitre XXI : Amlaruil d’éternelle-rencontre · 27. Chapitre XXII : Rapport · 28. Chapitre XXIII : L’élite · 29. Chapitre XXIV : La vengeance de malar · 30. Épilogue : l’aube.
+:::

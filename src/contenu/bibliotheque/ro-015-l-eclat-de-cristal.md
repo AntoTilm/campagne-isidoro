@@ -101,3 +101,19 @@ L'hiver suivant scelle une alliance fragile : le trésor du dragon paie la recon
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Crystal Shard* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Valbise, les Dix-Cités, Cairn de Kelvin, Épine dorsale du Monde, mer des Glaces flottantes ; Année non donnée dans le roman ; deux époques séparées d'environ cinq ans (vers 1351 puis 1356 CV, hors du roman, à confirmer).
+
+**L'histoire** : L'Éclat de cristal, Crenshinibon, une relique maléfique qui boit la lumière du soleil, tombe entre les mains d'Akar Kessell, un apprenti sorcier faible et ambitieux. Il soumet gobelins, orques, géants et barbares pour conquérir les dix villages de pêcheurs de Valbise. Face à lui se dressent le rôdeur drow Drizzt Do'Urden, le nain Bruenor Marteaudeguerre, le halfelin Régis et le barbare Wulfgar. L'année n'est pas précisée dans le roman.
+
+**Pour la campagne** : Lien moyen. Ni le Lac de Vapeur, ni les ennemis de la campagne, ni les dieux d'Isidoro n'apparaissent. Valbise est à l'autre bout du continent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (610, ch. 3, 6–9, 13–14, 16–22, 24–25, 27–28, 30–35); Wulfgar (508, ch. 10–11, 14, 16–25, 29, 31–35); Bruenor (349, ch. 1, 3, 6–11, 13–14, 16–23, 25–27, 30, 32–35); Kessell (286, ch. 2, 5, 10, 12, 15, 17, 21–22, 26–34); Régis (275, ch. 1, 3, 6–9, 11, 21–22, 26–28, 30–35); Cassius (177, ch. 7–9, 11, 21–22, 26–27, 30–31, 33–35); Dix-Cités (135, ch. 1–11, 14–18, 21–23, 25–35); Bryn Shander (134, ch. 3, 6–11, 16–18, 21–22, 25–28, 30–35); Heafstaag (129, ch. 4, 8–9, 15–17, 21–23, 25, 29); Errtu (115, ch. 1, 12, 15, 22, 28, 30–32); Guenhwyvar (96, ch. 1, 3, 8, 19–21, 28, 30–34); Kemp (95, ch. 6–7, 9, 21–22, 26–27, 30–31, 33–35); Akar Kessell (79, ch. 2, 5, 10, 12, 15, 17, 20–23, 27–28, 30–35); Crenshinibon (64, ch. 1, 5, 10, 12, 15, 27–28, 32–34); Biggrin (64, ch. 15, 17, 20–22, 25); Catti-Brie (61, ch. 1, 6, 8, 14, 16, 22, 26, 32, 34–35); Termalaine (58, ch. 4, 6–9, 11, 17–18, 21–22, 26–27, 30–31, 33); Cryshal-Tirith (57, ch. 1, 5, 10, 12, 15, 22–23, 27–28, 30–34); Beorg (49, ch. 4, 8–9, 29); Targos (42, ch. 3, 6–9, 11, 21–22, 26–28, 30–31, 33–35); Cairn de Kelvin (40, ch. 2–3, 6, 8–10, 13–14, 16–22, 25, 27–28, 31, 33–34); Valbise (38, ch. 1–7, 9–11, 16–17, 19, 23, 27, 32–34); Caer-Dineval (36, ch. 7, 9, 11, 17, 21–22, 25–27, 30, 33–35); Caer-Konig (35, ch. 7, 9, 11, 17, 21–22, 25–27, 30, 33, 35); Maer Dualdon (34, ch. 3, 6–9, 11, 18, 22, 26–27, 30–31, 33–34); Bernezan (32, ch. 4, 8–9); Agorwal (32, ch. 7, 9, 18, 21–22, 26–27); Glensather (32, ch. 21–22, 26–27, 30–31, 33–34); Drizzt Do’Urden (31, ch. 1, 3, 7–10, 13–14, 16–17, 20–25, 27–28, 32, 34–35); Havre-du-Levant (29, ch. 2, 6–7, 9–11, 22, 26–27, 31, 33–34).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Épilogue · 11. Chapitre 9 · 12. Chapitre 10 · 13. Chapitre 11 · 14. Chapitre 12 · 15. Chapitre 13 · 16. Chapitre 14 · 17. Chapitre 15 · 18. Chapitre 16 · 19. Chapitre 17 · 20. Chapitre 18 · 21. Chapitre 19 · 22. Chapitre 20 · 23. Épilogue · 24. Chapitre 21 · 25. Chapitre 22 · 26. Chapitre 23 · 27. Chapitre 24 · 28. Chapitre 25 · 29. Chapitre 26 · 30. Chapitre 27 · 31. Chapitre 28 · 32. Chapitre 29 · 33. Chapitre 30 · 34. Chapitre 31 · 35. Épilogue.
+:::

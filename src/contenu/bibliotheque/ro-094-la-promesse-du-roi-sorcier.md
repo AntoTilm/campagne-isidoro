@@ -97,3 +97,19 @@ Jarlaxle brûle le livre et y trouve un second joyau, en forme de crâne de drag
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Promise of the Witch-King* · R. A. Salvatore · cycle : Mercenaires
+
+**Où et quand** : Damarie (Héliogabale), Vaasie, Porte de Vaasie, Palischuk, monts Galènes, abords du Grand Glacier ; Année non donnée dans le roman, onze ans après les ténèbres de Zhengyi ; vers 1370 CV (hors du roman, à confirmer).
+
+**L'histoire** : Artémis Entreri, assassin venu de Portcalim, et Jarlaxle, drow de Menzoberranzan, travaillent désormais pour deux dragonnes cachées en Damarie. Les reliques de Zhengyi, la liche Roi-Sorcier vaincue par le roi Gareth Tueurdedragons, refont surface. Au nord, près de la ville demi-orque de Palischuk, un grimoire bâtit tout seul un château en dévorant la vie d'une jeune magicienne. Une troupe de héros douteux part le détruire, mais chacun poursuit ses propres intérêts.
+
+**Pour la campagne** : Le lien géographique est faible : tout se passe en Damarie et en Vaasie, loin du Lac de Vapeur. Aucun des ennemis de la campagne n'apparaît, pas plus que Lathandre ou Amaunator.
+
+**Noms principaux** (nombre de mentions, chapitres) : Entreri (806, ch. 1, 3–4, 6–10, 12–24); Jarlaxle (754, ch. 1, 3–4, 6–10, 12–24); Athrogate (307, ch. 2, 4, 7, 9–10, 12–23); Arrayan (293, ch. 5, 7, 9, 11–23); Ellery (289, ch. 2, 4, 6, 8–10, 12–24); Mariabronne (239, ch. 2, 5, 7, 9–10, 12–23); Olgerkhan (239, ch. 5, 7, 9, 11–23); Canthan (233, ch. 4, 7, 10, 12–23); Wingham (212, ch. 2, 5, 7, 9, 11–16, 18, 23); Zhengyi (101, ch. 1–5, 7, 9–14, 16–18, 20–23); Pratcus (96, ch. 2, 10, 12–19, 23); Calihye (95, ch. 2, 9–10, 12, 21–24); Palischuk (67, ch. 5, 7, 9, 11–16, 18, 20–24); Vaasie (61, ch. 1–5, 7–14, 18–19, 23–24); Hobart (56, ch. 6–7, 10); Gareth (48, ch. 2, 4–7, 9, 12, 14, 16, 18, 20–24); Artémis Entreri (46, ch. 1, 3, 6–10, 12–13, 15–24); Nyungy (46, ch. 11–12, 14, 16); Davis Eng (43, ch. 2, 9–10, 12, 21–23); Parissus (40, ch. 2, 10, 12); Porte de Vaasie (40, ch. 2–9, 12, 14, 16, 18, 20, 23–24); Knellict (38, ch. 4, 7, 13–14, 21, 23); Griffe de Charon (36, ch. 1, 3, 6, 10, 12–13, 15–17, 20–22); Ilnezhara (34, ch. 1, 3, 9–10, 13–14, 16); Damarie (32, ch. 1–5, 8–9, 12–14, 19–21); Héliogabale (21, ch. 1, 3–5, 9, 13–14, 16, 21–22); Brise-genoux (19, ch. 6–7, 10); Dannaway (17, ch. 9, 18, 24); Herminicle (16, ch. 1, 9, 13–14, 16, 18, 20–23); Galènes (15, ch. 2–6, 8–10, 13, 18, 23).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Épilogue.
+:::

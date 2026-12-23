@@ -96,3 +96,19 @@ Le trio, ses morts-vivants et leur étrange accord gagnent la mine, au nord. Asp
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Red Magic* · Jean Rabe · cycle : La séquence des Harpistes
+
+**Où et quand** : Thay, Aglarond, Amruthar, Premier Escarpement, Priador, mine d'or de Thay ; Année non donnée dans le roman (après le Temps des Troubles de 1358 CV ; l'action dure environ deux à trois semaines).
+
+**L'histoire** : Un Sorcier Rouge ambitieux, Maligor, Zulkir de l'Altération, dresse une armée de gnolls pour attirer tous les regards, pendant qu'il prépare en secret la prise de la mine d'or de Thay. Deux Ménestrels, le druide Galvin et le centaure Wynter, accompagnés d'une jeune magicienne du Conseil d'Aglarond, Brenna Manteaugris, partent enquêter. Ils tombent aux mains du Zulkir mort-vivant Szass Tam, qui les force à agir pour lui. L'époque est postérieure au Temps des Troubles, mais le roman ne donne pas d'année.
+
+**Pour la campagne** : Moyen ; Szass Tam et Thay : le livre montre un Zulkir mort-vivant patient, prêt à manipuler des aventuriers pour éliminer un rival sans se compromettre. Utile pour un contact ou un commanditaire ambigu des Lames de Tymora, surtout dans une affaire de liches ou de phylactères. Le roman ne parle ni d'Alcatar ni de Velsharoon.
+
+**Noms principaux** (nombre de mentions, chapitres) : Galvin (494, ch. 1–6, 8–9, 11–16); Brenna (380, ch. 2–6, 8–9, 11–16); Maligor (366, ch. 1–16); Wynter (257, ch. 2–6, 8–9, 11–16); Asp (127, ch. 1, 3, 5, 7, 9–12, 14); Thay (118, ch. 1–16); Szass Tam (107, ch. 2–3, 5, 7, 9–16); Amruthar (77, ch. 1–15); Tam (48, ch. 7, 9–12, 15); Aglarond (37, ch. 1–2, 4, 6–9, 12–14, 16); Tarchion (33, ch. 5–6, 11, 13–14); Mudwort (28, ch. 1); Willeth (15, ch. 5); Eltabar (11, ch. 3, 7–8, 10–11); Conseil d’Aglarond (10, ch. 1–2, 6, 9, 11–12); Thayviens (9, ch. 4, 6–7, 9, 12); Zulkir Maligor (8, ch. 5, 7, 14); Wyn (7, ch. 2, 4, 8, 12–14); Glarondar (7, ch. 2, 16); Malar (7, ch. 3, 5, 8, 11, 14); Myrkul (6, ch. 1, 5, 12, 15); Tantras (5, ch. 5, 9); Umber (4, ch. 1, 4, 16); Mulhorand (4, ch. 2, 4, 7–8); Sorciers Rouges de Thay (4, ch. 2–3, 9–10); Willeth Lionson (4, ch. 5); Tarchions (4, ch. 6–7, 10–11).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Épilogue.
+:::

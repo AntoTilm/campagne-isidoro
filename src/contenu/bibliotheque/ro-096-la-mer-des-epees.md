@@ -105,3 +105,19 @@ Au printemps, Wulfgar part avec sa famille pour le Valbise. En route, les nains 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Sea of Swords* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Valbise, Luskan, Eauprofonde, mer des Épées, Épine dorsale du Monde, Auckney ; Année non donnée dans le roman, d'un été au printemps suivant (vers 1370 CV, hors du roman, à confirmer).
+
+**L'histoire** : Le marteau de guerre Crocs de l'égide, forgé par le nain Bruenor pour son fils adoptif Wulfgar, a été volé puis vendu à une femme pirate. Drizzt Do'Urden et ses amis le découvrent en capturant des brigands au Valbise, et partent à sa recherche. Wulfgar, encore brisé par sa captivité chez un démon, doit décider qui il veut être. Dans le même temps, un mystérieux elfe nommé Le'lorinel a voué sa vie à tuer Drizzt.
+
+**Pour la campagne** : Le lien est faible. L'action se déroule dans le Nord, loin du Lac de Vapeur. Ni liches, ni Velsharoon, ni Netheril, ni Zhentarim, ni Lathandre ne jouent de rôle.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (438, ch. 1–21, 23–30); Wulfgar (367, ch. 1–3, 5–18, 20–21, 23–24, 26–30); Catti-Brie (302, ch. 1–3, 5–8, 10–21, 23–24, 26–30); Bruenor (252, ch. 1–5, 7, 10–12, 14–16, 18–21, 23–24, 26–30); Régis (215, ch. 1–2, 5, 10–11, 14, 16, 18–21, 24, 26–29); Le’lorinel (189, ch. 1, 4, 7–8, 10, 12, 15, 18, 25, 27–30); Deudermont (173, ch. 1, 3–4, 6–10, 12–17, 19–20, 22–24, 26); Morik (134, ch. 6, 8, 10, 14–18, 22–23, 27–30); Sheila Kree (125, ch. 1, 3–8, 10, 12–18, 20–22, 24–29); Bellany (120, ch. 1, 4, 7, 12, 15–16, 18, 22, 25, 27, 29–30); Luskan (112, ch. 1, 3–24, 30); Delly (109, ch. 3, 6, 8–9, 13–14, 16–17, 20, 26, 30); Robillard (105, ch. 3–4, 6, 9–10, 14, 16–17, 20, 23–24, 26–27); Sheila (69, ch. 1, 4, 10, 12, 15–16, 18, 22, 25, 27–28); Eauprofonde (68, ch. 3–10, 12–18, 20, 23); Rogue (68, ch. 6, 8, 10, 14–16, 18, 22, 27–30); Drizzt Do’Urden (67, ch. 1–2, 4–8, 10, 12, 14–15, 17–18, 20, 25, 27–29); Valbise (45, ch. 1–7, 10–11, 13–15, 17, 19, 21, 23–24, 26, 30); Colson (45, ch. 3, 6, 9, 13–14, 16–17, 19–20, 30); Bloog (43, ch. 4, 22, 25, 27–28); Chogurugga (40, ch. 4, 12, 18, 22, 25, 27–29); Dix-Cités (32, ch. 2, 5, 7, 10–11, 14–18, 20–21, 23–24, 26, 30); Guenhwyvar (32, ch. 2, 12–14, 18–19, 21, 24, 27–29); Cassius (31, ch. 2, 5, 11); Mahskevic (28, ch. 1, 4, 7); Delly Curtie (27, ch. 3, 6, 8, 13–14, 16–17, 20); Donbago (27, ch. 19–20); Castelmithral (26, ch. 1, 4–8, 11–14, 17, 20, 26, 30); Bruenor Marteaudeguerre (24, ch. 1–5, 7–8, 11, 14–15, 21, 26–30); Gayselle (21, ch. 7, 13, 15).
+
+**Chapitres** : 1. Prologue · 2. Dos à dos · 3. En conflit · 4. Sons de cloche · 5. La marque · 6. Franchise de l’amour · 7. Les voies du désastre · 8. En compagnie incongrue · 9. Le guerrier, l’âme déchirée · 10. Des chemins qui se croisent presque · 11. Maudit hiver · 12. Chemins divergents · 13. Une statue aux yeux de lavande · 14. L’hiver s’installe · 15. Confirmation · 16. Boire un verre avec un nain mal luné · 17. Un allié inattendu · 18. Du point de vue de Morik · 19. Guidés par la piste et la fumée · 20. Wulfgar choisit · 21. Notification d’expulsion · 22. Des charmes dispensés en vain · 23. Un pas à la fois · 24. Et à présent, voici… · 25. La marque du drow · 26. Renouer le dialogue · 27. Le visage des meneurs · 28. Vengeance aveugle · 29. Non sans perte · 30. Épilogue.
+:::

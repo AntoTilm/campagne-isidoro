@@ -100,3 +100,19 @@ Zalathorn brise alors une petite gemme rouge, premier essai du pacte qui le liai
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Wizardwar* · Elaine Cunningham · cycle : Les conseillers et les rois
+
+**Où et quand** : Halruaa (Halarahh, Marais d'Akhlaur, montagnes de Nath, Collège des Jordaini), cour des Unseelie ; 73e année du règne de Zalathorn en Halruaa (année en CV non donnée dans le roman).
+
+**L'histoire** : Halruaa sort à peine d'une invasion venue de Mulhorand quand un ennemi vieux de deux siècles reparaît : le nécromancien Akhlaur, ramené par l'elfe Kiva. Le roi-devin Zalathorn voit son autorité contestée, sa reine attend d'être jugée pour trahison et les grandes familles glissent vers la guerre civile. Matteo, conseiller sans magie, et son amie Tzigone, prisonnière du royaume des fées noires au début du livre, doivent percer le secret de leurs propres naissances. La solution passe par un artefact caché sous le palais, le Cœur d'Halruaa.
+
+**Pour la campagne** : Le lien tient à Halruaa, à la nécromancie et à l'Ombre. Ni Alcatar, ni Velsharoon, ni les autres ennemis de la campagne n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Matteo (381, ch. 3–6, 8–11, 14–22); Tzigone (283, ch. 3–10, 14–22); Kiva (249, ch. 1, 3–21); Basel (168, ch. 5–11, 13–20); Keturah (167, ch. 4–6, 8–9, 13–14, 17–21); Zalathorn (153, ch. 1–9, 12–15, 17–21); Akhlaur (146, ch. 1–2, 5, 7–9, 11–15, 18, 20–21); Dhamari (116, ch. 4–6, 9, 13–14, 16–20); Andris (111, ch. 5–8, 11, 14–21); Procopio (106, ch. 3, 7, 10, 12–13, 17–21); Halruaa (89, ch. 1–9, 11–16, 18–22); Vishna (48, ch. 15–16, 18, 20–21); Beatrix (46, ch. 3, 5, 9, 13–15, 17–21); Themo (37, ch. 6, 11, 14, 21); Unseelie (28, ch. 4–6, 8–10, 13–14, 16, 18–20); Basel Indoulur (28, ch. 5, 7–11, 13, 15–20); Sinestra (28, ch. 7, 17–19); Noor (27, ch. 1, 8, 14, 19); Procopio Septus (21, ch. 3, 5, 7, 9–10, 12–13, 15, 17–21); Halarahh (19, ch. 3–8, 14, 17–20); Mason (19, ch. 8, 14, 17, 19); Mystra (18, ch. 4, 6, 8, 11, 13–14, 16, 20); Farrah (17, ch. 8, 14, 17–19); Dhamari Exchelsor (15, ch. 4, 6, 8–9, 13, 17–19); Iago (15, ch. 11, 14); Shanair (14, ch. 10–11); Nath (13, ch. 5, 7–11, 14–16); Uriah (12, ch. 7, 17–18); Marais d’Akhlaur (12, ch. 8–9, 11, 14–18, 20); Uriah Belajoon (11, ch. 7, 13, 17–18).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Épilogue.
+:::

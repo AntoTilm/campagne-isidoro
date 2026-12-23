@@ -104,3 +104,19 @@ En chemin, Horaundoon lance contre Florin un serpent ailé chargé de vers. Le V
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Swords of Eveningstar* · Ed Greenwood · cycle : Les chevaliers de Myth Drannor
+
+**Où et quand** : Cormyr (Espar, forêt royale, Soirétoile, Arabel, Suzail), Cornes des Tempêtes, Eauprofonde ; Année de l'Éperon, à partir de la fin de Tarsakh (1348 CV, hors du roman, à confirmer).
+
+**L'histoire** : Le rôdeur Florin Fauconnier et ses amis d'Espar rêvent de devenir aventuriers. Florin sauve le roi du Cormyr d'une embuscade, et la troupe reçoit une charte sous le nom des Épées de Soirétoile. Leur mission dans les Catacombes de Soirétoile les mène au cœur d'intrigues du Zhentarim et de la noblesse. L'histoire se déroule pendant l'Année de l'Éperon.
+
+**Pour la campagne** : Lien moyen : le roman se passe au Cormyr, loin du Lac de Vapeur, et avant la campagne. En revanche, le Zhentarim en est le grand ennemi, et on y trouve une liche, des morts-vivants, Khelben, les Ménestrels, Lathandre et Tymora.
+
+**Noms principaux** (nombre de mentions, chapitres) : Florin (426, ch. 2–21, 23–29); Pennae (262, ch. 11–21, 23–28); Narantha (215, ch. 3–11, 13, 16–20, 23, 26–29); Semoor (166, ch. 3–4, 8, 10–16, 18–20, 23–28); Islif (155, ch. 3–4, 8, 10–16, 18–21, 23–28); Jhessail (143, ch. 2–4, 7–8, 10–16, 18–19, 23–28); Doust (119, ch. 3–4, 7–8, 10–16, 18–21, 23–28); Agannor (116, ch. 11–16, 18–19, 23–26); Cormyr (99, ch. 2–23, 25, 28–29); Horaundoon (97, ch. 6, 8, 10–11, 13–14, 16–17, 20–21, 23–24, 26–28); Vangerdahast (80, ch. 6–19, 21–24, 27); Arabel (67, ch. 6–8, 10–11, 13, 18–29); Bey (67, ch. 11–16, 18–19, 21, 23–26); Couronnedargent (60, ch. 2–7, 9, 11–13, 15–18, 20–23, 29); Soirétoile (56, ch. 10–21, 23–24, 26); Martess (56, ch. 11–16, 18–19, 23–24); Delbossan (46, ch. 2–5, 7–10, 15); Azoun (40, ch. 2–3, 5–7, 9–12, 14–17, 19, 24, 27); Maniol (38, ch. 9, 17–18, 23); Maglor (36, ch. 12–14, 21, 26); Zhentarim (35, ch. 6, 8, 11–14, 17–21, 24–26, 28); Jalassa (33, ch. 9, 15, 18, 20–23); Hezom (32, ch. 2–3, 5–6, 8–10, 15); Lathandre (30, ch. 3–4, 10–14, 16, 18–20, 23–24, 26); Tessaril (30, ch. 10, 12–13, 15–17, 20); Tymora (29, ch. 2–4, 9–12, 14–15, 18–19, 21, 24); Épées de Soirétoile (29, ch. 10–15, 17–19, 22–23, 25–29); Suzail (28, ch. 2–5, 7, 9–11, 13, 21, 26–28); Filfaeril (27, ch. 6, 13, 19, 27–28); Florin Fauconnier (22, ch. 2–4, 6, 9–10, 13, 17, 19–21, 24, 28).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Épilogue.
+:::

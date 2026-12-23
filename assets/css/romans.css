@@ -1,0 +1,13 @@
+/* Romans (bibliotheque.html) : les filtres et ce qu'ils disent de chaque livre (assets/js/romans.js) */
+.romans [hidden] { display: none !important; }
+.romans__filtres { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: .4rem; }
+.romans__nom { grid-column: 1 / -1; }
+@media (max-width: 40rem) { .romans__filtres { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .8rem; } .romans__nom + .catalogue__champ { grid-column: 1 / -1; } }
+.romans__compte { margin: 1rem 0 0; min-height: 1.7rem; color: var(--encre-douce); }
+.romans__compte b { color: var(--encre); }
+.romans__compte button { font: inherit; color: var(--aurore); background: none; border: 0; padding: .4rem 0; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; cursor: pointer; }
+.roman__cite { padding: .45rem .7rem .5rem; border-left: 3px solid var(--or); background: var(--papier-2); border-radius: 0 4px 4px 0; font-size: .97rem; line-height: 1.5; }
+.roman__cite a { white-space: nowrap; font-family: var(--capitales); font-size: .92rem; margin-left: .3rem; }
+.romans__liste > li.est-vise { box-shadow: 0 0 0 3px rgba(200, 150, 58, .5); border-radius: 4px; padding-left: .7rem; padding-right: .7rem; }
+.romans__suite { margin: 1rem 0 0; }
+.romans__lettres { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: .4rem 0 1rem; padding: 0; }

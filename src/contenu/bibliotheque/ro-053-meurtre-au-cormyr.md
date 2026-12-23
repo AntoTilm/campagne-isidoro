@@ -100,3 +100,19 @@ Dans la tombe, le squelette de Fastred s'anime et les poursuit. Un arbre lance-�
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Murder in Cormyr* · Chet Williamson · cycle : La trilogie des mystères
+
+**Où et quand** : Cormyr (Ghars et ses marécages), Sembie ; Eleint, année non donnée dans le roman (avant 1371 CV, hors du roman, à confirmer).
+
+**L'histoire** : Jasper, jeune serviteur aux origines en partie petites-gens, raconte la dernière semaine de son service auprès de Bénélaius, un sorcier de guerre retiré qui a renoncé à la magie. À Ghars, la sécheresse dure, le spectre d'un vieux chef bandit terrorise la route des marais et les notables attendent le conseil de la guilde des marchands du Cormyr. Quand le faux fantôme est retrouvé décapité, le maître et son domestique mènent l'enquête. C'est un roman policier complet en un volume, avec très peu de sorcellerie.
+
+**Pour la campagne** : Le lien est limité mais utile. Rien sur Alcatar, Velsharoon, Lathandre, l'Ombre ou le Lac de Vapeur. En revanche, le complot vient du Trône de Fer, ennemi des Lames de Tymora.
+
+**Noms principaux** (nombre de mentions, chapitres) : Bénélaius (209, ch. 2–5, 7–19, 21–37); Lindavar (149, ch. 5, 8–12, 17–22, 26–27, 30–33, 37); Grodoveth (144, ch. 5–8, 12–16, 18–23, 25–36); Dovo (142, ch. 5–20, 22–31, 33–36); Tobald (126, ch. 2, 5–8, 10–16, 18–20, 22–23, 27–36); Jasper (90, ch. 2–4, 8, 10–20, 22–27, 29–34, 36–37); Flim (74, ch. 10–12, 18–21, 25–30, 32–33); Ghars (68, ch. 1–2, 4–5, 8–16, 18–19, 21–24, 27–28, 30–31, 33–37); Fastred (62, ch. 1, 5, 7–11, 13, 17–18, 20–25, 30–32, 34–37); Kendra (49, ch. 7–8, 11–12, 18, 25–27, 30–31, 33); Rolf (48, ch. 6, 8, 12–13, 15, 18, 23, 26, 29–33); Barthelm (47, ch. 5–6, 8, 14–16, 18–19, 23, 28–33); Jenkus (37, ch. 5, 7–9, 13, 16–18, 20, 23–26, 30, 33–34, 37); Cormyr (31, ch. 1–3, 5, 10, 13–14, 26–31, 33, 35); Mayella (24, ch. 5–6, 8, 13–15, 28–30); Suzail (20, ch. 4–6, 8, 13–14, 19, 21, 28, 30, 32–33, 35); Darvik (18, ch. 18–21, 30); Vangerdahast (17, ch. 4, 26–28, 30, 36); Camber Fosrick (14, ch. 6–7, 10, 12–15, 22–23, 27, 33); Marmwitz (14, ch. 13, 23, 29–31); Barthelm Brockprairie (12, ch. 5, 12, 14, 23, 26–30); Amoncecuiller (12, ch. 18, 23, 28–29); Azoun (11, ch. 1–2, 5–6, 19, 26–27, 29–30); Sembie (11, ch. 1, 30, 34–35); Braum (11, ch. 10–12, 14, 19, 27); Stubbins (10, ch. 5, 9, 18, 33–35, 37); Bortas (10, ch. 14, 16, 18, 23, 30); Khlerat (9, ch. 1, 29–32); Mayella Brockprairie (7, ch. 8, 13, 28–29, 33); Liz (7, ch. 14, 23–24, 30).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Eleint – Jasper · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Chapitre XXIV · 25. Chapitre XXV · 26. Chapitre XXVI · 27. Chapitre XXVII · 28. Chapitre XXVIII · 29. Chapitre XXIX · 30. Chapitre XXX · 31. Chapitre XXXI · 32. Chapitre XXXII · 33. Chapitre XXXIII · 34. Chapitre XXXIV · 35. Chapitre XXXV · 36. Chapitre XXXVI · 37. Chapitre XXXVII.
+:::

@@ -98,3 +98,19 @@ Dehors, l'aube achève la victoire. Aveuglés et incapables de se faire confianc
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Siege of Darkness* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Menzoberranzan, Outreterre, Blingdenpierre, Castelmithral, Calmepierre, Abysses ; Fin du Temps des Troubles puis début de l'hiver suivant (année non donnée dans le roman ; 1358 CV hors du roman, à confirmer).
+
+**L'histoire** : Pendant le Temps des Troubles, la magie se dérègle et les prêtresses drows ne sont plus entendues de Lolth. Quand la crise s'achève, Matrone Baenre, Première Mère Matrone de Menzoberranzan, entraîne sa cité à la conquête de Castelmithral, le royaume nain de Bruenor Marteaudeguerre. Drizzt Do'Urden, l'elfe noir renégat, prépare la défense avec ses amis, des barbares, des cavaliers, des magiciens et des gnomes des profondeurs. Le roman raconte la crise, le siège et la chute de la maîtresse de la cité drow.
+
+**Pour la campagne** : Lien faible : ni liche, ni Velsharoon, ni Lathandre, et l'action se déroule très loin du Lac de Vapeur. L'intérêt est dans le Temps des Troubles et dans les outils de jeu.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (415, ch. 2–10, 13–14, 17–21, 23–30); Catti-Brie (304, ch. 1–4, 6–7, 9–10, 12, 14, 17, 19–23, 28–30); Bruenor (231, ch. 1–4, 6–7, 9–10, 12, 14, 17, 19–30); Baenre (225, ch. 2, 5, 7–12, 15–16, 18, 21–22, 25–30); Castelmithral (173, ch. 1–3, 6–10, 13–14, 16–30); Matrone Baenre (173, ch. 1–2, 5, 7–13, 15–16, 18–19, 21, 24, 26–30); Lolth (164, ch. 1–2, 4–13, 15–16, 21–23, 27–30); Jarlaxle (154, ch. 2–3, 5, 8, 10–12, 16, 18, 26–27, 29–30); Berkthgar (131, ch. 2–4, 6, 17, 19, 22, 24–25, 27, 29–30); Berg’inyon (113, ch. 2, 7, 9–11, 15–16, 18, 21, 25–30); Menzoberranzan (110, ch. 1–3, 5–13, 15–19, 21–22, 24–25, 27–30); Guenhwyvar (101, ch. 3–4, 6–7, 9–10, 14, 17, 21, 23, 27–30); Errtu (89, ch. 1, 12–13, 15, 28–30); Uthegental (87, ch. 2, 8, 15, 18, 21, 24, 26–27); Belwar (81, ch. 3, 6, 13, 18–19, 21, 27, 29–30); Régis (78, ch. 1, 3–4, 6–7, 10, 14, 17, 20–21, 23, 28–30); Drizzt Do’Urden (71, ch. 1–3, 5–6, 8–10, 12–13, 16–19, 21–23, 26–30); Wulfgar (61, ch. 1–4, 6, 9, 12, 17, 22, 28, 30); Alustriel (61, ch. 3, 9–10, 14, 19, 22–25, 27, 29–30); Quenthel (58, ch. 10–11, 18, 21, 26–29); Methil (57, ch. 8–10, 12, 15, 18, 21, 24, 26–30); Maison Baenre (55, ch. 1–2, 5, 7–8, 10–12, 15, 18, 21–22, 25–26, 30); Triel (54, ch. 2, 8, 10–12, 15–16, 18, 21, 27, 30); Harkle (50, ch. 7, 10, 14, 20–21, 24, 30); Gromph (49, ch. 2, 5, 8, 10, 12, 15–16, 18, 30); Calmepierre (48, ch. 2–4, 6, 10, 17, 19, 22, 24–25, 30); Blingdenpierre (48, ch. 3, 8, 13, 18–19, 21, 27, 30); Gaspard (47, ch. 3, 10, 20–21, 23, 26, 30); Firble (45, ch. 3, 18–19, 21, 27, 29–30); Maison Oblodra (45, ch. 8, 10–13, 15–16, 18, 21, 27).
+
+**Chapitres** : 1. Prologue · 2. Diplomatie · 3. La brigade Tord-Boyaux · 4. Jeu · 5. Prémices d’une chute · 6. Catti-Brie relève le défi · 7. Quand la magie devint incontrôlable · 8. La faute de baenre · 9. Manifestations de magie · 10. Conséquences · 11. La troisième Maison · 12. Atouts · 13. Des ennuis qui en valent la peine · 14. Réparations · 15. La colère de Lolth · 16. Avidité · 17. À cœurs ouverts · 18. Blingdenpierre · 19. Rassemblements difficiles · 20. Improvisation · 21. La bataille de la caverne de Tunult · 22. La lumière contre les ténèbres · 23. Îlots de résistance · 24. Furie flamboyante · 25. La vallée du Gardien · 26. Grondement contre grondement · 27. La nuit la plus longue · 28. Divination · 29. Le roi et la Reine · 30. Épilogue.
+:::

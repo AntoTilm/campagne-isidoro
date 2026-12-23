@@ -105,3 +105,19 @@ Une fontaine surgie de la mer y dépose la couronne des Sélénæ. Finellen, vie
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Black Wizards* · Douglas Niles · cycle : Sélénæ
+
+**Où et quand** : Îles Sélénæ (Gwynneth, Alaron, détroit d'Alaron), Ombre-Terre, cité sous-marine de Kressilacc, plan des Géhennes ; Année non donnée dans le roman, un an après la défaite de Kazgoroth (vers 1346 CV, hors du roman, à confirmer).
+
+**L'histoire** : Un an après sa victoire sur la Bête Kazgoroth, le prince Tristan Kendrick voit son père tué sous ses yeux par des assassins. L'enquête le mène à Alaron, où le Haut Roi des Sélénæ n'est plus que la marionnette du sorcier Cyndre et de son conseil des Sept. Pendant ce temps, la druidesse Robyn défend la vallée du Loch Myr contre Hobarth, prêtre de Bhaal, et les morts qu'il relève. L'enjeu est la couronne des îles et la survie du culte de la Terre Mère.
+
+**Pour la campagne** : Le lien est faible. Les Sélénæ sont loin du Lac de Vapeur. Ni Alcatar, ni Velsharoon, ni Lathandre, ni l'Ombre n'apparaissent. Les seuls ponts sont l'armée de morts-vivants, un mage de Thay et des assassins formés au Calimshan.
+
+**Noms principaux** (nombre de mentions, chapitres) : Tristan (331, ch. 2–22); Robyn (224, ch. 2–22); Daryth (182, ch. 2–11, 13–22); Cyndre (97, ch. 1, 3–7, 10–22); Pontswain (84, ch. 3–14, 18–19, 21–22); Alexei (80, ch. 3, 7, 11–12, 16–22); Kryphon (74, ch. 3, 7, 11–13, 15–20); Roarke (74, ch. 5, 10–14, 16–22); Pawldo (68, ch. 8–14, 17–20, 22); Genna (62, ch. 2–15, 22); Corwell (59, ch. 2–11, 13–15, 18–19, 21–22); Newt (54, ch. 2–5, 7–18, 21–22); Bhaal (50, ch. 1–8, 10–12, 14, 16–18, 20–22); Doncastle (43, ch. 12–22); Razfallow (37, ch. 1–3, 7, 9–13, 15, 17, 19); Hobarth (37, ch. 1, 3–4, 6–12, 15–18, 20, 22); Canthus (37, ch. 2, 4–11, 14, 18–19, 22); Finellen (37, ch. 13, 17–19, 21–22); Doric (28, ch. 3, 7, 11–13, 15–20); Sélénæ (27, ch. 1–3, 5–7, 9–10, 13–14, 16–19, 22); Callidyrr (26, ch. 3–5, 7, 10–14, 17–22); Carrathal (26, ch. 3, 5–6, 10, 12, 14–20); Fiona (26, ch. 14, 18–22); Garde Ecarlate (25, ch. 4–6, 10, 13–14, 17–22); Alaron (24, ch. 3–7, 10–11, 13–17, 19, 21); Caer Callidyrr (22, ch. 1, 3–7, 10, 12–16, 18, 20, 22); Kendrick (22, ch. 2–3, 6, 8–11, 13–14, 22); Yazilliclick (22, ch. 11–18, 21–22); Gwynneth (20, ch. 3–7, 11, 13–15, 17–20, 22); Akène (17, ch. 5–8, 12).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI.
+:::

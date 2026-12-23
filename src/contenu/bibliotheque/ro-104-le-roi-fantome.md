@@ -98,3 +98,19 @@ Il reparaît en fantôme voûté qui fait, chaque nuit, le tour des ruines et tr
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Ghost King* · R. A. Salvatore · cycle : Transition
+
+**Où et quand** : montagnes Floconeigeuses, lac Impresk et Carradoon (Erlkazar), Castelmithral, Marches d'Argent, Mirabar, Luskan, plan des Ombres ; 1385 CV, l'Année du Feu Bleu (la Toile s'effondre).
+
+**L'histoire** : En 1385 CV, la magie se détraque partout sur Faerûn et le plan de l'Ombre vient heurter le monde. De ce chaos naît le Roi Fantôme, mélange d'un dragon rouge mort, d'un flagelleur mental désincarné et des restes de l'Éclat de cristal, qui cherche à se venger. Catti-Brie, frappée par la Toile, perd la raison : Drizzt la conduit auprès du prêtre Cadderly, à l'Envol de l'Esprit. Jarlaxle, traqué par la créature, les y rejoint, et la cathédrale devient le champ de la bataille finale.
+
+**Pour la campagne** : Le lien est réel par les thèmes (dracoliche, liches, morts-vivants, Ombre, Toile), mais faible par la géographie : rien ne se passe au Lac de Vapeur, et ni Alcatar, ni Velsharoon, ni le Zhentarim n'interviennent. Les faits sont postérieurs de douze ans à la campagne.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (439, ch. 1–2, 4–10, 13–18, 20–32); Drizzt (400, ch. 3–5, 7, 9–10, 12, 14, 18, 20, 22–24, 26, 28–32); Jarlaxle (357, ch. 2, 5–7, 9–10, 12, 14, 16–18, 20, 22–26, 28–31); Bruenor (300, ch. 3–5, 7, 9–10, 12, 14, 17–18, 20–24, 26, 28–32); Danica (214, ch. 4, 6, 8, 10, 13, 15, 17–18, 20–24, 26, 28–31); Catti-Brie (206, ch. 1, 3–5, 7, 9–10, 12, 14, 17–18, 20, 22–24, 26, 28–32); Athrogate (162, ch. 2, 5, 7, 9–10, 12, 14, 18, 20, 23–24, 26, 29–31); Hanaleisa (140, ch. 4, 6, 9–11, 16, 21, 25, 27, 30–31); Pikel (136, ch. 4, 6, 8–11, 13, 15–18, 21, 25–27, 30–31); Hephaestus (119, ch. 1–2, 5–6, 10–11, 16–19, 22–24, 29); Ivan (117, ch. 4, 8, 11, 13, 15–18, 21, 25–27, 30–31); Temberle (108, ch. 4, 6, 9–11, 16, 21, 25, 27, 29–31); Yharaskrik (95, ch. 1, 6, 8, 11, 16–17, 19, 21–24, 29); Déneïr (71, ch. 1, 4, 8–9, 13, 15, 20, 22, 26, 28–31); Carradoon (71, ch. 4, 6, 8–11, 13, 15–16, 18–20, 22, 25–27, 29–31); Rorick (70, ch. 4, 6, 9–11, 16, 21, 25, 27, 29–31); Régis (67, ch. 4–5, 7, 9–10, 12, 14, 17–18, 31–32); Crenshinibon (59, ch. 1–2, 6, 11, 16–19, 22–23, 29); Castelmithral (47, ch. 3–5, 7, 9–10, 12, 14, 17–18, 20, 24, 26, 28, 31–32); Kimmuriel (44, ch. 2, 5, 23, 25, 27); Gaspard (43, ch. 7, 9–10, 12, 14, 18, 20, 23–24, 26, 29–30); Fetchigrol (38, ch. 4, 6, 11, 16–17, 19); Drizzt Do’Urden (35, ch. 1, 3–5, 7, 9–10, 14, 17–18, 20, 22–24, 26, 28–32); Dalebrentia (33, ch. 8); Mendilus (29, ch. 20); Ivan Larmoire (27, ch. 4, 8, 11, 13, 15–18, 21–22, 25–26); Gaspard Pointepique (27, ch. 7, 9–10, 12, 18, 20, 24, 26, 29–30); Guenhwyvar (25, ch. 5, 7, 24, 26, 28, 30, 32); Wanabrick (25, ch. 8); Luskan (23, ch. 2, 5, 7–10, 17–18, 22–23, 27, 31–32).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29 · 31. Chapitre 30 · 32. Épilogue.
+:::

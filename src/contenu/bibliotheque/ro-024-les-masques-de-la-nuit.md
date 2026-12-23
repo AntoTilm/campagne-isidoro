@@ -99,3 +99,19 @@ Cadderly retrouve Rufo dans un temple d'Ilmater et lui imprime sur le front la m
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Night Masks* · R. A. Salvatore · cycle : La pentalogie du Clerc
+
+**Où et quand** : Carradoon et le lac Impresk, les Monts-Flocons, l'Édifiante Bibliothèque, la forêt de Shilmista, Château-Trinité ; Un automne, quelques semaines après la guerre de Shilmista (année non donnée dans le roman ; 1361 CV hors du roman, à confirmer).
+
+**L'histoire** : Cadderly, jeune prêtre de Dénéir, s'est retiré seul dans une auberge de Carradoon pour étudier un livre sacré et affronter ses doutes. Ses ennemis de Château-Trinité lancent contre lui les Masques de la Nuit, une guilde d'assassins menée sur place par Fantôme, un voleur de corps. Avec la moniale Danica et les frères nains Larmoire, Cadderly doit survivre à la traque tout en apprenant à maîtriser une magie qui le dépasse. L'histoire se déroule à l'automne, entre deux campagnes d'une guerre régionale.
+
+**Pour la campagne** : Le lien est faible. Rien ne touche au Lac de Vapeur, à Alcatar, à Velsharoon, à Lathandre ou à l'Ombre de Netheril. Les « ombres » qui emportent les damnés ne sont pas rattachées à Shar.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (495, ch. 2, 4–26); Danica (274, ch. 3–4, 6, 10–26); Ivan (195, ch. 3–4, 6, 11, 13–26); Pikel (142, ch. 3–4, 6, 11, 13–14, 16–17, 19–26); Vander (103, ch. 5, 9–14, 16, 18, 20, 23–26); Bogo (93, ch. 4–5, 9–10, 12, 14, 16, 18, 20–21); Rufo (79, ch. 6, 10–12, 14–16, 18–21, 23–24, 26); Avery (72, ch. 5–6, 8–12, 14–16, 18, 20–22, 24, 26); Brennan (60, ch. 2, 5, 12–15, 18–20, 22); Carradoon (51, ch. 2, 4–15, 18–20, 23–26); Shilmista (42, ch. 2–4, 6–8, 12–14, 16–17, 19–21, 24, 26); Dénéir (41, ch. 2, 6–10, 12–13, 15, 18–20, 22, 24–26); Pertélope (32, ch. 2, 6, 8, 18–19); Belisarius (31, ch. 8, 10, 12–13, 19); Elbereth (29, ch. 3–4, 6, 13); Sans-Nom (27, ch. 7–8, 12, 19, 22, 26); Aballister (25, ch. 4–5, 12, 14, 21); Dorigène (23, ch. 4–5, 8, 12–14, 19, 21, 25); Fredegar (23, ch. 5–6, 9, 12–13, 15–16, 18, 20); Shayleigh (20, ch. 3–4); Bogo Rath (20, ch. 4–5, 9–10, 12–13, 16, 18, 21, 23, 26); Tintagel (15, ch. 3, 6–8, 13); Kierkan Rufo (14, ch. 6, 9–10, 12, 14, 16, 18, 26); Château-Trinité (13, ch. 4–5, 10, 12, 14, 18, 21, 25); Ghearufu (13, ch. 7, 9–10, 12–14, 18, 23, 25); Druzil (12, ch. 4–5, 9, 12, 19, 25); Ilmater (11, ch. 12, 14–15, 23, 26); Port-Ponant (10, ch. 4–5, 10, 17, 19); Monts-Flocons (9, ch. 2, 4, 10–11, 14, 16, 25–26); Maupoissant (9, ch. 6, 10–12, 14, 16).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV · 26. Épilogue.
+:::

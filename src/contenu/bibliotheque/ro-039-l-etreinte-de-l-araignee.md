@@ -105,3 +105,19 @@ Lloth, à travers sa prêtresse, veut maintenant la mort de Fyodor. Celui-ci qui
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Tangled Webs (Starlight & Shadows, 2)* · Elaine Cunningham · cycle : Ombre-Terre (Liriel Baenre)
+
+**Où et quand** : Port-au-Crâne, Eau Profonde, Ruathym, Luskan, la haute mer.
+
+**L'histoire** : Liriel et Fyodor quittent Port-au-Crâne et prennent la mer avec le pirate nordique Hrolf. Entre Ruathym et Luskan, ils se mêlent aux intrigues des Nordiques, du peuple de la mer et de la Société Kraken, toujours traqués par les fidèles de Lloth.
+
+**Pour la campagne** : Faible ; décor de la Côte des Épées et de ses îles.
+
+**Noms principaux** (nombre de mentions, chapitres) : Liriel (320, ch. 1–27); Fyodor (160, ch. 1, 3–4, 6–8, 11–15, 18–27); Hrolf (137, ch. 1, 3–18, 20–22); Ruathym (79, ch. 1–2, 4–6, 8–16, 18–26); Rethnor (74, ch. 2, 6–11, 14, 18, 20, 22, 24–25); Xzorsh (70, ch. 3–6, 8–9, 14–15, 22, 24, 27); Lloth (51, ch. 1–6, 8–9, 11–13, 15, 17–18, 20–26); Ibn (49, ch. 1, 3–8, 11, 13–14, 16, 18, 20–22); Shakti (43, ch. 2, 5, 9–11, 14, 16, 20, 23); Dagmar (42, ch. 12–14, 16, 18, 21–22, 25); Demoiselle Elfe (39, ch. 1, 3–12, 14–15, 17–18, 20–22); Menzoberranzan (30, ch. 1–6, 9, 11–12, 15–16, 18, 20, 23); Wedigar (30, ch. 12–13, 15, 18–19, 21); Luskan (29, ch. 2, 6, 8–10, 14–16, 20, 22, 24–25); Ruathiens (27, ch. 3–8, 10, 12, 14–15, 18, 20, 22, 24, 26); Caladorn (20, ch. 2, 5, 7, 11, 14, 20, 24); Vestress (20, ch. 5, 9–11, 14, 16, 20, 22–23); Société Kraken (19, ch. 5–6, 9–11, 14, 16, 22); Port-au-Crâne (18, ch. 1, 4, 6, 9, 11–12, 27); Rashemi (16, ch. 4, 6, 12–13, 18–20); Ulf (16, ch. 12–13, 16–18, 21–22); Holgerstead (15, ch. 15, 18, 20–22, 24–25); Eau Profonde (14, ch. 1–2, 5–6, 9, 11, 14, 20, 27); Ascarle (14, ch. 5, 9–11, 16, 22–23); Sittl (14, ch. 6, 9, 14–15, 21–22, 24).
+
+**Chapitres** : 1. Chapitre premier : Port-au-crâne · 2. Chapitre II : La tempête gronde · 3. Chapitre III : La haute mer · 4. Chapitre IV : La vie de pirate · 5. Chapitre V : L’amulette · 6. Chapitre VI : Tempête en mer · 7. Chapitre VII : La danse du demoiselle elfe · 8. Chapitre VIII : Le peuple de la mer · 9. Chapitre IX : D’étranges alliances · 10. Chapitre X : Les roches pourpres · 11. Chapitre XI : Évasion · 12. Chapitre XII : Ruathym · 13. Chapitre XIII : Les changeformes · 14. Chapitre XIV : L’appel des profondeurs · 15. Chapitre XV : L’appel du corbeau · 16. Chapitre XVI : La conspiration du capitaine · 17. Chapitre XVII : L’enfant de yggsdrasil · 18. Chapitre XVIII : Holgerstead · 19. Chapitre XIX : Le prix du pouvoir · 20. Chapitre XX : La tempête approche · 21. Chapitre XXI : Les drows ne rêvent pas · 22. Chapitre XXII : Plus profond · 23. Chapitre XXIII : Le pouvoir des ténèbres · 24. Chapitre XXIV : La bataille de ruathym · 25. Chapitre XXV : Où deux ne font qu’un · 26. Chapitre XXVI : Le chant des bardes · 27. Épilogue.
+:::

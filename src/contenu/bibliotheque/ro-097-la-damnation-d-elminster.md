@@ -100,3 +100,19 @@ Asmodée s'apprête à tuer la magicienne. Sur l'ordre de Mystra, Halaster le fr
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elminster in Hell* · Ed Greenwood · cycle : Elminster
+
+**Où et quand** : Avernus (Neuf Enfers), Valombre, Aglarond, Eauprofonde, Cormyr, Myth Drannor, Montprofond ; 1372 CV (Année de la Magie sauvage), avec des souvenirs allant de 241 à 1371 CV.
+
+**L'histoire** : En 1372 CV, Elminster referme une déchirure entre Faerûn et l'Avernus, le premier des Neuf Enfers, et reste du mauvais côté, presque sans magie. Un démon exilé, Nergal, le capture et pille sa mémoire pour y trouver le feu d'argent de Mystra. Le roman alterne les tortures et une longue série de souvenirs, souvent sans lien entre eux. La Simbule, Mystra et Halaster Sombrecape finissent par s'en mêler.
+
+**Pour la campagne** : Le lien direct est mince : rien sur le Lac de Vapeur, le Shaar, Alcatar, Velsharoon ou les Sombrespoir. L'intérêt est dans l'arrière-plan magique.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (315, ch. 1–12, 14–25); Nergal (135, ch. 1–12, 15–22, 24); Mystra (130, ch. 1–10, 14–18, 20–25); Mirt (128, ch. 7–8, 10–11, 15, 17); Simbule (116, ch. 3–5, 7, 12, 16–25); Laeral (91, ch. 1, 3–5, 10–11, 17–18); Vangerdahast (66, ch. 5–6, 14–15, 19, 25); Asper (60, ch. 8, 10–11, 19); Avernus (50, ch. 2–3, 5–7, 11, 14–15, 17–22, 24–25); Oragie (46, ch. 4–5, 11–12, 16, 19); Tarth (45, ch. 16); Eauprofonde (40, ch. 3–5, 7–8, 10–11, 14–15, 17, 19, 21, 23, 25); Khelben (38, ch. 3–5, 7, 10–11, 25); Alustriel (35, ch. 4, 12–13); Piergeiron (31, ch. 7–8, 10–11); Aglarond (29, ch. 4–5, 7, 12, 16–18, 20, 23, 25); Valombre (26, ch. 2, 4, 6, 11, 15–16, 19, 21); Cormyr (26, ch. 4–6, 15, 19, 23, 25); Tamaeril (26, ch. 8, 10–11); Thay (23, ch. 1, 4, 7, 12, 14, 16–17, 23–25); Illistyl (23, ch. 4); Irlar (22, ch. 13); Faerûn (21, ch. 2–7, 10, 14–16, 21, 23–24); Aleena (20, ch. 10–11); Asmodée (19, ch. 3, 14, 18–20, 22, 24); Sardyl (19, ch. 6); Srinshee (18, ch. 1, 9, 21–23, 25); Blaskyn (17, ch. 17–18); Jhessail (16, ch. 4); d’Eauprofonde (16, ch. 8, 10–11).
+
+**Chapitres** : 1. Ches 1356 (CV), Année du Ver · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24.
+:::

@@ -102,3 +102,19 @@ La ville est sauvée mais affaiblie, et sa faiblesse n'est plus un secret. Triel
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Dissolution (War of the Spider Queen, 1)* · Richard Lee Byers · cycle : La guerre de la Reine Araignée
+
+**Où et quand** : Menzoberranzan.
+
+**L'histoire** : Lloth ne répond plus à ses prêtresses. À Menzoberranzan, la révolte gronde et les maisons s'affrontent. Le mage Pharaun Mizzrym et le maître d'armes Ryld Argith enquêtent, puis partent avec Quenthel Baenre vers Ched Nasad.
+
+**Pour la campagne** : Faible à moyen ; ce qui arrive quand un clergé perd ses sorts.
+
+**Noms principaux** (nombre de mentions, chapitres) : Pharaun (363, ch. 2, 4–9, 11–15, 18–26); Ryld (261, ch. 2, 5–9, 11–15, 18–19, 21–23, 25–26); Quenthel (202, ch. 2–3, 5–8, 10, 12–17, 23–26); Menzoberranzan (117, ch. 2–7, 9–12, 14–20, 22–26); Greyanna (97, ch. 4–5, 8–9, 11–15, 18, 20, 24, 26); Gromph (89, ch. 2, 4–9, 14, 17, 20, 23–26); Triel (84, ch. 2–3, 5–7, 9–10, 12, 16–17, 19, 24–26); Faeryl (84, ch. 6–7, 10, 16, 19, 25–26); Lolth (82, ch. 2–3, 5–20, 22, 24–26); Sorcere (61, ch. 2, 4–9, 11, 13–15, 17–18, 20–26); Houndaer (58, ch. 18–23, 25); Syrzan (55, ch. 18–25); Baenre (52, ch. 2–3, 5, 7–10, 12–20, 23–26); Drisinil (48, ch. 3, 10, 14–15); Melee-Magthere (43, ch. 2, 5–7, 9, 11–15, 17–18, 21–23, 25–26); Tier Breche (37, ch. 2–7, 9–12, 14, 16, 18, 23–24); Ched Nasad (37, ch. 7, 10, 16, 19, 25–26); Mizzrym (34, ch. 2–4, 8–9, 11, 13, 15, 18, 22–26); Umrae (34, ch. 5, 10, 16); Tsabrak (33, ch. 18–21, 23); Braeryn (32, ch. 2, 5, 7, 11–14, 18, 24); Maison Mizzrym (30, ch. 2, 4–5, 9, 13–14, 20, 24–26); Sabal (29, ch. 4–5, 9, 20, 25–26); Smylla (23, ch. 11, 14); Matrone Baenre (22, ch. 2–3, 6–7, 9–11, 16, 19, 24, 26).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Prologue · 28. Chapitre premier · 29. Chapitre 2 · 30. Chapitre 3 · 31. Chapitre 4 · 32. Chapitre 5 · 33. Chapitre 6 · 34. Chapitre 7 · 35. Chapitre 8 · 36. Chapitre 9 · 37. Chapitre 10 · 38. Chapitre 11 · 39. Chapitre 12 · 40. Chapitre 13 · 41. Chapitre 14 · 42. Chapitre 15 · 43. Chapitre 16 · 44. Chapitre 17 · 45. Chapitre 18 · 46. Chapitre 19 · 47. Chapitre 20 · 48. Chapitre 21 · 49. Chapitre 22 · 50. Chapitre 23 · 51. Chapitre 24 · 52. Chapitre 25.
+:::

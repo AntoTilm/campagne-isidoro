@@ -98,3 +98,19 @@ Au printemps, un jeune messager Ménestrel la retrouve. Oragie Maindargent sugg�
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Soldiers of Ice (The Harpers)* · David Cook · cycle : Les Ménestrels
+
+**Où et quand** : Le Grand Glacier, Damara, Vaasa.
+
+**L'histoire** : Martine, rôdeuse ménestrelle de Sembie, part vers le Grand Glacier sur la piste d'une menace venue du froid. Elle y traite avec les tribus des glaces (les Fourrures Brûlées) et des alliés incertains comme Vil et Jazrac.
+
+**Pour la campagne** : Faible ; décor nordique et glaciaire.
+
+**Noms principaux** (nombre de mentions, chapitres) : Martine (491, ch. 2–21); Vil (227, ch. 2–4, 10–16, 18–21); Jouka (129, ch. 3, 10–14, 16, 18–21); Jazrac (126, ch. 2–10, 12–21); Vreesar (94, ch. 5, 7–9, 11–20); Krocte (93, ch. 7–11, 13–16, 18–21); Vanis (78, ch. 2–3, 8–21); Sumalo (36, ch. 3, 11–14, 16, 18, 21); Hakk (34, ch. 6–9, 11–12, 14); Faiseur de Mondes (27, ch. 6–11); Fourrures Brûlées (25, ch. 6–9, 11–12, 14–17, 19–21); Vilheim (18, ch. 2–4, 12, 16, 18); Torm (17, ch. 3–4, 10–12, 16, 18–21); Grand Glacier (13, ch. 2–3, 6–8); Astriphie (13, ch. 2–4, 12, 21); Ojakangas (13, ch. 10–11, 17, 19, 21); Turi (12, ch. 10–15); Jhaele (11, ch. 2, 7, 10, 12, 19); Oreille de Loup (9, ch. 1); Tymora (9, ch. 2, 4, 6, 8–9, 12, 16, 20); Samek (9, ch. 2–3, 9–10, 21); Valombre (8, ch. 2, 7, 10, 14, 17); Martine de Sembie (7, ch. 2–4, 7, 9, 12); Gorellik (7, ch. 6–7, 9, 20); Damara (5, ch. 2, 21).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Épilogue.
+:::

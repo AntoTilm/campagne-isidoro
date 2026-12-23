@@ -98,3 +98,19 @@ Au dénouement, l'épée volante transperce Ruldroun, dont la mort déclenche un
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Sword Never Sleeps* · Ed Greenwood · cycle : Les chevaliers de Myth Drannor
+
+**Où et quand** : Cormyr, route de la Mer de Lune, les Vaux ; Année non donnée dans le roman (vers le milieu des années 1340 CV, hors du roman, à confirmer).
+
+**L'histoire** : Les chevaliers de Myth Drannor, jeunes aventuriers venus du bourg d'Espar, doivent quitter le Cormyr. Ils emportent le Pendentif d'Ashaba, qui donne le droit de régner sur Valombre, et cela attire toutes les convoitises. Entre embuscades, intrigues de cour et complots zhents, ils sont jetés dans un palais oublié rempli de liches démentes. Pendant ce temps, une épée volante habitée par un spectre sème la mort.
+
+**Pour la campagne** : Lien moyen : le Cormyr et les Vaux sont loin du Lac de Vapeur, mais les liches, le Zhentarim, Lathandre et Tymora touchent directement la campagne.
+
+**Noms principaux** (nombre de mentions, chapitres) : Vangerdahast (263, ch. 1–25); Florin (211, ch. 1–2, 4–8, 10–26); Semoor (188, ch. 1–2, 4–8, 10–17, 19, 21–26); Pennae (186, ch. 1–2, 4–8, 10–17, 19, 21–26); Cormyr (176, ch. 1–26); Doust (137, ch. 1–2, 4–8, 10–17, 19–23, 25–26); Islif (133, ch. 1–2, 5–8, 10–19, 21–23, 25–26); Alusair (123, ch. 2, 4, 8–9, 11–13, 15–20, 24–25); Jhessail (117, ch. 1–2, 4–8, 10–17, 19, 21, 23, 25–26); Laspeera (103, ch. 2, 4–5, 9–12, 15–18, 20–25); Hurelame (72, ch. 2–3, 10, 14, 16–17, 19–24); Vanger (69, ch. 2, 4–5, 9, 12, 14–17, 19–25); Myth Drannor (50, ch. 1, 3–8, 10–14, 16–26); Tsantress (47, ch. 9–11, 14, 16–18, 21, 24–25); Valombre (42, ch. 1, 3–6, 13–14, 17–23, 25–26); Tymora (42, ch. 3–8, 10–12, 14, 16, 18, 20–23, 25); Deltalon (40, ch. 2, 10, 12, 14–17, 21–23); Yellandre (35, ch. 2–3, 5, 7–8, 11, 16, 19–21); Brorn (35, ch. 3–4, 7–8, 11–12, 16, 19, 21, 23, 25); Manshoon (34, ch. 3, 5, 9–10, 12–15, 17–19); Elminster (34, ch. 6, 17–18, 26); Tanalasta (34, ch. 9, 19–20, 22); Horaundoon (33, ch. 5–6, 10–11, 13, 17, 19); Torm (31, ch. 1, 4, 6, 11, 18); Suzail (31, ch. 2–3, 5, 9–16, 18, 24–25); Obarskyr (31, ch. 2–4, 9–13, 16, 19–20, 24–25); Lorbryn Deltalon (30, ch. 2, 11–12, 14–18, 20–24); Ruldroun (30, ch. 19–25); Rhallogant (27, ch. 2–3, 16–17); Zhentarim (27, ch. 3, 5–6, 9–10, 13, 17–19, 21–23).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Épilogue.
+:::

@@ -101,3 +101,19 @@ Le clan s'enferme dans sa forteresse. Obould tient désormais le pays, de l'Épi
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Lone Drow* · R. A. Salvatore · cycle : Les lames du chasseur
+
+**Où et quand** : Marches d'Argent, Castelmithral, vallée du Gardien, rivière Surbrin, Épine dorsale du Monde, landes aux Trolls ; année non donnée dans le roman, quelques semaines après la chute de Haut-Fond (1370 CV hors du roman, à confirmer).
+
+**L'histoire** : La ville de Haut-Fond est tombée et le roi nain Bruenor Marteaudeguerre gît dans le coma. Drizzt Do'Urden, persuadé d'avoir perdu tous ses amis, se réfugie dans la rage et traque les orques dans la montagne. Pendant ce temps, le clan de Bruenor affronte Obould des Flèches, roi orque soudain devenu l'élu de son dieu. L'enjeu est la survie de Castelmithral et, au-delà, celle de tout le Nord.
+
+**Pour la campagne** : Le lien est faible. L'action se déroule très loin du Lac de Vapeur, sans liche, sans Lathandre ni Amaunator, sans Ombre et sans aucun des ennemis de la campagne.
+
+**Noms principaux** (nombre de mentions, chapitres) : Obould (392, ch. 1–5, 7, 10–11, 13–14, 19, 21, 23, 25, 27–32); Drizzt (380, ch. 2–12, 14–15, 17, 19, 21, 23–27, 29–30, 32); Nanfoodle (252, ch. 6, 8, 18, 20, 22, 24, 26, 28–31); Castelmithral (247, ch. 1, 3–15, 17–32); Catti-Brie (242, ch. 1–6, 8–10, 12–13, 15–17, 20–26, 28, 30–32); Bruenor (232, ch. 1–13, 17–21, 23, 26–32); Régis (227, ch. 1–3, 5–6, 8, 10, 12, 15, 17–18, 20–27, 31–32); Innovindil (174, ch. 7, 9, 15, 17, 19, 21, 23, 25, 27, 29–30, 32); Banak (172, ch. 3–6, 8–9, 12–14, 16–18, 20, 22, 24, 26, 28–32); Torgar (155, ch. 3, 5–6, 8, 13, 16–18, 20, 22, 24, 26, 30); Wulfgar (152, ch. 1–6, 8–10, 12–13, 15–17, 20–23, 26, 28, 30–32); Shoudra (140, ch. 6, 8, 18, 20, 22, 24, 28, 30–31); Tarathiel (139, ch. 7, 9, 15, 19, 21, 23, 25, 30, 32); Gerti (116, ch. 4, 7, 10–11, 13–14, 19, 23, 27, 30–31); Kaer’lic (108, ch. 4, 10–11, 14, 19, 25); Urlgen (106, ch. 1, 4, 9, 11, 13–14, 19, 23, 27–31); Ad’non (104, ch. 4, 7, 11, 14–15, 17, 19, 25); Donnia (103, ch. 2, 4, 11, 14–15, 17, 19, 23, 25, 30); Drizzt Do’Urden (93, ch. 1–2, 4–12, 14–15, 17, 19, 21, 23, 25, 30, 32); Mirabar (90, ch. 1, 3, 5–6, 8, 13–14, 18, 20, 22, 24, 30, 32); Tos’un (84, ch. 4, 10–11, 14, 19, 25); Arganth (83, ch. 5, 7, 10–11, 19, 21, 23, 25, 27, 31); Pikel (80, ch. 3, 6, 8, 13, 16–17, 20, 22, 24, 26, 28, 30–31); Ivan (76, ch. 3, 6, 13, 16, 20, 22, 24, 26, 28, 30); Tred (64, ch. 3, 8, 13, 22, 24, 26, 28, 30, 32); Gruumsh (61, ch. 1–2, 4–5, 7, 10–11, 19, 21, 23, 25, 27, 31); Marteaudeguerre (53, ch. 3–6, 8, 10–11, 13–15, 18–20, 22, 24–26, 28, 30–32); Ellifain (52, ch. 1–2, 7–10, 15, 17, 19, 21); Haut-Fond (51, ch. 1, 3–15, 23, 27, 31–32); Nikwillig (49, ch. 3, 8, 26, 28, 31).
+
+**Chapitres** : 1. Prologue · 2. Entretenir la colère · 3. Du cran et des tripes · 4. Des os et des pierres · 5. Processus de sélection · 6. Le vaste monde · 7. Tête brûlée · 8. Par-delà les frontières du temps · 9. Faux-semblants · 10. Sous l’œil de Gruumsh · 11. Quand l’élève franchit le pas · 12. Libération · 13. Subterfuge · 14. Redéfinir la frontière · 15. Parasites elfes · 16. Désavantage tactique · 17. Sous l’emprise du Chasseur · 18. Intendance et espionnage · 19. Au nom de l’amitié · 20. Retarder l’inévitable · 21. Deux heaumes · 22. L’appel des heures sombres · 23. Elfe qui s’ignore, géante qui s’inquiète · 24. Contre toute attente · 25. Quand s’éteignent les vivats · 26. Fichu gnome · 27. En toute conscience · 28. Le dragon de Nanfoodle · 29. Ondes de choc · 30. La geste de Bruenor · 31. Dans un océan de cadavres · 32. Épilogue.
+:::

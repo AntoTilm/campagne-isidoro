@@ -86,3 +86,19 @@ Les survivants atteignent Eldrinpar et se font passer pour l'escorte d'une carav
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*An Opportunity for Profit* · Dave Gross · cycle : Double diamant
+
+**Où et quand** : Plein Est, Doegan, côte de la Grande Mer, Eldrinpar ; année non donnée dans le roman (vers 1369 CV, hors du roman, à confirmer).
+
+**L'histoire** : La bande des Squales, des pirates sans capitaine, s'est mise au service d'un petit homme secret et redoutable nommé Belmer. Le contrat est simple et sinistre : enlever une femme, puis la tuer. Leur navire pourri par magie coule au large du Doegan. Il leur faut traverser de nuit une jungle infestée de démons, où leur cohésion compte plus que leur prime.
+
+**Pour la campagne** : Le lien est faible : ni liche, ni dieu central de la campagne, et une région très lointaine.
+
+**Noms principaux** (nombre de mentions, chapitres) : Sharessa (270, ch. 1–8); Belmer (247, ch. 1–8); Brindra (110, ch. 1–8); Bagouze (66, ch. 1–8); Ingrar (60, ch. 1–8); Turbalt (53, ch. 1–5, 7–8); Belgin (51, ch. 1–8); Doegan (16, ch. 2–4, 8); Kurthe (15, ch. 1–2, 4, 6, 8); Eldrinpar (13, ch. 2, 4, 8); Barberousse (8, ch. 1–2, 8); Doigts-Noirs (7, ch. 2, 6, 8).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII.
+:::

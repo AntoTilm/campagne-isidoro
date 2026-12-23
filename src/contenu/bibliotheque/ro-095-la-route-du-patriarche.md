@@ -105,3 +105,19 @@ Calihye, déchirée à l'idée de perdre Entreri, tente de le poignarder au lit.
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Road of the Patriarch* · R. A. Salvatore · cycle : Mercenaires
+
+**Où et quand** : Damarie, Vaasie, Héliogabale, désert de Calimshan, Memnon ; Année non donnée dans le roman ; vers 1371 CV (hors du roman, à confirmer).
+
+**L'histoire** : L'assassin Artémis Entreri et le mercenaire drow Jarlaxle viennent d'être fêtés comme des héros dans les Terres héliotropes (Bloodstone Lands). Jarlaxle vise plus haut : il proclame son propre royaume en Vaasie, sous le nez du roi paladin Gareth Tueurdedragons. L'aventure finit par un bannissement et conduit les deux compagnons jusqu'à Memnon, la ville natale d'Entreri. Le roman est à la fois une intrigue politique et le bilan d'une vie.
+
+**Pour la campagne** : Le lien est faible. Aucun lieu, héros ou ennemi de la campagne n'apparaît. La Vaasie est loin, et Memnon, au sud-ouest de la région, reste à l'écart de la rive nord du lac de Vapeur.
+
+**Noms principaux** (nombre de mentions, chapitres) : Jarlaxle (844, ch. 1, 3–18, 20–26); Entreri (832, ch. 1–11, 13–18, 20–26); Gareth (385, ch. 3–7, 9–18, 20–21); Athrogate (243, ch. 2–5, 7, 9–10, 12, 17–18, 21–26); Kane (235, ch. 3, 7, 9–10, 12–18, 20); Kimmuriel (167, ch. 6, 10–12, 14–18, 20–22, 24–25); Knellict (145, ch. 3, 5–14, 17–18, 21, 23); Ilnezhara (124, ch. 4–7, 9, 15, 17–18, 21–22); Olwen (121, ch. 3, 7, 13–17); Artémis Entreri (119, ch. 1–15, 17–18, 20–26); Calihye (114, ch. 1–6, 10–11, 13–14, 17–18, 20–21, 25); Emelyn (109, ch. 3–4, 13–18); Tazmikella (102, ch. 4–7, 9, 15, 17–18, 21–22); Wingham (90, ch. 3–4, 11–12, 14–15, 17); Christine (84, ch. 3–4, 7, 17–18, 20); Palischuk (83, ch. 2–6, 9–17, 20); Riordan (79, ch. 3–4, 13–15, 17); Vaasie (76, ch. 2–7, 9–10, 12–14, 16–18, 20–21); Dugald (68, ch. 3–4, 12–18); Zhengyi (66, ch. 3–7, 9–11, 13–14, 17, 20); Artémis (58, ch. 1, 4, 8–9, 11–18, 21–22, 24–26); Damarie (58, ch. 3–4, 6–7, 9–14, 16–18, 20–21); Bregan (55, ch. 3, 6, 11, 14–18, 20–21, 25); Arrayan (55, ch. 3–5, 11–15, 17); Belrigger (51, ch. 1, 24); Gositek (51, ch. 19, 23, 25–26); Héliogabale (49, ch. 3–13, 17–18); Célédon (48, ch. 3, 7, 12–15, 17); Bénéghast (47, ch. 5–7); Olgerkhan (42, ch. 3–5, 11–12, 14–15, 17).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Épilogue.
+:::

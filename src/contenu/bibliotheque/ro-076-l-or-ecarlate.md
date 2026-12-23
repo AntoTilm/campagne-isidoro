@@ -103,3 +103,19 @@ Le 10 kythorn, elle se réveille guérie par Szass Tam lui-même. Le liche a aus
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Crimson Gold* · Voronica Whitney-Robinson · cycle : La séquence des forbans
+
+**Où et quand** : Thay (Pyrados, Eltabbar, Thaymont, la Citadelle), Monts du Lever du Soleil ; 1373 CV (prologue le 3 ches ; récit principal du 15 mirtul au 10 kythorn).
+
+**L'histoire** : Thazienne « Tazi » Uskevren, fille d'une grande famille de Selgaunt et voleuse par goût, est venue au Thay chercher de l'or écarlate. Piégée par la Sorcière Rouge Naglatha, elle devient esclave et doit voler des pages au grimoire de Szass Tam, avec l'aide du nain gris Justikar. Le vol libère un seigneur démon enfermé depuis des siècles et jette le Thaymont dans la guerre et les éruptions. Tout se passe en 1373 CV, l'année même de la campagne.
+
+**Pour la campagne** : Lien fort pour le volet thayen : Szass Tam, l'un des ennemis de la campagne, est au centre de l'histoire, la même année. Rien en revanche sur Alcatar, les phylactères, Velsharoon, Lathandre, Amaunator ou le Lac de Vapeur.
+
+**Noms principaux** (nombre de mentions, chapitres) : Tazi (757, ch. 2, 4–14); Naglatha (271, ch. 3–4, 6–14); Justikar (140, ch. 7–14); Szass Tam (124, ch. 1–3, 7–14); Héraclos (61, ch. 3–12); Adnama (45, ch. 1, 9, 11, 14); Thay (43, ch. 1, 3–14); Milos (42, ch. 3–4, 6–12); Pyras (38, ch. 8, 10–11); Eltab (28, ch. 3, 11–14); Thaymont (20, ch. 3, 7–14); Lauzoril (16, ch. 10–13); Ythazz Buvaar (15, ch. 3); Nevron (15, ch. 10, 12–13); Selgaunt (14, ch. 2–4, 6, 8, 10–11, 14); Azhir Kren (13, ch. 3, 11–13); Thazienne (12, ch. 2, 7, 11–14); Karst (11, ch. 7, 9, 13); Pyrados (10, ch. 3–5, 9, 13); Thazienne Uskevren (9, ch. 2, 5–6, 9–10, 12, 14); Aznar Thrul (9, ch. 10–13); Pyras Autorian (8, ch. 8–12, 14); Faerûn (7, ch. 2–3, 7, 9, 11, 14); Eltabbar (7, ch. 2–3, 9, 11–12); Steorf (7, ch. 4, 10, 13); Dmitra (6, ch. 12); Rashemen (5, ch. 3, 11–12); Laeril (5, ch. 4–6); Azhir (5, ch. 10, 12); Sembie (4, ch. 2–3, 14).
+
+**Chapitres** : 1. ches, 1373 DR · 2. mirtul, 1373 DR · 3. mirtul, 1373 DR · 4. Chapitre III · 5. Chapitre IV · 6. mirtul, 1373 DR · 7. et 23 mirtul, 1373 DR · 8. Chapitre VII · 9. kythom, 1373 DR · 10. kythom, 1373 DR · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. kythom 1373 DR.
+:::

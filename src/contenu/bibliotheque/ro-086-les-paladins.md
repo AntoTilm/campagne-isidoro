@@ -89,3 +89,19 @@ Au moment de passer, Aleena annonce qu'elle reste. Elle charge Noph, désormais 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Paladins* · James M. Ward & David Wise · cycle : Double diamant
+
+**Où et quand** : Eauprofonde, Port-au-Crâne, Montprofont, Abysses ; Peu après les noces d'eleint racontées au tome I (année en CV non donnée dans le roman).
+
+**L'histoire** : La fiancée de Piergeiron a été enlevée, et le seigneur d'Eauprofonde sombre dans un sommeil dont rien ne le tire. Khelben envoie les paladins de Tyr Miltiades et Kern, leurs compagnons, la magicienne Aleena et le jeune Noph chercher Eidola dans le Plein Est. Le seul chemin connu passe sous la montagne. Au même moment, un balor des Abysses lance ses serviteurs vers la même contrée.
+
+**Pour la campagne** : Le lien est faible : ni le Lac de Vapeur ni les dieux ou ennemis de la campagne n'apparaissent.
+
+**Noms principaux** (nombre de mentions, chapitres) : Noph (104, ch. 3–7); Miltiades (92, ch. 1–7); Aleena (88, ch. 1–7); Kern (82, ch. 1–7); Tyr (61, ch. 1–8); Khelben (55, ch. 1–3, 6–7); Harloon (51, ch. 3–5); Shaakat (48, ch. 2–8); Trandon (45, ch. 3–7); Rejik (41, ch. 2–8); Jacob (36, ch. 3–7); Able (33, ch. 3–6); Eidola (24, ch. 1–3, 5–7); Montprofont (20, ch. 2–8); Port-au-Crâne (16, ch. 3–4, 8); Raachaak (15, ch. 2, 4–5, 8); Peirgeiron (12, ch. 1–3, 6); Kastonoph Nesher (9, ch. 3, 5–7); Rulathon (7, ch. 1); Phlan (7, ch. 1–3); Paladinstar (7, ch. 2–4, 6); Blackstaff (5, ch. 1–2); Aleena Paladinstar (5, ch. 1–3); Evaine (5, ch. 2–3); Halaster (4, ch. 2, 4, 7); Morbaat (4, ch. 2, 4); Sargauth (4, ch. 4–5).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Épilogue.
+:::

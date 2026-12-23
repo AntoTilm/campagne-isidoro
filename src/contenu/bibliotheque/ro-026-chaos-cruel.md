@@ -93,3 +93,19 @@ Cadderly comprend enfin que Danica n'était pas morte : elle avait suspendu ses 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Chaos Curse* · R. A. Salvatore · cycle : La pentalogie du Clerc
+
+**Où et quand** : Monts-Flocons, Édifiante Bibliothèque, Carradoon, Plaines Étincelantes, forêt de Shilmista ; Un hiver finissant et le printemps suivant, puis un épilogue à l'été suivant ; année non donnée dans le roman (vers 1361 CV, hors du roman, à confirmer).
+
+**L'histoire** : Après la chute de Château-Trinité, le jeune prêtre Cadderly s'apprête à rentrer à l'Édifiante Bibliothèque, temple commun de Dénéir et d'Oghma. Son ancien condisciple Kierkan Rufo l'y précède, boit un élixir maudit et devient un vampire d'une puissance anormale. La maison des savoirs tombe en quelques jours, prêtre après prêtre. C'est le dernier tome de la série : Cadderly y détruit son ancien foyer et commence à bâtir une cathédrale au prix de sa propre vie.
+
+**Pour la campagne** : Lien moyen : aucun lieu ni ennemi de la campagne n'apparaît, et ni Lathandre, ni Velsharoon, ni Alcatar ne sont cités. En revanche, le livre est une histoire complète de morts-vivants vue par un prêtre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cadderly (448, ch. 1–23); Rufo (311, ch. 2–5, 7–22); Danica (273, ch. 3, 6, 9–23); Ivan (182, ch. 3–4, 6, 11, 13–23); Thobicus (144, ch. 1, 3–10, 12, 14–15, 17–19); Pikel (142, ch. 3–4, 6, 11, 13–23); Shayleigh (115, ch. 3, 6, 9–11, 13, 15, 17–20, 22–23); Dorigène (94, ch. 2–3, 6, 9–14, 17–20, 22); Dénéir (87, ch. 1–5, 7–10, 12–17, 19–23); Druzil (84, ch. 2, 4–5, 8–9, 13–14, 16, 20–22); Histra (67, ch. 10–14, 16); Kierkan Rufo (50, ch. 2–5, 7–17, 19–22); Banner (37, ch. 8, 10, 12, 14); Belago (30, ch. 1, 18–20, 22–23); Percival (26, ch. 2, 10–13, 15, 17–19); Carradoon (25, ch. 1–4, 6, 8–10, 12, 18–19, 22–23); Bron Turman (24, ch. 1, 3, 5, 7–10); Rumpol (21, ch. 5, 8); Château-Trinité (20, ch. 1–7, 11, 13, 15, 17, 22); Chanteclair (19, ch. 8–10, 13–14, 22–23); Oghma (18, ch. 1–2, 4–5, 8–10, 14, 22); Shilmista (18, ch. 2–3, 6, 9–10, 17, 23); Scaladi (17, ch. 10); Aballister (16, ch. 2–4, 11, 13, 17, 20, 22); Baccio (15, ch. 1, 16, 19–20); Curt (14, ch. 4); Tuanta Quiro Miancay (13, ch. 2, 4–5, 8–9, 14, 22); Pertélope (11, ch. 1, 3–5, 9, 14–16, 20); Ordre de Dénéir (11, ch. 2–5, 7, 10, 14–15); Fester Rumpol (11, ch. 5, 8, 12).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Épilogue.
+:::

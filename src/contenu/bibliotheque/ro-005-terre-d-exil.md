@@ -97,3 +97,19 @@ L'échec condamne la Matrone. Briza la tue à coups de fouet pour prendre sa pla
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Exile* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Outreterre, Menzoberranzan, Blingdenpierre, cité illithide, surface (une chaîne de montagnes) ; Année non donnée dans le roman ; dix ans après le départ de Drizzt de Menzoberranzan (vers 1338-1340 CV, hors du roman, à confirmer).
+
+**L'histoire** : Dix ans après avoir fui sa cité, le drow Drizzt Do'Urden survit seul dans l'Outreterre avec sa panthère magique, Guenhwyvar, et perd peu à peu son identité. Il cherche refuge chez ses ennemis héréditaires, les gnomes des profondeurs, et y retrouve Belwar Dissengulp, à qui il avait sauvé la vie. Sa mère, la Matrone Malice, doit le tuer pour regagner la faveur de la déesse Lolth : elle obtient pour cela une créature mort-vivante, qui n'est autre que Zaknafein, le père et maître d'armes de Drizzt.
+
+**Pour la campagne** : Le lien est faible. Tout se passe sous terre, loin du Lac de Vapeur, et le livre ne parle ni de Lathandre, ni de Velsharoon, ni de liches, ni de l'Ombre.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (684, ch. 2–27); Belwar (397, ch. 7–9, 11–23, 25, 27); Zaknafein (134, ch. 2, 4, 6–11, 13–14, 16, 18–27); Dinin (122, ch. 2–7, 18, 24, 26); Caqueteur (122, ch. 15–17, 19–23, 25, 27); Briza (121, ch. 2, 4–7, 16, 22, 25–26); Guenhwyvar (107, ch. 1, 3–5, 7–9, 11–17, 19–20, 25, 27); Outreterre (104, ch. 1–18, 22–23, 27); Menzoberranzan (90, ch. 1–16, 18, 21–27); Maison Do’Urden (77, ch. 2, 4, 6–8, 11–12, 16, 18, 22, 24, 26); Jarlaxle (74, ch. 2, 6, 12, 16, 18, 24, 26); Lolth (71, ch. 2, 4, 6–8, 12, 16, 18, 22, 24–26); Blingdenpierre (66, ch. 5, 7–16, 27); Matrone Baenre (59, ch. 2, 6, 16, 18, 22, 24, 26); Drizzt Do’Urden (46, ch. 1, 3, 5–17, 20, 22–24); Zin-carla (43, ch. 6–7, 14, 16, 18, 21–22, 24–26); Rizzen (36, ch. 2, 6–7); Maison Hun’ett (35, ch. 2, 4, 6, 8, 24); Nafay (25, ch. 2, 4, 6); Do’Urden (24, ch. 2, 4, 6–7, 18, 24, 26); Vierna (23, ch. 2, 6–7, 22, 25–26); Maya (23, ch. 2, 4, 6, 22, 25–26); Belwar Dissengulp (23, ch. 7–12, 15, 17, 21); Seldig (22, ch. 9, 11); Bregan (20, ch. 2, 6, 12, 24, 26); Schnicktick (18, ch. 8–13, 27); Shi’nayne (17, ch. 4, 6); Firble (17, ch. 10, 12); Brickers (16, ch. 11–12); Maison Baenre (14, ch. 2, 24, 26).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26.
+:::

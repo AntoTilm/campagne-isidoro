@@ -88,3 +88,19 @@ Les six autres acceptent de continuer, Sharessa la première, pour débarquer au
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Mercenaries* · Ed Greenwood · cycle : Double diamant
+
+**Où et quand** : Tharkar, Côte Ultime, Grande Mer, Ulgarth, abords du Dœgan ; Date non donnée dans le roman (l'histoire suit l'enlèvement d'Eidola).
+
+**L'histoire** : Sept pirates ont tout perdu quand Orim Barberousse a brûlé leur navire. Dans un port de flibustiers, un homme ventripotent qui se fait appeler Belmer les tire d'une rixe et les engage à prix d'or. Leur tâche : capturer au Dœgan une femme d'Eauprofonde, Eidola, qu'il compte tuer de sa main. Le livre raconte surtout la traversée et la mise au pas de cette équipe.
+
+**Pour la campagne** : Le lien est faible : la région est très loin du Lac de Vapeur, et aucun ennemi de la campagne n'apparaît.
+
+**Noms principaux** (nombre de mentions, chapitres) : Belmer (130, ch. 3–10); Sharessa (93, ch. 3–10); Kurthe (85, ch. 3–10); Bagouze (44, ch. 3–9); Konigheim (29, ch. 2–10); Belgin (29, ch. 3–8); Brindra (24, ch. 4–9); Tharkar (20, ch. 2–4, 6–8, 10); Ingrar (20, ch. 4–9); Barberousse (15, ch. 1–3, 6, 9); Doigts-Noirs (10, ch. 2–4, 6, 8); Dœgan (7, ch. 2, 6, 8–9); Ralingor (7, ch. 2, 6–7, 9); Ulgarth (6, ch. 2–4, 6); Umberlee (6, ch. 2–3, 7, 10); Jander Turbalt (4, ch. 4–5, 7, 9); Tharkarans (4, ch. 4, 6–7).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Épilogue.
+:::

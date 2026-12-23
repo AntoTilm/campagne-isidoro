@@ -379,7 +379,9 @@ export const GENRES = {
 export function lirePassages({ romans = true } = {}) {
   const tous = [];
   const prendre = (chemin, options) => {
-    const { meta, passages } = decouper(chemin, options);
+    const { meta, passages: lus } = decouper(chemin, options);
+    // Au bas d'une fiche de roman, « Noms et chapitres » est une liste : la page Romans et l'index des noms s'en chargent.
+    const passages = options.genre === 'roman' ? lus.filter((p) => !p.url.endsWith('#noms-et-chapitres')) : lus;
     for (const p of passages) { p.ordre = +meta.ordre || 0; etiqueter(p); }
     tous.push(...passages);
   };

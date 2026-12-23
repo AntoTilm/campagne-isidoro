@@ -103,3 +103,19 @@ L'artefact, livré à lui-même, menace d'anéantir Calimport. Reisz le porte ch
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Night Parade (The Harpers)* · Scott Ciencin · cycle : Les Ménestrels
+
+**Où et quand** : Arabel (Cormyr), Calimport.
+
+**L'histoire** : À Arabel, Myrmeen Lhal, qui gouverne la cité et sert les Ménestrels, affronte les Frères de la Nuit, une confrérie de créatures cachées parmi les humains. L'affaire touche à son passé et à Krystin, la fille qu'elle a perdue.
+
+**Pour la campagne** : Faible à moyen ; Arabel et Myrmeen Lhal (déjà croisée dans Avatar I).
+
+**Noms principaux** (nombre de mentions, chapitres) : Myrmeen (419, ch. 1–24); Krystin (182, ch. 6–24); Sixx (101, ch. 4, 9, 13–15, 17, 19–23); Reisz (92, ch. 1–2, 4–21, 23–24); Ord (82, ch. 1–21, 23); Shandower (61, ch. 8–11, 13–17, 23); Burke (60, ch. 1–2, 4–8, 11, 18–20, 23); Frères de la Nuit (58, ch. 1–5, 7, 9–11, 13–15, 17, 19–20, 22–23); Calimport (47, ch. 1–4, 6–9, 11–12, 15, 17, 19–20, 22–24); Cardoc (44, ch. 2–5, 8–10, 13–15, 17, 19); Lucius (43, ch. 2–4, 6–11, 13–15, 17, 19); Alden (43, ch. 5, 9–10, 13–15, 19, 21); Varina (37, ch. 1–2, 4, 6–9, 11, 19–20); Zèle (36, ch. 3–4, 9, 13–14, 19–23); Pieraccinni (36, ch. 5, 7–11, 13, 15, 21, 23); Tamara (34, ch. 4, 13, 18–23); Arabel (22, ch. 1–3, 5, 8–12, 15, 17, 19–20, 23–24); Dak (19, ch. 1–3, 5, 8, 11, 15, 17, 20, 24); Kracauer (18, ch. 1–4); Dymas (17, ch. 15, 19, 21–23); Lhal (14, ch. 1–2, 5, 8–9, 11, 17, 19, 24); Djimon (14, ch. 6–7, 9); Bellophat (13, ch. 11, 20–23); Erin (11, ch. 9, 11, 14–17); Elyn (9, ch. 1, 23).
+
+**Chapitres** : 1. Chapitre premier · 2. Chapitre II · 3. Chapitre III · 4. Chapitre IV · 5. Chapitre V · 6. Chapitre VI · 7. Chapitre VII · 8. Chapitre VIII · 9. Chapitre IX · 10. Chapitre X · 11. Chapitre XI · 12. Chapitre XII · 13. Chapitre XIII · 14. Chapitre XIV · 15. Chapitre XV · 16. Chapitre XVI · 17. Chapitre XVII · 18. Chapitre XVIII · 19. Chapitre XIX · 20. Chapitre XX · 21. Chapitre XXI · 22. Chapitre XXII · 23. Chapitre XXIII · 24. Épilogue.
+:::

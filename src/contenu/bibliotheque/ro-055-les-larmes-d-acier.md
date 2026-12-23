@@ -99,3 +99,19 @@ Arilyn se rend ensuite à Éternelle Rencontre, pourtant interdite aux demi-elfe
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Silver Shadows* · Elaine Cunningham · cycle : Arilyn et Danilo (3)
+
+**Où et quand** : Téthyr, la forêt des Hautes Futaies, Zazesspur.
+
+**L'histoire** : Arilyn est envoyée en Téthyr, où les elfes de la forêt et les humains de Zazesspur glissent vers la guerre. Elle se range aux côtés des elfes de Renard-de-Feu et découvre qui attise le conflit.
+
+**Pour la campagne** : Faible ; elfes sylvestres, lythari, politique de Téthyr.
+
+**Noms principaux** (nombre de mentions, chapitres) : Arilyn (212, ch. 3–15, 17–26); Renard-de-Feu (85, ch. 4, 6–7, 9, 12, 14–15, 17–19, 21–25); Téthyr (80, ch. 1–8, 10–22, 25–26); Hhune (63, ch. 5–6, 9–10, 12, 15, 17, 19, 22, 26); Furet (60, ch. 4–6, 9, 11, 13–15, 17–22, 24); Zazesspur (49, ch. 3–13, 15, 17, 19, 21–22, 26); Hasheth (49, ch. 3–6, 9–10, 12, 15, 18–20, 22, 26); Bunlap (47, ch. 4, 6–7, 10–11, 15, 17, 19, 21–24, 26); Lythari (39, ch. 6, 11–14, 17, 19, 21–22, 24–25); Danilo (28, ch. 3–4, 6–8, 13, 17–18, 22, 24, 26); Hautes Futaies (24, ch. 6, 9, 12–15, 17–18, 20–21); Tinkersdam (23, ch. 4–5, 14, 19, 21, 23); Vhenlar (18, ch. 4, 7, 10, 15, 17, 23); Tamsin (18, ch. 6–7, 12, 15, 21); Ysengrin (18, ch. 12–13, 17, 19, 21, 25); Kendel (18, ch. 16, 18–20, 24); Jill (17, ch. 5, 16, 18–21, 24–25); Zoastria (17, ch. 6, 15, 17, 21–23, 25); Aile-de-Faucon (16, ch. 9, 12, 14–15, 17–18); Balik (15, ch. 3–6, 9, 11–12, 19, 26); Elmanesse (15, ch. 4, 6, 17–19, 21, 23–25); Rhothomir (15, ch. 13–15, 17, 21, 25); Éternelle Rencontre (14, ch. 2–3, 6–7, 10–11, 13–14, 25); Suldusk (14, ch. 6, 15, 17, 19, 21, 24–25); Chevaliers du Bouclier (13, ch. 6, 12, 15, 18, 22, 26).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX · 22. Chapitre XXI · 23. Chapitre XXII · 24. Chapitre XXIII · 25. Chapitre XXIV · 26. Chapitre XXV.
+:::

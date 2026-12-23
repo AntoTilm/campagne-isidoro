@@ -97,3 +97,19 @@ Malice propose à Drizzt le poste de maître d'armes. Il refuse, maudit la Reine
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Homeland* · R. A. Salvatore · cycle : La légende de Drizzt
+
+**Où et quand** : Outreterre, Menzoberranzan, Blingdenpierre, une vallée boisée de la surface ; année non donnée dans le roman ; environ 1297 à 1328 CV (hors du roman, à confirmer).
+
+**L'histoire** : Ce premier tome raconte la jeunesse de Drizzt Do'Urden, de sa naissance à son départ de Menzoberranzan, la grande cité des elfes noirs. Sa famille sert Lolth, la Reine Araignée, et grimpe dans la hiérarchie par l'assassinat. Son maître d'armes, Zaknafein, qui est aussi son père, hait cet ordre sans avoir pu le fuir. L'enjeu est simple : Drizzt peut-il rester lui-même dans une société qui récompense la trahison ?
+
+**Pour la campagne** : Le lien est faible. Le roman ne touche ni au Lac de Vapeur, ni à Alcatar, à Velsharoon, à l'Ombre ou aux dieux d'Isidoro et de Lucas. Les morts-vivants n'apparaissent qu'en passant, quand les prêtresses relèvent les cadavres DeVir.
+
+**Noms principaux** (nombre de mentions, chapitres) : Drizzt (1126, ch. 3–4, 6–7, 9–30); Zak (324, ch. 2–3, 5, 7, 9–16, 18, 22, 24–28, 30); Dinin (287, ch. 2–3, 5, 9–10, 12–15, 18–26, 30); Masoj (260, ch. 4, 8, 10, 14, 16, 18–20, 22–25, 27, 29–30); Alton (226, ch. 2, 4, 8, 10, 12, 14, 16, 19–20, 22, 25, 27, 29–30); Briza (191, ch. 2–7, 9–11, 18, 22, 25–26, 28, 30); Maison Do’Urden (171, ch. 2–7, 9–11, 13–16, 18–19, 22, 24–30); Vierna (158, ch. 2–4, 6–7, 9–11, 15, 17–19, 22, 25–26, 28, 30); Vir (144, ch. 2–5, 7–12, 14–16, 19, 22, 25, 27, 29–30); Menzoberranzan (117, ch. 1–30); Nafay (115, ch. 10, 14, 16, 18–20, 22, 25, 27, 29–30); Zaknafein (101, ch. 2–3, 5, 7, 9–18, 22, 24–30); Guenhwyvar (100, ch. 16–18, 20, 23–25, 27, 29–30); Lolth (95, ch. 1–6, 8–13, 15–18, 22, 25–26, 28, 30); Do’Urden (83, ch. 2–7, 10, 12–24, 27–30); Maya (73, ch. 2–6, 9–12, 18, 22, 25–26, 28, 30); Sans-Visage (58, ch. 2, 4, 8, 10, 16, 19, 29); Hatch’net (50, ch. 13–15, 20–21); Sorcere (49, ch. 2, 4, 7–8, 10, 13–14, 16–17, 19–20, 22, 30); Matrone Baenre (46, ch. 5, 7, 9–10, 19); Maison Hun’ett (41, ch. 4, 8, 10, 14, 16, 18–19, 22, 25, 27–30); Outreterre (39, ch. 1–2, 12–13, 15, 18, 20–21, 23, 26–27, 30); Kelnozz (39, ch. 13–14); Alton De (38, ch. 2, 4, 8, 10, 12, 14, 16, 19, 22, 25, 27, 29–30); Rizzen (37, ch. 2–3, 5, 7, 9–11, 18, 25, 30); Drizzt Do’Urden (35, ch. 1, 3–4, 6–7, 9, 12, 14–18, 20–22, 24–25, 27, 29); Nalfein (30, ch. 2–4, 7, 9, 11, 14–15, 18–19, 25); Baenre (29, ch. 2, 5, 10, 13–14, 19); Belwar (29, ch. 23–24); Arach-Tinilith (24, ch. 2, 9–11, 13–21).
+
+**Chapitres** : 1. Prélude · 2. Chapitre 1 · 3. Chapitre 2 · 4. Chapitre 3 · 5. Chapitre 4 · 6. Chapitre 5 · 7. Chapitre 6 · 8. Chapitre 7 · 9. Chapitre 8 · 10. Chapitre 9 · 11. Chapitre 10 · 12. Chapitre 11 · 13. Chapitre 12 · 14. Chapitre 13 · 15. Chapitre 14 · 16. Chapitre 15 · 17. Chapitre 16 · 18. Chapitre 17 · 19. Chapitre 18 · 20. Chapitre 19 · 21. Chapitre 20 · 22. Chapitre 21 · 23. Chapitre 22 · 24. Chapitre 23 · 25. Chapitre 24 · 26. Chapitre 25 · 27. Chapitre 26 · 28. Chapitre 27 · 29. Chapitre 28 · 30. Chapitre 29.
+:::

@@ -101,3 +101,19 @@ Liriel retient un moment l'esprit de son amant, puis le laisse partir. Elle cèd
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Windwalker* · Elaine Cunningham · cycle : Le monde d'Ombre-Terre
+
+**Où et quand** : Rashemen, Port au Crâne, Eauprofonde, mer du Nord, Haute Forêt, Menzoberranzan, Abysses ; 1360 CV (prélude), puis 1361 CV.
+
+**L'histoire** : Fyodor, jeune berseker du Rashemen, a reçu de sa grand-mère, une puissante sorcière, la mission de retrouver le Marcheur de Vent, une amulette volée. Sa compagne Liriel, princesse drow en rupture avec son peuple, choisit de le suivre jusqu'à sa terre natale. Or la Reine Araignée n'a pas lâché son ancienne prêtresse, et ses ennemis drows se regroupent. L'enjeu dépasse vite le couple : l'amulette a changé quelque chose d'essentiel entre l'Ombre-Terre et le monde du soleil.
+
+**Pour la campagne** : Lien faible : ni le Lac de Vapeur, ni Alcatar, ni Velsharoon. Aucune liche n'intervient, et le Rashemen est loin du Shaar.
+
+**Noms principaux** (nombre de mentions, chapitres) : Liriel (535, ch. 1–11, 13–20); Fyodor (308, ch. 1–2, 4–7, 9–11, 13–20); Sharlarra (176, ch. 3–7, 9, 12–13, 18–20); Shakti (102, ch. 4, 7–8, 10, 12, 18–20); Gorlist (99, ch. 4, 6–7, 10–11, 16–20); Lolth (68, ch. 2–4, 7–11, 13–14, 16–20); Brindlor (66, ch. 4, 6–7, 10–11, 16, 18); Thorn (65, ch. 3, 7, 9–11, 13, 17, 19–20); Rashemen (62, ch. 1–2, 4, 6–20); Xzorsh (60, ch. 1–5, 7, 9, 18); Zofia (59, ch. 9–10, 13–20); Qilué (58, ch. 2–4, 6–7, 9, 13, 17, 19); Triel (44, ch. 7–8, 10, 19–20); Ibn (40, ch. 1–2, 7); Merdrith (35, ch. 4, 6, 10–11); Khelben (34, ch. 3, 5–6, 9); Menzoberranzan (32, ch. 1–2, 4, 6–8, 10, 12–20); Laérale (32, ch. 3–4, 6–7, 9, 12, 17); Syluné (30, ch. 4, 13–14, 16–19); Danilo (28, ch. 2–5, 9); Gromph (27, ch. 4, 7–8, 10, 12, 19–20); Eilistraee (26, ch. 2–4, 6–7, 9–11, 17–20); Caladorn (25, ch. 1–3, 5); Petyar (25, ch. 14–16, 18–19); Ruathym (22, ch. 1–4, 7, 14–15, 20); Ombre-Terre (17, ch. 1, 3–4, 7, 9–11, 13, 19); Treviel (16, ch. 15–16, 19); Hrolf (15, ch. 1, 3–4, 7, 20); Vestriss (15, ch. 5, 11, 18); Chadrik (12, ch. 12).
+
+**Chapitres** : 1. Chapitre premier promesses · 2. Chapitre II UN LOUP SERA TOUJOURS UN LOUP · 3. Chapitre III EAUX PROFONDES · 4. Chapitre IV DES TÉNÈBRES VISIBLES · 5. Chapitre V L’APPRENTIE-SORCIÈRE · 6. Chapitre VI LES YEUX D’UN DRAGON · 7. Chapitre VII RETOUR CHEZ SOI · 8. Chapitre VIII AFFREUSES VÉRITÉS DANGEREUSES DUPLICITÉS · 9. Chapitre IX DES DROWS À COMBATTRE · 10. Chapitre X RUDES RÉVEILS · 11. Chapitre XI RÉGIONS LIMITROPHES · 12. Chapitre XII LA CITÉ DES MORTS · 13. Chapitre XIII LE RETOUR DE LA SORCIÈRE · 14. Chapitre XIV L’ÉPREUVE DE VÉRITÉ · 15. Chapitre XV UNE LOUVE NOIRE · 16. Chapitre XVI LES TERRIERS · 17. Chapitre XVII CERCLES · 18. Chapitre XVIII LA SORCIÈRE DE VALOMBRE · 19. Chapitre XIX LES PROMESSES D’HIER · 20. Chapitre XX L’ASCENSION DU CORBEAU.
+:::

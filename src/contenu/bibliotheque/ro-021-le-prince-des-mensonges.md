@@ -101,3 +101,19 @@ Les âmes acclament Kelemvor. Il devient Seigneur des Morts, promet des jugement
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Prince of Lies* · James Lowder · cycle : Avatar
+
+**Où et quand** : Château-Zhentil, Hadès (Cité des Conflits), Pandémonium, plans divins (Pavillon de Cynosure, Concordance, Nirvana), Eauprofonde ; Hiver de l'« Année de la Bannière », dix ans après le Temps des Troubles (1358 CV), soit vers 1368 CV (hors du roman, à confirmer).
+
+**L'histoire** : Dix ans après le Temps des Troubles, Cyric règne sur Château-Zhentil et sur le royaume des morts. Il veut un livre sacré, le Cyrinishad, qui obligerait ses lecteurs à croire qu'il est le seul vrai dieu. Face à lui, la déesse de la magie Mystra, le dieu du savoir Oghma et, par intérêt, le dieu des voleurs Mask. Le récit suit aussi deux mortels pris dans la partie : Rinda, la scribe forcée d'écrire le livre, et Gwydion le Vif, un mercenaire mort que Cyric transforme en inquisiteur. Le roman est surtout une histoire de dieux, vue depuis le sol de Château-Zhentil.
+
+**Pour la campagne** : Moyen ; Kelemvor, dieu des morts : il devient le dieu qui juge les âmes avec justice. C'est le patron naturel des opposants aux liches et aux morts-vivants. Utile pour Isidoro, pour qui la lutte contre Alcatar relève de son domaine.
+
+**Noms principaux** (nombre de mentions, chapitres) : Cyric (541, ch. 2–21); Gwydion (190, ch. 1–2, 4–5, 11–12, 14, 18–21); Mystra (179, ch. 2–5, 8–15, 18–21); Rinda (126, ch. 6–7, 10, 12, 15, 17, 19, 21); Kelemvor (122, ch. 3–5, 7–17, 19–21); Château-Zhentil (89, ch. 3, 5–7, 10–21); Oghma (81, ch. 2–4, 6, 9, 11, 14–15, 17–18, 20–21); Mask (76, ch. 4–5, 9–11, 14–15, 17–18, 20–21); Fzoul (68, ch. 3, 7, 10, 12–13, 15, 17–19); Torm (63, ch. 1–2, 4–5, 14, 16, 18, 20–21); Kezef (48, ch. 7–11, 14, 20–21); Jergal (46, ch. 2, 5, 7, 11–12, 19–21); Perdix (41, ch. 2, 5, 11); Vrakk (41, ch. 7, 12–13, 15–16, 19); Chess (39, ch. 3, 6, 10–11, 13, 17); Fléau-des-Dieux (38, ch. 3–5, 8–9, 11–12, 14–16, 19–21); Cyrinishad (36, ch. 3–5, 10–11, 15, 17–18, 20–21); Féérune (33, ch. 1–4, 6–10, 12–14, 18, 21); Adon (33, ch. 3, 8–9, 18); Hodur (30, ch. 6–7, 12–13); Tyr (28, ch. 4–5, 9, 14, 18); Dendar (27, ch. 2, 5, 20–21); Hadès (26, ch. 2, 5–6, 8–12, 14–18, 20–21); Léïra (26, ch. 2, 4–11, 17); Thrym (23, ch. 1–2, 16); Bévis (20, ch. 3, 5–6); Myrkul (19, ch. 2–4, 6–7, 9–11, 17, 21); Baine (19, ch. 3–4, 6–11, 17–18); Talos (19, ch. 4, 8–9, 18); Xéno Mirorrin (17, ch. 3, 5–6, 13–14, 16–18).
+
+**Chapitres** : 1. Prologue · 2. Chapitre premier · 3. Chapitre II · 4. Chapitre III · 5. Chapitre IV · 6. Chapitre V · 7. Chapitre VI · 8. Chapitre VII · 9. Chapitre VIII · 10. Chapitre IX · 11. Chapitre X · 12. Chapitre XI · 13. Chapitre XII · 14. Chapitre XIII · 15. Chapitre XIV · 16. Chapitre XV · 17. Chapitre XVI · 18. Chapitre XVII · 19. Chapitre XVIII · 20. Chapitre XIX · 21. Chapitre XX.
+:::

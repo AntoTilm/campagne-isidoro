@@ -2,6 +2,7 @@
 titre: Kismet, la Lame du Surtaut
 sous-titre: Fiche de l'épée intelligente
 ordre: 9
+groupe: Les Bridgestone et la compagnie de Théodoric
 auteur: Fiche d'objet remise par le MJ
 periode: Campagne de Théodoric
 provenance: Fiche imprimée, photographiée le 12 juillet 2026.

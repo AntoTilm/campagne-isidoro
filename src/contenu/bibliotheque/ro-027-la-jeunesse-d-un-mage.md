@@ -99,3 +99,19 @@ Elminster s'assoit sur le trône, tue Belaur en duel avec l'épée du Lion, puis
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*Elminster: The Making of a Mage* · Ed Greenwood · cycle : Elminster
+
+**Où et quand** : Athalantar (Hastarl, Heldon, Haute-Forêt, Collines de la Corne), Delimbiyr, Calishar (nord de Calimshan), Nimbral, Cormanthor ; Année non donnée en CV dans le roman (royaume d'Athalantar, des siècles avant 1373 CV ; l'épilogue mène jusqu'à la naissance de Myth Drannor).
+
+**L'histoire** : Ce roman raconte la jeunesse d'Elminster, le futur archimage de Valombre. Orphelin à douze ans quand un sorcier chevauchant un dragon rouge rase son village, il grandit chez les hors-la-loi, puis chez les voleurs de Hastarl. Mystra le prend pour disciple et le fait devenir mage. Le récit s'étend sur une douzaine d'années. L'enjeu est la libération du royaume d'Athalantar, tenu par une confrérie de seigneurs mages tyranniques. L'époque est très ancienne : le livre se termine à la veille de la fondation de Myth Drannor.
+
+**Pour la campagne** : Moyen ; Mystra et la magie : le livre campe la déesse comme une divinité tolérante, qui n'interdit rien à ses fidèles, mais qui éprouve les siens. Bon fil pour un PNJ prêtre de Mystra ou pour une Élue.
+
+**Noms principaux** (nombre de mentions, chapitres) : Elminster (305, ch. 1, 3–10, 14–19); Elmara (118, ch. 10–16); Athalantar (89, ch. 2–7, 9–11, 13–19); Farl (89, ch. 6–9, 11, 17–19); Mystra (61, ch. 3, 7, 9–16, 19); Myrjala (56, ch. 2, 14–19); Ilhundyl (39, ch. 5, 11, 13, 15, 19); Braer (34, ch. 10–11, 14, 16–18); Hastarl (29, ch. 3, 5–8, 10, 15–18); Elthryn (27, ch. 3–5, 15, 17–19); Tarthe (27, ch. 12–13); Heldon (23, ch. 3–6, 9, 13–15, 19); Belaur (22, ch. 3, 5–6, 8, 13, 18–19); Undarl (20, ch. 6, 17–19); Faerûn (19, ch. 3, 6–7, 10–17, 19); Tassabra (19, ch. 8, 17–19); Uthgrael (18, ch. 3, 8, 13, 19); Ondil (18, ch. 11–13); Eladar (15, ch. 4–7, 17); Sargeth (14, ch. 4); Ithboltar (14, ch. 17–18); Haute-Forêt (13, ch. 3, 5, 10–11, 14, 16); Jansibal (13, ch. 6, 18); Broarn (12, ch. 5); Falconyr (12, ch. 6–8); Ruvaen (12, ch. 16–17); Athalgard (11, ch. 3, 6, 17–19); Tyche (11, ch. 4–5, 7–8, 12–14); Shandathe (11, ch. 6, 8–9); Nanue (11, ch. 8).
+
+**Chapitres** : 1. Prélude · 2. Prologue · 3. Le feu du dragon · 4. Des loups en hiver · 5. Des neiges rouge sang · 6. Ils sortent la nuit · 7. Enchaîner un mage · 8. Misère noire chez les voleurs · 9. L’unique vrai sortilège · 10. Servir mystra · 11. Comment être un mage · 12. Dans la tour flottante · 13. Une flamme bleue · 14. Assez de sortilèges pour mourir · 15. Pas de plus grand imbécile au monde · 16. Et la proie est un homme · 17. Quand les mages déterrent la hache de guerre… · 18. Pour athalantar · 19. Le prix d’un trône.
+:::

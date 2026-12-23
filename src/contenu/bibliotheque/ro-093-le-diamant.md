@@ -91,3 +91,19 @@ Piergeiron veut pourtant pleurer celle que son peuple prenait pour sa fiancée. 
 ::: hors-jeu
 Fiche de lecture rédigée d'après le roman. Les romans sont du lore officiel, mais ils contredisent parfois les suppléments de jeu : le MJ tranche.
 :::
+
+::: repli
+## Noms et chapitres
+
+*The Diamond* · Ed Greenwood & J. Robert King · cycle : Double diamant
+
+**Où et quand** : Eau Profonde, Montprofont ; année non donnée dans le roman.
+
+**L'histoire** : Le seigneur Piergeiron passe pour mort mais entend tout depuis son cercueil de verre. Khelben Bâton-Noir retarde les funérailles pendant que des ambitieux guettent la place. Le retour des héros, un à un, dénoue l'affaire d'Eidola. Le livre clôt la quête autour du jeune Noph, qui apprend ce qu'un héros doit parfois taire. Le ton mêle la farce, l'intrigue de cour et un long voyage onirique.
+
+**Pour la campagne** : Le lien est faible : tout se joue à Eau Profonde, sans les ennemis ni les lieux de la campagne.
+
+**Noms principaux** (nombre de mentions, chapitres) : Noph (99, ch. 2–3, 6–8); Khelben (97, ch. 1–3, 5–6, 8); Piergeiron (91, ch. 2–3, 5–6, 8–9); Eidola (44, ch. 2–3, 5–8); Miltiades (25, ch. 2, 6–8); Nesher (23, ch. 2–3); Entreri (21, ch. 2–3, 6); Trandon (19, ch. 2–3, 6); Madieron (18, ch. 2, 5, 8); Kern (18, ch. 2, 6); Shaleen (16, ch. 2, 5–9); Becil (12, ch. 2–3, 6); Blackstaff (11, ch. 2–3, 5–6, 8); Laskar Nesher (8, ch. 2–3, 8); Rulathon (7, ch. 2, 5); Doegan (7, ch. 2–3, 5); Aetheric (7, ch. 2, 5–6); Boarskyr (6, ch. 2–3); Artemis Entreri (6, ch. 2, 6); Kastonoph (6, ch. 3, 6); Belgin (6, ch. 6); Acquafondais (5, ch. 2, 6, 8); Montprofont (5, ch. 2, 6); Bullard (5, ch. 2–3); Tyr (4, ch. 1, 6, 8); Arunsun (4, ch. 2, 5, 8); Eidola de Padhiver (4, ch. 2); Toril (4, ch. 2, 5, 8); Bagouze (4, ch. 6).
+
+**Chapitres** : 1. Prélude · 2. Chapitre premier · 3. Chapitre II · 4. Interlude · 5. Chapitre III · 6. Chapitre IV · 7. Interlude · 8. Chapitre V · 9. Épilogue.
+:::

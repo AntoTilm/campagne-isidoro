@@ -2,6 +2,8 @@
 titre: Le journal de Vandor
 sous-titre: « Chroniques de l'Ombre et de la Cendre »
 ordre: 6
+groupe: Alcatar, son dieu et ses serviteurs
+en-main: oui
 auteur: Vandor d'Hauterive, vampire, bras armé d'Alcatar
 periode: 1355 – 20 Ches 1373 CV
 provenance: Journal personnel en trois parties, pris par Théodoric de Bridgestone et laissé à la Pinte sans Fond, où Isidoro le lit (aventure 4).
