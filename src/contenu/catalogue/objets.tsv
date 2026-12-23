@@ -4,7 +4,7 @@ Allume-feu	1	1	MdJ	128	lumiere,survie	allume une torche en action simple
 Antidote (fiole)	50	50	MdJ	128	poison,saves,conso	+5 aux jets de Vigueur contre le poison pendant 1 h	
 Bâton éclairant	2	2	MdJ	128	lumiere,conso	lumière 6 h, sans flamme, marche sous l'eau	type:baton
 Bâton fumigène	20	20	MdJ	128	fuite,distraction,discretion,conso,idee	nuage de fumée opaque de 3 m : couvre une fuite ou casse une ligne de vue	type:baton
-Eau bénite (flasque)	25	25	MdJ	128	anti-mort-vivant,anti-fielon,degats,conso	2d4 à un mort-vivant ou Extérieur mauvais (attaque de contact)	
+Eau bénite (flasque)	25	25	MdJ	128	anti-mort-vivant,anti-fielon,degats,conso	2d4 à un mort-vivant ou Extérieur mauvais (attaque de contact)	creature:mort-vivant,creature:demon,objet:eau-benite
 Feu grégeois (flasque)	20	20	MdJ	128	degats,distraction,conso	1d6 de feu, puis 1d6 au round suivant ; sert aussi à incendier	type:alchimie
 Pierre à tonnerre	30	30	MdJ	128	anti-mage,distraction,conso,idee	assourdit 1 h (Vig DD 15) : 20 % d'échec aux sorts vocaux, et couvre un bruit	
 Sacoche immobilisante	50	50	MdJ	128	controle,fuite,conso,idee	colle un poursuivant ou un garde au sol sans le tuer (Réf DD 15)	
@@ -42,7 +42,7 @@ Onguent d'intemporalité	150	150	GdM	250	conso	protège de l'usure du temps	type
 Élixir de déplacement furtif	250	250	GdM	246	discretion,silence,conso	+10 en Déplacement silencieux pendant 1 h	type:potion
 Élixir de discrétion instinctive	250	250	GdM	246	discretion,conso	+10 en Discrétion pendant 1 h	type:potion
 Élixir de nage	250	250	GdM	246	eau,conso	+10 en Natation pendant 1 h	type:potion
-Lustrargent	250	250	GdM	249	anti-fielon,degats,conso	l'arme compte comme en argent pendant 1 h	
+Lustrargent	250	250	GdM	249	anti-fielon,degats,conso	l'arme compte comme en argent pendant 1 h	creature:demon
 Poudre de dissimulation des traces	250	250	GdM	252	fuite,discretion,conso,idee	efface les traces sur 75 m : le pistage devient très difficile	type:alchimie
 Sérum de vérité	500	500	GdM	255	info,controle,conso,idee	interroger un prisonnier (Vol DD 13)	type:merveilleux
 Poudre dessiccative	850	850	GdM	252	eau,acces,conso,idee	absorbe un grand volume d'eau : assécher une douve ou un puits	type:alchimie
@@ -56,7 +56,7 @@ Onguent d'insaisissabilité	1000	1000	GdM	250	fuite,conso,idee	+20 aux tests d'�
 Perle de thaumaturgie (1er niveau)	1000	1000	GdM	250	sorts	récupère un sort de niveau 1 déjà lancé, 1/jour	type:merveilleux
 Perle de thaumaturgie (2e niveau)	4000	4000	GdM	250	sorts	récupère un sort de niveau 2, 1/jour	type:merveilleux
 Perle de thaumaturgie (3e niveau)	9000	9000	GdM	250	sorts	récupère un sort de niveau 3, 1/jour	type:merveilleux
-Phylactère du croyant	1000	1000	GdM	251	info,saves,idee	prévient avant un acte contraire à la foi ou à l'alignement	type:merveilleux
+Phylactère du croyant	1000	1000	GdM	251	info,saves,idee	prévient avant un acte contraire à la foi ou à l'alignement	type:merveilleux,intrigue:phylacteres
 Élixir de souffle enflammé	1100	1100	GdM	246	degats,conso	crache trois fois 4d6 de feu en 1 h	type:potion
 Flûte d'Hameln	1150	1150	GdM	247	invocation,distraction,idee	attire et dirige des rats	type:instrument
 Poudre d'illusion	1200	1200	GdM	252	deguisement,illusion,conso	change l'apparence d'une créature pendant 2 h	type:alchimie
@@ -77,7 +77,7 @@ Robe d'ossements	2400	2400	GdM	253	invocation,mal	détache des squelettes et zom
 Bottes d'elfe	2500	2500	GdM	239	silence,discretion	+5 en Déplacement silencieux	type:merveilleux,emplacement:pieds
 Cape d'elfe	2500	2500	GdM	240	discretion	+5 en Discrétion	type:merveilleux,emplacement:epaules
 Bottes des terres gelées	2500	2500	GdM	239	survie,mobilite	froid et neige	type:merveilleux,emplacement:pieds
-Broche antigolems	2500	2500	GdM	240	anti-golem,degats	détecte les golems et ignore leur réduction des dégâts	type:merveilleux,emplacement:cou
+Broche antigolems	2500	2500	GdM	240	anti-golem,degats	détecte les golems et ignore leur réduction des dégâts	type:merveilleux,emplacement:cou,creature:golem
 Cierge de vérité	2500	2500	GdM	243	info,conso,idee	zone de vérité pendant 1 h	type:merveilleux
 Sac sans fond (1er modèle)	2500	2500	GdM	254	transport,cache	125 kg ; autres modèles 5 000, 7 400 et 10 000 po	type:merveilleux
 Yeux de lynx	2500	2500	GdM	257	vision,detection	+5 en Détection	type:merveilleux
@@ -92,7 +92,7 @@ Statuette merveilleuse (corbeau d'argent)	3800	3800	GdM	255	communication,info	m
 Statuette merveilleuse (hibou de chrysolite)	9100	9100	GdM	255	info,mobilite	éclaireur ou monture volante	type:merveilleux
 Statuette merveilleuse (mouche d'ébène)	10000	10000	GdM	255	vol,transport	monture volante	type:merveilleux
 Médaillon de Sagesse +2	4000	4000	GdM	249	sorts,saves	augmente DD, sorts bonus et Volonté	type:merveilleux,emplacement:cou
-Cape de Charisme +2	4000	4000	GdM	240	renvoi,social	+1 tentative de renvoi et tests de Charisme	type:merveilleux,emplacement:epaules
+Cape de Charisme +2	4000	4000	GdM	240	renvoi,social	+1 tentative de renvoi et tests de Charisme	type:merveilleux,emplacement:epaules,creature:mort-vivant
 Gants de Dextérité +2	4000	4000	GdM	248	discretion,acces,armure	Discrétion, Crochetage, CA, initiative	type:merveilleux,emplacement:mains
 Amulette de Constitution +2	4000	4000	GdM	235	force	points de vie et Vigueur	type:merveilleux,emplacement:cou
 Gantelets d'ogre	4000	4000	GdM	247	force,degats	+2 en Force	type:merveilleux,emplacement:mains
@@ -117,7 +117,7 @@ Flûte de hantise	6000	6000	GdM	247	peur,distraction	effraie les créatures de m
 Gants de nage et d'escalade	6250	6250	GdM	248	escalade,eau	+5 en Natation et Escalade	type:merveilleux,emplacement:mains
 Serre-tête de lumière destructrice	6480	6480	GdM	255	degats	lumière brûlante 1/jour	type:merveilleux,emplacement:tete
 Cor du Bien/du Mal	6500	6500	GdM	244	protection	cercle magique contre le Mal 1/jour	type:instrument
-Suaire de désintégration	6600	6600	GdM	256	anti-mort-vivant,cache,conso,idee	réduit un corps en poussière : empêche qu'on le relève ou qu'on le retrouve	type:merveilleux
+Suaire de désintégration	6600	6600	GdM	256	anti-mort-vivant,cache,conso,idee	réduit un corps en poussière : empêche qu'on le relève ou qu'on le retrouve	type:merveilleux,creature:mort-vivant
 Robe de camelot	7000	7000	GdM	253	idee,acces,fuite,lumiere,conso	pièces détachables : échelle, fenêtre, puits, chiens, lanterne…	type:merveilleux,emplacement:corps
 Bateau pliant	7200	7200	GdM	238	eau,transport	boîte qui devient barque ou navire	type:merveilleux
 Cape de la raie manta	7200	7200	GdM	240	eau	respirer et nager	type:merveilleux,emplacement:epaules
@@ -133,8 +133,8 @@ Collier d'adaptation	9000	9000	GdM	244	eau,survie,saves,idee	immunité aux gaz e
 Talisman des sphères	9000	9000	GdM	236-238	force		type:merveilleux,emplacement:cou
 Gant de rangement	10000	10000	GdM	247	cache,idee	une arme ou un objet disparaît dans le gant : entrer « désarmé »	type:merveilleux
 Cape de prestidigitateur	10080	10080	GdM	240	fuite,mobilite	porte dimensionnelle 1/jour	type:merveilleux,emplacement:epaules
-Phylactère d'ascendant sur les morts-vivants	11000	11000	GdM	251	renvoi,anti-mort-vivant	renvoie comme un prêtre de 4 niveaux de plus	type:merveilleux
-Gantelet de rouille	11500	11500	GdM	247	degats,anti-golem	désagrège le métal	type:merveilleux,emplacement:mains
+Phylactère d'ascendant sur les morts-vivants	11000	11000	GdM	251	renvoi,anti-mort-vivant	renvoie comme un prêtre de 4 niveaux de plus	type:merveilleux,creature:mort-vivant,intrigue:phylacteres
+Gantelet de rouille	11500	11500	GdM	247	degats,anti-golem	désagrège le métal	type:merveilleux,emplacement:mains,creature:golem
 Bottes de rapidité	12000	12000	GdM	239	mobilite,force	rapidité 10 rounds/jour	type:merveilleux,emplacement:pieds
 Lunettes de nyctalope	12000	12000	GdM	249	vision,discretion	vision dans le noir 18 m : agir sans lumière	type:merveilleux,emplacement:yeux
 Médaillon des pensées	12000	12000	GdM	249	info	détection de pensées à volonté	type:merveilleux,emplacement:cou
@@ -173,9 +173,9 @@ Armure de déplacement furtif	3750	3750	GdM	230	silence,discretion	propriété :
 Armure graisseuse	3750	3750	GdM	230	fuite	propriété : +5 en Évasion	type:armure
 Armure de mimétisme	2700	2700	GdM	230	deguisement,cache,idee	propriété : l'armure prend l'aspect de vêtements ordinaires	type:armure
 Chemise de mailles en mithral	1100	1100	GdM	231	armure,discretion	armure légère presque sans malus	type:armure,emplacement:torse
-Argent alchimique (dague, projectiles)	22	22	GdM	288	anti-fielon,degats	contourne la réduction des dégâts /argent (dague +20 po)	type:alchimie
-Fer froid (arme)	voir livre		GdM	288	anti-fielon,degats	coûte le double de l'arme : démons et fées	type:arme
-Adamantium (arme)	3000	3000	GdM	288	acces,anti-golem,degats	+3 000 po : ignore la solidité, casse serrures et golems	type:arme
+Argent alchimique (dague, projectiles)	22	22	GdM	288	anti-fielon,degats	contourne la réduction des dégâts /argent (dague +20 po)	type:alchimie,creature:demon
+Fer froid (arme)	voir livre		GdM	288	anti-fielon,degats	coûte le double de l'arme : démons et fées	type:arme,creature:demon
+Adamantium (arme)	3000	3000	GdM	288	acces,anti-golem,degats	+3 000 po : ignore la solidité, casse serrures et golems	type:arme,creature:golem,objet:adamantium
 Baume guérisseur	10	10	CAv	118	soins,conso	+1 en Premiers secours	type:alchimie
 Boule flash	50	50	CAv	118	controle,fuite,distraction,conso,idee	ressemble à un bouton ; aveugle 1 round dans 1,50 m (Vig DD 15)	
 Chandelle de méticulosité	100	100	CAv	118	pieges,info,conso	+1 Contrefaçon, Décryptage, Estimation, Fouille pendant 1 h	
@@ -194,9 +194,9 @@ Dent alchimique	300	300	CAv	120	cache,idee	fausse dent à capsule, Fouille DD 30
 Capsule d'antidote	15	15	CAv	121	poison,conso	+1 contre le poison pendant 1 min	
 Capsule d'insensibilité	15	15	CAv	121	survie,conso	agir normalement 1 round quand on est chancelant	
 Capsule de saut	15	15	CAv	121	mobilite,conso	+4 en Saut pendant 1 round	
-Flétrispectre (capsule offensive)	100	100	CAv	122	anti-mort-vivant,conso	l'arme touche les intangibles pendant 3 rounds	
+Flétrispectre (capsule offensive)	100	100	CAv	122	anti-mort-vivant,conso	l'arme touche les intangibles pendant 3 rounds	creature:mort-vivant
 Flammèche, étincelle ou froidure (capsule)	25	25	CAv	122	degats,conso	+1d6 d'énergie par attaque pendant 1 round	
-Vif argent (capsule offensive)	50	50	CAv	122	anti-fielon,conso	l'arme compte comme argentée 3 rounds	
+Vif argent (capsule offensive)	50	50	CAv	122	anti-fielon,conso	l'arme compte comme argentée 3 rounds	creature:demon
 Triple réservoir à capsules offensives	450	450	CAv	122	degats	trois capsules sur une même arme	
 Cornet d'espion	20	20	CAv	123	info,idee	+2 pour écouter aux portes et à travers les murs	
 Nécessaire de camouflage	40	40	CAv	123	discretion	+2 en Discrétion, 10 utilisations	type:outil
@@ -227,47 +227,47 @@ Stylet de la main de maître	3000	3000	CAv	135	deguisement,social,idee	+5 en Con
 Tunique de concentration magique	2500	2500	CAv	135	sorts	+5 en Concentration	type:merveilleux,emplacement:corps
 Médaille de galanterie	1100	1100	CAv	134	protection,fuite,idee	sanctuaire sur soi en action rapide, 3 fois par jour : très bon pour un prêtre	type:merveilleux
 Papyrus de la tromperie	2000	2000	CAv	134	deguisement,cache,idee	papier enchanté qui aide à fabriquer un faux document	type:merveilleux
-Pendentif d'empathie draconique	3300	3300	CAv	134	social,anti-dragon	Dressage sur certains dragons	type:merveilleux,emplacement:cou
+Pendentif d'empathie draconique	3300	3300	CAv	134	social,anti-dragon	Dressage sur certains dragons	type:merveilleux,emplacement:cou,creature:dragon
 Adaptable (arme)	bonus +1		CAv	127	cache	change la taille de l'arme	type:propriete
 Précision mortelle (arme)	bonus +2		CAv	127	degats	+2d6 aux attaques sournoises	type:propriete
-Billes de prêtre	20	20	LM	73	anti-mort-vivant,degats,conso	billes de fronde à l'eau bénite : +1d4	type:munition
+Billes de prêtre	20	20	LM	73	anti-mort-vivant,degats,conso	billes de fronde à l'eau bénite : +1d4	type:munition,creature:mort-vivant,objet:eau-benite
 Casille	30	30	LM	73	mal,conso	renforce l'explosion d'un squelette	
 Feu embaumant	20	20	LM	73	mal,conso	zombi enflammé	
-Huile blanche	50	50	LM	73	anti-mort-vivant,conso	l'arme touche les intangibles 2 rounds	type:potion
-Nuit liquide	150	150	LM	74	info,idee,conso	protège un mort-vivant du soleil : en trouver trahit un vampire	
-Vaporisateur d'eau bénite	62	62	LM	74	anti-mort-vivant,degats	masse lourde à réservoir : 8 aspersions	
-Positoxines (essence solaire, poussière sépulcrale…)	voir livre		LM	74	anti-mort-vivant,degats,conso,idee	« poisons » pour morts-vivants tangibles ; prix par dose table 5-2, p. 75	
-Fantomatique (arme)	bonus +2		LM	75	anti-mort-vivant	dégâts pleins aux intangibles	type:propriete
-Sacrée (arme)	bonus +1		LM	75	anti-mort-vivant,degats	énergie positive contre les morts-vivants	type:propriete
-Sacre intense (arme)	bonus +2		LM	75	anti-mort-vivant,degats	idem, décharge en cas de critique	type:propriete
-Protection fantomatique (armure)	bonus +1		LM	75	anti-mort-vivant,armure	le bonus d'altération compte contre les intangibles	type:propriete,bonus:alteration
-Filet fantomatique	8000	8000	LM	78	anti-mort-vivant,controle	rend un fantôme ou une ombre tangible et l'empêche de fuir	type:merveilleux
-Globe de lumière solaire	6000	6000	LM	78	anti-mort-vivant,degats,lumiere	orbe à lancer, éclat de lumière du soleil	type:merveilleux
+Huile blanche	50	50	LM	73	anti-mort-vivant,conso	l'arme touche les intangibles 2 rounds	type:potion,creature:mort-vivant
+Nuit liquide	150	150	LM	74	info,idee,conso	protège un mort-vivant du soleil : en trouver trahit un vampire	creature:mort-vivant,creature:vampire
+Vaporisateur d'eau bénite	62	62	LM	74	anti-mort-vivant,degats	masse lourde à réservoir : 8 aspersions	creature:mort-vivant,objet:eau-benite
+Positoxines (essence solaire, poussière sépulcrale…)	voir livre		LM	74	anti-mort-vivant,degats,conso,idee	« poisons » pour morts-vivants tangibles ; prix par dose table 5-2, p. 75	creature:mort-vivant
+Fantomatique (arme)	bonus +2		LM	75	anti-mort-vivant	dégâts pleins aux intangibles	type:propriete,creature:mort-vivant
+Sacrée (arme)	bonus +1		LM	75	anti-mort-vivant,degats	énergie positive contre les morts-vivants	type:propriete,creature:mort-vivant
+Sacre intense (arme)	bonus +2		LM	75	anti-mort-vivant,degats	idem, décharge en cas de critique	type:propriete,creature:mort-vivant
+Protection fantomatique (armure)	bonus +1		LM	75	anti-mort-vivant,armure	le bonus d'altération compte contre les intangibles	type:propriete,bonus:alteration,creature:mort-vivant
+Filet fantomatique	8000	8000	LM	78	anti-mort-vivant,controle	rend un fantôme ou une ombre tangible et l'empêche de fuir	type:merveilleux,creature:mort-vivant
+Globe de lumière solaire	6000	6000	LM	78	anti-mort-vivant,degats,lumiere	orbe à lancer, éclat de lumière du soleil	type:merveilleux,creature:mort-vivant
 Globe de communication mortuaire	8500	8500	LM	78	info	cadavre sous verre à interroger, dix questions 1/semaine	type:merveilleux
-Lunettes de vision éclairée	2000	2000	LM	78	info,detection,idee	distingue vivants, morts-vivants et créatures artificielles à 9 m : démasquer un vampire en société	type:merveilleux,emplacement:yeux
-Lunettes de jour	4500	4500	LM	78	info,idee	protègent un mort-vivant de la lumière : un indice qui trahit son porteur	type:merveilleux,emplacement:yeux
+Lunettes de vision éclairée	2000	2000	LM	78	info,detection,idee	distingue vivants, morts-vivants et créatures artificielles à 9 m : démasquer un vampire en société	type:merveilleux,emplacement:yeux,creature:mort-vivant,creature:vampire,creature:golem
+Lunettes de jour	4500	4500	LM	78	info,idee	protègent un mort-vivant de la lumière : un indice qui trahit son porteur	type:merveilleux,emplacement:yeux,creature:mort-vivant
 Linceuls impies	3600	3600	LM	78	mal		type:merveilleux
-Lyre de l'âme en paix	3000	3000	LM	79	renvoi,anti-mort-vivant,barde	réduit la résistance au renvoi des morts-vivants	type:instrument
+Lyre de l'âme en paix	3000	3000	LM	79	renvoi,anti-mort-vivant,barde	réduit la résistance au renvoi des morts-vivants	type:instrument,creature:mort-vivant
 Manuscrits nycoptiques	2500	2500	LM	79	info	+5 en Connaissances (mystères) sur la nécromancie	type:merveilleux
-Canne de nuit	7500	7500	LM	79	renvoi,anti-mort-vivant	+4 tentatives de renvoi par jour	type:merveilleux
-Sceptre de défi	13000	13000	LM	79	renvoi,anti-mort-vivant	-4 à la résistance au renvoi à 9 m	type:sceptre
+Canne de nuit	7500	7500	LM	79	renvoi,anti-mort-vivant	+4 tentatives de renvoi par jour	type:merveilleux,creature:mort-vivant
+Sceptre de défi	13000	13000	LM	79	renvoi,anti-mort-vivant	-4 à la résistance au renvoi à 9 m	type:sceptre,creature:mort-vivant
 Sceptre des enfers	9000	9000	LM	79	mal,controle		type:sceptre
-Sceptre de maîtrise des morts-vivants	10000	10000	LM	79	mal,controle		type:sceptre
+Sceptre de maîtrise des morts-vivants	10000	10000	LM	79	mal,controle		type:sceptre,creature:mort-vivant
 Pavois à bandelettes	6330	6330	LM	77	armure,protection	abri total 1/jour	type:bouclier
 Grimoire piégé ou mimétique	1000	1000	CP	140	cache,idee	livre qui prend l'aspect d'un autre objet (2 000 po) ou piégé (1 000 po)	type:merveilleux
 Gilet de résistance +1	1000	1000	CP	147	saves,idee	sauvegardes à l'emplacement du torse, laisse la cape libre	type:merveilleux,emplacement:torse,bonus:resistance
 Sceptre de métamagie mineure, coordination	2700	2700	CP	150	sorts		type:sceptre
 Dernier recours (arme)	bonus +1		CM	134	fuite,degats	très forte en situation de lutte	type:propriete
 Désarmante (arme)	bonus +2		CM	134	controle		type:propriete
-Flèche pénétrante	167	167	CM	135	degats,anti-dragon,conso	bloque la guérison tant qu'elle reste plantée	type:munition
-Arme ou armure en croc et peau de dragon	300	300	Drac	117	degats	croc-dragon : arme de maître, +300 po	
-Cape en peau de dragon	3800	3800	Drac	116	protection	résistance à une énergie	type:merveilleux,emplacement:epaules
-Idole du dragon	10000	10000	Drac	119	protection,survie	statuette liée à un dragon : résistance	type:merveilleux
+Flèche pénétrante	167	167	CM	135	degats,anti-dragon,conso	bloque la guérison tant qu'elle reste plantée	type:munition,creature:dragon
+Arme ou armure en croc et peau de dragon	300	300	Drac	117	degats	croc-dragon : arme de maître, +300 po	creature:dragon
+Cape en peau de dragon	3800	3800	Drac	116	protection	résistance à une énergie	type:merveilleux,emplacement:epaules,creature:dragon
+Idole du dragon	10000	10000	Drac	119	protection,survie	statuette liée à un dragon : résistance	type:merveilleux,creature:dragon
 Luminaire éclatant	15000	15000	Drac	85	lumiere	lumière du jour fixe	type:merveilleux
 Foulard de Symrustar	15000	15000	MJF	123	cache,sorts	grimoire sous forme de foulard	type:merveilleux
 Pénétrante (arme)	bonus +1		MJF	120	degats	ignore la réduction des dégâts par alignement	type:propriete
-Boulette de jour	750	750	Out	72	anti-mort-vivant,lumiere,conso	se brise en lumière du jour	type:merveilleux
-Boulette de soleil	6000	6000	Out	72	anti-mort-vivant,degats,conso	éclat de soleil à lancer	type:merveilleux
+Boulette de jour	750	750	Out	72	anti-mort-vivant,lumiere,conso	se brise en lumière du jour	type:merveilleux,creature:mort-vivant
+Boulette de soleil	6000	6000	Out	72	anti-mort-vivant,degats,conso	éclat de soleil à lancer	type:merveilleux,creature:mort-vivant
 Anneau anti-venin mineur	10000	10000	Out	68	poison	neutralisation du poison 1/jour	type:anneau,emplacement:doigts
 Anneau de détection de pensées	10800	10800	Out	68	info		type:anneau,emplacement:doigts
 Corde d'escalade supérieure	5500	5500	Out	73	escalade,mobilite	corde animée, +5 en Escalade	type:outil
@@ -279,18 +279,18 @@ Masque d'araignée	16000	16000	Out	74	poison,vision	vision dans le noir, protèg
 Gants fouisseurs	14400	14400	Out	74	acces	creuser la roche	type:merveilleux,emplacement:mains
 Cape de pierre	20800	20800	Out	72	discretion,silence	+5 Discrétion et Déplacement silencieux en milieu rocheux	type:merveilleux,emplacement:epaules
 Lentilles de clarté	12000	12000	Out	74	saves	+4 contre charmes et coercitions	type:merveilleux,emplacement:yeux
-Sceptre cherche-portails	15000	15000	Out	75	detection		type:sceptre
+Sceptre cherche-portails	36000	36000	Out	75	detection	trouve le portail proche et sa destination (tableau 36 000 po, texte 75 000 po)	type:sceptre
 Sceptre sourcier	12000	12000	Out	75	survie		type:sceptre
 Bottes de perception des vibrations	45000	45000	Out	72	detection		type:merveilleux,emplacement:pieds
 Drow (arme ou armure)	bonus +1		Out	69	info	se dégrade à la lumière du jour	type:propriete
-Métalline (arme)	bonus +2		Out	69	anti-fielon,degats	change de métal : argent, fer froid, adamantium	type:propriete
+Métalline (arme)	bonus +2		Out	69	anti-fielon,degats	change de métal : argent, fer froid, adamantium	type:propriete,creature:demon,objet:adamantium
 Morphing (arme)	bonus +1		Out	69	cache,idee	change de forme : la ranger en objet anodin du même type	type:propriete
-Gaz soporifique alchimique	30	30	RO	97	controle,discretion,conso,idee	flasque à lancer (3 m) : la cible touchée s'endort (Vig DD 15, puis 1d4 min) ; marche même sur les elfes, pas sur les morts-vivants	type:alchimie
+Gaz soporifique alchimique	30	30	RO	97	controle,discretion,conso,idee	flasque à lancer (3 m) : la cible touchée s'endort (Vig DD 15, puis 1d4 min) ; marche même sur les elfes, pas sur les morts-vivants	type:alchimie,creature:mort-vivant
 Encre invisible	5	5	RO	97	cache,communication,idee	le message disparaît au bout d'une heure	
 Brise odeur	5	5	RO	97	fuite,discretion,conso,idee	prive un chien ou un monstre de son odorat (Vig DD 18)	
 Bandoulière ou ceinture à potions	60	60	RO	96	transport	ceinture de qualité supérieure : 10 potions, saisies plus vite	
 Trieur de parchemins	5	5	RO	96	sorts	15 parchemins classés, titre visible	
-Aspergillum	5	5	RO	96	anti-mort-vivant	masse légère qui projette l'eau bénite au corps à corps, 3 doses	
+Aspergillum	5	5	RO	96	anti-mort-vivant	masse légère qui projette l'eau bénite au corps à corps, 3 doses	creature:mort-vivant,objet:eau-benite
 Poche de billes	0.1	0.1	RO	96	fuite,controle,conso,idee	chausse-trappes inoffensives : font tomber les poursuivants sans blesser (prix à relire p. 95-96)	
 Lame de botte	15	15	RO	97	cache,degats,fuite,idee	dague cachée dans la semelle ; +4 en Évasion contre une corde	type:arme
 Baril ou cornet de poudre fumigène	55	55	RO	97	distraction,degats	cornet de 32 doses ; baril 400 po	type:alchimie
@@ -311,7 +311,7 @@ Boîte de sécurité	77500	77500	OL	57	protection		type:merveilleux
 Bouteille télébrisable	150	150	OL	57	idee,cache	fiole qui casse sur commande : gaz ou acide à retardement	
 Fiole du dernier souffle	6200	6200	OL	56	info,force,conso	savoir et forces d'un héros mort, une fois	type:potion
 Targette barricade	4165	4165	OL	55	armure	bouclier de poing qui devient pavois	type:bouclier
-Yeux de la sombre aura	2000	2000	OL	59	info,detection,idee	montrent l'état de santé et qui est mort-vivant à 7,50 m : démasquer un vampire en société	type:merveilleux
+Yeux de la sombre aura	2000	2000	OL	59	info,detection,idee	montrent l'état de santé et qui est mort-vivant à 7,50 m : démasquer un vampire en société	type:merveilleux,creature:mort-vivant,creature:vampire
 Aile d'atterrissage	300	300	RF	158	fuite,mobilite,vol,idee	cape-planeur : sauter d'un rempart de plus de 12 m	
 Hisse-corde	15	15	RF	159	escalade	+5 en Escalade sur corde, à demi-vitesse ; hisser une charge	
 Entretoise variable	10	10	RF	159	escalade,acces,idee	barre calée en travers d'un passage : point d'ancrage ou porte bloquée	
@@ -347,11 +347,11 @@ Chanson de l'étoile joyeuse	5800	5800	MF	157	social,barde		type:merveilleux
 Cœur de la bête	2000	2000	MF	157	force		type:merveilleux
 Coiffure de plumes	2900	2900	MF	157	invocation,conso	six plumes à usage unique : convocations d'animaux	type:merveilleux
 Collier de cloches	3700	3700	MF	157	social,distraction,barde	+3 en Représentation, cacophonie	type:merveilleux,emplacement:cou
-Collier d'écailles anti-acide	370	370	MF	158	protection,conso	six écailles : endurance à l'acide 24 h	type:alchimie,emplacement:cou
+Collier d'écailles anti-acide	570	570	MF	158	protection,conso	six écailles : endurance à l'acide 24 h	type:alchimie,emplacement:cou
 Collier d'éclair	4350	4350	MF	158	degats,conso	perles d'éclair à lancer	type:merveilleux,emplacement:cou
 Corde de boyaux de troll	3000	3000	MF	158	escalade,survie	corde qui se répare	type:outil
 Couteau du fabricant d'arc	2055	2055	MF	159	artisanat	+10 en Artisanat (arcs) ; existe aussi pour armes et armures	type:merveilleux
-Élixir d'HorusRê	6500	6500	MF	159	anti-mort-vivant,lumiere,conso	le buveur rayonne de lumière du jour	type:potion
+Élixir d'HorusRê	6500	6500	MF	159	anti-mort-vivant,lumiere,conso	le buveur rayonne de lumière du jour	type:potion,creature:mort-vivant
 Harpe de Rhingalade	5400	5400	MF	161	barde		type:instrument
 Pierre lunaire du feu de lune	180	180	MF	160	lumiere,distraction,idee	lumières dansantes 1/jour : lanterne d'appoint ou leurre	
 Lentilles des ténèbres (MF)	1700	1700	MF	164	saves	+4 contre lumière et illusion	type:merveilleux,emplacement:yeux
@@ -360,21 +360,21 @@ Masque de pierre lunaire	12000	12000	MF	164	vision,discretion	vision dans le noi
 Masque miroir	8759	8759	MF	165	protection		type:merveilleux
 Pierres de communication	15000	15000	MF	166	communication	un message 1/jour	type:merveilleux
 Pendentif de la licorne	28000	28000	MF	165	soins,poison		type:merveilleux,emplacement:cou
-Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de Malakar ou un cimetière	type:merveilleux,emplacement:cou
-Torque de la déesse +1	4500	4500	MF	168	saves,armure	torque de Séluné, contre les lycanthropes	type:merveilleux,emplacement:cou
+Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de Malakar ou un cimetière	type:merveilleux,emplacement:cou,creature:mort-vivant,creature:dragon
+Torque de la déesse +1	4500	4500	MF	168	saves,armure	torque de Séluné, contre les lycanthropes	type:merveilleux,emplacement:cou,creature:lycanthrope
 Tatouage (protection)	80000	80000	MF	167	protection		type:merveilleux
-Anneau du Dragon Pourpre	215	215	MF	145	social,lumiere,idee	insigne des officiers du Cormyr	type:anneau,emplacement:doigts
+Anneau du Dragon Pourpre	215	215	MF	145	social,lumiere,idee	insigne des officiers du Cormyr	type:anneau,emplacement:doigts,creature:dragon
 Anneau de puissance de Tyr	4000	4000	MF	147	degats	toujours armé	type:anneau,emplacement:doigts
-Anneau de ténèbres dissimulées	6700	6700	MF	147	discretion,invisibilite,idee	invisible à la vision dans le noir : passer sous le nez de drows, gobelins ou morts-vivants	type:anneau,emplacement:doigts
+Anneau de ténèbres dissimulées	6700	6700	MF	147	discretion,invisibilite,idee	invisible à la vision dans le noir : passer sous le nez de drows, gobelins ou morts-vivants	type:anneau,emplacement:doigts,creature:mort-vivant
 Anneau d'immunité aux maladies	8000	8000	MF	146	saves		type:anneau,emplacement:doigts
-Anneau aux neuf vies	10000	10000	MF	146	protection		type:anneau,emplacement:doigts
-Anneau d'os	36000	36000	MF	145	anti-mort-vivant,protection	immunité à l'absorption d'énergie, 50 charges	type:anneau,emplacement:doigts
+Anneau aux neuf vies	70000	70000	MF	146	protection		type:anneau,emplacement:doigts
+Anneau d'os	36000	36000	MF	145	anti-mort-vivant,protection	immunité à l'absorption d'énergie, 50 charges	type:anneau,emplacement:doigts,creature:mort-vivant
 Livre ou mur camouflé (grimoire)	1000	1000	MF	174	cache	le livre prend l'aspect d'un autre objet	type:merveilleux
 Sceptre des sphères	3240	3240	MF	150	transport,idee	bulle qui porte des objets, 3/jour	type:sceptre
 Sceptre de globes visqueux	6000	6000	MF	150	controle	sacoches immobilisantes à répétition	type:sceptre
 Sceptre de silence	24200	24200	MF	150	silence,discretion,anti-mage		type:sceptre
 Sceptre des chats	25000	25000	MF	149	discretion,mobilite		type:sceptre
-Calice doré de Lathandre	29500	29500	MF	155	soins,anti-mort-vivant,lumiere	calice de ta divinité : lumière du jour et cercles de guérison (3 charges)	type:merveilleux
+Calice doré de Lathandre	29500	29500	MF	155	soins,anti-mort-vivant,lumiere	calice de ta divinité : lumière du jour et cercles de guérison (3 charges)	type:merveilleux,creature:mort-vivant
 Suaire ou baume drow anti-magie	voir livre		MF	152	anti-mage,protection,conso	résistance à la magie 17 pendant 5 min (prix à lire p. 152)	type:alchimie
 Drow et Ménestrel : épée chantante	24450	24450	MF	141	saves	protège des charmes	type:merveilleux
 Miséricordieuse (arme)	bonus +1		MF	139	degats,controle,idee	dégâts non létaux +1d6 : capturer vivant	type:propriete
@@ -393,12 +393,12 @@ Croc scarabée	3500	3500	CRA	129	degats		type:merveilleux
 Anneau d'incantation silencieuse	9000	9000	CRA	129	silence,discretion	silence centré sur soi 1/jour	type:anneau,emplacement:doigts
 Gemme d'élémentaire mineure	750	750	CRA	129	invocation,conso	petit élémentaire à appeler	type:merveilleux
 Piwafwi commun	2500	2500	CRA	130	discretion	cape d'elfe drow	type:merveilleux
-Encensoir de consécration	5000	5000	ChS	116	renvoi,anti-mort-vivant,idee	crée une zone de consécration : +3 aux renvois	type:alchimie
-Encens de consécration	300	300	ChS	116	renvoi,anti-mort-vivant,conso,idee	consécration pendant 6 h, que l'on déplace en portant l'encensoir : +3 aux renvois partout où va le groupe	type:alchimie
-Anneau de halo vengeur	4500	4500	ChS	115	anti-fielon,degats,conso	usage unique	type:anneau,emplacement:doigts
-Expurgatoires	voir livre		ChS	38	anti-fielon,conso	« poisons » qui n'agissent que sur le Mal	
-Bannissement (arme)	bonus +3		ChS	112	anti-fielon		type:propriete
-Sacrée (armure)	bonus +2		ChS	114	renvoi	améliore les renvois du porteur	type:propriete
+Encensoir de consécration	5000	5000	ChS	116	renvoi,anti-mort-vivant,idee	crée une zone de consécration : +3 aux renvois	type:alchimie,creature:mort-vivant
+Encens de consécration	300	300	ChS	116	renvoi,anti-mort-vivant,conso,idee	consécration pendant 6 h, que l'on déplace en portant l'encensoir : +3 aux renvois partout où va le groupe	type:alchimie,creature:mort-vivant
+Anneau de halo vengeur	4500	4500	ChS	115	anti-fielon,degats,conso	usage unique	type:anneau,emplacement:doigts,creature:demon
+Expurgatoires	voir livre		ChS	38	anti-fielon,conso	« poisons » qui n'agissent que sur le Mal	creature:demon
+Bannissement (arme)	bonus +3		ChS	112	anti-fielon		type:propriete,creature:demon
+Sacrée (armure)	bonus +2		ChS	114	renvoi	améliore les renvois du porteur	type:propriete,creature:mort-vivant
 Trait du cœur de l'enfer	60	60	ChI	111	degats,mal		
 Chevalet de l'irrésistible torture	3000	3000	ChI	115	info,mal	refusé à un prêtre de Lathandre	type:monture
 Morne calumet	3000	3000	ChI	116	fuite,distraction	nuage de fumée 1/jour	type:merveilleux
@@ -418,7 +418,7 @@ Essence de nuit	50	50	FF	161	discretion,distraction,conso,idee	fiole à lancer :
 Feu venimeux	220	220	FF	16	mal,degats,conso		
 Gal-ralan	625	625	FF	161	saves		type:merveilleux
 Rune d'obsidienne	3300	3300	FF	161	discretion		type:merveilleux
-Chausse-trappe ou symbole sacré en bronze	15	15	GF	22	renvoi		
+Chausse-trappe ou symbole sacré en bronze	15	15	GF	22	renvoi		creature:mort-vivant
 Potion d'orientation infaillible	150	150	MN	29	survie,conso	ne pas se perdre pendant 1 h	type:potion
 Potion de compréhension animale	150	150	MN	29	social,conso,idee	amadouer chiens de garde et montures	type:potion
 Lunettes de pistage	2000	2000	MN	30	info,survie	+10 pour pister	type:merveilleux,emplacement:yeux
@@ -430,13 +430,13 @@ Toile ou navire volant d'Halruaa	voir livre		SE	56	vol,transport
 Bourse de l'éternel (nom à vérifier)	11000	11000	SE	55	cache		type:merveilleux
 Flèche endormante	132	132	GdM	226	controle,conso,discretion	flèche +1 qui inflige des dégâts non-létaux et endort (Volonté DD 11) : une sentinelle neutralisée de loin	type:munition
 Carreau hurleur	267	267	GdM	225	peur,conso,distraction	carreau +2 qui siffle : les ennemis survolés sont secoués (Volonté DD 14)	type:munition
-Dague de maître en argent	322	322	GdM	225	degats,anti-fielon	passe la RD des lycanthropes et des diables	type:arme
-Épée longue de maître en fer froid	330	330	GdM	226	degats,anti-fielon	passe la RD des démons et des fées	type:arme
+Dague de maître en argent	322	322	GdM	225	degats,anti-fielon	passe la RD des lycanthropes et des diables	type:arme,creature:demon,creature:lycanthrope
+Épée longue de maître en fer froid	330	330	GdM	226	degats,anti-fielon	passe la RD des démons et des fées	type:arme,creature:demon
 Javeline de foudre	1500	1500	GdM	226	degats,conso	éclair 5d6 en ligne, une seule fois ; pas de jet d'attaque	type:arme
-Flèche mortelle	2282	2282	GdM	226	degats,conso	liée à un type de créature : Vigueur DD 20 ou la mort (les morts-vivants sont détruits)	type:munition
+Flèche mortelle	2282	2282	GdM	226	degats,conso	liée à un type de créature : Vigueur DD 20 ou la mort (les morts-vivants sont détruits)	type:munition,creature:mort-vivant
 Grande flèche mortelle	4057	4057	GdM	226	degats,conso	comme la flèche mortelle, Vigueur DD 23	type:merveilleux
-Dague en adamantium	3002	3002	GdM	225	degats,acces,anti-golem	entame serrures, chaînes et golems	type:arme
-Hache d'armes en adamantium	3010	3010	GdM	226	acces,degats,anti-golem	abat une porte ou un mur en ignorant la solidité inférieure à 20	type:arme
+Dague en adamantium	3002	3002	GdM	225	degats,acces,anti-golem	entame serrures, chaînes et golems	type:arme,creature:golem,objet:adamantium
+Hache d'armes en adamantium	3010	3010	GdM	226	acces,degats,anti-golem	abat une porte ou un mur en ignorant la solidité inférieure à 20	type:arme,creature:golem,objet:adamantium
 Brise-arme	4315	4315	GdM	225	degats	épée longue +1, +5 pour briser l'arme adverse	type:merveilleux
 Dague venimeuse	8302	8302	GdM	225	poison,degats	dague +1 qui empoisonne 1 fois/jour (DD 14)	type:arme
 Trident d'alerte sous-marine	10115	10115	GdM	227	eau,detection	repère les prédateurs aquatiques	type:arme
@@ -446,17 +446,17 @@ Trident de domination aquatique	18650	18650	GdM	227	eau,charme	charme les animau
 Épée ardente	20715	20715	GdM	225	degats,lumiere	épée longue +1 de feu, rayon de feu 1 fois/jour	type:arme
 Épée de bonne fortune	22060	22060	GdM	225	saves,idee	épée courte +2, +1 aux sauvegardes, relance un jet par jour (prix sans souhait)	type:arme
 Épée de précision	22310	22310	GdM	226	degats	épée courte +2, +2 à l'attaque (attaques sournoises)	type:arme
-Épée des plans	22315	22315	GdM	225	anti-fielon,degats	+2 contre les élémentaires et créatures des plans, davantage hors du plan Matériel	type:arme
+Épée des plans	22315	22315	GdM	225	anti-fielon,degats	+2 contre les élémentaires et créatures des plans, davantage hors du plan Matériel	type:arme,creature:demon
 Épée des neuf vies	23057	23057	GdM	225	degats	coup critique : Vigueur DD 20 ou la mort	type:arme
 Arc du long serment	25600	25600	GdM	224	degats	jure la mort d'un ennemi : +5 et +2d6 contre lui	type:arme
 Épée voleuse de vie	25715	25715	GdM	226	degats,mal	absorbe l'énergie vitale sur un critique ; objet mauvais	type:arme
 Masse d'épouvante	38552	38552	GdM	226	peur,degats	3 fois/jour, terreur sur ceux qui approchent	type:arme
 Hache dévitalisante	40320	40320	GdM	226	degats,mal	deux niveaux négatifs par coup, mais elle en inflige aussi à un porteur vivant	type:arme
 Rapière d'anémie	50320	50320	GdM	227	degats	rapière +2, chaque blessure ôte 1 Constitution	type:arme
-Épée radieuse	50335	50335	GdM	226	anti-mort-vivant,lumiere,degats	épée bâtarde +2 (+4 contre le Mal), double contre les morts-vivants, fait jaillir le soleil ; tout à fait Lathandre	type:arme
+Épée radieuse	50335	50335	GdM	226	anti-mort-vivant,lumiere,degats	épée bâtarde +2 (+4 contre le Mal), double contre les morts-vivants, fait jaillir le soleil ; tout à fait Lathandre	type:arme,creature:mort-vivant
 Épée de givre	54475	54475	GdM	225	degats,protection	+3 de froid, protège du feu, éteint les flammes	type:arme
 Marteau de lancer nain	60312	60312	GdM	226	degats	dans les mains d'un nain, revient à lui	type:arme
-Masse de démolition	75312	75312	GdM	226	anti-golem,anti-fielon	détruit créatures artificielles et Extérieurs sur un critique	type:arme
+Masse de démolition	75312	75312	GdM	226	anti-golem,anti-fielon	détruit créatures artificielles et Extérieurs sur un critique	type:arme,creature:golem,creature:demon
 Acérée (arme)	bonus +1		GdM	221	degats	double la zone de critique (tranchante ou perforante)	type:propriete
 Boomerang (arme de jet)	bonus +1		GdM	221	degats	revient dans la main	type:propriete
 Gardienne (arme)	bonus +1		GdM	223	armure	transfère le bonus de l'arme vers la CA	type:propriete
@@ -467,17 +467,17 @@ Tonnerre (arme)	bonus +1		GdM	223	degats	son +1d8 sur un critique, assourdit	typ
 Lancer (arme)	bonus +1		GdM	223	degats	une arme de corps à corps devient une arme de jet	type:propriete
 Longue portée (arme)	bonus +1		GdM	223	degats	double la portée d'une arme à distance	type:propriete
 Miséricordieuse (arme)	bonus +1		GdM	223	controle,discretion	+1d6, mais dégâts non-létaux : prendre quelqu'un vivant	type:propriete
-Spectrale (arme)	bonus +1		GdM	223	anti-mort-vivant,degats	touche normalement les intangibles : fantômes, ombres, spectres	type:propriete
+Spectrale (arme)	bonus +1		GdM	223	anti-mort-vivant,degats	touche normalement les intangibles : fantômes, ombres, spectres	type:propriete,creature:mort-vivant
 Stockage de sort (arme)	bonus +1		GdM	223	degats,sorts,idee	contient un sort jusqu'au niveau 3, libéré en frappant	type:propriete
 Traqueuse (arme à distance)	bonus +1		GdM	224	degats,detection	ignore flou, camouflage et couvert de visibilité	type:propriete
-Tueuse (arme)	bonus +1		GdM	224	degats,anti-mort-vivant,anti-dragon,anti-fielon,anti-golem	+2 et +2d6 contre un type choisi : morts-vivants, dragons, Extérieurs mauvais… (ltable 7-8 ; le texte p. 224 imprime +2)	type:propriete
+Tueuse (arme)	bonus +1		GdM	224	degats,anti-mort-vivant,anti-dragon,anti-fielon,anti-golem	+2 et +2d6 contre un type choisi : morts-vivants, dragons, Extérieurs mauvais… (ltable 7-8 ; le texte p. 224 imprime +2)	type:propriete,creature:mort-vivant,creature:dragon,creature:demon,creature:golem
 Vicieuse (arme)	bonus +1		GdM	224	degats	+2d6 à la cible, 1d6 au porteur	type:propriete
 Enchaînement (arme)	bonus +1		GdM	222	degats	un enchaînement de plus par round	type:propriete
-Sainte (arme)	bonus +2		GdM	223	degats,anti-fielon,anti-mort-vivant	+2d6 contre le Mal et passe la RD Bien	type:propriete
-Destruction (arme contondante)	bonus +2		GdM	222	anti-mort-vivant,degats	tout mort-vivant touché : Volonté DD 14 ou détruit ; la masse d'Isidoro s'y prête	type:propriete
+Sainte (arme)	bonus +2		GdM	223	degats,anti-fielon,anti-mort-vivant	+2d6 contre le Mal et passe la RD Bien	type:propriete,creature:demon,creature:mort-vivant
+Destruction (arme contondante)	bonus +2		GdM	222	anti-mort-vivant,degats	tout mort-vivant touché : Volonté DD 14 ou détruit ; la masse d'Isidoro s'y prête	type:propriete,creature:mort-vivant
 Sanglante (arme)	bonus +2		GdM	223	degats	1 point de Constitution perdu par coup	type:propriete
 Rapidité (arme)	bonus +3		GdM	223	degats	une attaque de plus à outrance	type:propriete
-Lumière (arme)	bonus +4		GdM	223	degats,lumiere	ignore armures et boucliers ; sans effet sur morts-vivants et objets	type:propriete
+Lumière (arme)	bonus +4		GdM	223	degats,lumiere	ignore armures et boucliers ; sans effet sur morts-vivants et objets	type:propriete,creature:mort-vivant
 Écu en mithral	1020	1020	GdM	233	armure,discretion	écu presque sans gêne, peu de risque d'échec des sorts	type:bouclier
 Écu en ébénite	257	257	GdM	232	armure	écu de bois très léger, sans malus	type:bouclier
 Rondache en ébénite	203	203	GdM	233	armure	rondache légère, sans malus	type:bouclier
@@ -487,10 +487,10 @@ Bouclier du lion	9170	9170	GdM	232	degats	écu +2 dont la tête de lion mord 3 f
 Bouclier ailé	17257	17257	GdM	231	vol	écu +3 qui fait voler 1 fois/jour, avec un allié	type:bouclier
 Bouclier phagocyte	50170	50170	GdM	232	protection	écu +1 qui désintègre une créature ou un objet touché, tous les 2 jours	type:bouclier
 Cotte de mailles elfique	4150	4150	GdM	231	armure,discretion	mithral, se porte sous les vêtements, compte comme légère	type:armure
-Harnois en peau de dragon	3300	3300	GdM	231	armure	armure non métallique, utile aux druides	type:armure
+Harnois en peau de dragon	3300	3300	GdM	231	armure	armure non métallique, utile aux druides	type:armure,creature:dragon
 Armure de peau de rhinocéros	5165	5165	GdM	231	armure,degats	+2, +2d6 dégâts en charge	type:armure
-Cuirasse en adamantium	10200	10200	GdM	231	armure,protection	RD 2/-	type:armure
-Harnois nain	16500	16500	GdM	231	armure,protection	harnois d'adamantium, RD 3/-	type:armure
+Cuirasse en adamantium	10200	10200	GdM	231	armure,protection	RD 2/-	type:armure,objet:adamantium
+Harnois nain	16500	16500	GdM	231	armure,protection	harnois d'adamantium, RD 3/-	type:armure,objet:adamantium
 Crevice de la seconde chance	18900	18900	GdM	231	armure,saves,idee	1 fois/jour, force l'ennemi à relancer un coup qui touche	type:merveilleux,bonus:chance
 Armure céleste	22400	22400	GdM	230	vol,armure	très légère, vol 1 fois/jour ; réservée aux bons	type:armure
 Harnois des profondeurs	24650	24650	GdM	231	eau,armure	respirer, nager et voir sous l'eau	type:armure
@@ -503,7 +503,7 @@ Attaque (bouclier)	bonus +1		GdM	228	degats	coups de bouclier plus forts	type:bo
 Animé (bouclier)	bonus +2		GdM	228	armure,idee	flotte et protège tout seul 4 rounds : les deux mains libres	type:bouclier
 Antiprojectiles (bouclier)	bonus +2		GdM	228	armure	+5 à la CA contre les attaques à distance	type:bouclier
 Interception de projectiles (bouclier)	bonus +1		GdM	229	armure	attire et dévie les tirs du voisinage	type:bouclier
-Spectrale (armure)	bonus +3		GdM	230	anti-mort-vivant,armure	l'armure compte contre les intangibles	type:propriete
+Spectrale (armure)	bonus +3		GdM	230	anti-mort-vivant,armure	l'armure compte contre les intangibles	type:propriete,creature:mort-vivant
 Résistance à la magie 13 (armure)	bonus +2		GdM	230	anti-mage,protection	RM 13	type:propriete
 Invulnérabilité (armure)	bonus +3		GdM	229	protection	RD 5/magie	type:propriete
 Résistance à une énergie (armure)	18000	18000	GdM	230	protection	absorbe 10 points de feu, froid, acide, électricité ou son par attaque	type:armure
@@ -540,13 +540,13 @@ Sceptre de métamagie mineur (Incantation silencieuse)	3000	3000	GdM	266	sorts,s
 Sceptre de métamagie mineur (Extension d'effet)	9000	9000	GdM	266	sorts,degats	3 sorts/jour, effets augmentés de moitié	type:sceptre
 Sceptre de métamagie mineur (Quintessence des sorts)	14000	14000	GdM	266	sorts,degats	3 sorts/jour à leur maximum	type:sceptre
 Sceptre de métamagie mineur (Incantation rapide)	35000	35000	GdM	266	sorts	3 sorts/jour en action libre	type:sceptre
-Sceptre d'oblitération	11000	11000	GdM	267	anti-golem,anti-fielon,acces	détruit un objet, une prison magique, blesse golems et Extérieurs	type:sceptre
+Sceptre d'oblitération	11000	11000	GdM	267	anti-golem,anti-fielon,acces	détruit un objet, une prison magique, blesse golems et Extérieurs	type:sceptre,creature:golem,creature:demon
 Sceptre merveilleux	12000	12000	GdM	266	distraction,illusion	effets au hasard	type:sceptre
 Sceptre du python	13000	13000	GdM	268	invocation	bâton +1/+1 qui devient un serpent	type:sceptre
 Sceptre d'extinction des feux	15000	15000	GdM	265	protection,distraction	éteint tout feu, même magique ; plonge un lieu dans le noir	type:sceptre
 Sceptre de détection de l'hostilité	23500	23500	GdM	265	detection	sent les ennemis cachés ou invisibles à 18 m	type:sceptre
 Sceptre de prestance	25000	25000	GdM	267	social	+4 en Charisme ; commande des humains	type:sceptre
-Sceptre d'annulation	37000	37000	GdM	265	anti-mage	détruit la magie d'un objet touché : un phylactère ne se détruit pas forcément ainsi, à voir avec le MJ	type:sceptre
+Sceptre d'annulation	37000	37000	GdM	265	anti-mage	détruit la magie d'un objet touché : un phylactère ne se détruit pas forcément ainsi, à voir avec le MJ	type:sceptre,intrigue:phylacteres
 Sceptre d'absorption	50000	50000	GdM	264	anti-mage	avale les sorts lancés contre toi	type:sceptre
 Sceptre de sécurité	61000	61000	GdM	268	fuite,cache	refuge hors du monde pour tout le groupe	type:sceptre
 Bracelets d'armure +3	9000	9000	GdM	239	armure	+3 à la CA sans armure	type:merveilleux,emplacement:bras,bonus:armure
@@ -556,7 +556,7 @@ Cape de résistance +3	9000	9000	GdM	240	saves	+3 à toutes les sauvegardes	type
 Amulette d'armure naturelle +2	8000	8000	GdM	235	armure	+2 d'armure naturelle	type:merveilleux,emplacement:cou,bonus:armure-naturelle,bonus:armure
 Amulette de Constitution +4	16000	16000	GdM	235	force	+4 en Constitution	type:merveilleux,emplacement:cou
 Médaillon de Sagesse +4	16000	16000	GdM	249	force,sorts	+4 en Sagesse : sorts bonus et DD	type:merveilleux,emplacement:cou
-Cape de Charisme +4	16000	16000	GdM	240	social,renvoi	+4 en Charisme : diplomatie et renvoi	type:merveilleux,emplacement:epaules
+Cape de Charisme +4	16000	16000	GdM	240	social,renvoi	+4 en Charisme : diplomatie et renvoi	type:merveilleux,emplacement:epaules,creature:mort-vivant
 Gants de Dextérité +4	16000	16000	GdM	248	force,acces,discretion	+4 en Dextérité : tout le métier de Lucas	type:merveilleux,emplacement:mains
 Bandeau d'Intelligence +4	16000	16000	GdM	237	force	+4 en Intelligence	type:merveilleux,emplacement:tete
 Ceinturon de force de géant +4	16000	16000	GdM	242	force	+4 en Force	type:merveilleux,emplacement:taille
@@ -605,13 +605,13 @@ Chaînes dimensionnelles	28000	28000	GdM	242	controle	prisonnier incapable de se
 Timbales de panique	30000	30000	GdM	256	peur	panique à 36 m	type:merveilleux
 Robe de mimétisme	30000	30000	GdM	253	discretion,deguisement	+10 en Discrétion, changer d'apparence	type:merveilleux,emplacement:corps
 Pierre ioun (prisme orange)	30000	30000	GdM	251	sorts	+1 niveau de lanceur de sorts	type:merveilleux
-Scarabée de protection	38000	38000	GdM	254	protection,anti-mort-vivant	RM 20, avale 12 effets de mort ou d'absorption d'énergie	type:merveilleux
+Scarabée de protection	38000	38000	GdM	254	protection,anti-mort-vivant	RM 20, avale 12 effets de mort ou d'absorption d'énergie	type:merveilleux,creature:mort-vivant
 Boule de cristal	42000	42000	GdM	239	info	scruter à distance	type:merveilleux
 Bottes de téléportation	49000	49000	GdM	239	transport,fuite	téléportation 3 fois/jour	type:merveilleux,emplacement:pieds
 Cape de déplacement	50000	50000	GdM	240	protection	50 % de rater le porteur, 15 rounds/jour	type:merveilleux,emplacement:epaules
 Cape de vol	54000	54000	GdM	240	vol	voler à volonté	type:merveilleux,emplacement:epaules
 Cape éthérée	55000	55000	GdM	240	acces,fuite	traverser les murs 10 min/jour	type:merveilleux,emplacement:epaules
-Forteresse de Daern	55000	55000	GdM	247	protection	une tour d'adamantium tient dans la main	type:merveilleux
+Forteresse de Daern	55000	55000	GdM	247	protection	une tour d'adamantium tient dans la main	type:merveilleux,objet:adamantium
 Yeux de charme	56000	56000	GdM	257	charme,social	charmer d'un regard	type:merveilleux
 Casque de téléportation	73500	73500	GdM	242	transport,fuite	téléportation 3 fois/jour	type:merveilleux,emplacement:tete
 Chasuble de la foi	76000	76000	GdM	243	protection	RD 5/Mal pour un prêtre	type:merveilleux,emplacement:torse
@@ -628,13 +628,13 @@ Livre de mimétisme (propriété)	2000	2000	CP	140	cache,deguisement,idee	le liv
 Livre caustique (propriété)	2000	2000	CP	140	pieges	brûle qui touche le livre sans le mot de commande	type:merveilleux
 Anneau de puissance profane	20000	20000	CP	141	sorts	+1 NLS aux sorts profanes et aux tests contre la RM	type:anneau,emplacement:doigts
 Anneau de savoir	23250	23250	CP	141	info	mythes et légendes 1 fois/semaine, voit les pièges magiques	type:anneau,emplacement:doigts
-Réaction ectoplasmique (armure)	8000	8000	LM	76	anti-mort-vivant	le fantôme qui te touche prend 1d6	type:armure
-Cornemuse des damnés	3000	3000	LM	78	mal,barde	les morts-vivants résistent mieux au renvoi : savoir que l'ennemi peut l'avoir	type:merveilleux
-Cape de résistance au renvoi	11000	11000	LM	77	mal	+4 contre le renvoi pour un mort-vivant : à voler ou détruire avant le combat	type:merveilleux,emplacement:epaules,bonus:resistance
+Réaction ectoplasmique (armure)	8000	8000	LM	76	anti-mort-vivant	le fantôme qui te touche prend 1d6	type:armure,creature:mort-vivant
+Cornemuse des damnés	3000	3000	LM	78	mal,barde	les morts-vivants résistent mieux au renvoi : savoir que l'ennemi peut l'avoir	type:merveilleux,creature:mort-vivant
+Cape de résistance au renvoi	11000	11000	LM	77	mal	+4 contre le renvoi pour un mort-vivant : à voler ou détruire avant le combat	type:merveilleux,emplacement:epaules,bonus:resistance,creature:mort-vivant
 Main squelettique (greffe)	3000	3000	LM	80	mal,degats	une main d'os qui griffe ; greffe maléfique	type:merveilleux
-Armure en peau de vampire	63325	63325	LM	77	mal,armure	cuir +3, RD 5/argent et magie	type:armure
-Mixture de souffle métallique	2100	2100	Drac	83	degats,conso	potion : cracher un souffle de dragon métallique	type:merveilleux
-Gemme de défense	3000	3000	Drac	83	armure	sertie dans la peau, plutôt pour un dragon	type:merveilleux
+Armure en peau de vampire	63325	63325	LM	77	mal,armure	cuir +3, RD 5/argent et magie	type:armure,creature:vampire
+Mixture de souffle métallique	2100	2100	Drac	83	degats,conso	potion : cracher un souffle de dragon métallique	type:merveilleux,creature:dragon
+Gemme de défense	3000	3000	Drac	83	armure	sertie dans la peau, plutôt pour un dragon	type:merveilleux,creature:dragon
 Bassin de scrutation	7500	7500	Drac	84	info	scruter depuis un repaire	type:merveilleux
 Caverne de silence	3000	3000	Drac	84	silence,protection	aménagement de repaire : aucun son	type:merveilleux
 Caverne de babillage	7500	7500	Drac	84	controle,protection	aménagement : les intrus parlent en charabia, plus de sorts à composante verbale	type:merveilleux
@@ -642,14 +642,14 @@ Inscriptions du secret	14000	14000	Drac	84	contre-divination,protection	aménage
 Inscriptions du vide	22500	22500	Drac	84	contre-divination,protection	repaire impossible à scruter	type:merveilleux
 Luminaire noir	6000	6000	Drac	85	protection	ténèbres permanentes sur 6 m	type:merveilleux
 Voile de dissimulation	25000	25000	Drac	86	illusion,cache	l'entrée du repaire passe pour autre chose	type:merveilleux
-Lumière céleste (arme)	bonus +2		ChS	112	degats,anti-fielon	critique sur le Mal : +3d6 et aveugle	type:propriete
+Lumière céleste (arme)	bonus +2		ChS	112	degats,anti-fielon	critique sur le Mal : +3d6 et aveugle	type:propriete,creature:demon
 Paralysante (arme)	bonus +2		ChS	112	controle	Volonté DD 17 ou paralysé : prendre vivant	type:propriete
-Rugissante (arme)	bonus +2		ChS	112	peur,anti-fielon	fait fuir les créatures maléfiques touchées	type:propriete
-Vertueuse (arme)	bonus +4		ChS	112	detection,anti-fielon	détection du Mal permanente	type:propriete
-Angélique (armure)	bonus +2		ChS	114	armure,anti-fielon	+1 à la CA et aux sauvegardes contre le Mal	type:propriete
+Rugissante (arme)	bonus +2		ChS	112	peur,anti-fielon	fait fuir les créatures maléfiques touchées	type:propriete,creature:demon
+Vertueuse (arme)	bonus +4		ChS	112	detection,anti-fielon	détection du Mal permanente	type:propriete,creature:demon
+Angélique (armure)	bonus +2		ChS	114	armure,anti-fielon	+1 à la CA et aux sauvegardes contre le Mal	type:propriete,creature:demon
 Crépusculaire (armure)	bonus +1		ChS	114	sorts,armure	moins de risque d'échec des sorts profanes	type:propriete
-Flamme spirituelle (armure)	bonus +4		ChS	114	anti-mort-vivant,protection	immunité aux effets de mort, à l'absorption d'énergie et à l'énergie négative : l'arme des vampires et liches tombe	type:propriete
-Bracelets de défense contre le Mal	18000	18000	ChS	116	protection,anti-fielon	gênent les tirs des créatures maléfiques	type:merveilleux,emplacement:bras
+Flamme spirituelle (armure)	bonus +4		ChS	114	anti-mort-vivant,protection	immunité aux effets de mort, à l'absorption d'énergie et à l'énergie négative : l'arme des vampires et liches tombe	type:propriete,creature:mort-vivant,creature:liche,creature:vampire
+Bracelets de défense contre le Mal	18000	18000	ChS	116	protection,anti-fielon	gênent les tirs des créatures maléfiques	type:merveilleux,emplacement:bras,creature:demon
 Chaînes de silence	12000	12000	ChS	116	controle,silence	menottes DD 28 : le prisonnier est muet et sourd, et elles sonnent l'alarme s'il s'échappe	type:merveilleux
 Alerte (arme)	bonus +3		MF	137	detection,protection	jamais pris au dépourvu tant qu'on tient l'arme	type:propriete
 Hurlante (arme)	bonus +1		MF	138	degats	bourdonne et inflige des dégâts de son	type:propriete
@@ -665,31 +665,31 @@ Dague de défiance	12302	12302	MF	140	saves,contre-divination	immunité à la te
 Croc d'araignée	11782	11782	MF	140	mobilite	dague +1 qui coupe toutes les toiles	type:arme
 Cimeterre des imbéciles	3000	3000	MF	140	idee,controle	arme piégée, -3 en Volonté à qui la porte : à laisser voler par l'ennemi	type:arme
 Lumière du danger	18302	18302	MF	142	detection	lance +1 qui révèle l'attaquant invisible, 1 fois/jour	type:arme
-Dague spectrale	20000	20000	MF	141	anti-mort-vivant,cache	une simple garde d'os d'où sort une lame de lumière	type:arme
+Dague spectrale	20000	20000	MF	141	anti-mort-vivant,cache	une simple garde d'os d'où sort une lame de lumière	type:arme,creature:mort-vivant
 Marteau du fabricant d'arme	2055	2055	MF	164	artisanat	+10 en Artisanat (armes)	type:arme
 Pinces du fabricant d'armure	2055	2055	MF	166	artisanat	+10 en Artisanat (armures)	type:outil
 Poudre fumigène	16	16	MF	166	distraction,fuite,conso,idee	poudre qui brûle vite : fumée, grenades, diversion (3.0, accord du MJ)	type:alchimie
 Amulette d'aide d'Arvoreen	4320	4320	MF	151	soins,force	6 charges d'aide sur mot de commande	type:merveilleux,emplacement:cou
-Torque de la déesse	4500	4500	MF	168	degats,protection	immunité à la lycanthropie, +2 contre les lycanthropes	type:merveilleux,emplacement:cou
+Torque de la déesse	4500	4500	MF	168	degats,protection	immunité à la lycanthropie, +2 contre les lycanthropes	type:merveilleux,emplacement:cou,creature:lycanthrope
 Collier de glace de l'Ulutiun	5000	5000	MF	158	degats,conso	cristaux de glace à lancer	type:merveilleux,emplacement:cou
 Gants d'éclair	8000	8000	MF	160	degats	3 fois/jour, éclair de contact à distance	type:merveilleux,emplacement:mains
 Harpe de Valarde	8500	8500	MF	162	barde,eau	harpe marine	type:instrument
 Masque dentelé	8302	8302	MF	164	degats,cache	un masque de carnaval qui mord : une arme à un bal	type:merveilleux
 Masque de sang	17000	17000	MF	164	peur,social	intimide tous ceux qui le voient	type:merveilleux
-Plaque de crâne	9200	9200	MF	166	anti-mort-vivant,detection,idee	détection des morts-vivants 1 fois/jour, et les morts-vivants ont -2 pour toucher le porteur	type:merveilleux
+Plaque de crâne	9200	9200	MF	166	anti-mort-vivant,detection,idee	détection des morts-vivants 1 fois/jour, et les morts-vivants ont -2 pour toucher le porteur	type:merveilleux,creature:mort-vivant
 Bracelets lunaires	12100	12100	MF	154	armure,fuite,idee	bracelets d'armure avec une porte dimensionnelle par jour : évasion ou entrée (prix de base)	type:merveilleux,emplacement:bras
 Cape lunaire +1	9000	9000	MF	156	saves,escalade,eau	cape de résistance, plus lévitation et marche sur l'onde 1 fois/jour chacune	type:merveilleux,emplacement:epaules,bonus:resistance
 Capuche de garde	200800	200800	MF	156	contre-divination,protection	esprit impénétrable, liberté de mouvement et renvoi des sorts	type:merveilleux
 Gantelet de l'œil vert	11800	11800	MF	160	vision,mal	vision dans le noir ; objet de Xvim, un dieu mauvais	type:merveilleux,emplacement:mains
 Harpe de Janthra	12000	12000	MF	161	barde,protection	enveloppe les alliés à 3 m	type:instrument
-Crâne de verre d'Orbakh	15700	15700	MF	159	anti-mort-vivant,mal	destruction de mort-vivant 3 fois/jour	type:merveilleux
+Crâne de verre d'Orbakh	15700	15700	MF	159	anti-mort-vivant,mal	destruction de mort-vivant 3 fois/jour	type:merveilleux,creature:mort-vivant
 Chemise de cheveux d'Ilmater	17400	17400	MF	157	soins,armure	+3 d'armure naturelle, soins importants, mais -2 en Dextérité	type:merveilleux,emplacement:torse,bonus:armure-naturelle,bonus:armure
 Écharpe sunite	19600	19600	MF	159	social	+2 en Charisme, +2 à la CA	type:merveilleux
 Ceinturon des lions	20000	20000	MF	157	social,vision	parler aux félins, vision nocturne	type:merveilleux,emplacement:taille
-Bâton de vision (MF)	41800	41800	MF	148	vision,detection	voir l'invisible et la vérité	type:baton
+Bâton de vision (MF)	42800	42800	MF	148	vision,detection	voir l'invisible et la vérité	type:baton
 Livre à piège magique (propriété)	1000	1000	MF	174	pieges,idee	le document frappe quiconque l'ouvre à ta place	type:merveilleux
-Armure de protection contre la mort	bonus +2		MJF	122	anti-mort-vivant,protection	se déclenche seule, 7 min/jour	type:armure
-Épée cinglante de Samos le Brigand	56310	56310	MJF	120	anti-mort-vivant,degats	épée courte +1 dont le fouet d'énergie détruit un mort-vivant au contact (Volonté DD 17)	type:arme
+Armure de protection contre la mort	bonus +2		MJF	122	anti-mort-vivant,protection	se déclenche seule, 7 min/jour	type:armure,creature:mort-vivant
+Épée cinglante de Samos le Brigand	56310	56310	MJF	120	anti-mort-vivant,degats	épée courte +1 dont le fouet d'énergie détruit un mort-vivant au contact (Volonté DD 17)	type:arme,creature:mort-vivant
 Flûte de Ruehar	15000	15000	MJF	123	barde,cache	une flûte qui a l'air d'un parchemin roulé	type:instrument
 Pisolite	25	25	Out	104	protection	cristal souterrain à structure cloisonnée	
 Roche gourde	500	500	Out	105	survie,eau,idee	roche creuse qui donne de l'eau, sans magie	type:merveilleux
@@ -708,16 +708,16 @@ Armure chauffante	1500	1500	RF	173	survie	protège du froid	type:armure
 Cotte de mailles calishite	2530	2530	RF	173	survie	cotte +1 qui protège de la chaleur	type:armure
 Écorce terrestre	3150	3150	RF	173	armure	armure de cristal vivant +1	type:merveilleux
 Hache trancheuse	7480	7480	RF	172	degats,acces	hache +1 acérée, manche en acier	type:arme
-Ankh d'ascension	60000	60000	RF	173	sorts,renvoi	+4 NLS à tous les sorts divins : un objet rêvé pour Isidoro	type:merveilleux
+Ankh d'ascension	60000	60000	RF	173	sorts,renvoi	+4 NLS à tous les sorts divins : un objet rêvé pour Isidoro	type:merveilleux,creature:mort-vivant
 Marteau du maître fabricant d'armes	10055	10055	RF	174	artisanat	+10 en Artisanat (armes)	type:arme
 Flèches de glace du Grand Glacier	350	350	RF	172	degats,conso	portent plus loin ; fondent au-dessus de 10 °C	type:munition
 Contagieuse (arme)	bonus +1		IO	54	mal	transmet une maladie ; arme abominable	type:propriete
-Renvoi (arme)	bonus +3		IO	54	anti-fielon	renvoie une créature extraplanaire dans son plan	type:propriete
+Renvoi (arme)	bonus +3		IO	54	anti-fielon	renvoie une créature extraplanaire dans son plan	type:propriete,creature:demon
 Valeureuse (arme)	bonus +1		IO	55	degats	double les dégâts en charge	type:propriete
 Bombe à nuée de boules de neige	250	250	IO	55	degats,conso	projectile de bombarde thayenne : froid en zone	
 Bombe de brume mortelle	1125	1125	IO	55	degats,conso,mal	projectile de bombarde : brume mortelle	type:merveilleux
 Projectile de pierre (bombarde)	5	5	IO	55	degats	simple rocher taillé	
-Bâton d'illumination	51000	51000	ES	75	lumiere,anti-mort-vivant	lumière, rayons et éclat du soleil	type:baton
+Bâton d'illumination	51000	51000	ES	75	lumiere,anti-mort-vivant	lumière, rayons et éclat du soleil	type:baton,creature:mort-vivant
 Sceptre de substitution d'énergie	2700	2700	ES	78	sorts	3 sorts/jour : change le feu en froid, acide…	type:sceptre
 Sceptre de coordination	2700	2700	ES	78	sorts,degats	sorts lancés en coopération	type:sceptre
 Sceptre d'altération de zone	5400	5400	ES	78	sorts,idee	change la forme d'un sort de zone pour épargner les alliés	type:sceptre,bonus:alteration
@@ -729,7 +729,7 @@ Torque de langage animal	12000	12000	MN	30	info,social	parler aux animaux à vol
 Éreintante (arme)	bonus +1		MN	28	controle	+1d6 mais dégâts non-létaux : capturer	type:propriete
 Préhensile (arme)	bonus +1		MN	28	idee	utilisable sans mains	type:propriete
 Armure équestre	10670	10670	MN	28	armure,transport	harnois +2 pour combattre à cheval	type:armure
-Robe de préservation des morts	10000	10000	CRA	130	mal	vêtement de liche, contre la pourriture : un indice s'il manque à l'appel	type:merveilleux,emplacement:corps
+Robe de préservation des morts	10000	10000	CRA	130	mal	vêtement de liche, contre la pourriture : un indice s'il manque à l'appel	type:merveilleux,emplacement:corps,creature:liche
 Pique funeste mineure	13905	13905	CRA	130	mal,degats	pique d'énergie négative	type:arme
 Yeux de l'araignée	212000	212000	CRA	130	vision	bandeau à huit rubis	type:merveilleux
 Fouet emmêleur	10301	10301	GPM	50	controle	ligote une cible à distance	type:arme
@@ -737,11 +737,11 @@ Collier d'osselets	7620	7620	GPM	56	discretion	bonus de discrétion pour un gobe
 Flûte du satyre	3000	3000	GPM	57	charme,peur,controle	charme, sommeil ou peur ; plein effet pour un satyre	type:instrument
 Violon de grig	14400	14400	GPM	59	controle,distraction,idee	fait danser tous ceux qui l'entendent : diversion d'un bal	type:instrument
 Lame du roublard	44320	44320	GPM	51	degats,protection	rapière +2 qui fait clignoter : attaques sournoises assurées	type:arme
-Armure du nécrophage	26175	26175	GPM	53	discretion,anti-mort-vivant,vision	cuir d'ombre +1, invisible pour les morts-vivants	type:armure
+Armure du nécrophage	26175	26175	GPM	53	discretion,anti-mort-vivant,vision	cuir d'ombre +1, invisible pour les morts-vivants	type:armure,creature:mort-vivant
 Œil de guenaude	22500	22500	GPM	58	info,mal	gemme par laquelle des guenaudes espionnent : à repérer	type:merveilleux,emplacement:yeux
 Gants de l'homme	42000	42000	GPM	57	idee	donnent des mains à une créature qui n'en a pas	type:merveilleux,emplacement:mains
-Masque du dragon	44000	44000	GPM	58	detection,vision	voir l'invisible en permanence	type:merveilleux
-Miroir de révélation	voir livre		GF	26	anti-fielon,detection	dissipe les illusions d'un Extérieur mauvais qui s'y regarde	
+Masque du dragon	44000	44000	GPM	58	detection,vision	voir l'invisible en permanence	type:merveilleux,creature:dragon
+Miroir de révélation	48000	48000	GF	26	anti-fielon,detection	dissipe les illusions d'un Extérieur mauvais qui s'y regarde	type:merveilleux,creature:demon
 Armure terrifiante	bonus +2		GF	24	peur	aura de terreur	type:propriete
 Élixir du sombreverbe	750	750	ChI	115	mal,conso	parler la langue maudite ; à fuir	type:potion
 Lâche protecteur	11350	11350	ChI	113	mal,protection	renvoie sa blessure sur une autre créature ; mauvais	type:merveilleux
@@ -756,10 +756,10 @@ Maîtrise (arme)	bonus +2		CP	143	degats	un lanceur profane la manie sans malus	
 Sceptre de rupture de Toile	60000	60000	CRA	130	anti-mage	perturbe la magie elle-même	type:sceptre
 Affaiblissante (arme)	bonus +1		ChS	112	degats	critique : 1d6+2 en Force perdue	type:propriete
 Arc des solars	100100	100100	ChS	112	degats	chaque tir devient une flèche mortelle	type:arme
-Anneau d'affection	72000	72000	ChS	115	anti-fielon	anneau sacré de combat à mains nues	type:anneau,emplacement:doigts
+Anneau d'affection	72000	72000	ChS	115	anti-fielon	anneau sacré de combat à mains nues	type:anneau,emplacement:doigts,creature:demon
 Bâton d'extase	73800	73800	ChS	115	soins,lumiere	bâton +1 qui luit entre les mains d'un prêtre	type:baton
 Caducée	34950	34950	ChS	117	soins	bâton de guérison intelligent	type:merveilleux
-Lunistra, Cœur-étoile	71850	71850	ChS	117	armure,anti-mort-vivant	cuirasse +4 de flamme spirituelle intelligente	type:merveilleux
+Lunistra, Cœur-étoile	71850	71850	ChS	117	armure,anti-mort-vivant	cuirasse +4 de flamme spirituelle intelligente	type:merveilleux,creature:mort-vivant
 Seryl, l'Arc Rieur	38900	38900	ChS	118	degats	arc long +2 miséricordieux intelligent	type:merveilleux
 Barsolidor, le Fléau des Tyrans	52515	52515	ChS	116	degats	épée longue +3 intelligente	type:merveilleux
 Jasalas, le Marinier	48100	48100	ChS	117	degats,eau	bâton de focalisation ki intelligent	type:merveilleux
@@ -768,7 +768,7 @@ Caverne tellurienne	14000	14000	Drac	84	controle	le vol n'y fonctionne pas	type:
 Lustre noir	15000	15000	Drac	85	protection	ténèbres profondes permanentes sur 18 m	type:merveilleux
 Œil de la tempête	60000	60000	Drac	85	protection	vents de tempête autour du repaire	type:merveilleux,emplacement:yeux
 Orbe des bonnes brises	33000	33000	Drac	85	survie	climat doux sur 3 km	type:merveilleux
-Plate-forme de guérison	76500	76500	Drac	85	soins,anti-mort-vivant	guérison suprême à qui monte dessus ; blesse un mort-vivant	type:merveilleux
+Plate-forme de guérison	76500	76500	Drac	85	soins,anti-mort-vivant	guérison suprême à qui monte dessus ; blesse un mort-vivant	type:merveilleux,creature:mort-vivant
 Sceaux d'annulation	33000	33000	Drac	85	anti-mage,protection	aucun sort de niveau 4 ou moins dans la salle	type:merveilleux
 Aquatique (armure)	bonus +2		GF	23	eau	se déplacer librement sous l'eau	type:propriete
 Bâton flagellant	10408	10408	GPM	48	degats	bâton à pinces de kuo-toa	type:baton
@@ -776,7 +776,7 @@ Brise-elfe	26305	26305	GPM	48	degats	morgenstern anti-elfe	type:merveilleux
 Épée de l'intrigant	32350	32350	GPM	48	social,degats	épée à deux mains +2 qui rend plus malin et charmeur	type:arme
 Papillon des mers	64315	64315	GPM	52	eau,degats	cimeterre +2 pour nageurs	type:arme
 Perce-vague	56315	56315	GPM	52	eau,degats	trident +2, liberté de mouvement pour les créatures aquatiques	type:arme
-Pique des cieux	45805	45805	GPM	52	anti-fielon	pique +2 sainte pour un céleste	type:arme
+Pique des cieux	45805	45805	GPM	52	anti-fielon	pique +2 sainte pour un céleste	type:arme,creature:demon
 Tranchant elfique	18315	18315	GPM	52	degats	épée +1 : +4 en Dextérité pour un elfe	type:arme
 Armure serpentine	21660	21660	GPM	53	armure,mobilite	cuir +3 en peau de serpent	type:armure
 Pèlerine des charmes	54000	54000	GPM	58	charme	charmer bêtes, gens et monstres	type:merveilleux,emplacement:epaules
@@ -784,14 +784,14 @@ Vampirique (arme, IO)	bonus +2		IO	55	degats,soins,mal	vole des points de vie	ty
 Flammelance	39919	39919	IO	55	degats	lance d'arçon +1 de feu intense	type:merveilleux
 Lance de vol aglarondienne	21510	21510	IO	56	vol,degats	lance de griffonnier, feuille morte 1 fois/jour	type:arme
 Lanière d'ébonite	20320	20320	IO	56	controle,degats	fouet barbelé +2 de souffrance	type:merveilleux
-Spectrelame de Yuir	44315	44315	IO	56	anti-mort-vivant,degats	épée longue +1 spectrale	type:merveilleux
+Spectrelame de Yuir	44315	44315	IO	56	anti-mort-vivant,degats	épée longue +1 spectrale	type:merveilleux,creature:mort-vivant
 Masque des flammes	5700	5700	IO	57	protection,degats	protège du feu et en lance	type:merveilleux
-Focalisation nécrotique (arme)	bonus +3		LM	75	mal	arme de mort-vivant : absorbe l'énergie à travers la lame	type:propriete
+Focalisation nécrotique (arme)	bonus +3		LM	75	mal	arme de mort-vivant : absorbe l'énergie à travers la lame	type:propriete,creature:mort-vivant
 Malfaisante (arme)	bonus +1		LM	75	mal,degats	énergie négative à chaque coup	type:propriete
 Bouclier de nécrophage	16309	16309	LM	76	mal	rondache +1 en peau de nécrophage	type:bouclier
 Gantelets de goule	10000	10000	LM	78	mal,controle	mains de goule qui paralysent	type:merveilleux,emplacement:mains
 Œil de feu (greffe)	10800	10800	LM	80	degats,mal	une boule de feu par jour ; on y perd un œil	type:merveilleux,emplacement:yeux
-Peau de mort-vivant (greffe)	16000	16000	LM	81	protection,mal	25 % d'annuler un critique	type:merveilleux
+Peau de mort-vivant (greffe)	16000	16000	LM	81	protection,mal	25 % d'annuler un critique	type:merveilleux,creature:mort-vivant
 Potion de stérilité	150	150	MF	137	conso,social	stérile pendant un mois	type:potion
 Restreinte radiante (projectile)	bonus +3		MF	139	controle	le trait devient un lien de lumière : capturer	type:propriete
 Vampirique (arme, MF)	bonus +2		MF	139	mal,degats,soins	vole 1d4 pv	type:propriete
@@ -800,7 +800,7 @@ Bâton de bataille	162600	162600	MF	140	degats	bâton +3 de rapidité, désarme	
 Épée funeste	18315	18315	MF	141	mal,degats	épée longue +1 des fidèles de Baine : un signe d'appartenance	type:arme
 Hache dorée de la Grande Faille	18310	18310	MF	141	degats	hache +1 tueuse d'aberrations	type:arme
 Lame berserk	6335	6335	MF	141	degats	épée bâtarde meilleure en rage	type:arme
-Lame de justice	32315	32315	MF	142	anti-fielon,degats	épée longue +1 sainte des Tormites et Tyrrans	type:arme
+Lame de justice	32315	32315	MF	142	anti-fielon,degats	épée longue +1 sainte des Tormites et Tyrrans	type:arme,creature:demon
 Marteau runique	11912	11912	MF	142	degats	marteau +1 à rune naine	type:arme
 Glacis bleu (armure)	bonus +1		MF	144	protection	ne rouille jamais	type:propriete
 Immunité à la transmutation (armure)	bonus +6		MF	144	protection	ni métamorphose ni pétrification	type:propriete
@@ -811,10 +811,10 @@ Bâton de nuit (MF)	30000	30000	MF	148	discretion,vision	magie de l'ombre et de 
 Bâton de paix	175250	175250	MF	148	controle,charme	sanctuaire, immobilisation, apaisement	type:baton
 Sceptre fouet	21600	21600	MF	150	degats,controle	fouet magique dansant	type:sceptre
 Harpe de la colombe	45100	45100	MF	161	barde,soins	harpe de Ménestrel	type:instrument
-Heaume des regards	33000	33000	MF	162	protection	absorbe cinq attaques de regard : méduse, basilic, vampire	type:merveilleux,emplacement:tete
+Heaume des regards	33000	33000	MF	162	protection	absorbe cinq attaques de regard : méduse, basilic, vampire	type:merveilleux,emplacement:tete,creature:vampire
 Masque du crâne blanc	30000	30000	MF	165	peur,mal,deguisement	le visage devient un crâne	type:merveilleux
 Petite harpe	25000	25000	MF	166	barde	harpe des Ménestrels	type:merveilleux
-Bracelets d'os du dieu de la mort	58300	58300	MF	154	armure,mal	bracelets d'armure +7 en os de dragon	type:merveilleux,emplacement:bras,bonus:armure
+Bracelets d'os du dieu de la mort	58300	58300	MF	154	armure,mal	bracelets d'armure +7 en os de dragon	type:merveilleux,emplacement:bras,bonus:armure,creature:dragon
 Cape de Magicien de guerre	30375	30375	MF	156	protection	cape noire du Cormyr	type:merveilleux,emplacement:epaules
 Livre à odeur répulsive (propriété)	1000	1000	MF	174	protection	éloigne insectes et rongeurs du livre	type:merveilleux
 Écu du Cormyr	9170	9170	MF	145	armure	écu +1 antiprojectiles	type:bouclier
@@ -828,7 +828,7 @@ Mandoline de la muse égérie	53920	53920	OL	59	barde,social	mandoline d'inspira
 Illithid (arme)	bonus +2		Out	69	mal	arme de flagelleur mental	type:propriete
 Déplacement xorn (armure)	36000	36000	Out	70	acces,fuite	traverser la pierre 9 rounds par jour	type:armure
 Bâton d'ombre mineure	48500	48500	Out	71	illusion,invocation	appelle des ombres	type:baton
-Bâton de pierre	120000	120000	Out	72	acces	façonner et traverser la pierre	type:baton
+Bâton de pierre	71250	71250	Out	72	acces	façonner et traverser la pierre	type:baton
 Gantelet de désintégration	27650	27650	Out	74	acces,degats	désintègre une cible 1 fois/jour : un mur, une porte, un garde	type:merveilleux,emplacement:mains
 Poison assommant des nains sauvages	150	150	RF	160	poison,controle	fléchettes de sarbacane qui assomment	type:poison
 Cimeterre du sirocco	9530	9530	RF	172	degats	cimeterre +1 acéré du désert	type:arme
@@ -842,7 +842,7 @@ Anneau esclave	500	500	ChI	113	charme,mal	ne s'enlève plus : à reconnaître av
 Lame du chevalier noir	9515	9515	ChI	111	mal,degats	épée longue +2 de chevalier noir	type:arme
 Chaîne bâtisseuse	29325	29325	ChI	111	controle,mal	chaîne cloutée qui devient un mur de chaînes	type:merveilleux
 Épée morbide	78350	78350	ChI	111	mal,poison	chaque blessure transmet une maladie	type:arme
-Sceptre de possession	20000	20000	ChI	114	mal	accueillir un fiélon en soi	type:sceptre
+Sceptre de possession	20000	20000	ChI	114	mal	accueillir un fiélon en soi	type:sceptre,creature:demon
 Focaliseur (arme)	bonus +3		ChI	111	degats,mal	arme maléfique des Chapitres interdits (détail au livre)	type:propriete
 Débilitante (arme)	bonus +1		ChI	111	degats,controle,mal	la cible touchée risque une malédiction : -4 à presque tous ses jets	type:propriete
 Essouffleuse (arme)	bonus +2		ChI	111	degats,controle,mal	la cible touchée risque de tomber épuisée (Vigueur DD 15)	type:propriete
@@ -868,13 +868,13 @@ Fléau du céleste (sceptre)	56000	56000	ChI	114	controle,mal	les célestes à 1
 Sceptre caustique	54000	54000	ChI	114	degats,mal	cône d'acide 9d6, trois fois par jour	type:sceptre
 Aiguilles du livreur de souffrances	35000	35000	ChI	114	controle,peur,mal	instrument de torture à distance par contact	type:merveilleux
 Anneau du mépris	8000	8000	ChI	114	degats,mal	enferré dans un Extérieur mauvais, rend ses critiques automatiques	type:anneau,emplacement:doigts
-Chapelet de démons	28500	28500	ChI	115	invocation,degats,mal	perles à lancer qui libèrent des démons	type:merveilleux
+Chapelet de démons	28500	28500	ChI	115	invocation,degats,mal	perles à lancer qui libèrent des démons	type:merveilleux,creature:demon
 Clous de l'haleine des enfers	35000	35000	ChI	115	degats,mal	le souffle devient un trait de feu infernal 3 fois par jour	type:merveilleux
 Collecteur de souffrances	64000	64000	ChI	115	sorts,mal	recueille la douleur d'une victime (usage de torture)	type:merveilleux
 Collier de puissant venin	138000	138000	ChI	115	poison,degats,mal	version forte du collier de venin	type:poison,emplacement:cou
 Crâne de la terreur	70000	70000	ChI	115	peur,controle,mal	aura de terreur à 3 m, à monter sur une armure ou une perche	type:merveilleux
 Crochet de dissolution	14400	14400	ChI	115	degats,mal	désintègre lentement un adversaire sans défense ou un objet	type:merveilleux
-Épine du pied céleste	4550	4550	ChI	115	controle,anti-fielon,mal	étourdit un céleste 1d4 rounds	type:merveilleux
+Épine du pied céleste	4550	4550	ChI	115	controle,anti-fielon,mal	étourdit un céleste 1d4 rounds	type:merveilleux,creature:demon
 Gemme de poison psychique	28000	28000	ChI	115	contre-divination,protection,mal	empoisonne qui lit les pensées de son porteur	type:merveilleux
 Huile des lamies	2000	2000	ChI	116	sorts,mal,conso	renforce un objet magique pendant 1 heure	type:potion
 Moissonneur de larves	10000	10000	ChI	116	communication,mal	permet de parler le sombreverbe 1 minute	type:merveilleux
@@ -886,13 +886,13 @@ Vierge de fer caressante	7000	7000	ChI	117	controle,mal	instrument de torture qu
 Armure du vassal	38250	38250	ChS	115	armure,protection	harnois angélique des émissaires divins	type:armure
 Grandes ailes (anneau des ailes célestes)	118000	118000	ChS	115	vol,mobilite	anneau qui fait pousser des ailes de solar	type:merveilleux
 Amulette de partage des dégâts	56000	56000	ChS	116	protection,saves	+2 de sainteté et partage les dégâts avec l'agresseur	type:merveilleux,emplacement:cou,bonus:saintete
-Masse vampire expiée	18312	18312	ChS	120	degats	masse +3 rachetée	type:arme
+Masse vampire expiée	18312	18312	ChS	120	degats	masse +3 rachetée	type:arme,creature:vampire
 Arc ou épée expiés (voir procédure)	bonus +2		ChS	119	degats	un objet maléfique peut être racheté et devenir saint	type:arme
 Gorgerin de souffle balayant	10000	10000	Drac	83	degats	donne le don Souffle balayant (créature à souffle)	type:merveilleux
-Armure draconique	3000	3000	Drac	116	armure	armure ou bouclier taillé dans la peau d'un dragon	type:armure
-Croc-dragon	300	300	Drac	117	degats	arme de maître taillée dans une dent ou une griffe de dragon	
+Armure draconique	3000	3000	Drac	116	armure	armure ou bouclier taillé dans la peau d'un dragon	type:armure,creature:dragon
+Croc-dragon	300	300	Drac	117	degats	arme de maître taillée dans une dent ou une griffe de dragon	creature:dragon
 Orbe de l'ouragan (Œil de l'ouragan)	75000	75000	Drac	85	distraction,controle	vents d'ouragan autour d'un repaire	type:merveilleux
-Traité de création des golems dracosifers	50000	50000	Drac	121	artisanat	livre pour fabriquer un golem de dragon	type:merveilleux
+Traité de création des golems dracosifers	50000	50000	Drac	121	artisanat	livre pour fabriquer un golem de dragon	type:merveilleux,creature:dragon,creature:golem
 Sentinelle draconique (objet fixe)	3000	3000	Drac	84	detection,illusion	protège un repaire ; l'une masque les auras magiques	type:merveilleux
 Recul (arme)	bonus +3		CM	134	degats,controle	les coups repoussent la cible	type:propriete
 Livre protégé (résistance aux énergies)	3000	3000	CP	141	protection	grimoire ou livre qui résiste aux énergies	type:merveilleux
@@ -910,14 +910,14 @@ Armure équestre	10670	10670	GF	25	armure,mobilite	harnois de combat monté qui 
 Aiguillon de maîtrise	20980	20980	GF	25	communication,charme	sceptre qui permet de parler aux animaux	type:merveilleux
 Flèche de vision lointaine	3507	3507	GF	25	info,detection,conso	la flèche montre la zone où elle tombe	type:munition
 Amulette de remémoration divine	36000	36000	GF	26	sorts	une fois par jour, retrouve jusqu'à six niveaux de sorts divins lancés	type:merveilleux,emplacement:cou
-Contrôleur de morts-vivants (armure)	bonus +4		GF	23	anti-mort-vivant,controle	contrôle jusqu'à 26 DV de morts-vivants par jour	type:propriete
-Écrase-nain	26305	26305	GPM	48	degats,anti-golem	massue +2 conçue pour anéantir les ouvrages des nains	type:merveilleux
+Contrôleur de morts-vivants (armure)	bonus +4		GF	23	anti-mort-vivant,controle	contrôle jusqu'à 26 DV de morts-vivants par jour	type:propriete,creature:mort-vivant
+Écrase-nain	26305	26305	GPM	48	degats,anti-golem	massue +2 conçue pour anéantir les ouvrages des nains	type:merveilleux,creature:golem
 Faux de glace	26318	26318	GPM	49	degats	faux de froid, plus forte pour les créatures du froid	type:arme
 Flèches de pixie	607	607	GPM	49	controle,conso	effacent la mémoire ou endorment au lieu de blesser	type:munition
 Gantelet de Gruumsh	24805	24805	GPM	50	controle	aveugle au lieu de blesser	type:merveilleux,emplacement:mains
 Griffes bestiales	9610	9610	GPM	51	degats	gantelets à griffes, +1d6	type:merveilleux
 Javeline écailleuse	26301	26301	GPM	51	degats	longue portée et retour en main pour les reptiliens	type:arme
-Marteau sulfureux	45812	45812	GPM	51	degats,mal	châtie le Bien pour les fiélons	type:arme
+Marteau sulfureux	45812	45812	GPM	51	degats,mal	châtie le Bien pour les fiélons	type:arme,creature:demon
 Porte-flamme	26308	26308	GPM	52	degats	coutille de feu plus forte pour les créatures du Feu	type:merveilleux
 Rasoir orque	17375	17375	GPM	52	degats,force	cimeterre à deux mains, bonus entre des mains orques	type:merveilleux
 Rudoyeur de silex	32305	32305	GPM	52	degats,acces	massue +2 qui façonne la pierre une fois par jour	type:merveilleux
@@ -932,7 +932,7 @@ Masques de hathran	4000	4000	IO	56	saves	masques rashémènes protecteurs	type:m
 Malfaisance intense (arme)	bonus +2		LM	75	degats,mal	décharge d'énergie négative sur un critique	type:propriete,bonus:malfaisance
 Armure de squelette	49500	49500	LM	77	armure,protection,mal	cuirasse +2 d'ossements, réduction des dégâts	type:armure
 Linceul de fantôme	35000	35000	LM	77	armure,degats,mal	+4 de parade et attaques spectrales, sans autre armure	type:merveilleux,bonus:parade
-Bras affaiblissant (greffe)	40000	40000	LM	79	force,controle,mal	greffe de membre mort-vivant	type:merveilleux
+Bras affaiblissant (greffe)	40000	40000	LM	79	force,controle,mal	greffe de membre mort-vivant	type:merveilleux,creature:mort-vivant
 Sifflet du zombi	7000	7000	LM	79	invocation,mal	fait sortir un zombi d'une tombe	type:merveilleux
 Bras fantomatique (greffe)	6000	6000	LM	80	degats,mal	greffe intangible qui frappe au contact	type:merveilleux
 Bras zombi (greffe)	25000	25000	LM	80	force,mal	greffe en décomposition	type:merveilleux
@@ -960,7 +960,7 @@ Filière de poing drow	90400	90400	Out	70	degats,escalade,mal	arbalète de poing
 Armure drow	bonus +1		Out	70	armure,protection	bonus de parade dans l'Outreterre	type:armure,bonus:parade
 Tombe aqueuse (bâton)	100000	100000	Out	72	degats,eau	sorts d'eau et de noyade	type:merveilleux
 Cape de protection élémentaire drow	18000	18000	Out	72	protection	résistance à une énergie destructive	type:merveilleux,emplacement:epaules
-Sceptre des morts	75000	75000	Out	75	invocation,renvoi,mal	anime les morts et renforce le contrôle	type:sceptre
+Sceptre des morts	75000	75000	Out	75	invocation,renvoi,mal	anime les morts et renforce le contrôle	type:sceptre,creature:mort-vivant
 Compagnon cérébral (greffe illithid)	10000	10000	Out	77	info,mal	implant réservé aux illithids	type:merveilleux
 Tentacule d'empoigne (greffe)	20000	20000	Out	77	controle,mal	greffe illithid	type:merveilleux
 Tentacule extracteur (greffe)	45000	45000	Out	78	degats,mal	greffe illithid	type:merveilleux
@@ -972,17 +972,17 @@ Armure masquante (anti-divination)	45000	45000	SE	55	contre-divination,armure	pr
 Armure de santé	11250	11250	SE	55	saves,soins	immunisé aux maladies	type:armure
 Amulette d'immunité à la pétrification	66000	66000	SE	55	saves	immunité à la pétrification	type:merveilleux,emplacement:cou
 Bourse des vents	12000	12000	SE	55	eau,distraction	libère un vent qui pousse ou retient un navire	type:merveilleux
-Bénie (arme)	bonus +1		ChS	112	anti-fielon,degats	arme bonne, critiques automatiquement confirmés contre le Mal	type:propriete
+Bénie (arme)	bonus +1		ChS	112	anti-fielon,degats	arme bonne, critiques automatiquement confirmés contre le Mal	type:propriete,creature:demon
 Affaiblissement (arme)	bonus +3		SE	52	degats,controle	chaque coup affaiblit la Force de 1	type:propriete
 Amollissante (arme)	bonus +3		SE	52	degats,controle,mal	un critique inflige un niveau négatif	type:propriete
 Paralysante (arme, SE)	bonus +2		SE	52	controle	un critique immobilise (Volonté DD 17)	type:propriete
-Rouille (arme sans fer)	bonus +1		SE	52	degats,anti-golem	fait rouiller les objets métalliques	type:propriete
+Rouille (arme sans fer)	bonus +1		SE	52	degats,anti-golem	fait rouiller les objets métalliques	type:propriete,creature:golem
 Pic de guerre de Blingdenpierre	8308	8308	MF	139	degats,acces	arme magique du Guide de Faerûn (détail au livre)	type:merveilleux
 Masse du sombre enfant	17000	17000	MF	138	degats,mal		type:arme
 Gantelets du valeureux	18302	18302	MF	138	degats,force		type:merveilleux,emplacement:mains
 Lance talosienne	18302	18302	MF	142	degats	lance +1 de feu et de foudre	type:arme
 Tranche-gobelin du Cormyr	18315	18315	MF	143	degats	épée longue +1 contre les gobelinoïdes	type:merveilleux
-Le Poing (gantelet)	23305	23305	MF	142	degats,controle	gantelet d'adamantium qui étourdit	type:merveilleux
+Le Poing (gantelet)	23305	23305	MF	142	degats,controle	gantelet d'adamantium qui étourdit	type:merveilleux,objet:adamantium
 Namarra	30315	30315	MF	138	degats		type:merveilleux
 Hache de Maindargent	50302	50302	MF	138	degats		type:arme
 Taragarth	86335	86335	MF	138	degats		type:merveilleux
@@ -991,7 +991,7 @@ Mille rêves brisés (lame elfe)	100315	100315	MF	143	degats		type:merveilleux
 Dague du Chaos	106302	106302	MF	140	degats,mal	dague maudite qui transforme celui qu'elle blesse	type:arme
 Amulette d'ambre de la vermine	500	500	MF	151	invocation,distraction	appelle une vermine géante (selon l'insecte)	type:merveilleux,emplacement:cou
 Amulette des larmes de Laeral	1200	1200	MF	152	soins	24 points de vie temporaires	type:merveilleux,emplacement:cou
-Élixir du dragon (airain à or)	1200	1200	MF	159	protection,conso	élixir d'une espèce de dragon (prix de 1 200 à 5 600 po)	type:potion
+Élixir du dragon (airain à or)	1200	1200	MF	159	protection,conso	élixir d'une espèce de dragon (prix de 1 200 à 5 600 po)	type:potion,creature:dragon
 Sac de rochers (plein)	1200	1200	MF	152	degats		type:merveilleux
 Baume de résistance à la magie mineure	1250	1250	MF	152	anti-mage,saves,conso	résistance à la magie 17 pendant quelques minutes	type:alchimie,bonus:resistance
 Élixir lunaire	1500	1500	MF	152	conso		type:potion
@@ -1002,7 +1002,7 @@ Instrument de barde (cithare de Mac-Fuirmidh)	2900	2900	MF	162	barde		type:instr
 Collier des crocs de la nature	2900	2900	MF	152	force,degats		type:merveilleux,emplacement:cou
 Cloches de mithral	3700	3700	MF	153	barde,distraction		type:merveilleux
 Agrafe de stabilité	4000	4000	MF	152	protection,soins		type:merveilleux
-Sarre d'épice	5600	5600	MF	152	survie		type:merveilleux
+Jarre d'épice	5600	5600	MF	152	survie		type:merveilleux
 Harpe d'Esheen	6800	6800	MF	153	barde		type:instrument
 Aigue-marine d'extension de sort	7200	7200	MF	153	sorts		type:merveilleux
 Brassard de soin optimum	7200	7200	MF	154	soins		type:merveilleux
@@ -1017,10 +1017,10 @@ Bracelets lunaires +2 à +8	14100	14100	MF	153	armure		type:merveilleux,emplacem
 Harpe d'Azlaer	16000	16000	MF	152	barde		type:instrument
 Harpe de Nithanalor	22300	22300	MF	161	barde,protection	peau de pierre pour un musicien confirmé	type:instrument
 Cape de bataille	22600	22600	MF	155	armure,vol	armure +4 ; change de forme sur commande	type:merveilleux,emplacement:epaules
-Instrument de barde (mandoline de Canaith)	13400	13400	MF	163	barde		type:instrument
+Instrument de barde (mandoline de Canaith)	23400	23400	MF	163	barde		type:instrument
 Phylactère de prêtrise (faible)	27200	27200	MF	153	sorts		type:merveilleux
 Sphère cristalline des eaux chantantes	28300	28300	MF	167	poison,info	neutralisation du poison et scrutation	type:merveilleux
-Sphère étoilée de Mierest	53000	53000	MF	167	lumiere,peur,anti-mort-vivant	calme les criards et tient les morts-vivants à l'écart	type:merveilleux
+Sphère étoilée de Mierest	53000	53000	MF	167	lumiere,peur,anti-mort-vivant	calme les criards et tient les morts-vivants à l'écart	type:merveilleux,creature:mort-vivant
 Heaume du phénix	53000	53000	MF	162	protection,saves		type:merveilleux,emplacement:tete
 Amulette de forme animale	40000	40000	MF	151	deguisement,mobilite	forme animale comme un druide de niveau 5	type:merveilleux,emplacement:cou
 Ceinturon de prêtrise	40000	40000	MF	156	armure,force	+2 d'armure naturelle et +4 en Force	type:merveilleux,emplacement:taille,bonus:armure-naturelle,bonus:armure
@@ -1035,8 +1035,8 @@ Chasuble de pouvoir	88000	88000	MF	157	sorts,protection	porte dimensionnelle et 
 Bracelets de frappe aveuglante	102000	102000	MF	153	degats,controle		type:merveilleux,emplacement:bras
 Ceinturon de puissance divine	104000	104000	MF	156	force,degats		type:merveilleux,emplacement:taille
 Heaume à gemmes (Faerûn)	53000	53000	MF	162	sorts	heaume dont les gemmes s'épuisent	type:merveilleux,emplacement:tete
-Orbe de sainteté	178700	178700	MF	165	anti-mort-vivant,degats	sphère de cristal d'une divinité bonne	type:merveilleux,bonus:saintete
-Couronne de tyrannœil	22000	22000	MF	159	charme,controle	couronne des adorateurs de tyrannœils	type:merveilleux,emplacement:tete
+Orbe de sainteté	178700	178700	MF	165	anti-mort-vivant,degats	sphère de cristal d'une divinité bonne	type:merveilleux,bonus:saintete,creature:mort-vivant
+Couronne de tyrannœil	22000	22000	MF	159	charme,controle	couronne des adorateurs de tyrannœils	type:merveilleux,emplacement:tete,creature:tyrannoeil
 Armure-tempête de Laeral	66650	66650	MF	144	armure,protection	harnois +2 sans métal contre feu et électricité	type:armure
 Armure-tempête des enfants de la terre	111650	111650	MF	144	armure,protection	harnois +1 pour petits peuples	type:armure
 Bouclier de vigilance de Laeral	9170	9170	MF	145	saves,protection	écu +1 contre les sorts de force	type:bouclier
@@ -1049,9 +1049,9 @@ Bâton d'emprisonnement	36750	36750	MF	147	controle	ancre dimensionnelle et sph�
 Bâton des crânes	39200	39200	MF	147	invocation,degats,mal	animation des morts et blessures	type:baton
 Bâton miraculeux	77000	77000	MF	148	soins,protection	bâton des divinités bienfaitrices	type:baton
 Bâton des ténèbres démoniaques	98200	98200	MF	148	invocation,degats,mal		type:baton
-Bâton des yeux	84400	84400	MF	149	detection,vision	détection de l'invisibilité, œil du mage	type:baton
+Bâton des yeux	34700	34700	MF	149	detection,vision	détection de l'invisibilité, œil du mage	type:baton
 Sceptre de déplacement	48600	48600	MF	150	eau,protection,mobilite	agit comme une cape de déplacement, bulle d'air sous l'eau	type:sceptre
-Sceptre de divergence	31600	31600	MF	150	protection,lumiere	protège contre une énergie et la renvoie une fois par jour	type:sceptre
+Sceptre de divergence	32600	32600	MF	150	protection,lumiere	protège contre une énergie et la renvoie une fois par jour	type:sceptre
 Sceptre des miroirs	40200	40200	MF	150	info,detection	miroir pour voir derrière soi et au loin	type:sceptre
 Livre protégé (imperméable)	1000	1000	MF	174	protection,eau	un grimoire qui ne craint pas l'eau	type:merveilleux
 Grimoire lévitant	2000	2000	MF	174	cache	le livre reste en l'air là où on le lâche	type:merveilleux
@@ -1064,18 +1064,18 @@ Traqueuse (arme, MF)	bonus +1		MF	139	degats,detection	ignore le camouflage	type
 Absorption de sort (arme)	bonus +1		MF	140	anti-mage	absorbe un sort et le renvoie au tour suivant	type:propriete
 Traqueuse (arme, DP)	bonus +1		DP	27	degats	ignore le camouflage	type:propriete
 Critique élargi (arme à impact)	bonus +1		DP	67	degats	double la zone de critique d'une arme contondante	type:propriete
-Fléau de la reine (fouet drow)	37520	37520	Out	70	degats,soins,mal	fouet barbelé drow qui inflige une blessure critique	type:arme
+Fléau de la reine (fouet drow)	47520	47520	Out	70	degats,soins,mal	fouet barbelé drow qui inflige une blessure critique	type:arme
 Fléau des araignées	18325	18325	Out	70	degats	chaîne cloutée contre les arachnides	type:arme
 Lame de missionnaire drow	15270	15270	Out	70	degats,vision	épée courte drow, vision aveugle 1 fois par jour	type:arme
 Pécheresse (lame illithid)	177350	177350	Out	70	degats,mal	épée à deux mains illithid	type:merveilleux
-Repos éternel	28035	28035	Out	70	anti-mort-vivant,degats,invisibilite	épée longue tueuse de morts-vivants, invisibilité pour les morts-vivants	type:merveilleux
+Repos éternel	28035	28035	Out	70	anti-mort-vivant,degats,invisibilite	épée longue tueuse de morts-vivants, invisibilité pour les morts-vivants	type:merveilleux,creature:mort-vivant
 Armure malléable	bonus +1		Out	71	mobilite,armure	passer dans les tunnels étroits sans ralentir	type:armure
 Armure illithid	bonus +2		Out	70	armure,mal	+1 à la CA, +2 pour un psionique	type:armure
 Armure poids plume	bonus +3		Out	71	armure,mobilite,discretion	armure comptée comme légère	type:armure
 Armure de mort	75730	75730	Out	71	invisibilite,armure,mal	invisibilité suprême 1 fois par jour	type:armure
 Exoarmure	81650	81650	Out	71	force,armure	+4 en Force et en Constitution	type:merveilleux
 Armure corticale	146650	146650	Out	71	armure,protection,contre-divination	harnois illithid qui protège l'esprit	type:armure
-Torque de la déesse +2	16500	16500	MF	168	saves,protection	immunité à la lycanthropie, +2 contre les lycanthropes	type:merveilleux,emplacement:cou
+Torque de la déesse +2	16500	16500	MF	168	saves,protection	immunité à la lycanthropie, +2 contre les lycanthropes	type:merveilleux,emplacement:cou,creature:lycanthrope
 Carreau étourdissant (50)	9630	9630	SE	53	controle,conso	carreaux +1 qui étourdissent 1d6 rounds (Volonté DD 20)	type:munition
 Fouet barbelé de douleur	26320	26320	SE	53	controle,degats	douleur : -4 à tout pendant 1d4 rounds (Vigueur DD 17)	type:arme
 Fouet de constriction	97381	97381	SE	53	controle,anti-mage	fouet +2 qui enchevêtre et broie ; gêne l'incantation	type:arme
@@ -1106,33 +1106,33 @@ Antipathie (armure)	bonus +4		GF	23	distraction,controle	repousse un type de cr�
 Autorité (armure)	bonus +2		GF	23	social,saves	+2 au moral des alliés en Volonté, mais -6 en Discrétion	type:propriete
 Aveuglante (armure)	bonus +1		GF	23	controle,lumiere	éclat qui aveugle autour de soi (Réflexes DD 14), deux fois par jour	type:propriete
 Charme (armure)	bonus +3		GF	23	charme,social	qui te frappe peut être charmé	type:propriete
-Destructeur de morts-vivants (armure)	bonus +2		GF	23	anti-mort-vivant,degats	destruction des morts-vivants 4 fois par jour	type:propriete
+Destructeur de morts-vivants (armure)	bonus +2		GF	23	anti-mort-vivant,degats	destruction des morts-vivants 4 fois par jour	type:propriete,creature:mort-vivant
 Emplumée (armure)	bonus +2		GF	23	vol,mobilite,idee	voler 50 minutes par jour	type:propriete
 Énergie négative (armure)	bonus +2		GF	23	degats,mal	absorbe des niveaux au contact ou au coup de bouclier	type:propriete
 Éthérée soi-même (armure, GF)	bonus +3		GF	23	fuite,cache	forme éthérée	type:propriete
 Glace (armure)	bonus +3		GF	23	protection,controle	ralentit les premiers adversaires et lance des rayons de givre	type:propriete
 Invoquable (armure)	bonus +1		GF	23	transport,cache,idee	armure rappelée à soi	type:propriete
-Lumière du jour (armure)	bonus +2		GF	23	lumiere,anti-mort-vivant		type:propriete
-Sacrée (armure)	bonus +2		GF	23	renvoi,anti-mort-vivant		type:propriete
+Lumière du jour (armure)	bonus +2		GF	23	lumiere,anti-mort-vivant		type:propriete,creature:mort-vivant
+Sacrée (armure)	bonus +2		GF	23	renvoi,anti-mort-vivant		type:propriete,creature:mort-vivant
 Vitesse (armure)	bonus +3		GF	23	mobilite,fuite		type:propriete
 Armure bleue des Brumes cristallines	20960	20960	GF	23	armure,protection	écailles +3, résistance 15 à l'électricité	type:armure
-Armure du dragon rouge	35200	35200	GF	23	armure,protection	écailles +3, résistance 15 au feu	type:armure
+Armure du dragon rouge	35200	35200	GF	23	armure,protection	écailles +3, résistance 15 au feu	type:armure,creature:dragon
 Clibanion de stabilité	5845	5845	GF	23	armure,controle		type:armure
 Tablier d'or	22200	22200	GF	23	armure	parade +2 ; RD 5/+1 pour un gnome	type:merveilleux,bonus:parade
 Carreau-bélier	3157	3157	GF	23	acces,conso	3d6 et enfonce les portes	type:munition
 Sceptre des batailles	35712	35712	GF	23	peur,communication	peur aux alliés, et messages à 15 km	type:sceptre
-Sceptre d'autorité	20576	20576	GF	23	renvoi,controle	renvoi amélioré et injonction trois fois par jour	type:sceptre
+Sceptre d'autorité	20576	20576	GF	23	renvoi,controle	renvoi amélioré et injonction trois fois par jour	type:sceptre,creature:mort-vivant
 Amulette-portail	64000	64000	GF	23	fuite,transport	ramène au plan natal	type:merveilleux,emplacement:cou
 Bandeau noir	8800	8800	GF	23	vision,degats	pour un borgne orque : +2 à distance et contre les illusions	type:merveilleux,emplacement:tete
 Bracelets de contrainte	10800	10800	GF	26	controle	des bracelets offerts qui deviennent menottes sur ordre	type:merveilleux,emplacement:bras
 Bras de Nyr	12800	12800	GF	23	force	bras de mithral pour un personnage bon : +2 For, +2 Dex, parade +2	type:merveilleux,bonus:parade
 Cape de la forêt	39392	39392	GF	23	escalade,mobilite	pour un elfe : +4 en Escalade et Équilibre, voyage par les arbres	type:merveilleux,emplacement:epaules
 Coupe de contemplation	44800	44800	GF	26	info	divination toujours exacte	type:merveilleux
-Fourreau consacré	6400	6400	GF	26	degats,anti-fielon	bénédiction d'arme 3 fois par jour sur l'arme rangée	type:merveilleux
+Fourreau consacré	6400	6400	GF	26	degats,anti-fielon	bénédiction d'arme 3 fois par jour sur l'arme rangée	type:merveilleux,creature:demon
 Heaume de vision	91600	91600	GF	23	vision,detection	vision lucide	type:merveilleux,emplacement:tete
 Marque de l'apostat	38880	38880	GF	23	deguisement,peur,mal	symbole maléfique : terreur 3 fois par jour, renvoi étendu	type:merveilleux
 Masque des morts	23400	23400	GF	23	info,communication	parler avec les morts 3 fois par jour	type:merveilleux
-Symbole sacré majeur	5040	5040	GF	23	renvoi	Extension de renvoi à volonté	type:merveilleux
+Symbole sacré majeur	5040	5040	GF	23	renvoi	Extension de renvoi à volonté	type:merveilleux,creature:mort-vivant
 Guérison (armure)	32000	32000	SE	55	soins	rend 20 pv quand tu tombes, une fois par jour	type:armure
 Image miroir (armure)	20000	20000	SE	55	illusion,protection,distraction	six images de toi, trois fois par jour	type:armure
 Insensibilité aux enchantements (armure)	50000	50000	SE	55	saves,protection	les trois premiers enchantements du jour ne prennent pas	type:armure
@@ -1152,20 +1152,20 @@ Porte des visions	8000	8000	SE	57	illusion,distraction	montre une image choisie 
 Solution de calme	9500	9500	SE	57	eau,conso	calme une mer déchaînée	type:merveilleux
 Urne vaporeuse	5400	5400	SE	57	distraction,fuite,discretion	comme l'urne fumigène, mais avec de la brume	type:merveilleux
 Bâton de transmutation	101000	101000	ES	77	deguisement,acces,degats	mains brûlantes, clignotement, passe-muraille, désintégration	type:baton
-Traité de golem d'argile ou de chair (ES)	24000	24000	ES	77	artisanat	livre pour construire un golem	type:merveilleux
+Traité de golem d'argile ou de chair (ES)	24000	24000	ES	77	artisanat	livre pour construire un golem	type:merveilleux,creature:golem
 Gilet de résistance	1000	1000	ES	77	saves	+1 aux jets de sauvegarde (jusqu'à +5 pour 25 000 po)	type:merveilleux,emplacement:torse,bonus:resistance
 Glas du tyran (marteau)	154312	154312	MJF	121	degats,controle	marteau de lancer : tremblement de terre, rapetisse les géants	type:merveilleux
-Evaelathil (lame tueuse)	161045	161045	MJF	121	degats,anti-mort-vivant,anti-fielon	épée courte sainte pour halfelin	type:merveilleux
-Mhaorathil (lame tueuse)	150297	150297	MJF	121	degats,anti-mort-vivant,anti-fielon,soins	épée des nains, avec soins et guérison des maladies	type:merveilleux
-Morvian (lame tueuse)	158389	158389	MJF	121	degats,anti-mort-vivant,anti-fielon,lumiere	épée à deux mains pour loyal bon, lumière du jour	type:merveilleux
-Faervian (lame tueuse)	134970	134970	MJF	121	degats,anti-mort-vivant,anti-fielon,sorts	épée elfe qui stocke des sorts, pour lanceur profane	type:merveilleux
-Dragathil (lame tueuse)	125720	125720	MJF	121	degats,anti-mort-vivant,anti-fielon,controle	rapière miséricordieuse, immobilisation de personne	type:merveilleux
-Keryvian (lame tueuse)	207070	207070	MJF	121	degats,anti-mort-vivant,anti-fielon	la plus puissante des lames de Demron	type:merveilleux
-Lame de rouille	58302	58302	MJF	121	degats,anti-golem	dague +1 qui réduit le fer en poussière	type:arme
-Lames jumelles embrasées	82215	82215	MJF	121	degats,anti-fielon	hache en fer froid et adamantium, sainte pour un nain loyal bon	type:arme
+Evaelathil (lame tueuse)	161045	161045	MJF	121	degats,anti-mort-vivant,anti-fielon	épée courte sainte pour halfelin	type:merveilleux,creature:mort-vivant,creature:demon
+Mhaorathil (lame tueuse)	150297	150297	MJF	121	degats,anti-mort-vivant,anti-fielon,soins	épée des nains, avec soins et guérison des maladies	type:merveilleux,creature:mort-vivant,creature:demon
+Morvian (lame tueuse)	158389	158389	MJF	121	degats,anti-mort-vivant,anti-fielon,lumiere	épée à deux mains pour loyal bon, lumière du jour	type:merveilleux,creature:mort-vivant,creature:demon
+Faervian (lame tueuse)	134970	134970	MJF	121	degats,anti-mort-vivant,anti-fielon,sorts	épée elfe qui stocke des sorts, pour lanceur profane	type:merveilleux,creature:mort-vivant,creature:demon
+Dragathil (lame tueuse)	125720	125720	MJF	121	degats,anti-mort-vivant,anti-fielon,controle	rapière miséricordieuse, immobilisation de personne	type:merveilleux,creature:mort-vivant,creature:demon
+Keryvian (lame tueuse)	207070	207070	MJF	121	degats,anti-mort-vivant,anti-fielon	la plus puissante des lames de Demron	type:merveilleux,creature:mort-vivant,creature:demon
+Lame de rouille	58302	58302	MJF	121	degats,anti-golem	dague +1 qui réduit le fer en poussière	type:arme,creature:golem
+Lames jumelles embrasées	82215	82215	MJF	121	degats,anti-fielon	hache en fer froid et adamantium, sainte pour un nain loyal bon	type:arme,creature:demon,objet:adamantium
 Lance guérisseuse de Nychyaella	44392	44392	MJF	122	degats,soins	rend au porteur les dégâts infligés, trois fois par jour	type:arme
 Marteau de Craemmol	43312	43312	MJF	122	detection,degats	sonne quand un drow approche à 18 m	type:arme
-Armure cœur-dragon	25400	25400	MJF	122	armure,protection	écailles +1, résistance au feu 10	type:armure
+Armure cœur-dragon	25400	25400	MJF	122	armure,protection	écailles +1, résistance au feu 10	type:armure,creature:dragon
 Bouclier du capitaine Aerad	9170	9170	MJF	122	protection	écu en acier +3	type:bouclier
 Collier d'éloquence majeur	24000	24000	CAv	132	social,deguisement	+10 en Bluff, Diplomatie et chant	type:merveilleux,emplacement:cou
 Cordes de stockage de sorts	45000	45000	CAv	132	sorts,barde	cinq niveaux de sorts à libérer en jouant	type:instrument
@@ -1174,7 +1174,7 @@ Aigue-marine d'extension de durée	3700	3700	MJF	122	sorts	une fois par jour, un
 Bracelet d'Ynloeth	70000	70000	MJF	123	armure,protection	comme des bracelets d'armure +8	type:merveilleux,bonus:armure
 Cape de l'arsenal de Najjar	2500	2500	MJF	123	cache,transport,idee	cape-sac sans fond pour des armes : passer une fouille	type:merveilleux,emplacement:epaules
 Cœur de Tasmia	127000	127000	MJF	123	eau,fuite	respiration aquatique et liberté de mouvement	type:merveilleux
-Couronne de renvoi	113600	113600	MJF	123	renvoi,anti-mort-vivant,saves	renvoie comme un prêtre de niveau 10	type:merveilleux,emplacement:tete
+Couronne de renvoi	113600	113600	MJF	123	renvoi,anti-mort-vivant,saves	renvoie comme un prêtre de niveau 10	type:merveilleux,emplacement:tete,creature:mort-vivant
 Gant de Taarnahm le Vigilant	10000	10000	MJF	123	degats	l'arme de corps à corps se lance et revient	type:merveilleux
 Gantelets d'armement profane	9000	9000	MJF	123	degats	toute arme compte comme de l'argent magique	type:merveilleux,emplacement:mains
 Heaume du pégase de Kloeth	20160	20160	MJF	124	vol,invocation,transport	appelle un pégase céleste deux fois par jour	type:merveilleux,emplacement:tete
@@ -1198,7 +1198,7 @@ Armure stoppe-hache	bonus +2		CM	135	armure,protection	RD 5/contondant ou perfor
 Armure stoppe-lance	bonus +2		CM	135	armure,protection	RD 5/contondant ou tranchant	type:armure
 Armure stoppe-marteau	bonus +2		CM	135	armure,protection	RD 5/tranchant ou perforant	type:armure
 Armure de la chasse sans fin	21500	21500	CM	135	armure,survie	cotte de mailles +2 en mithral : ni fatigue ni épuisement	type:armure
-Bracelets de l'aube	26000	26000	CM	135	lumiere,degats,anti-mort-vivant	lanterne sourde à volonté et lumière brûlante 4 fois par jour	type:merveilleux,emplacement:bras
+Bracelets de l'aube	26000	26000	CM	135	lumiere,degats,anti-mort-vivant	lanterne sourde à volonté et lumière brûlante 4 fois par jour	type:merveilleux,emplacement:bras,creature:mort-vivant
 Étendard de bravoure	15000	15000	CM	135	peur,protection	+4 contre la peur à 9 m	type:merveilleux
 Étendard de retraite impossible	145000	145000	CM	136	controle,peur	ancre dimensionnelle de zone, l'ennemi ne peut plus fuir	type:merveilleux
 Étendard d'héroïsme	40000	40000	CM	136	peur,protection	+2 aux attaques, sauvegardes et compétences des alliés	type:merveilleux
@@ -1208,15 +1208,15 @@ Gantelet de mort totale	96000	96000	CM	136	degats	réduit en cendres au contact,
 Gantelet du forgeron nain	24000	24000	CM	136	degats,lumiere,protection	chauffé à blanc : éclaire et brûle, protège du feu	type:merveilleux,emplacement:mains
 Argent pandémoniaque (arme)	9000	9000	CM	136	peur,degats	lame d'argent qui hurle dans le vent (prix en plus, arme légère)	type:arme
 Maille susalienne (armure)	28000	28000	CM	136	armure,protection	RD 3/perforant (prix en plus, armure légère)	type:armure
-Pique perforante	28305	28305	Drac	118	degats,anti-dragon	pique +3 qui ignore l'armure naturelle 3 fois par jour	type:arme,bonus:armure-naturelle
-Armure d'esquive draconique	15675	15675	Drac	118	armure,anti-dragon,saves	esquive totale contre les souffles	type:armure
-Armure de cavalier draconique	26150	26150	Drac	118	armure,anti-dragon,mobilite	résistance 10 à une énergie, feuille morte en cas de chute	type:armure
-Armure de forme draconique	23165	23165	Drac	118	armure,deguisement	permet la forme animale de dragon	type:armure
+Pique perforante	28305	28305	Drac	118	degats,anti-dragon	pique +3 qui ignore l'armure naturelle 3 fois par jour	type:arme,bonus:armure-naturelle,creature:dragon
+Armure d'esquive draconique	15675	15675	Drac	118	armure,anti-dragon,saves	esquive totale contre les souffles	type:armure,creature:dragon
+Armure de cavalier draconique	26150	26150	Drac	118	armure,anti-dragon,mobilite	résistance 10 à une énergie, feuille morte en cas de chute	type:armure,creature:dragon
+Armure de forme draconique	23165	23165	Drac	118	armure,deguisement	permet la forme animale de dragon	type:armure,creature:dragon
 Armure de souplesse du serpent	16160	16160	Drac	118	armure,mobilite	cuir +2 qui donne le don Souplesse du serpent	type:armure
 Pavois d'antimagie	27580	27580	Drac	118	anti-mage,protection	zone d'antimagie une fois par jour	type:bouclier
-Anneau d'amitié avec les dragons	28750	28750	Drac	118	social,anti-dragon,charme	+5 en Diplomatie face aux dragons, ils n'attaquent pas	type:anneau,emplacement:doigts
-Anneau de forme draconique	23000	23000	Drac	118	deguisement,vol,mobilite	transforme en jeune dragon une heure par jour	type:anneau,emplacement:doigts
-Bâton de puissance draconique	42000	42000	Drac	118	degats,protection	peau de dragon, puissance draconique, souffle	type:baton
+Anneau d'amitié avec les dragons	28750	28750	Drac	118	social,anti-dragon,charme	+5 en Diplomatie face aux dragons, ils n'attaquent pas	type:anneau,emplacement:doigts,creature:dragon
+Anneau de forme draconique	23000	23000	Drac	118	deguisement,vol,mobilite	transforme en jeune dragon une heure par jour	type:anneau,emplacement:doigts,creature:dragon
+Bâton de puissance draconique	42000	42000	Drac	118	degats,protection	peau de dragon, puissance draconique, souffle	type:baton,creature:dragon
 Feuilles de fleur rouge (drogue)	300	300	SdT	183	degats,conso,idee	+4 à l'attaque contre une créature observée	type:alchimie
 Haunspeir (drogue)	50	50	SdT	183	conso,idee	bonus d'Intelligence pendant quelques minutes, 1d4 de dégâts	type:alchimie
 Juild (drogue)	6	6	SdT	183	force,conso,idee	+2 Force ; rend craintif, facile à intimider	type:alchimie
@@ -1243,7 +1243,7 @@ Mandoline de Canaith	23400	23400	CP	148	barde,invocation,soins	convocation III, 
 Lyre de Cli	37600	37600	CP	148	barde,mobilite,fuite	porte dimensionnelle, cri, annulation d'enchantement	type:instrument
 Harpe d'Anstruth	60000	60000	CP	148	barde,eau,soins	brume mentale, contrôle de l'eau, soins de groupe	type:instrument
 Harpe d'Ollamh	83600	83600	CP	148	barde,protection	champ de force, contrôle du climat, mauvais œil	type:instrument
-Élixir de sang d'argent	1400	1400	Drac	117	mobilite,conso,anti-dragon	marche sur les nuages, +2 Cha, 10 minutes	type:potion
+Élixir de sang d'argent	1400	1400	Drac	117	mobilite,conso,anti-dragon	marche sur les nuages, +2 Cha, 10 minutes	type:potion,creature:dragon
 Élixir de sang de cuivre	700	700	Drac	117	escalade,conso	pattes d'araignée et +2 Cha	type:potion
 Élixir de sang noir	700	700	Drac	117	vision,conso	vision dans le noir et +2 For	type:potion
 Élixir de sang bleu	900	900	Drac	117	distraction,illusion,conso	imitation des sons et +2 For	type:potion
@@ -1252,8 +1252,8 @@ Harpe d'Ollamh	83600	83600	CP	148	barde,protection	champ de force, contrôle du 
 Élixir de sang d'or	1700	1700	Drac	117	deguisement,conso	une métamorphose et +2 Cha	type:potion
 Élixir de sang d'airain	400	400	Drac	117	communication,conso	parler aux animaux et +2 Cha	type:potion
 Élixir de sang blanc	600	600	Drac	117	mobilite,conso	marche sur la glace et +2 For	type:potion
-Arc du redoutable chasseur de dragons	36900	36900	Drac	117	degats,anti-dragon	chaque flèche affaiblit le dragon	type:arme
-Lame de tueur de dragons	34350	34350	Drac	117	degats,anti-dragon	châtiment contre les dragons 3 fois par jour	type:arme
+Arc du redoutable chasseur de dragons	36900	36900	Drac	117	degats,anti-dragon	chaque flèche affaiblit le dragon	type:arme,creature:dragon
+Lame de tueur de dragons	34350	34350	Drac	117	degats,anti-dragon	châtiment contre les dragons 3 fois par jour	type:arme,creature:dragon
 Armure dévoreuse de magie	bonus +3		CP	144	armure,anti-mage	RM 13 ; les sorts arrêtés rendent des points de vie	type:propriete
 Armure immunité contre la transformation	bonus +5		CP	144	armure,protection	ni métamorphose, ni pétrification, ni désintégration	type:armure
 Armure protection contre la mort	bonus +1		CP	144	armure,protection	ignore un effet de mort ou d'énergie négative par jour	type:armure
@@ -1261,9 +1261,9 @@ Armure cramoisie d'Ilpharzz	28300	28300	CP	144	armure,protection,degats,lumiere	
 Chemise de mailles en mithral embrumée	21300	21300	CP	144	armure,discretion,cache,fuite	camouflage de brume et état gazeux une fois par jour	type:armure,emplacement:torse
 Le diablotin cracheur (targe)	46245	46245	CP	144	protection,poison	targe animée qui crache du venin	type:bouclier
 Bâton d'action éthérée	57300	57300	CP	144	fuite,mobilite,acces	clignotement et forme éthérée : passer les murs	type:baton
-Bâton des crânes	39200	39200	CP	145	soins,anti-mort-vivant,mal	animation, blessures et soins	type:baton
+Bâton des crânes	39200	39200	CP	145	soins,anti-mort-vivant,mal	animation, blessures et soins	type:baton,creature:mort-vivant
 Bâton de maîtrise	223000	223000	CP	145	controle,charme	immobilisation, ancre, domination	type:baton
-Bâton de noirceur fiélonne	98200	98200	CP	145	invocation,mal	ténèbres et convocations	type:baton
+Bâton de noirceur fiélonne	98200	98200	CP	145	invocation,mal	ténèbres et convocations	type:baton,creature:demon
 Bâton de nuit	30000	30000	CP	145	vision,invocation,discretion	ténèbres, vision dans le noir et nocturne	type:baton
 Bâton d'ouverture	42200	42200	CP	145	acces	déblocage, ouverture, passe-muraille	type:baton
 Bâton de piège	36750	36750	CP	145	controle,fuite	ancre dimensionnelle et sphère d'isolement	type:baton
@@ -1286,39 +1286,39 @@ Robe toute-puissante de Dyrr	123000	123000	CP	149	armure,protection	armure +9 et
 Sceptre de fureur +1	26800	26800	CP	149	sorts,protection	parade et extension d'effet d'un sort par jour	type:sceptre,bonus:parade
 Sceptre d'interférence	72000	72000	CP	149	anti-mage,controle	coupe les objets magiques de la cible	type:sceptre
 Sceptre du sorcier	28000	28000	CP	149	degats,idee	renforce la décharge fantastique	type:sceptre
-Bâton de tueur de dragons	54000	54000	Drac	119	anti-dragon,protection	écailles ramollies, résistance réduite, souffle réprimé	type:baton
-Sceptre de maîtrise des dragons	120000	120000	Drac	119	anti-dragon,controle,charme	les dragons alentour obéissent	type:sceptre
-Amulette de crocs de dragon	2500	2500	Drac	119	degats	les attaques naturelles comptent comme magiques	type:merveilleux,emplacement:cou
-Amulette de l'œil du dragon	85000	85000	Drac	119	detection	+10 en Détection et Fouille, perception aveugle	type:merveilleux,emplacement:cou
+Bâton de tueur de dragons	54000	54000	Drac	119	anti-dragon,protection	écailles ramollies, résistance réduite, souffle réprimé	type:baton,creature:dragon
+Sceptre de maîtrise des dragons	120000	120000	Drac	119	anti-dragon,controle,charme	les dragons alentour obéissent	type:sceptre,creature:dragon
+Amulette de crocs de dragon	2500	2500	Drac	119	degats	les attaques naturelles comptent comme magiques	type:merveilleux,emplacement:cou,creature:dragon
+Amulette de l'œil du dragon	85000	85000	Drac	119	detection	+10 en Détection et Fouille, perception aveugle	type:merveilleux,emplacement:cou,creature:dragon
 Bottes de déplacement draconique	10000	10000	Drac	119	escalade,mobilite	+5 en Escalade et Saut, un saut par jour	type:merveilleux,emplacement:pieds
-Bracelets de peau de dragon pourpres	5000	5000	Drac	119	armure,protection	armure naturelle +1 à +5 et résistance au feu	type:merveilleux,emplacement:bras,bonus:armure-naturelle
-Cor des dragons	75000	75000	Drac	119	invocation,transport	appelle un dragon adulte une fois par mois	type:instrument
-Gantelets à pointes de dragon	28500	28500	Drac	119	force,degats	+4 For, détruisent armes et boucliers	type:merveilleux,emplacement:mains
-Idole du dragon (blanc à or)	15000	15000	Drac	120	invocation,protection,transport	statuette qui devient un dragon, résistance à une énergie	type:merveilleux
+Bracelets de peau de dragon pourpres	5000	5000	Drac	119	armure,protection	armure naturelle +1 à +5 et résistance au feu	type:merveilleux,emplacement:bras,bonus:armure-naturelle,creature:dragon
+Cor des dragons	75000	75000	Drac	119	invocation,transport	appelle un dragon adulte une fois par mois	type:instrument,creature:dragon
+Gantelets à pointes de dragon	28500	28500	Drac	119	force,degats	+4 For, détruisent armes et boucliers	type:merveilleux,emplacement:mains,creature:dragon
+Idole du dragon (blanc à or)	15000	15000	Drac	120	invocation,protection,transport	statuette qui devient un dragon, résistance à une énergie	type:merveilleux,creature:dragon
 Lunettes de vision draconique	46000	46000	Drac	120	detection,vision	+10 en Détection, vision dans le noir	type:merveilleux,emplacement:yeux
 Robe du dracosire d'argent	27000	27000	Drac	120	social,vol,protection	+2 Cha, résistance au froid, vol une fois par jour	type:merveilleux,emplacement:corps
 Lame céleste	18335	18335	ChS	113	degats,lumiere	épée bâtarde +3 des planétars, éclaire comme une torche	type:arme
 Lame-nuit d'Arvandor	44315	44315	ChS	113	degats,lumiere	épée +2 qui projette des étoiles de force	type:arme
-Masse céleste	50312	50312	ChS	113	degats,lumiere	masse +3 de destruction, redoutable contre les morts-vivants	type:arme
-Mort-démon	51512	51512	ChS	113	degats,anti-fielon	marteau +2 saint qui aveugle un démon	type:arme
-Bouclier asura	27180	27180	ChS	115	protection,degats,anti-fielon	écu enflammé qui brûle les créatures maléfiques	type:bouclier
-Coque du diable	33165	33165	ChS	115	armure,degats	armure de peau +5 à barbillons pour la lutte	type:merveilleux
-Anneau de contact d'adamantium	120000	120000	ChS	115	degats,anti-golem	les attaques à mains nues comptent comme l'adamantium	type:anneau,emplacement:doigts
-Bâton solaire	173300	173300	ChS	115	lumiere,anti-mort-vivant,protection	lumière brûlante et protection d'autrui	type:baton
+Masse céleste	50312	50312	ChS	113	degats,lumiere	masse +3 de destruction, redoutable contre les morts-vivants	type:arme,creature:mort-vivant
+Mort-démon	51512	51512	ChS	113	degats,anti-fielon	marteau +2 saint qui aveugle un démon	type:arme,creature:demon
+Bouclier asura	27180	27180	ChS	115	protection,degats,anti-fielon	écu enflammé qui brûle les créatures maléfiques	type:bouclier,creature:demon
+Coque du diable	33165	33165	ChS	115	armure,degats	armure de peau +5 à barbillons pour la lutte	type:merveilleux,creature:demon
+Anneau de contact d'adamantium	120000	120000	ChS	115	degats,anti-golem	les attaques à mains nues comptent comme l'adamantium	type:anneau,emplacement:doigts,creature:golem,objet:adamantium
+Bâton solaire	173300	173300	ChS	115	lumiere,anti-mort-vivant,protection	lumière brûlante et protection d'autrui	type:baton,creature:mort-vivant
 Cape étoilée	132000	132000	ChS	116	protection,lumiere	détruit les armes non magiques qui te touchent	type:merveilleux,emplacement:epaules
 Chaînes d'antimagie	132000	132000	ChS	116	anti-mage,controle	entraves qui annulent la magie du prisonnier	type:merveilleux
 Trompe de l'anathème	7185	7185	ChS	116	peur	secoue les créatures mauvaises à 30 m	type:instrument
 Trompe de guérison	115440	115440	ChS	116	soins,barde	soigne maladies, poisons et cécité à la ronde	type:instrument
-Ezrylon	64810	64810	ChS	117	degats,protection,anti-fielon	épée courte +2 tueuse de démons, parade +4	type:merveilleux,bonus:parade
-Hwyrr, la Harpe Claironnante	84000	84000	ChS	117	barde,charme,renvoi	harpe parlante : suggestion, renvoi, terreur	type:merveilleux
+Ezrylon	64810	64810	ChS	117	degats,protection,anti-fielon	épée courte +2 tueuse de démons, parade +4	type:merveilleux,bonus:parade,creature:demon
+Hwyrr, la Harpe Claironnante	84000	84000	ChS	117	barde,charme,renvoi	harpe parlante : suggestion, renvoi, terreur	type:merveilleux,creature:mort-vivant
 Torvion, le Cinquième Bouclier	49659	49659	ChS	118	protection,vision	rondache +4 angélique, bénédiction	type:bouclier
-Zæthwar, l'Écorcheuse de Péchés	134025	134025	ChS	118	degats,detection,anti-fielon	chaîne cloutée +5 sainte intelligente	type:arme
+Zæthwar, l'Écorcheuse de Péchés	134025	134025	ChS	118	degats,detection,anti-fielon	chaîne cloutée +5 sainte intelligente	type:arme,creature:demon
 Armure démoniaque expiée	88590	88590	ChS	120	armure,degats	harnois +4 à griffes	type:armure
 Crâne des ténèbres expié	60000	60000	ChS	120	protection	sanctifie le lieu où il se trouve	type:merveilleux
 Robe de l'archimage expiée	75000	75000	ChS	120	sorts,protection	robe blanche d'archimage	type:merveilleux,emplacement:corps
 Gantelets de tempête	52360	52360	GPM	51	degats	décharge électrique ou éclair sur charges	type:merveilleux,emplacement:mains
 Lame des vents	97510	97510	GPM	51	degats,vol,mobilite	épée courte +2 dansante qui fait voler une heure par jour	type:arme
-Bâton de la liche	78950	78950	GPM	54	mal,degats	énergie négative	type:baton
+Bâton de la liche	78950	78950	GPM	54	mal,degats	énergie négative	type:baton,creature:liche
 Bâton du glouton	58200	58200	GPM	55	degats,controle	brume acide et nuée grouillante	type:baton
 Bras du naga	56000	56000	GPM	55	idee,artisanat	deux bras de plus pour tenir un objet ou un bouclier	type:merveilleux
 Collier d'armes naturelles +1	2600	2600	GPM	56	degats	enchante les armes naturelles	type:merveilleux,emplacement:cou
@@ -1347,7 +1347,53 @@ Trident de sérénité	5315	5315	RF	173	controle,peur	réprime rage et terreur �
 Armure rugissante d'Ammarindar	49350	49350	RF	173	armure,detection	cuirasse +2 qui renvoie les tirs et prévient du danger	type:armure
 Armure refroidissante	1500	1500	RF	173	armure,survie	protège de la chaleur (+1 500 po)	type:armure
 Enclume du maître fabricant d'armure	10055	10055	RF	173	artisanat	+10 en fabrication d'armures	type:outil
-Double traqueuse de fiélons	32380	32380	RF	172	degats,anti-fielon	renvoie ou retient les fiélons touchés	type:merveilleux
+Double traqueuse de fiélons	32380	32380	RF	172	degats,anti-fielon	renvoie ou retient les fiélons touchés	type:merveilleux,creature:demon
 Hache des écumeurs des mers	13920	13920	RF	172	eau,peur,force	flotter sur l'eau, cri de guerre et terreur	type:arme
 Lance d'empalement	32301	32301	RF	172	degats	lance +1 sanglante, redoutable contre nains et elfes	type:arme
-Rongepierre	50320	50320	RF	172	degats,anti-golem	grande hache +2 contre golems de terre, de pierre ou de métal	type:arme
+Rongepierre	50320	50320	RF	172	degats,anti-golem	grande hache +2 contre golems de terre, de pierre ou de métal	type:arme,creature:golem
+Marteau du fabricant d'armes (RF)	2555	2555	RF	174	artisanat	+5 en Artisanat (fabrication d'armes)	type:arme
+Pinces du forgeron	2555	2555	RF	174	artisanat	+5 en Artisanat (travail de forge)	type:outil
+Pinces du maître forgeron	10055	10055	RF	174	artisanat	+10 en Artisanat (travail de forge)	type:outil
+Masque de l'implacable adversaire	65000	65000	RF	174	degats,soins	guérison accélérée 3 ; +4 attaque et dégâts contre qui t'a ôté plus de la moitié des pv	type:merveilleux
+Statuette merveilleuse (aigle de quartz bleu)	5400	5400	RF	174	info,detection	aigle qui fait voir à distance, 1,5 km	type:merveilleux
+Main miraculeuse de Kiaransalee	19000	19000	CRA	130	mal,sorts,detection	main drow : cinq sorts nécromantiques, 1 fois par jour chacun	type:merveilleux
+Pique funeste majeure	38905	38905	CRA	130	degats,mal	pique +1 à énergie négative qui absorbe des niveaux	type:arme
+Amulette de bénédiction impie	1200	1200	CRA	129	protection,conso	24 pv temporaires, puis tombe en poussière	type:merveilleux,emplacement:cou
+Anneau de détection de l'invisibilité	15000	15000	CRA	129	vision,contre-divination	voit l'invisible et l'éthéré à 39 m	type:anneau,emplacement:doigts
+Céphalomètre	36450	36450	Out	73	info,controle,charme	sonde les pensées d'un sujet ; domination et débilité 1 fois par jour	type:merveilleux
+Disque dérivant	113760	113760	Out	73	vol,transport	disque de pierre volant, porte 150 kg	type:merveilleux
+Extension de tentacule	32000	32000	Out	74	degats,idee	+2 et allonge d'un tentacule	type:merveilleux
+Statuette merveilleuse (pierreux volant)	16500	16500	Out	74	vol,transport	monture volante de pierre	type:merveilleux
+Torque d'antimagie	25000	25000	Out	75	anti-mage,protection,fuite	zone d'antimagie sur soi, 1 fois par jour	type:merveilleux,emplacement:cou
+Sceptre d'annulation de faerzress	50000	50000	Out	75	acces,sorts	annule la faerzress à 3 m, 1 heure par jour	type:sceptre
+Sceptre de tissage	90000	90000	Out	75	mobilite,controle,protection	peau et toiles d'araignée, liberté de mouvement dans les toiles	type:sceptre
+Bâton des portails	120000	120000	Out	72	transport,fuite	analyse et détourne les portails, porte dimensionnelle, éther	type:baton
+Bâton d'Outreterre	48500	48500	Out	72	fuite,acces,info	état gazeux, passe-muraille, orientation	type:baton
+Bâton d'araignée	33000	33000	Out	71	escalade,invocation,controle	pattes d'araignée, peau d'araignée, nuée grouillante	type:baton
+Bâton d'ombre suprême	113000	113000	Out	71	illusion,invocation,transport	magie des ombres, traversée des ombres, projection d'image	type:baton
+Courroux de la nature (gourdin)	50300	50300	Out	69	degats,anti-golem,anti-mort-vivant	gourdin +2 tueur d'aberrations, de créatures artificielles et de morts-vivants	type:arme,creature:golem,creature:mort-vivant
+Armure de mort (drow)	75730	75730	Out	71	discretion,silence,deguisement,invisibilite	cuir +3 d'assassin : ombre, silence, mimétisme, invisibilité suprême	type:armure
+Exoarmure (illithid)	81650	81650	Out	71	armure,force	harnois illithid : +4 en Force et en Constitution	type:merveilleux
+Médaillon de détection des ennemis jurés	34000	34000	MN	30	detection	indique la direction de l'ennemi juré le plus proche à 1,5 km	type:merveilleux,emplacement:cou
+Épée d'argent (githyanki)	98350	98350	MdP	175	degats,idee	tranche la corde d'argent des voyageurs astraux ; fabriquée par les githyankis	type:arme
+Anneau des dragons	25000	25000	MF	146	communication,distraction,anti-dragon	parle avec les dragons, appelle un dragon mauvais, image de dragon	type:anneau,emplacement:doigts,creature:dragon
+Anneau du commandant	120000	120000	MF	146	sorts,acces,lumiere	déblocage, mur de force, lumière du jour (3 fois par jour) ; suit les anneaux du dragon pourpre	type:anneau,emplacement:doigts,creature:dragon
+Bâton de compréhension	53600	53600	MF	148	communication,info	compréhension des langages, effacement, suppression de glyphe, copiste	type:baton
+Bâton de transport (MF)	67500	67500	MF	148	transport,fuite	clignotement, porte dimensionnelle, téléportation	type:baton
+Bâton des portes ouvertes (MF)	42200	42200	MF	148	acces	déblocage, fracassement, passe-muraille	type:baton
+Sceptre de fureur +1 (MF)	26800	26800	MF	150	armure,sorts	parade +1 et un sort en extension d'effet par jour (prix jusqu'à +5 : 95 600)	type:sceptre,bonus:parade
+Brides de bataille	9000	9000	MF	154	mobilite	+10 en Équitation et don Combat monté	type:merveilleux
+Broche du svirfnebelin	17480	17480	MF	154	discretion,deguisement,vision	vision dans le noir, flou et changement d'apparence, +10 en Dissimulation dans la pierre	type:merveilleux,emplacement:cou
+Collier des perles acides	10700	10700	MF	158	degats	sept perles qui explosent en acide (jusqu'à 9d6)	type:alchimie,emplacement:cou
+Globes explosifs	8000	8000	MF	160	degats,anti-golem	désintègrent puis explosent (10d6 feu), 120 m	type:merveilleux,creature:golem
+Sceptre d'accord	84400	84400	MF	149	renvoi,anti-fielon,barde,sorts	bannit les Extérieurs, parole divine, focaliseur de chant	type:sceptre,creature:mort-vivant,creature:demon
+Sceptre araignée	40000	40000	MF	149	controle,poison,fuite	fils qui enchevêtrent à 30 m et poison	type:sceptre
+Sceptre des surprises	21600	21600	MF	150	idee,escalade,acces	devient arme +1, perche de 18 m, message enregistré	type:sceptre
+Œil d'esprit clos	120000	120000	MF	165	anti-mage,protection,contre-divination	esprit illisible, charmes renvoyés, antimagie 1 round	type:merveilleux,emplacement:yeux
+Poussière de dispersion (MF)	2100	2100	MF	166	protection,conso	nuage : les rayons ratent à 50 %	type:merveilleux
+Vaisseau volant halruéen	700000	700000	MF	168	vol,transport	navire volant, 15 tonnes	type:merveilleux
+Ensorcelée (arme)	6000	6000	MJF	120	anti-mage,protection	immunise contre un sort choisi et le renvoie	type:arme
+Glas du tyran	voir livre		MJF	120	degats,anti-golem	marteau nain : tremblement de terre, rapetisse les géants	creature:golem
+Bouteille de la spirale	19000	19000	ChI	114	degats,controle,conso	portail qui aspire une créature dans l'Éther	type:merveilleux
+Carquois des mensonges	12000	12000	ChI	114	idee,cache	bracelet : une flèche apparaît à chaque mensonge	type:merveilleux
+Sceptre des croquechairs	18000	18000	ChI	114	degats	3d6 par round sur une cible	type:sceptre
