@@ -211,14 +211,21 @@ const texteMarkdown = (s) => s.replace(/<!--[\s\S]*?-->/g, '').replace(/!\[([^\]
 const texteHtml = (s) => s.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/\s+/g, ' ').replace(/\s+([,.])/g, '$1').trim();
 const posees = (s) => [...s.matchAll(POSEES)].flatMap((m) => listeEtiquettes(m[1]));
 
-// Ancre d'une entrée de la chronologie : « 1373 », « 20 Ches » -> d-1373-20-ches
-export const ancreFrise = (an, petit, pris) => {
-  const base = `d-${slug(`${an} ${petit || ''}`)}`;
+// Chronologie : l'ancre d'une entrée vient de sa date, « 1373 », « 20 Ches » -> d-1373-20-ches
+const dateFrise = (li) => { const [, an = '', petit = ''] = li.match(/<div class="frise__an">([^<]*)(?:<small>([\s\S]*?)<\/small>)?/) || []; return [texteHtml(an), texteHtml(petit)]; };
+function ancreFrise([an, petit], pris) {
+  const base = `d-${slug(`${an} ${petit}`)}`;
   let id = base, n = 2;
   while (pris.has(id)) id = `${base}-${n++}`;
   pris.add(id);
   return id;
-};
+}
+// Pose ces mêmes ancres sur la page générée.
+export function ancrerFrise(html) {
+  const pris = new Set();
+  return html.replace(/<ol class="frise"[\s\S]*?<\/ol>/g, (ol) => ol.replace(/<li\b([^>]*)>([\s\S]*?)<\/li>/g, (tout, attributs, corps) =>
+    (/\sid="/.test(attributs) ? tout : `<li id="${ancreFrise(dateFrise(corps), pris)}"${attributs}>${corps}</li>`)));
+}
 
 // Découpe un fichier de contenu en passages.
 export function decouper(chemin, { genre, page, url }) {
@@ -257,13 +264,15 @@ export function decouper(chemin, { genre, page, url }) {
 function decouperMarkdown(lignes, i, { ajouter, titre, poserSection, etat, personnages }) {
   const vide = (l) => !l || !l.trim();
   const unique = (base) => { let id = base, n = 2; while (etat.pris.has(id)) id = `${base}-${n++}`; etat.pris.add(id); return id; };
+  // Une séance : « ::: essentiel », puis le reste, que la page range sous « Déroulé complet »
+  const partie = (texte, id) => { etat.titres = []; etat.section = texte; etat.ancre = id; };
   while (i < lignes.length) {
     const l = lignes[i];
     if (vide(l)) { i++; continue; }
     let m;
     if (/^\s*<!--/.test(l) && !texteMarkdown(l)) { const p = posees(l); if (p.length) poserSection(p); i++; continue; }
-    if ((m = l.match(/^:::\s*([\w-]+)/))) { etat.encadres.push(m[1]); i++; continue; }
-    if (/^:::\s*$/.test(l)) { etat.encadres.pop(); i++; continue; }
+    if ((m = l.match(/^:::\s*([\w-]+)/))) { etat.encadres.push(m[1]); if (m[1] === 'essentiel') partie('L’essentiel', 'l-essentiel'); i++; continue; }
+    if (/^:::\s*$/.test(l)) { if (etat.encadres.pop() === 'essentiel') partie('Déroulé complet', 'deroule'); i++; continue; }
     if (/^<[a-zA-Z!\/]/.test(l)) {
       const debut = i, bloc = [];
       while (i < lignes.length && !vide(lignes[i])) bloc.push(lignes[i++]);
@@ -323,11 +332,10 @@ function decouperHtml(html, premiere, { ajouter, titre, poserSection, etat }) {
   };
   // Chronologie : chaque <li> de la frise est un passage, avec sa date pour titre.
   const entreesFrise = (de, a) => {
-    for (const m of html.slice(de, a).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)) {
-      const [, annee = '', petit = ''] = m[1].match(/<div class="frise__an">([^<]*)(?:<small>([\s\S]*?)<\/small>)?/) || [];
-      const corps = texteHtml(m[1].replace(/<div class="frise__an">[\s\S]*?<\/div>/, '').replace(/<p class="frise__source">[\s\S]*?<\/p>/g, ''));
-      const date = [texteHtml(annee), texteHtml(petit)];
-      ajouter(ligneDe(de + m.index), corps, { ancre: ancreFrise(...date, etat.pris), section: date.reverse().filter(Boolean).join(' '), manuel: posees(m[1]) });
+    for (const m of html.slice(de, a).matchAll(/<li\b([^>]*)>([\s\S]*?)<\/li>/g)) {
+      const corps = texteHtml(m[2].replace(/<div class="frise__an">[\s\S]*?<\/div>/, '').replace(/<p class="frise__source">[\s\S]*?<\/p>/g, ''));
+      const date = dateFrise(m[2]), propre = (m[1].match(/\sid="([^"]+)"/) || [])[1];
+      ajouter(ligneDe(de + m.index), corps, { ancre: propre || ancreFrise(date, etat.pris), section: date.reverse().filter(Boolean).join(' '), manuel: posees(m[2]) });
     }
   };
   for (const m of html.matchAll(/<!--[\s\S]*?-->|<[^>]+>|[^<]+/g)) {

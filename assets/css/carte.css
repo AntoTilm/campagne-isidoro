@@ -211,3 +211,6 @@
 .etiquette--site .etiquette__nom { font-size: calc(11.5px * var(--e, 1)); font-style: italic; }
 .etiquette--bourg, .etiquette--hameau, .etiquette--fort, .etiquette--auberge, .etiquette--mine, .etiquette--site { z-index: 2; }
 .etiquette--comte, .etiquette--eau, .etiquette--route { z-index: 1; }
+.carte__fiche-type .vers-dossier { margin-left: 1rem; font-size: .85rem; letter-spacing: 0; }
+.carte__fiche .carte__fiche-titre .etoile { display: inline-block; opacity: 1; font-size: 1.3rem; margin: -.6rem 0 -.6rem .2rem; color: #6b5644; }
+.carte__fiche .carte__fiche-titre .etoile[aria-pressed="true"] { color: #a8741a; }

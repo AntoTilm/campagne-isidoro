@@ -202,14 +202,15 @@
     actif = l;
     l.el.classList.add('etiquette--actif');
     var li = l.li;
-    var vo = li.querySelector('.lieu__vo'), desc = li.querySelector('.lieu__desc'), liens = li.querySelector('.lieu__liens');
+    var vo = li.querySelector('.lieu__vo'), desc = li.querySelector('.lieu__desc'), liens = li.querySelector('.lieu__liens'), dossier = li.querySelector('.vers-dossier');
     ficheCorps.innerHTML =
-      '<p class="carte__fiche-type">' + (TYPES[l.type] || 'Lieu') + (li.hasAttribute('data-approx') ? ' · position supposée' : '') + '</p>' +
+      '<p class="carte__fiche-type">' + (TYPES[l.type] || 'Lieu') + (li.hasAttribute('data-approx') ? ' · position supposée' : '') + (dossier ? dossier.outerHTML : '') + '</p>' +
       '<h2 class="carte__fiche-titre">' + l.nom + '</h2>' +
       (vo ? '<p class="carte__fiche-vo">VO : <span lang="en">' + vo.textContent + '</span></p>' : '') +
       (desc ? '<p class="carte__fiche-desc">' + desc.innerHTML + '</p>' : '') +
       (li.dataset.plan ? '<a class="carte__fiche-plan" href="' + li.dataset.plan + '" target="_blank" rel="noopener"><img src="' + li.dataset.plan + '" alt="' + (li.dataset.planTitre || 'Plan') + '" loading="lazy"><span>' + (li.dataset.planTitre || 'Plan') + ' — toucher pour agrandir</span></a>' : '') +
       (liens ? '<p class="carte__fiche-liens">Sources : ' + liens.innerHTML + '</p>' : '');
+    ficheCorps.querySelector('h2').appendChild(Lames.signets.etoile({ u: 'carte.html#' + li.id, t: l.nom, p: 'Carte et lieux' }));
     fiche.hidden = false;
     if (deplacer) {
       var besoin = kmin * Math.max(SEUILS[l.niv] * 1.05, l.type === 'region' ? 1.6 : 2.2);
@@ -347,7 +348,12 @@
   function depuisAncre() {
     var id = decodeURIComponent(location.hash.slice(1));
     var l = id && lieux.find(function (l) { return l.li.id === id; });
-    if (l) { carte.scrollIntoView({ block: 'start' }); choisir(l, true); }
+    if (!l) return;
+    choisir(l, true);
+    // Le navigateur déplie la liste et descend jusqu'au lieu : on la referme et on remonte à la carte, où sa fiche est ouverte.
+    var montrer = function () { var d = l.li.closest('details'); if (d) d.open = false; carte.scrollIntoView({ block: 'start' }); };
+    montrer();
+    if (document.readyState !== 'complete') window.addEventListener('load', function () { setTimeout(montrer, 60); }); else setTimeout(montrer, 60);
   }
   var pret = false;
   if ('ResizeObserver' in window) new ResizeObserver(function () { if (pret) ajuste(true); }).observe(vue);

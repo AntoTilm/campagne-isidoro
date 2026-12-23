@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes signets · Les Lames de Tymora</title>
+<meta name="description" content="Les signets posés sur le site (séances, personnages, lieux, dossiers, objets et sorts), avec des notes, ce qu'ils ont en commun et de quoi les emporter.">
+<link rel="stylesheet" href="assets/css/site.css?v=65498f4a">
+<link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icone-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1F1C36">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-signets" data-racine="">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="bandeau">
+  <div class="bandeau__haut">
+    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
+    <div class="bandeau__outils">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
+        <label class="sr" for="recherche">Rechercher dans le registre</label>
+        <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
+        <button type="button" class="recherche__fermer" aria-label="Fermer la recherche">×</button>
+        <div id="recherche-resultats" class="recherche__resultats" hidden></div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html">Campagne</a></li><li><a href="personnages.html">Monde</a></li><li><a href="dossiers.html" aria-current="page">Dossiers</a></li><li><a href="isidoro.html">Héros</a></li></ul></nav>
+</header>
+<main id="contenu">
+<nav class="onglets" aria-label="Dossiers"><ul><li><a href="dossiers.html">Tous les dossiers</a></li><li><a href="recoupements.html">Recoupements</a></li><li><a href="signets.html" aria-current="page">Mes signets</a></li></ul></nav>
+<div class="page"><div class="entete"><h1>Mes signets</h1><p class="entete__sous">Ce que vous avez gardé, au même endroit, avec vos notes.</p></div><div class="signets" id="mes-signets"><p>Cette page a besoin de JavaScript pour lire les signets de ce navigateur.</p></div></div>
+</main>
+<footer class="pied">
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+</footer>
+<script src="assets/js/site.js?v=322eeec5"></script>
+<script src="assets/js/signets.js?v=2784910d"></script>
+</body>
+</html>

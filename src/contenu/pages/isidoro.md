@@ -86,11 +86,11 @@ Degrés lus sur la fiche du niveau 4. Malus d'armure de −2 (−4 en Natation) 
 ### Sorts et domaines
 
 - **DD des sorts** : 14 + niveau du sort (Sagesse, Prodige magique). Sorts par jour au niveau 4 : 5 oraisons ; 3 sorts de niveau 1, +1 en bonus, +1 de domaine ; 2 sorts de niveau 2, +1 en bonus, +1 de domaine.
-- **Oraisons notées** : Détection de la magie, Résistance, Assistance divine.
-- **Niveau 1 notés** : Bénédiction (+1 en attaque et aux sauvegardes contre la terreur, 1 min/niveau, 15 m) ; Bouclier de la foi (+2 CA, 1 min/niveau) ; Protection contre le Mal ; Injonction ; Pierre magique.
-- **Niveau 2 notés** : Force de taureau ; Immobilisation de personne ; Alignement indétectable ; Consécration.
-- **Sorts de domaine** : niveau 1, Agrandissement (+1 catégorie de taille, +2 For, allonge, −1 CA, −1 Réflexes, 1 min/niveau) ; niveau 2, Force de taureau (domaine de la Force).
-- **Sorts bonus notés** : niveau 0, Message ; niveau 1, Effacement, Identification, Serviteur invisible ; niveau 2, Ruse du renard.
+- **Oraisons notées** : *Détection de la magie*, *Résistance*, *Assistance divine*.
+- **Niveau 1 notés** : *Bénédiction* (+1 en attaque et aux sauvegardes contre la terreur, 1 min/niveau, 15 m) ; *Bouclier de la foi* (+2 CA, 1 min/niveau) ; *Protection contre le Mal* ; *Injonction* ; *Pierre magique*.
+- **Niveau 2 notés** : *Force de taureau* ; *Immobilisation de personne* ; *Alignement indétectable* ; *Consécration*.
+- **Sorts de domaine** : niveau 1, *Agrandissement* (+1 catégorie de taille, +2 For, allonge, −1 CA, −1 Réflexes, 1 min/niveau) ; niveau 2, *Force de taureau* (domaine de la Force).
+- **Sorts bonus notés** : niveau 0, *Message* ; niveau 1, *Effacement*, *Identification*, *Serviteur invisible* ; niveau 2, *Ruse du renard*.
 - **Domaine du Soleil** : une fois par jour, renvoi suprême, qui détruit les morts-vivants au lieu de les repousser.
 - **Domaine de la Force** : une fois par jour, +niveau de prêtre en Force pendant 1 round (+4 au niveau 4).
 - **Domaine de la Connaissance** : toutes les Connaissances en compétences de classe, +1 niveau de lanceur aux divinations.

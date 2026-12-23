@@ -8,27 +8,34 @@
 //
 // Chaque fichier commence par un en-tête « --- clé: valeur --- ».
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, unlinkSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { deflateRawSync } from 'node:zlib';
 import { annotations, pagesEnRetard, sansAnnotations } from './perimes.mjs';
 import { echapper, sansAccents, slug, typo, typoHtml } from './outils.mjs';
-import { sansEtiquettes } from './etiquettes.mjs';
+import { VOCABULAIRE, ancrerFrise, lireNomsRomans, lirePassages, sansEtiquettes } from './etiquettes.mjs';
+import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, pageDossier, rassembler } from './dossiers.mjs';
+import { creerLiens } from './liens.mjs';
+import { donneesNavigateur } from './index-navigateur.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
-const versionDe = (f) => createHash('sha1').update(readFileSync(join(RACINE, f))).digest('hex').slice(0, 8);
-const V_CSS = versionDe('assets/css/site.css'), V_JS = versionDe('assets/js/site.js');
+const versions = new Map();
+function versionDe(f) {
+  if (!versions.has(f)) versions.set(f, createHash('sha1').update(readFileSync(join(RACINE, f))).digest('hex').slice(0, 8));
+  return versions.get(f);
+}
 const CONTENU = join(RACINE, 'src', 'contenu');
 
-// Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
+// Quatre rubriques dans la barre de navigation, au nom court pour tenir sur une ligne de téléphone ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['catalogue.html', 'Objets et sorts'], ['archives.html', 'Archives']] },
-  monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
-  heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', court: 'Campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['catalogue.html', 'Objets et sorts'], ['archives.html', 'Archives']] },
+  monde: { lien: 'personnages.html', titre: 'Le monde', court: 'Monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
+  dossiers: { lien: 'dossiers.html', titre: 'Dossiers', court: 'Dossiers', onglets: [['dossiers.html', 'Tous les dossiers'], ['recoupements.html', 'Recoupements'], ['signets.html', 'Mes signets']] },
+  heros: { lien: 'isidoro.html', titre: 'Les héros', court: 'Héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
 
 const COLLECTIONS = {
@@ -269,11 +276,11 @@ function onglets(rubrique, actif, r) {
     `<li><a href="${r}${href}"${actif === href ? ' aria-current="page"' : ''}>${typo(echapper(label))}</a></li>`).join('') + `</ul></nav>`;
 }
 
-function gabarit({ chemin, titre, description, corps, classe = '', rubrique = '', actif = '', savoirPage = '' }) {
+function gabarit({ chemin, titre, description, corps, classe = '', rubrique = '', actif = '', scripts = [], styles = [] }) {
   const prof = chemin.split('/').length - 1;
   const r = prof ? '../'.repeat(prof) : '';
   const nav = Object.entries(RUBRIQUES).map(([cle, rub]) =>
-    `<li><a href="${r}${rub.lien}"${cle === rubrique ? ' aria-current="page"' : ''}>${typo(echapper(rub.titre))}</a></li>`).join('');
+    `<li><a href="${r}${rub.lien}"${cle === rubrique ? ' aria-current="page"' : ''}>${typo(echapper(rub.court))}</a></li>`).join('');
   return `<!doctype html>
 <html lang="fr">
 <head>
@@ -281,7 +288,7 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${echapper(titre)} · Les Lames de Tymora</title>
 <meta name="description" content="${echapper(description || '')}">
-<link rel="stylesheet" href="${r}assets/css/site.css?v=${V_CSS}">
+${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/css/${f}?v=${versionDe('assets/css/' + f)}">`).join('\n')}
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${r}assets/img/icone-192.png">
 <link rel="manifest" href="${r}manifest.webmanifest">
@@ -298,6 +305,7 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
         <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
+        <button type="button" class="recherche__fermer" aria-label="Fermer la recherche">×</button>
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
       </div>
     </div>
@@ -312,7 +320,7 @@ ${corps}
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="${r}registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
 </footer>
-<script src="${r}assets/js/site.js?v=${V_JS}"></script>
+${['site.js', ...scripts].map((f) => `<script src="${r}assets/js/${f}?v=${versionDe('assets/js/' + f)}"></script>`).join('\n')}
 </body>
 </html>
 `;
@@ -347,38 +355,9 @@ function ficheLivre(meta) {
 
 // ---------------------------------------------------------------- génération
 
-// La recherche respecte le point de vue : chaque morceau étiqueté est indexé à part, avec son savoir.
-const recherche = [];
-
-// Sépare les éléments portant data-savoir du reste du HTML (en tenant compte de l'imbrication).
-function separerSavoirs(html) {
-  const morceaux = [];
-  let reste = '';
-  let curseur = 0;
-  const ouvrante = /<([a-z][a-z0-9]*)\b[^>]*\sdata-savoir="([^"]+)"[^>]*>/gi;
-  let m;
-  while ((m = ouvrante.exec(html))) {
-    const nom = m[1].toLowerCase();
-    const debutInterieur = m.index + m[0].length;
-    const balises = new RegExp(`<(/?)${nom}\\b[^>]*>`, 'gi');
-    balises.lastIndex = debutInterieur;
-    let profondeur = 1, b, fin = html.length, finInterieur = html.length;
-    while ((b = balises.exec(html))) {
-      profondeur += b[1] ? -1 : 1;
-      if (profondeur === 0) { finInterieur = b.index; fin = b.index + b[0].length; break; }
-    }
-    // Ancre : le dernier titre rencontré avant l'élément.
-    const avant = html.slice(0, m.index);
-    const titres = [...avant.matchAll(/<h[23] id="([^"]+)">([\s\S]*?)<\/h[23]>/g)];
-    const dernier = titres[titres.length - 1];
-    reste += html.slice(curseur, m.index) + ' ';
-    morceaux.push({ savoir: m[2], html: html.slice(debutInterieur, finInterieur), ancre: dernier ? { id: dernier[1], titre: dernier[2] } : null });
-    curseur = fin;
-    ouvrante.lastIndex = fin;
-  }
-  reste += html.slice(curseur);
-  return { reste, morceaux };
-}
+// Titre de chaque ancre du site : « page.html#ancre » -> texte du titre (pour les mots-clés cachés qui visent une section)
+const ancres = new Map();
+const resumes = new Map(); // page.html -> son résumé, que la recherche montre pour la page entière
 
 function texteBrut(html) {
   return html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<(\/(p|li|h\d|td|th|div|dd|dt|figcaption|tr)|br\s*\/?)>/g, ' ').replace(/<[^>]+>/g, '')
@@ -386,19 +365,9 @@ function texteBrut(html) {
     .replace(/\s+/g, ' ').trim();
 }
 
-function indexer(url, titrePage, html, savoir = '', ancre = null) {
-  const { reste, morceaux } = separerSavoirs(html);
-  for (const m of reste.split(/(?=<h[23] id=")/)) {
-    const t = m.match(/^<h[23] id="([^"]+)">([\s\S]*?)<\/h[23]>/);
-    const texte = texteBrut(m);
-    if (!texte) continue;
-    const id = t ? t[1] : ancre && ancre.id;
-    const sous = t ? t[2] : ancre ? ancre.titre : '';
-    const entree = { p: titrePage, s: sous.replace(/<[^>]+>/g, ''), u: url + (id ? '#' + id : ''), x: texte };
-    if (savoir) entree.v = savoir;
-    recherche.push(entree);
-  }
-  for (const m of morceaux) indexer(url, titrePage, m.html, m.savoir, m.ancre || ancre);
+function releverAncres(url, html) {
+  ancres.set(url, '');
+  for (const m of html.matchAll(/<h[1-4] id="([^"]+)">([\s\S]*?)<\/h[1-4]>/g)) ancres.set(`${url}#${m[1]}`, texteBrut(m[2]));
 }
 
 function ecrire(chemin, html) {
@@ -433,67 +402,18 @@ function chargerCollection(nom) {
 
 const collections = Object.fromEntries(Object.keys(COLLECTIONS).map((n) => [n, chargerCollection(n)]));
 
-// ---------------------------------------------------------------- liens automatiques vers les fiches
-// Dans les séances et le journal, la première mention de chaque personnage (tableaux de personnages.md)
-// et de chaque lieu (index de carte.html) devient un lien vers sa fiche. Un nom porté par deux fiches
-// (« Kaelen ») n'est pas lié ; les fiches dont le nom commence par un article (« Le traqueur ») non plus.
+// Étiquettes : tous les passages du site, et le dossier de chaque étiquette (src/etiquettes.mjs, src/dossiers.mjs).
+const PASSAGES = lirePassages();
+const DOSSIERS = rassembler(PASSAGES);
+
+// Liens posés tout seuls (src/liens.mjs) et passages de chaque page, pour ses étiquettes.
+const { lier, pourRecouper, utiles: ADRESSES_LIEES } = creerLiens({ dossiers: DOSSIERS, contenu: CONTENU });
+const parPage = new Map();
+for (const p of PASSAGES) { const f = p.url.split('#')[0]; if (!parPage.has(f)) parPage.set(f, []); parPage.get(f).push(p); }
 const idFiche = (nom) => 'p-' + slug(nom);
 const texteCellule = (s) => s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').replace(/\*|`/g, '').trim();
-const PREFIXES = /^(Père|Mère|Frère|Sœur|Sir|Dame|Lady|Capitaine|Mastro|Maître|Seigneur|Comte|Comtesse)\s+/;
-const NON_LIES = new Set(['Isidoro', 'Vaux']);
-function entitesFiches() {
-  const cles = new Map();
-  const ajouter = (cle, href) => {
-    cle = typo(cle.trim());
-    if (cle.length < 4 || !/^\p{Lu}/u.test(cle) || NON_LIES.has(cle)) return;
-    if (!cles.has(cle)) cles.set(cle, href);
-    else if (cles.get(cle) !== href) cles.set(cle, null);
-  };
-  for (const ligne of readFileSync(join(CONTENU, 'pages', 'personnages.md'), 'utf8').split('\n')) {
-    const m = ligne.match(/^\|\s*([^|]+?)\s*\|/);
-    if (!m || /^:?-+:?$/.test(m[1]) || m[1] === 'Nom') continue;
-    const nom = texteCellule(m[1]);
-    if (/^(Le|La|Les)\s|^L['’]|^«/.test(nom)) continue;
-    const href = `personnages.html#${idFiche(nom)}`;
-    for (const partie of nom.replace(/«[^»]*»/g, '').split(/,\s*|\s+et\s+|\s*\(/)) {
-      const p = partie.replace(/\)\s*$/, '').trim();
-      const sansTitre = p.replace(PREFIXES, '');
-      ajouter(p, href);
-      if (sansTitre !== p) ajouter(sansTitre, href);
-      const premier = sansTitre.split(/\s+/)[0];
-      if (premier !== sansTitre && premier.length >= 5) ajouter(premier, href);
-    }
-  }
-  const carte = readFileSync(join(CONTENU, 'pages', 'carte.html'), 'utf8');
-  for (const m of carte.matchAll(/<li id="(l-[\w-]+)"[^>]*>\s*<b class="lieu__nom">([^<]+)<\/b>/g)) {
-    ajouter(m[2].trim().replace(/^(Le|La|Les)\s+|^L['’]/, ''), `carte.html#${m[1]}`);
-  }
-  return new Map([...cles].filter(([, h]) => h));
-}
-const CIBLES = entitesFiches();
-const echapperRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const MOTIF_FICHES = new RegExp('(?<![\\p{L}\\p{N}])(?:' + [...CIBLES.keys()].sort((a, b) => b.length - a.length).map(echapperRegex).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
-const SAUTER = /^<(a|h[1-6]|code|pre|script|style|summary|button|abbr)\b/i;
-function lierFiches(html, r) {
-  if (!CIBLES.size) return html;
-  const faits = new Set();
-  const pile = [];
-  return html.split(/(<[^>]+>)/).map((m) => {
-    if (m.startsWith('<')) {
-      const ferm = m.match(/^<\/([a-z0-9]+)/i);
-      if (ferm) { if (pile.length && pile[pile.length - 1] === ferm[1].toLowerCase()) pile.pop(); }
-      else if (SAUTER.test(m) && !m.endsWith('/>')) pile.push(m.match(/^<([a-z0-9]+)/i)[1].toLowerCase());
-      return m;
-    }
-    if (pile.length || !m.trim()) return m;
-    return m.replace(MOTIF_FICHES, (nom) => {
-      const href = CIBLES.get(nom);
-      if (!href || faits.has(href)) return nom;
-      faits.add(href);
-      return `<a class="lien-fiche" href="${r}${href}">${nom}</a>`;
-    });
-  }).join('');
-}
+const etiquetteFiche = new Map([...VOCABULAIRE.values()].filter((e) => e.ancre).map((e) => [e.ancre, e]));   // personnages.html#p-… -> son étiquette
+const versDossier = (e, r = '') => (e && DOSSIERS.has(e.id) ? `<a class="vers-dossier" href="${r}${adresse(e)}">Dossier <span class="etiq__n">${DOSSIERS.get(e.id).nombre}</span></a>` : '');
 
 // ---------------------------------------------------------------- « Où nous en sommes », tiré de la dernière séance
 // La séance la plus récente qui porte « maintenant: » (lieu) et « maintenant-date: » fournit le point
@@ -545,10 +465,10 @@ for (const [nom, items] of Object.entries(collections)) {
       const carteJournal = journal ? `<a class="aller aller--journal" id="journal"${attrSavoir(lireSavoir(journal.meta.savoir, journal.url))} href="../${journal.url}"><span class="aller__titre">Lire le journal d’Isidoro</span><span class="aller__texte">${enLigne(journal.meta.resume || journal.meta.titre)}</span></a>` : '';
       const allers = carteJournal ? `<div class="allers">${carteJournal}</div>` : '';
       const deroule = aDeroule ? `<details class="deroule" id="deroule"><summary><span class="deroule__titre">Déroulé complet</span><span class="deroule__aide">Toutes les scènes, les jets, les visions et les notes hors-jeu</span></summary><div class="deroule__corps">${htmlDer}</div></details>` : '';
-      contenu = lierFiches(blocEss + allers + deroule, r);
+      contenu = lier(blocEss + allers + deroule, { r, coupe: /^<(h2|h3|details)\b/i });
     } else {
       contenu = markdown(it.corps, titres, idsPris);
-      if (nom === 'journal' || nom === 'bibliotheque') contenu = lierFiches(contenu, r);
+      contenu = lier(contenu, { r, coupe: nom === 'journal' ? null : /^<h2\b/i, roman: nom === 'bibliotheque' });
       if (nom === 'journal') {
         const seance = partenaire('seances', it.meta.ordre);
         if (seance) tete = `<a class="retour-seance" href="../${seance.url}">← L’essentiel de la séance</a>`;
@@ -565,11 +485,12 @@ ${nom === 'journal' ? `<p class="telecharger">${tete}<button type="button" class
 <div class="lecture__cote">${cote}</div>
 <div class="texte">${lienPdf}${contenu}</div>
 </div>
+${pourRecouper((parPage.get(it.url) || []).filter((p) => nom !== 'bibliotheque' || /campagne/i.test(p.section)), { r })}
 ${suite}
 </article>`;
-    const savoirPage = lireSavoir(it.meta.savoir, it.url);
-    ecrire(it.url, gabarit({ chemin: it.url, titre: it.meta.titre, description: it.meta.resume, corps, classe: `page-${nom}`, rubrique: col.rubrique, actif: col.index, savoirPage }));
-    indexer(it.url, it.meta.titre, contenu, savoirPage);
+    ecrire(it.url, gabarit({ chemin: it.url, titre: it.meta.titre, description: it.meta.resume, corps, classe: `page-${nom}`, rubrique: col.rubrique, actif: col.index }));
+    releverAncres(it.url, contenu);
+    if (it.meta.resume) resumes.set(it.url, texteBrut(enLigne(it.meta.resume)));
   });
 }
 
@@ -650,6 +571,7 @@ function listeBibliothequeCampagne() {
 }
 
 function liste(nom) {
+  if (nom === 'dossiers') return listeDossiers(DOSSIERS);
   if (nom === 'bibliotheque') return listeBibliotheque();
   if (nom === 'bibliothequecampagne') return listeBibliothequeCampagne();
   if (nom === 'seances') return listeSeances();
@@ -674,7 +596,8 @@ function liste(nom) {
 //   Un mort passe seul en retrait, sauf <!-- au-premier-plan -->.
 //   <!-- camp: allie -->   (allie, ennemi, neutre, mixte ou histoire : la couleur du bord des fiches)
 const CAMPS = { allie: 'Allié', ennemi: 'Ennemi', neutre: 'Neutre', mixte: '', histoire: 'Histoire' };
-const apercus = {}; // ancre -> aperçu affiché en bulle quand on touche un nom dans les séances et le journal
+const apercus = {}; // personnages.html#p-…, carte.html#l-… -> aperçu affiché en bulle quand on touche un nom lié
+const cartesFiches = new Map(); // personnages.html#p-… -> { camp, campNom, section, qui, etat }, repris en tête des dossiers
 
 // Coupe un fragment HTML après sa première phrase (point suivi d'une majuscule), sans couper un lien ni une balise.
 function premierePhrase(html) {
@@ -718,7 +641,10 @@ function fichesPersonnages(html) {
       const ancre = pris.has(id) ? '' : (pris.add(id), ` id="${id}"`);
       const [tete, reste] = premierePhrase(qui);
       const mort = /^\s*<span class="etat etat--mort">/.test(etat);
-      if (ancre) apercus[id] = { n: texteBrut(nom), c: [CAMPS[camp], section].filter(Boolean).join(' · '), q: texteCourt(tete), e: texteCourt(etat, 200) };
+      if (ancre) {
+        apercus[`personnages.html#${id}`] = { n: texteBrut(nom), c: [CAMPS[camp], section].filter(Boolean).join(' · '), q: texteCourt(tete), e: texteCourt(etat, 200) };
+        cartesFiches.set(`personnages.html#${id}`, { camp: camp || 'neutre', campNom: CAMPS[camp], section, qui, etat });
+      }
       const plus = (reste ? `<p>${reste}</p>` : '') + (sources ? `<p class="fiche__sources"><span class="fiche__label">Sources</span> ${sources}</p>` : '');
       if (/en-ce-moment/.test(marque)) enCeMoment.push(`<li><a href="#${id}">${nom}</a></li>`);
       const retrait = /en-retrait/.test(marque) || (mort && !/au-premier-plan|en-ce-moment/.test(marque));
@@ -726,7 +652,8 @@ function fichesPersonnages(html) {
       cartes[retrait ? 'retrait' : 'devant'].push(`<article class="fiche${mort ? ' fiche--mort' : ''}"><h3${ancre}>${nom}</h3>` +
         (tete ? `<p class="fiche__qui">${tete}</p>` : '') +
         (etat ? `<p class="fiche__etat"><span class="fiche__label">Où il en est</span> ${etat}</p>` : '') +
-        (plus ? `<details class="fiche__plus"><summary>${reste ? 'Plus de détails et sources' : 'Sources'}</summary>${plus}</details>` : '') + `</article>`);
+        (plus ? `<details class="fiche__plus"><summary>${reste ? 'Plus de détails et sources' : 'Sources'}</summary>${plus}</details>` : '') +
+        `<p class="fiche__pied">${ancre ? versDossier(etiquetteFiche.get(`personnages.html#${id}`)) : ''}</p></article>`);
     }
     const grille = (c) => `<div class="fiches${camp ? ` fiches--${camp}` : ''}">${c.join('')}</div>`;
     return (cartes.devant.length ? grille(cartes.devant) : '') +
@@ -734,10 +661,33 @@ function fichesPersonnages(html) {
   }).replace(/<!--\s*en-ce-moment\s*-->/, () => `<nav class="en-ce-moment" aria-label="Ceux qui comptent dans la suite"><p>En ce moment</p><ul>${enCeMoment.join('')}</ul></nav>`);
 }
 
-// Lieux : la description de l'index de la carte, pour la même bulle d'aperçu.
-for (const m of readFileSync(join(CONTENU, 'pages', 'carte.html'), 'utf8').matchAll(/<li id="(l-[\w-]+)"[^>]*>\s*<b class="lieu__nom">([^<]+)<\/b>[\s\S]*?<span class="lieu__desc">([\s\S]*?)<\/span>/g)) {
-  apercus[m[1]] = { n: texteBrut(m[2]), c: 'Lieu', q: texteCourt(m[3], 260), e: '' };
+// Lieux : la description de l'index de la carte, pour la même bulle d'aperçu et la tête de leur dossier.
+const cartesLieux = new Map(); // carte.html#l-… -> { desc, zone }
+{
+  let zone = '';
+  for (const m of readFileSync(join(CONTENU, 'pages', 'carte.html'), 'utf8').matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>|<li id="(l-[\w-]+)"[^>]*>\s*<b class="lieu__nom">([^<]+)<\/b>[\s\S]*?<span class="lieu__desc">([\s\S]*?)<\/span>/g)) {
+    if (m[1] !== undefined) { zone = texteBrut(m[1]); continue; }
+    apercus[`carte.html#${m[2]}`] = { n: texteBrut(m[3]), c: 'Lieu', q: texteCourt(m[4], 260), e: '' };
+    cartesLieux.set(`carte.html#${m[2]}`, { desc: typo(m[4]), zone });
+  }
 }
+
+// Pages de référence où les noms deviennent des liens, et ce qui y sépare deux « premières mentions ».
+const SECTION = /^<h[23]\b/i;
+const COUPES = {
+  'prochaine-seance.html': SECTION, 'recoupements.html': SECTION, 'personnages.html': /^<article\b/i, 'carte.html': /^<li\b/i, 'chronologie.html': /^<li\b/i, 'isidoro.html': SECTION,
+  'progression.html': SECTION, 'regles.html': SECTION, 'lames-de-tymora.html': SECTION, 'operation-kzelter.html': SECTION, 'archives.html': SECTION,
+};
+// Sous chaque recoupement : les intrigues, objets et règles qu'il touche (les personnes et les lieux sont liés dans son texte).
+function etiqueterRecoupements(html) {
+  const passages = parPage.get('recoupements.html') || [];
+  return html.replace(/<section class="recoupement">([\s\S]*?)<\/section>/g, (tout, corps) => {
+    const id = (corps.match(/<h3 id="([^"]+)"/) || [])[1], n = new Map();
+    for (const p of passages) if (p.url.endsWith('#' + id)) for (const [e, m] of p.etiquettes) if (['intrigue', 'objet', 'regle', 'creature'].includes(m.e.famille) && DOSSIERS.has(e)) n.set(e, m.e);
+    return n.size ? `<section class="recoupement">${corps}<p class="etiquettes">${[...n.values()].map((e) => lienEtiquette(e, DOSSIERS, '')).join('')}</p></section>` : tout;
+  });
+}
+const listeDe = (s) => String(s || '').split(',').map((x) => x.trim()).filter(Boolean);
 
 for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/.test(f))) {
   const { meta, corps } = lireEnTete(readFileSync(join(CONTENU, 'pages', f), 'utf8'));
@@ -756,52 +706,54 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n))
     .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type));
   if (sortie === 'personnages.html') html = fichesPersonnages(html);
+  if (sortie === 'chronologie.html') html = ancrerFrise(html);
+  if (sortie === 'recoupements.html') html = etiqueterRecoupements(html);
+  if (sortie === 'carte.html') html = html.replace(/(<li id="(l-[\w-]+)"[^>]*>[\s\S]*?)<\/li>/g, (_, li, id) => `${li} ${versDossier(etiquetteFiche.get(`carte.html#${id}`))}</li>`);
+  if (COUPES[sortie]) html = lier(html, { coupe: COUPES[sortie], page: sortie });
+  if (COUPES[sortie] && !['personnages.html', 'carte.html', 'chronologie.html'].includes(sortie)) html += pourRecouper(parPage.get(sortie) || [], { visibles: 14 });
   html = compterReplis(html);
   const entete = meta.titre && meta.entete !== 'non'
     ? enteteDePage({ titre: meta.titre, sousTitre: meta['sous-titre'], r: '' }) : '';
   if (meta['a-jour']) html = `<p class="a-jour">À jour de l’aventure ${echapper(meta['a-jour'])}</p>` + html;
   const corpsPage = meta.cadre === 'non' ? html : `<div class="page">${entete}${html}</div>`;
-  const savoirPage = lireSavoir(meta.savoir, f);
-  ecrire(sortie, gabarit({ chemin: sortie, titre: meta.titre || "Accueil", description: meta.description, corps: corpsPage, classe: `page-${basename(sortie, '.html')}`, rubrique: meta.rubrique || '', actif: meta.onglet || sortie, savoirPage }));
-  indexer(sortie, meta.titre || 'Accueil', html, savoirPage);
+  ecrire(sortie, gabarit({ chemin: sortie, titre: meta.titre || "Accueil", description: meta.description, corps: corpsPage, classe: `page-${basename(sortie, '.html')}`, rubrique: meta.rubrique || '', actif: meta.onglet || sortie, scripts: listeDe(meta.scripts), styles: listeDe(meta.styles) }));
+  releverAncres(sortie, html);
 }
 
-// ---------------------------------------------------------------- mots-clés cachés
-// src/contenu/mots-cles.txt : des mots invisibles sur le site, mais trouvés par la recherche.
-//   [page.html#ancre] @isidoro     -> les lignes suivantes (mots séparés par des virgules) s'attachent à cette section,
-//                                     pour le savoir indiqué (sans étiquette : la partie commune de la section)
-//   = mot, variante, synonyme      -> une recherche sur l'un trouve aussi les autres (orthographes, fautes de dictée, VO)
+// ---------------------------------------------------------------- dossiers
+// Une page par étiquette, remplie d'elle-même (voir src/dossiers.mjs). Un dossier qui n'a plus de passage disparaît.
+{
+  const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU,
+    romans: new Map(collections.bibliotheque.map((it) => [+it.meta.ordre, { titre: it.meta.titre, url: it.url }])) };
+  const ecrits = new Set();
+  for (const d of DOSSIERS.values()) {
+    const p = pageDossier(d, contexte);
+    ecrire(p.chemin, gabarit({ chemin: p.chemin, titre: p.titre, description: p.description, corps: p.corps, classe: 'page-dossier', rubrique: 'dossiers', actif: 'dossiers.html' }));
+    ecrits.add(basename(p.chemin));
+  }
+  for (const f of readdirSync(join(RACINE, 'dossiers'))) if (f.endsWith('.html') && !ecrits.has(f)) unlinkSync(join(RACINE, 'dossiers', f));
+}
 
-const trierSavoir = (s) => (s || '').split(' ').filter(Boolean).sort().join(' ');
-const synonymes = [];
-const fichierMots = join(CONTENU, 'mots-cles.txt');
-if (existsSync(fichierMots)) {
+// ---------------------------------------------------------------- recherche et croisements
+// src/contenu/mots-cles.txt : des mots invisibles sur le site, mais trouvés par la recherche.
+//   [page.html#ancre]              -> les lignes suivantes (mots séparés par des virgules) s'attachent à cette section
+//   = mot, variante, synonyme      -> une recherche sur l'un trouve aussi les autres (orthographes, fautes de dictée, VO)
+{
+  const synonymes = [], motsCles = [];
   let cible = null;
-  const blocs = [];
-  readFileSync(fichierMots, 'utf8').replace(/\r/g, '').split('\n').forEach((ligne, n) => {
+  readFileSync(join(CONTENU, 'mots-cles.txt'), 'utf8').replace(/\r/g, '').split('\n').forEach((ligne, n) => {
     const l = ligne.trim();
     if (!l || l.startsWith('#')) { if (!l) cible = null; return; }
     let m;
     if (l.startsWith('=')) { synonymes.push(l.slice(1).split(',').map((s) => s.trim()).filter(Boolean)); return; }
-    if ((m = l.match(/^\[([^\]]+)\]\s*(.*)$/))) { cible = { u: m[1].trim(), v: trierSavoir(lireSavoir(m[2], `mots-cles.txt, ligne ${n + 1}`)), mots: [] }; blocs.push(cible); return; }
+    if ((m = l.match(/^\[([^\]]+)\]/))) { cible = { u: m[1].trim(), mots: '' }; motsCles.push(cible); if (!ancres.has(cible.u)) console.warn(`mots-cles.txt, ligne ${n + 1} : la cible « ${cible.u} » n'existe pas dans le site.`); return; }
     if (!cible) throw new Error(`mots-cles.txt, ligne ${n + 1} : des mots-clés sans [page#ancre] au-dessus.`);
-    cible.mots.push(...l.split(',').map((s) => s.trim()).filter(Boolean));
+    cible.mots = [cible.mots, l].filter(Boolean).join(', ');
   });
-  for (const b of blocs) {
-    let memePage = recherche.filter((e) => e.u === b.u);
-    if (!memePage.length) {
-      const sections = recherche.filter((e) => e.u.startsWith(b.u + '#'));
-      if (!sections.length) { console.warn(`mots-cles.txt : la cible « ${b.u} » n'existe pas dans le site.`); continue; }
-      memePage = [{ p: sections[0].p, s: '', u: b.u }];
-    }
-    const visees = memePage.filter((e) => 'x' in e && trierSavoir(e.v) === b.v);
-    if (visees.length) visees.forEach((e) => { e.k = ((e.k ? e.k + ', ' : '') + b.mots.join(', ')); });
-    else {
-      const entree = { p: memePage[0].p, s: memePage[0].s, u: b.u, x: '', k: b.mots.join(', ') };
-      if (b.v) entree.v = b.v;
-      recherche.push(entree);
-    }
-  }
+  const { principal, romans } = donneesNavigateur({ passages: PASSAGES, dossiers: DOSSIERS, resumes, ancres, motsCles, synonymes, noms: lireNomsRomans(), contenu: CONTENU });
+  ecrire('assets/js/passages.js', '// Généré par src/build.mjs\nwindow.PASSAGES = ' + JSON.stringify(principal) + ';\n');
+  ecrire('assets/js/passages-romans.js', '// Généré par src/build.mjs\nwindow.PASSAGES_ROMANS = ' + JSON.stringify(romans) + ';\n');
+  console.log(`Site généré : ${principal.sections.length} sections, ${principal.passages.length} passages, ${DOSSIERS.size} dossiers.`);
 }
 
 // ------------------------------------------------------------ catalogue des objets et des sorts
@@ -839,14 +791,19 @@ if (existsSync(fichierMots)) {
   ecrire('catalogue.html', readFileSync(page, 'utf8').replace('<!-- catalogue:scripts -->', scripts));
 }
 
-ecrire('assets/js/recherche-index.js', '// Généré par src/build.mjs\nwindow.RECHERCHE = ' + JSON.stringify(recherche) + ';\nwindow.SYNONYMES = ' + JSON.stringify(synonymes) + ';\n');
-// Aperçus des fiches liées automatiquement (bulle au toucher d'un nom dans les séances et le journal).
+// Aperçus (assets/js/apercus.js) : ce que dit la bulle quand on touche un nom lié, rangé par adresse.
 {
-  const lies = new Set([...CIBLES.values()].map((h) => h.split('#')[1]));
-  const utiles = Object.fromEntries(Object.entries(apercus).filter(([id]) => lies.has(id)));
-  ecrire('assets/js/fiches-index.js', '// Généré par src/build.mjs\nwindow.FICHES = ' + JSON.stringify(utiles) + ';\n');
+  const { fiches, livres } = lireCatalogue(CONTENU), catalogue = new Map(fiches.map((x) => [`catalogue.html#fiche=${encodeURIComponent(x.id)}`, x]));
+  const parAdresse = new Map([...DOSSIERS.values()].map((d) => [adresse(d.e), d]));
+  const textes = {};
+  for (const u of [...ADRESSES_LIEES].sort()) {
+    const e = etiquetteFiche.get(u), d = e ? DOSSIERS.get(e.id) : parAdresse.get(u), x = catalogue.get(u);
+    if (x) textes[u] = { n: typo(x.nom), c: x.sorte === 'sort' ? 'Sort' : 'Objet', q: typo(x.effet ? x.effet[0].toUpperCase() + x.effet.slice(1) : ''), e: '', s: typo([x.sorte === 'sort' ? x.niveaux : /^\d+$/.test(x.prix_po) ? `${x.prix_po} po` : x.prix, `${(livres[x.livre] || [x.livre])[0]}, p. ${x.page}`].filter(Boolean).join(' · ')) };
+    else if (e && apercus[u]) textes[u] = { ...apercus[u], ...(d ? { i: e.id, d: d.nombre } : {}) };
+    else if (d) textes[u] = { n: typo(d.e.nom), c: NOM_FAMILLE[d.e.famille], q: typo(d.e.phrase || ''), e: '', d: d.nombre };
+  }
+  ecrire('assets/js/apercus.js', '// Généré par src/build.mjs\nwindow.APERCUS = ' + JSON.stringify(textes) + ';\n');
 }
-console.log(`Site généré : ${recherche.length} sections indexées.`);
 {
   const perimees = annotations().filter((a) => a.passes.length).length + pagesEnRetard().length;
   if (perimees) console.warn(`${perimees} information(s) périmée(s) à retirer ou à réécrire : node src/perimes.mjs`);
@@ -854,18 +811,20 @@ console.log(`Site généré : ${recherche.length} sections indexées.`);
 
 // ------------------------------------------------------------ lecture hors ligne
 // sw.js : modèle src/sw.js + la liste des fichiers gardés d'avance sur l'appareil, avec leur empreinte
-// (seuls ceux qui ont changé sont repris à la mise à jour). Les romans, les PDF, les photos et les tuiles
-// de la carte sont trop lourds : ils ne sont gardés qu'une fois ouverts.
+// (seuls ceux qui ont changé sont repris à la mise à jour), puis les dossiers, plus tard et plus doucement. Les romans,
+// les PDF, les photos et les tuiles de la carte sont trop lourds : ils ne sont gardés qu'une fois ouverts.
 {
   const dossier = (d, motif) => readdirSync(join(RACINE, d)).filter((f) => motif.test(f)).map((f) => (d ? d + '/' : '') + f);
   const gardes = [
     ...dossier('', /\.html$/).filter((f) => !f.startsWith('bibliotheque')), 'manifest.webmanifest',
     ...['seances', 'journal', 'documents'].flatMap((d) => dossier(d, /\.html$/)),
-    ...dossier('assets/css', /\.css$/), ...dossier('assets/js', /\.js$/), ...dossier('assets/fonts', /\.woff2$/),
+    ...dossier('assets/css', /\.css$/), ...dossier('assets/js', /\.js$/).filter((f) => !/passages-romans/.test(f)), ...dossier('assets/fonts', /\.woff2$/),
     'assets/img/soleil.svg', 'assets/img/icone-192.png', 'assets/carte/faerun-apercu.webp', 'assets/carte/traces.svg',
   ].sort();
-  const liste = Object.fromEntries(gardes.map((f) => [f, versionDe(f)]));
-  ecrire('sw.js', '// Généré par src/build.mjs à partir de src/sw.js\nconst FICHIERS = ' + JSON.stringify(liste, null, 1) + ';\n' + readFileSync(join(RACINE, 'src', 'sw.js'), 'utf8'));
+  // Une page dont seul le « ?v= » d'une feuille de style ou d'un script a changé reste la même : sw.js n'en tient pas compte.
+  const empreinte = (f) => (/\.html$/.test(f) ? createHash('sha1').update(readFileSync(join(RACINE, f), 'utf8').replace(/\?v=[0-9a-f]{8}/g, '')).digest('hex').slice(0, 8) : versionDe(f));
+  const liste = (l) => JSON.stringify(Object.fromEntries(l.map((f) => [f, empreinte(f)])), null, 1);
+  ecrire('sw.js', '// Généré par src/build.mjs à partir de src/sw.js\nconst FICHIERS = ' + liste(gardes) + ';\nconst ENSUITE = ' + liste(dossier('dossiers', /\.html$/).sort()) + ';\n' + readFileSync(join(RACINE, 'src', 'sw.js'), 'utf8'));
 }
 
 // ------------------------------------------------------------ archive complète

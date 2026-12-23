@@ -1,28 +1,40 @@
-// Lecture hors ligne. Modèle : build.mjs met devant la liste FICHIERS (fichier -> empreinte).
+// Lecture hors ligne. Modèle : build.mjs met devant les listes FICHIERS et ENSUITE (fichier -> empreinte).
+// FICHIERS s'installe d'un coup ; ENSUITE (les dossiers) se télécharge doucement, quand une page le demande.
 // En ligne, on demande toujours la version publiée ; sans réseau (ou s'il traîne), on sert la copie gardée.
 const CACHE = 'lames-de-tymora', ETAT = 'etat-hors-ligne.json', PATIENCE = 4000;
 const adresse = (f) => new URL(f, self.registration.scope).href;
 // Une seule copie par fichier, sans le « ?v= » qui change à chaque version.
 const cle = (url) => { const u = new URL(url); u.search = ''; u.hash = ''; if (u.pathname.endsWith('/')) u.pathname += 'index.html'; return u.href; };
 
-self.addEventListener('install', (ev) => ev.waitUntil((async () => {
+// Prend les fichiers dont l'empreinte a changé depuis la dernière fois.
+async function garder(liste, enParallele) {
   const cache = await caches.open(CACHE);
-  const ancien = await cache.match(adresse(ETAT)).then((r) => (r ? r.json() : {})).catch(() => ({}));
-  const aPrendre = Object.keys(FICHIERS).filter((f) => ancien[f] !== FICHIERS[f]);
-  const etat = { ...ancien };
+  const lire = () => cache.match(adresse(ETAT)).then((r) => (r ? r.json() : {})).catch(() => ({}));
+  const ancien = await lire(), pris = {};
+  const aPrendre = Object.keys(liste).filter((f) => ancien[f] !== liste[f]);
+  if (!aPrendre.length) return;
+  const noter = async () => cache.put(adresse(ETAT), new Response(JSON.stringify({ ...await lire(), ...pris }), { headers: { 'Content-Type': 'application/json' } }));
   const suivant = async () => {
-    for (let f; (f = aPrendre.shift());) {
+    for (let f, n = 0; (f = aPrendre.shift()); n++) {
       // Un fichier manqué n'empêche pas les autres : il sera repris à la prochaine version ou à sa prochaine lecture.
       try {
         const r = await fetch(adresse(f), { cache: 'no-cache' });
-        if (r.ok) { await cache.put(adresse(f), r); etat[f] = FICHIERS[f]; }
-      } catch (e) { /* réseau coupé */ }
+        if (r.ok) { await cache.put(adresse(f), r); pris[f] = liste[f]; }
+      } catch (e) { return; /* réseau coupé */ }
+      if (n % 20 === 19) await noter();
     }
   };
-  await Promise.all([suivant(), suivant(), suivant(), suivant()]);
-  await cache.put(adresse(ETAT), new Response(JSON.stringify(etat), { headers: { 'Content-Type': 'application/json' } }));
-  await self.skipWaiting();
-})()));
+  await Promise.all(Array.from({ length: enParallele }, suivant));
+  await noter();
+}
+
+self.addEventListener('install', (ev) => ev.waitUntil(garder(FICHIERS, 4).then(() => self.skipWaiting())));
+let enCours = null;
+self.addEventListener('message', (ev) => {
+  if (ev.data !== 'garder-la-suite') return;
+  if (!enCours) enCours = garder({ ...FICHIERS, ...ENSUITE }, 2).finally(() => { enCours = null; });
+  ev.waitUntil(enCours);
+});
 
 self.addEventListener('activate', (ev) => ev.waitUntil(self.clients.claim()));
 

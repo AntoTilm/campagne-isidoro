@@ -60,7 +60,7 @@ zhentarim | Le Zhentarim, ou Réseau Noir | Zhentarim*, zhentarim*, Réseau Noir
 main-noire | La Main Noire et les Bainiens | Main Noire, Bainien*, bainien* | Le clergé de Baine : Mintar, Kzelter, et derrière eux Fzoul. | divinite:baine, personnage:teldorn-sombrespoir, personnage:brixen-sombrespoir
 trone-de-fer | Le Trône de Fer | Trône de Fer | Le cartel que Teldorn paie pour piller le convoi ; chassé d'Ankhapur. | intrigue:convoi, lieu:ankhapur
 magiciens-rouges | Les Magiciens Rouges de Thay | Magicien Rouge, Magiciens Rouges, Szass Tam, enclave thayenne, thayen*, Thayen*, zulkir*, Zulkir* | Ils veulent remettre Velsharoon dans leurs fers, et tiennent une enclave près du Clos. | lieu:thay, lieu:l-enclave, divinite:velsharoon
-menestrels | Les Ménestrels | Ménestrel*, ménestrel*, harpe d'argent, harpe* | La confrérie à la harpe ; on les dit divisés. | personnage:rayana, personnage:khelben-baton-noir
+menestrels | Les Ménestrels | Ménestrel, Ménestrels, ménestrel, ménestrels, harpe d'argent, harpe, harpes | La confrérie à la harpe ; on les dit divisés. | personnage:rayana, personnage:khelben-baton-noir
 coalition | La coalition de Torm, Tyr et Heaume | coalition, armée de Torm, armée du maréchal, légions de Tyr, légionnaire*, camp de Torm, camp de Tyr, garde de Heaume | L'armée du maréchal, écrasée la nuit du 15 Tarsakh. | personnage:sebastien-de-saint-lun, personnage:gareth, lieu:camp-militaire
 soleil-glorieux | La Confrérie du Soleil Glorieux | Soleil Glorieux | Pour elle, Lathandre est Amaunator revenu. | divinite:lathandre, divinite:amaunator
 cyricistes | Les cyricistes | cyriciste*, prêtre de Cyric, église de Cyric | Ceux qui tirent les ficelles à Innarlith, dit-on. | divinite:cyric, lieu:innarlith, personnage:morgus
@@ -141,7 +141,7 @@ serviteur-radieux | Le Serviteur radieux | Serviteur radieux | La classe de pres
 pretre-cloitre | Le prêtre cloîtré | prêtre cloîtré, Savoir du prêtre, savoir bardique | La classe d'Isidoro. | personnage:isidoro
 domaines | Les domaines | domaine du Soleil, domaine de la Force, domaine de la Connaissance, domaine du Bien, sort* de domaine, trois domaines | Soleil, Force et Connaissance. | personnage:isidoro
 parchemins-et-baguettes | Parchemins, baguettes et potions | Utilisation d'objets magiques, Création de parchemins, parchemin de sort, parchemins de soins, déchiffrer le parchemin | Qui peut les utiliser, et comment les fabriquer. | personnage:lucas, usage:sorts
-traits | Les traits et l'expérience | trait de scribe, La Correction, Première Fois, Doute Accepté, les traits, ses traits, PX, XP | La règle maison qui rapporte de l'expérience. | personnage:isidoro
+traits | Les traits et l'expérience | trait de scribe, La Correction, Première Fois, Doute Accepté, les traits, ses traits, ~PX, ~XP | La règle maison qui rapporte de l'expérience. | personnage:isidoro
 divination | Voir et se cacher | scrutation, divination*, contre-divination, localisation suprême, Localisation suprême, détection de la magie, Détection de la magie, aura magique | Trouver un phylactère, ou échapper aux regards. | usage:contre-divination, usage:detection, intrigue:phylacteres
 portails | Les portails | portail*, Porte de l'Ombre, portails de l'ombre | Comment on voyage vite, et ce que l'Ombre interdit. | faction:zhentarim, intrigue:convoi
 competences | Les jets de Connaissances | jet de Connaissances, jets de Connaissances, Connaissances (, Renseignements, Décryptage | Ce qu'un jet a appris. | personnage:isidoro
@@ -205,3 +205,4 @@ crypte-anauroch | | sanctuaire sous l'Anauroch, second sanctuaire, second temple
 l-enclave | L'enclave thayenne du Clos | l'enclave |
 memnon | | !livre de Memnon, !Codex de Memnon, !codex de Memnon, !Calim et Memnon, !Calim et de Memnon |
 le-nord | | !phylactère du Nord |
+le-delimbiyr-2 | | !Delimbiyr |
