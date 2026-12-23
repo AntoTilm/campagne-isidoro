@@ -896,7 +896,6 @@ Traité de création des golems dracosifers	50000	50000	Drac	121	artisanat	livre
 Sentinelle draconique (objet fixe)	3000	3000	Drac	84	detection,illusion	protège un repaire ; l'une masque les auras magiques	type:merveilleux
 Recul (arme)	bonus +3		CM	134	degats,controle	les coups repoussent la cible	type:propriete
 Livre protégé (résistance aux énergies)	3000	3000	CP	141	protection	grimoire ou livre qui résiste aux énergies	type:merveilleux
-Croc scarabée (médaillon)	3500	3500	CRA	129	degats	médaillon de la toile d'araignée, pouvoirs réservés aux crocs de Lolth	type:merveilleux,emplacement:cou
 Insigne de maison drow	360	360	CRA	130	social,deguisement	insigne porté par les drows d'une même maison	type:merveilleux,emplacement:cou
 Pivafwi	6100	6100	CRA	130	discretion,protection	cape drow, comme la cape elfique, parfois résistante au feu	type:merveilleux
 Armure aquatique	bonus +2		MN	28	eau,armure	armure ou bouclier qui permet de nager sans se noyer	type:armure
@@ -964,7 +963,6 @@ Sceptre des morts	75000	75000	Out	75	invocation,renvoi,mal	anime les morts et re
 Compagnon cérébral (greffe illithid)	10000	10000	Out	77	info,mal	implant réservé aux illithids	type:merveilleux
 Tentacule d'empoigne (greffe)	20000	20000	Out	77	controle,mal	greffe illithid	type:merveilleux
 Tentacule extracteur (greffe)	45000	45000	Out	78	degats,mal	greffe illithid	type:merveilleux
-Roches gourdes	500	500	Out	105	survie,eau	pierres qui donnent jusqu'à 4 L d'eau par jour	type:merveilleux
 Arme fumante	bonus +1		SdT	180	distraction,fuite	enveloppe le porteur d'un nuage nocif sur commande	type:propriete
 Ancrage (armure)	bonus +1		SE	54	armure,controle	très difficile à bousculer ou renverser	type:propriete
 Flou (armure)	36000	36000	SE	55	discretion,protection	silhouette floue : 20 % de rater	type:armure
@@ -1372,8 +1370,6 @@ Bâton d'Outreterre	48500	48500	Out	72	fuite,acces,info	état gazeux, passe-mura
 Bâton d'araignée	33000	33000	Out	71	escalade,invocation,controle	pattes d'araignée, peau d'araignée, nuée grouillante	type:baton
 Bâton d'ombre suprême	113000	113000	Out	71	illusion,invocation,transport	magie des ombres, traversée des ombres, projection d'image	type:baton
 Courroux de la nature (gourdin)	50300	50300	Out	69	degats,anti-golem,anti-mort-vivant	gourdin +2 tueur d'aberrations, de créatures artificielles et de morts-vivants	type:arme,creature:golem,creature:mort-vivant
-Armure de mort (drow)	75730	75730	Out	71	discretion,silence,deguisement,invisibilite	cuir +3 d'assassin : ombre, silence, mimétisme, invisibilité suprême	type:armure
-Exoarmure (illithid)	81650	81650	Out	71	armure,force	harnois illithid : +4 en Force et en Constitution	type:merveilleux
 Médaillon de détection des ennemis jurés	34000	34000	MN	30	detection	indique la direction de l'ennemi juré le plus proche à 1,5 km	type:merveilleux,emplacement:cou
 Épée d'argent (githyanki)	98350	98350	MdP	175	degats,idee	tranche la corde d'argent des voyageurs astraux ; fabriquée par les githyankis	type:arme
 Anneau des dragons	25000	25000	MF	146	communication,distraction,anti-dragon	parle avec les dragons, appelle un dragon mauvais, image de dragon	type:anneau,emplacement:doigts,creature:dragon
@@ -1397,3 +1393,65 @@ Glas du tyran	voir livre		MJF	120	degats,anti-golem	marteau nain : tremblement d
 Bouteille de la spirale	19000	19000	ChI	114	degats,controle,conso	portail qui aspire une créature dans l'Éther	type:merveilleux
 Carquois des mensonges	12000	12000	ChI	114	idee,cache	bracelet : une flèche apparaît à chaque mensonge	type:merveilleux
 Sceptre des croquechairs	18000	18000	ChI	114	degats	3d6 par round sur une cible	type:sceptre
+Transperçante (arme à distance)	bonus +2		CM	134	degats	le trait traverse sa cible et peut frapper celles qui suivent	type:propriete
+Amulette de suprématie	276350	276350	Drac	83	degats,anti-golem	amulette pour dragon qui renforce ses armes naturelles (artefact rare)	type:merveilleux,emplacement:cou,creature:golem,creature:dragon
+Griffes de l'éventreur	2000	2000	Drac	83	degats	griffes de métal pour dragon : critique x4	type:merveilleux,creature:dragon
+Mâchoires du dragon	40000	40000	Drac	83	degats	rangées de dents de métal : crocs aiguisés en permanence	type:merveilleux,creature:dragon
+Mixture de métasouffle	750	750	Drac	83	anti-dragon,degats,conso	modifie un souffle (de 50 à 7 650 po selon le don)	type:merveilleux,creature:dragon
+Pectoral de manœuvrabilité	12000	12000	Drac	84	vol	manœuvrabilité de vol d'un cran meilleure (deux en version suprême)	type:merveilleux
+Croc-en-jambe (arme)	bonus +1		DP	177	controle	+4 aux tests de Force pour faire un croc-en-jambe	type:propriete
+Gaine de Gorothir	120500	120500	Out	130	protection,illusion,mal	corset sacré de Shar : parade +5 et pouvoirs ; blesse les créatures bonnes	type:merveilleux,bonus:parade
+Dard du phénix	voir livre		ChS	112	degats,mal	boomerang +1 qui peut réduire en cendres ; affaiblit le lanceur	
+Crève-enfer	4007	4007	ChS	112	anti-fielon,degats,poison,conso	carreau ou flèche +3 contre les fiélons, au venin purifié	type:merveilleux,creature:demon
+Amulette vengeresse	56000	56000	ChS	115	protection,degats	CA +2 (sainteté) et renvoie une partie des blessures à l'assaillant	type:merveilleux,emplacement:cou,bonus:saintete
+Arme impie expiée	bonus +2		ChS	119	degats	arme impie rachetée : devient sainte	type:propriete
+Massue corrosive	35905	35905	GPM	52	degats,anti-golem	massue +1 qui rouille les armes et armures métalliques	type:merveilleux,creature:golem
+Armure de kyton	13980	13980	GPM	53	degats,controle	chemise de mithral dont les chaînes s'animent et combattent	type:armure
+Anneau de croissance	18000	18000	GPM	54	force	double la taille du porteur, 1 fois par jour	type:anneau,emplacement:doigts
+Flûte du manteleur	27225	27225	GPM	57	peur,controle	nausée, stupeur ou terreur à 9 m	type:instrument
+Maelström liquide	3300	3300	GPM	58	eau,controle,conso	tourbillon et nuage dans un bassin d'eau	type:merveilleux
+Maître-violon	18000	18000	GPM	58	barde	rend les effets de la musique de barde	type:merveilleux
+Masque de crocs	30000	30000	GPM	58	controle,idee	dominer des animaux	type:merveilleux
+Armure en peau de zombi	46315	46315	LM	77	armure,protection	armure de peau +1 : réduction des dégâts 5/tranchant	type:armure
+Voile d'ombre	10000	10000	LM	77	discretion,protection	cape : parade +2 et camouflage dans l'ombre	type:merveilleux,bonus:parade
+Ichor ectoplasmique	500	500	LM	78	anti-mort-vivant,conso	pâte pour frapper les créatures intangibles, 1 h	type:merveilleux,creature:mort-vivant
+Flèche de soins légers	107	107	MN	29	soins,conso	soigne à distance (1d8+1)	type:munition
+Flèche de soins modérés	607	607	MN	29	soins,conso	soigne à distance (2d8+3)	type:munition
+Flèche de soins importants	1507	1507	MN	29	soins,conso	soigne à distance (3d8+5)	type:munition
+Flèche de soins intensifs	2807	2807	MN	29	soins,conso	soigne à distance (4d8+7)	type:munition
+Empyréale (armure)	bonus +2		ChS	114	saves,armure	transfère le bonus d'altération en bonus aux sauvegardes	type:propriete,bonus:alteration
+Exaltée (armure)	bonus +3		ChS	114	protection	demi-dégâts des armes impies ; protection contre le Mal permanente	type:propriete
+Brise-moëlle (arme)	bonus +3		ChI	111	degats,mal	affaiblit la Constitution à chaque coup	type:propriete
+Trépas de l'ange	110350	110350	ChI	112	degats,mal	épée à deux mains +3 maudite qui tue les célestes	type:merveilleux
+Protection des damnés (armure)	bonus +1		ChI	112	protection,mal	demi-dégâts des effets efficaces contre le Mal	type:propriete
+Huile de poison psychique	voir livre		ChI	115	poison,mal,conso	empoisonne qui lit les pensées ou vise l'esprit (prix selon le poison)	type:potion
+Lame de nuit (MF)	8702	8702	MF	142	degats,mal	voir la page	type:arme
+Prière de la colère	14350	14350	MF	138	degats	voir la page	type:merveilleux
+Lame berserk +2	15335	15335	MF	138	degats	voir la page	type:arme
+Corrosion intense (arme)	bonus +2		MF	138	degats	comme Corrosion, avec une gerbe d'acide sur un critique	type:propriete
+Croc-en-jambe (arme, MF)	bonus +1		MF	138	controle	+4 aux tests de Force pour un croc-en-jambe	type:propriete
+Désarmement (arme)	bonus +2		MF	138	controle	aide à désarmer et à ne pas l'être	type:propriete
+Gardienne de destinée (arme)	bonus +3		MF	138	saves	charges pour agir en plus ou relancer un dé	type:propriete
+Impact (arme contondante)	bonus +1		MF	139	degats	zone de critique doublée	type:propriete
+Suprématie (arme)	bonus +3		MF	139	peur,controle	force l'adversaire à combattre sur la défensive	type:propriete
+Vol (arme)	bonus +1		MF	139	idee	l'arme vole et obéit à des ordres simples	type:propriete
+Voleuse de sort (arme)	bonus +1		MF	140	anti-mage	absorbe un sort choisi et peut le rediriger	type:propriete
+Force (armure)	voir livre		MF	144	force	+2 ou +4 en Force (+8 000 ou +32 000 po)	type:armure
+Protection contre l'énergie négative (armure)	bonus +1		MF	144	protection	protège une fois par jour de l'absorption d'énergie	type:propriete
+Heaume des ténèbres	157000	157000	MF	153	discretion	voir la page	type:merveilleux,emplacement:tete
+Phylactère de prêtrise (puissant)	108000	108000	MF	153	sorts,renvoi	voir la page	type:merveilleux,creature:mort-vivant
+Chasuble de pouvoir (puissante)	200000	200000	MF	153	sorts	voir la page	type:merveilleux,emplacement:torse
+Bras débilitant (greffe)	40000	40000	LM	79	mal	implant : contact qui donne un niveau négatif	type:merveilleux
+Bras paralysant (greffe)	40000	40000	LM	80	controle,mal	implant : contact paralysant	type:merveilleux
+Lames tueuses de Demron	voir livre		MJF	121	degats,anti-fielon,anti-mort-vivant	famille d'épées +4 saintes liées à un type de porteur	type:arme,creature:demon,creature:mort-vivant
+Symbole de Démogorgon	10000	10000	ChI	117	mal	amulette démoniaque	type:merveilleux
+Arc en os de dragon	voir livre		Drac	116	degats	objet draconique : arc plus puissant	type:arme,creature:dragon
+Élixir de sang de dragon	voir livre		Drac	117	conso,force	+2 en Force ou Charisme et un effet selon le dragon	type:potion,creature:dragon
+Potion de dracoliche	5000	5000	Drac	120	poison,mal	transforme un dragon en dracoliche	type:potion,creature:dragon
+Phylactère de dracoliche	50000	50000	Drac	120	mal,anti-mort-vivant	réceptacle de l'esprit d'une dracoliche	type:merveilleux,creature:mort-vivant,creature:dragon
+Carapace de goule	35230	35230	LM	76	controle,mal	armure de cuir +3 : trois baisers de la goule par jour	type:merveilleux
+Exosquelette	voir livre		LM	76	armure,protection	cuirasse +2 de squelette, réduction des dégâts 5/contondant	
+Fouet assassin	11021	11021	GPM	49	controle	fouet +1 : les plantes enlacent la cible, 2 fois par jour	type:arme
+Amulette de vertepierre	voir livre		MF	168	protection,anti-mage	artefact rare : esprit impénétrable et résistance contre la nécromancie	type:merveilleux,emplacement:cou
+Bâton du grand druide	voir livre		MF	168	invocation,controle	artefact : convocations, extinction des feux, domination d'animaux	type:baton
+La surprise du Pécheur (poison)	4400	4400	MdP	106	poison,conso	poison acide : 2d6 de Constitution et acide pendant 3 rounds	type:poison

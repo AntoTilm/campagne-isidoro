@@ -1,5 +1,5 @@
 nom	niveaux	livre	page	usages	effet	nls	parchemin	parchemin_divin	baguette	potion	composante	etiquettes
-Assistance divine	Prê 0	MdJ	202	idee,social	+1 à un test, à lancer sur Lucas avant chaque jet de compétence	1	12.5	12.5	375	25		
+Assistance divine	Prê 0	MdJ	202	idee,social	+1 à un test, à lancer sur Lucas avant chaque jet de compétence	1	12.5	12.5	375	25		ecole:divination
 Création d'eau	Prê 0	MdJ	224	survie	7,5 litres d'eau pure par niveau	1	12.5	12.5	375			ecole:invocation,branche:creation,registre:eau
 Détection de la magie	Prê 0, Ens/Mag 0, Bard 0	MdJ	229	detection,info,pieges	repère les auras magiques à 18 m ; en 3 rounds, leur nombre, leur force et leur école	1	12.5	12.5	375			ecole:universel
 Détection du poison	Prê 0, Ens/Mag 0	MdJ	231	poison,detection	dit si une créature, un plat ou un objet est empoisonné	1	12.5	12.5	375			ecole:divination
@@ -26,13 +26,13 @@ Brume de dissimulation	Prê 1, Ens/Mag 1	MdJ	208	fuite,discretion,distraction	br
 Compréhension des langages	Prê 1, Ens/Mag 1, Bard 1	MdJ	215	info,social	comprendre toute langue, parlée ou écrite (sans la parler)	1	25	25	750			ecole:divination
 Convocation de monstres I	Prê 1, Ens/Mag 1, Bard 1	MdJ	221	invocation,pieges,distraction,idee	fait marcher une bête devant pour déclencher les pièges	1	25	25	750			ecole:invocation,branche:convocation
 Détection de l'invisibilité	Ens/Mag 2, Bard 3	MdJ	229	detection	voir les créatures invisibles et éthérées, 10 min/niveau	3	150		4500			ecole:divination
-Détection de la faune ou de la flore	Dru 1, Rôd 1	MdJ	229	detection	repère à longue portée une espèce d'animal ou de plante	1	25		750			
+Détection de la faune ou de la flore	Dru 1, Rôd 1	MdJ	229	detection	repère à longue portée une espèce d'animal ou de plante	1	25		750			ecole:divination
 Détection des morts-vivants	Prê 1, Ens/Mag 1	MdJ	230	detection,anti-mort-vivant,info	repère les morts-vivants à 18 m, même derrière une porte	1	25	25	750			ecole:divination,creature:mort-vivant
 Détection du Mal	Prê 1	MdJ	231	detection,info	repère auras mauvaises, créatures ou objets, à 18 m	1	25	25	750			ecole:divination
 Endurance aux énergies destructives	Prê 1, Ens/Mag 1	MdJ	237	survie	supporter chaleur ou froid extrêmes, 24 h	1	25	25	750	50		ecole:abjuration
 Faveur divine	Prê 1	MdJ	241	degats,force	+1 à l'attaque et aux dégâts par tranche de 3 niveaux (min. +1, max. +3), 1 minute	1	25	25	750			ecole:evocation
 Frayeur	Prê 1, Ens/Mag 1, Bard 1	MdJ	244	peur,controle	une créature de 5 DV au plus s'enfuit	1	25	25	750			ecole:necromancie,registre:mental,registre:terreur,domaine:mort
-Injonction	Prê 1	MdJ	250	controle,distraction,idee	« Dors », « Pars » : écarter un garde sans combat	1	25	25	750			
+Injonction	Prê 1	MdJ	250	controle,distraction,idee	« Dors », « Pars » : écarter un garde sans combat	1	25	25	750			ecole:enchantement
 Invisibilité pour les morts-vivants	Prê 1	MdJ	251	anti-mort-vivant,discretion,fuite	passer sous le nez de morts-vivants sans intelligence	1	25	25	750	50		ecole:abjuration,creature:mort-vivant
 Perception de la mort	Prê 1	MdJ	270	info	voit qui est mourant, mort ou mort-vivant à 9 m	1	25	25	750			ecole:necromancie,registre:mal,creature:mort-vivant
 Pierre magique	Prê 1	MdJ	271	degats,anti-mort-vivant	3 cailloux +1, 1d6+1 ; double contre les morts-vivants	1	25	25	750	50		ecole:transmutation,domaine:terre,creature:mort-vivant
@@ -181,7 +181,7 @@ Conviction	Prê 1	CpA	53	saves	bonus de sauvegarde de +2 ou plus	1	25	25	750	50	
 Courant d'air ascendant	Prê 1	CpA	59	mobilite,escalade	une colonne de vent soulève le personnage	1	25	25	750			ecole:invocation,branche:creation,registre:air
 Dissipation de glyphe	Prê 1, Ens/Mag 1	CpA	74	pieges,anti-mage	dissipe seulement les sceaux et glyphes	1	25	25	750			ecole:abjuration
 Bouclier nocturne	Prê 1, Ens/Mag 1	CpA	30	protection,saves	sauvegardes et projectiles magiques	1	25	25	750			ecole:abjuration
-Auréole de lumière	Prê 1	CpA	24	lumiere,degats	lumière que l'on convertit en attaque	1	25	25	750	?		
+Auréole de lumière	Prê 1	CpA	24	lumiere,degats	lumière que l'on convertit en attaque	1	25	25	750	?		ecole:evocation
 Incitation	Prê 1	CpA	120	controle	empêche de retarder ou préparer une action	1	25	25	750			ecole:enchantement,branche:coercition,registre:mental
 Inhibition	Prê 1	CpA	121	controle	la cible retarde son action jusqu'au round suivant	1	25	25	750			ecole:enchantement,branche:coercition,registre:mental
 Lumière de Lunia	Prê 1	CpA	132	lumiere,degats,anti-mort-vivant	deux éclairs argentés	1	25	25	750			ecole:evocation,registre:bien,creature:mort-vivant
@@ -191,22 +191,22 @@ Retardement des maladies	Prê 1	CpA	200	soins	repousse une maladie d'un jour	1	2
 Signe	Prê 1	CpA	207	force,idee	+4 au prochain test d'initiative	1	25	25	750			ecole:enchantement,branche:coercition,registre:mental
 Tripes de fer	Prê 1, Ens/Mag 1	CpA	221	poison	+5 contre le poison	1	25	25	750	?		ecole:abjuration
 Vigueur mineure	Prê 1	CpA	236	soins	1 pv par round, 15 rounds max : le meilleur soin par emplacement, idéal en baguette	1	25	25	750	50		ecole:invocation,branche:guerison
-Vision de gloire	Prê 1	CpA	237	saves	Charisme en bonus à une sauvegarde	1	25	25	750	?		
+Vision de gloire	Prê 1	CpA	237	saves	Charisme en bonus à une sauvegarde	1	25	25	750	?		ecole:divination
 Yeux d'ébène	Prê 1, Ens/Mag 1	CpA	240	vision,discretion	voir dans les ténèbres magiques : se marie avec Ténèbres	1	25	25	750	?		ecole:transmutation
 Fondations de pierre	Prê 1	CpA	100	armure	+2 à la CA et +4 contre bousculade et croc-en-jambe à qui reste sur place	1	25	25	750	50		ecole:transmutation,registre:terre
-Acier silencieux	Prê 2	CpA	6	silence,discretion,idee	plus de malus d'armure en Discrétion et Déplacement silencieux, 1 h par niveau : Isidoro devient furtif	3	150	150	4500	?		
+Acier silencieux	Prê 2	CpA	6	silence,discretion,idee	plus de malus d'armure en Discrétion et Déplacement silencieux, 1 h par niveau : Isidoro devient furtif	3	150	150	4500	?		ecole:transmutation
 Armure spectrale	Prê 2, Ens/Mag 2	CpA	20	anti-mort-vivant,armure	l'armure compte contre les intangibles	3	150	150	4500	300		ecole:transmutation,creature:mort-vivant
 Intuition divine	Prê 2	CpA	122	social,info,acces,idee	+5 + niveau à UN test de compétence au choix : réussir le Bluff ou la Fouille décisive	3	150	150	4500	?		ecole:divination
 Linceul de mort-vivant	Prê 2, Ens/Mag 2	CpA	130	deguisement,anti-mort-vivant,idee	se faire passer pour un mort-vivant : s'infiltrer chez Malakar	3	150	150	4500			ecole:necromancie,creature:mort-vivant
 Lumière de Mercuria	Prê 2	CpA	132	degats,anti-mort-vivant,lumiere	deux éclairs dorés, 4d6 aux morts-vivants	3	150	150	4500	?		ecole:evocation,creature:mort-vivant
-Malédiction de la malchance	Prê 2	CpA	140	controle	-3 aux attaques, tests et sauvegardes	3	150	150	4500			
+Malédiction de la malchance	Prê 2	CpA	140	controle	-3 aux attaques, tests et sauvegardes	3	150	150	4500			ecole:transmutation
 Marque du paria	Prê 2	CpA	145	social,controle	-5 au Bluff et à la Diplomatie d'un rival	3	150	150	4500			ecole:necromancie
-Protection contre l'énergie négative	Prê 2	CpA	181	anti-mort-vivant,protection	absorbe l'énergie négative	3	150	150	4500	?		creature:mort-vivant
-Protection divine	Prê 2	CpA	181	armure,saves	+1 CA et sauvegardes aux alliés	3	150	150	4500	?		
+Protection contre l'énergie négative	Prê 2	CpA	181	anti-mort-vivant,protection	absorbe l'énergie négative	3	150	150	4500	?		ecole:abjuration,creature:mort-vivant
+Protection divine	Prê 2	CpA	181	armure,saves	+1 CA et sauvegardes aux alliés	3	150	150	4500	?		ecole:enchantement
 Rejeton avorté	Prê 2	CpA	196	anti-mort-vivant	une victime ne se relève pas en rejeton	3	150	150	4500	300		ecole:necromancie,creature:mort-vivant
 Stabilisation	Prê 2	CpA	219	soins	stabilise tous les mourants d'une zone	3	150	150	4500	?		ecole:invocation,branche:guerison
 Suture	Prê 2	CpA	220	soins,idee	soigne 1d4 + niveau même pendant le tour d'un autre	3	150	150	4500	300		ecole:invocation,branche:guerison
-Vague de tristesse	Prê 2	CpA	232	controle	cône : -3 aux attaques, tests et sauvegardes	3	150	150	4500			
+Vague de tristesse	Prê 2	CpA	232	controle	cône : -3 aux attaques, tests et sauvegardes	3	150	150	4500			ecole:enchantement
 Vengeance divine	Prê 2	CpA	234	degats	1d6 par 2 niveaux	3	150	150	4500			ecole:invocation,branche:convocation
 Voie sombre	Prê 2, Ens/Mag 2	CpA	239	mobilite,fuite,acces,idee	pont de force temporaire : franchir un fossé ou une rue	3	150	150	4500			ecole:illusion,branche:ombre
 Voile d'ombre	Prê 2, Ens/Mag 2	CpA	239	discretion,protection	camouflage	3	150	150	4500	?		ecole:illusion
@@ -216,9 +216,9 @@ Connaissance de l'adversaire	Prê 3	CpA	52	info	forces et faiblesses de l'ennemi
 Connaissance des vulnérabilités	Prê 3	CpA	52	info	révèle les points faibles d'une créature	5	375	375	11250			ecole:divination
 Conviction de groupe	Prê 3	CpA	53	saves	bonus de moral aux sauvegardes pour tout le groupe	5	375	375	11250			ecole:abjuration
 Étincelle de vie	Prê 3	CpA	88	anti-mort-vivant,idee	un mort-vivant perd ses immunités : critiques et sournoises passent	5	375	375	11250			ecole:necromancie,creature:mort-vivant
-Flammes de la foi	Prê 3	CpA	97	degats	l'arme touchée devient de feu intense	5	375	375	11250	?		
-Lumière de Venya	Prê 3	CpA	132	degats,anti-mort-vivant	deux éclairs, 6d6 aux morts-vivants	5	375	375	11250	?		creature:mort-vivant
-Manteau de bravoure	Prê 3	CpA	142	saves	alliés proches protégés contre la terreur	5	375	375	11250	?		
+Flammes de la foi	Prê 3	CpA	97	degats	l'arme touchée devient de feu intense	5	375	375	11250	?		ecole:evocation
+Lumière de Venya	Prê 3	CpA	132	degats,anti-mort-vivant	deux éclairs, 6d6 aux morts-vivants	5	375	375	11250	?		ecole:evocation,creature:mort-vivant
+Manteau de bravoure	Prê 3	CpA	142	saves	alliés proches protégés contre la terreur	5	375	375	11250	?		ecole:abjuration
 Résistance aux énergies destructives de groupe	Prê 3	CpA	200	protection	comme la version simple, pour tout le groupe	5	375	375	11250			ecole:abjuration
 Sécurité	Prê 3	CpA	205	fuite,info,idee	indique le plus court chemin vers un endroit sûr	5	375	375	11250			ecole:evocation
 Suppression de glyphe	Prê 3	CpA	220	pieges,discretion,idee	voir les écrits piégés sans les déclencher	5	375	375	11250			ecole:abjuration
@@ -227,12 +227,12 @@ Vigueur	Prê 3	CpA	236	soins	2 pv par round	5	375	375	11250	750		ecole:invocatio
 Vigueur mineure de groupe	Prê 3	CpA	236	soins	1 pv par round à toute l'équipe	5	375	375	11250	?		ecole:invocation,branche:guerison
 Visage divin mineur	Prê 3	CpA	236	renvoi,social	+4 en Charisme, résistance 10 à une énergie	5	375	375	11250			ecole:transmutation,creature:mort-vivant
 Vision aveugle	Prê 3	CpA	237	vision,detection	vision aveugle à 9 m	5	375	375	11250	750		ecole:transmutation
-Arme tueuse de morts-vivants	Prê 4	CpA	15	anti-mort-vivant,degats	l'arme devient tueuse de morts-vivants : +2 et +2d6	7	700	700	21000			creature:mort-vivant
-Panacée	Prê 4, Dru 5	CpA	167	soins	guérit la plupart des maux	7	700	700	21000			
+Arme tueuse de morts-vivants	Prê 4	CpA	15	anti-mort-vivant,degats	l'arme devient tueuse de morts-vivants : +2 et +2d6	7	700	700	21000			ecole:transmutation,creature:mort-vivant
+Panacée	Prê 4, Dru 5	CpA	167	soins	guérit la plupart des maux	7	700	700	21000			ecole:invocation
 Résistance suprême	Prê 4	CpA	200	saves	+3 aux sauvegardes	7	700	700	21000			ecole:abjuration
 Retardement de la mort	Prê 4	CpA	200	protection	le protégé ne meurt pas de ses blessures tant que dure le sort	7	700	700	21000			ecole:necromancie
-Test de résistance à la magie	Prê 4	CpA	221	anti-mage,anti-dragon	+10 contre la résistance à la magie	7	700	700	21000			creature:dragon
-Vitalité accrue	Prê 4	CpA	238	anti-mort-vivant	immunité aux diminutions de caractéristiques	7	700	700	21000			creature:mort-vivant
+Test de résistance à la magie	Prê 4	CpA	221	anti-mage,anti-dragon	+10 contre la résistance à la magie	7	700	700	21000			ecole:divination,creature:dragon
+Vitalité accrue	Prê 4	CpA	238	anti-mort-vivant	immunité aux diminutions de caractéristiques	7	700	700	21000			ecole:abjuration,creature:mort-vivant
 Porte silencieuse	Ens/Mag 0	CpA	178	silence,acces,discretion,idee	annule le bruit d'une porte ou d'une fenêtre	1	12.5		375	?		ecole:illusion,branche:hallucination
 Chausse-trappes	Ens/Mag 0	CpA	46	fuite,controle	sème des pointes magiques qui ralentissent	1	12.5		375			ecole:invocation,branche:creation
 Annulation d'odeur	Ens/Mag 1	CpA	14	discretion,fuite,idee	les chiens ne sentent plus la cible	1	25		750	50		ecole:transmutation
@@ -403,7 +403,7 @@ Lame de feu	Dru 2	MdJ	251	degats,lumiere	lame de contact, 1d8 de feu	3	150		4500
 Métal brûlant	Dru 2	MdJ	258	degats,controle	chauffe armures et armes : lâcher ou brûler	3	150		4500			ecole:transmutation,registre:feu,domaine:soleil
 Métal gelé	Dru 2	MdJ	258	degats,controle	gèle armures et armes	3	150		4500			ecole:transmutation,registre:froid
 Peau d'écorce	Dru 2, Rôd 2	MdJ	270	armure	+2 d'armure naturelle ou plus, 10 min par niveau	3	150		4500	300		ecole:transmutation
-Ramollissement de la terre et de la pierre	Dru 2	MdJ	278	acces,controle,idee	pierre brute en argile : percer une grotte, faire tomber un plafond	3	150		4500			
+Ramollissement de la terre et de la pierre	Dru 2	MdJ	278	acces,controle,idee	pierre brute en argile : percer une grotte, faire tomber un plafond	3	150		4500			ecole:transmutation
 Appel de la foudre	Dru 3	MdJ	200	degats	un éclair de 3d6 par round	5	375		11250			ecole:evocation,registre:electricite
 Collet	Dru 3, Rôd 2	MdJ	213	pieges,controle,idee	piège simple et presque invisible	5	375		11250			ecole:transmutation
 Croissance d'épines	Dru 3, Rôd 3	MdJ	225	controle,fuite	sol couvert d'épines invisibles	5	375		11250			ecole:transmutation
@@ -428,10 +428,10 @@ Convocation de morts-vivants I	Prê 1, Ens/Mag 1	CpA	52	mal,invocation	appelle u
 Eau anarchique ou axiomatique	Prê 1	CpA	76	anti-fielon,artisanat	équivalent de l'eau bénite contre la Loi ou le Chaos	1	25	25	750	?		ecole:transmutation,creature:demon,objet:eau-benite
 Feu froid	Prê 1, Dru 1	CpA	96	lumiere,idee	un feu devient bleu et froid	1	25	25	750	50		ecole:transmutation
 Fleur magique	Prê 1, Ens/Mag 1	CpA	99	sorts	retient un sort de contact par bras	1	25	25	750	?		ecole:transmutation
-Gantelet de glace	Prê 1	CpA	107	degats	gantelet de glace, froid	1	25	25	750	?		
+Gantelet de glace	Prê 1	CpA	107	degats	gantelet de glace, froid	1	25	25	750	?		ecole:transmutation
 Guérison de la foi	Prê 1	CpA	115	soins	1d8 +1/niveau sur un fidèle de Lathandre	1	25	25	750	50		ecole:invocation,branche:guerison
 Lueur phare	Prê 1, Ens/Mag 1	CpA	132	degats,lumiere	+2 aux tirs contre qui est éclairé	1	25	25	750			ecole:evocation
-Précision bénie	Prê 1	CpA	181	degats	+2 aux attaques à distance des alliés	1	25	25	750	?		
+Précision bénie	Prê 1	CpA	181	degats	+2 aux attaques à distance des alliés	1	25	25	750	?		ecole:divination
 Raquettes	Prê 1, Dru 1	CpA	188	mobilite,survie	marcher sans gêne sur neige et glace	1	25	25	750	50		ecole:transmutation
 Repos bienfaisant	Prê 1, Dru 1	CpA	198	soins,survie	guérison naturelle doublée	1	25	25	750			ecole:invocation,branche:guerison
 Résistance à l'alignement planaire	Prê 1, Ens/Mag 1	CpA	198	survie	supporter un plan d'alignement opposé	1	25	25	750	?		ecole:abjuration
@@ -477,10 +477,10 @@ Réparation de dégâts légers	Ens/Mag 1	CpA	198	soins	1d8 +1/niveau à une cr�
 Souffle illuminant	Ens/Mag 1	CpA	214	degats	pour qui a un souffle	1	25		750			ecole:transmutation
 Vision nocturne	Ens/Mag 1, Dru 1	CpA	238	vision,discretion	voir deux fois plus loin la nuit	1	25		750	50		ecole:transmutation
 Poche à familier	Ens/Mag 1	CpA	175	cache	refuge extradimensionnel pour un familier	1	25		750	?		ecole:universel
-Aura antifeu	Prê 2, Dru 1	CpA	23	protection	ignore 10 points de feu par round, éteint les flammes	1	25	150	750	?		
+Aura antifeu	Prê 2, Dru 1	CpA	23	protection	ignore 10 points de feu par round, éteint les flammes	1	25	150	750	?		ecole:abjuration
 Blessure infernale	Prê 2, Ens/Mag 2	CpA	28	degats,mal	l'arme fait saigner	3	150	150	4500			ecole:transmutation,registre:mal
 Bouclier d'énergie mineur	Prê 2	CpA	30	protection,degats	bouclier : résistance 5 et +1d6	3	150	150	4500	300		ecole:abjuration
-Convocation de grive élyséenne	Prê 2	CpA	52	soins	oiseau qui accélère la guérison naturelle	3	150	150	4500	?		
+Convocation de grive élyséenne	Prê 2	CpA	52	soins	oiseau qui accélère la guérison naturelle	3	150	150	4500	?		ecole:invocation
 Convocation de morts-vivants II	Prê 2, Ens/Mag 2	CpA	52	mal,invocation	comme le I, plus fort ; acte mauvais	3	150	150	4500			ecole:invocation,creature:mort-vivant
 Extension de tentacules	Prê 2, Ens/Mag 2	CpA	93	force	+1,50 m d'allonge aux tentacules	3	150	150	4500			ecole:transmutation
 Fusion brachiale	Prê 2, Ens/Mag 2	CpA	107	force	fond plusieurs bras ou tentacules en une seule paire	3	150	150	4500	300		ecole:transmutation
@@ -488,23 +488,23 @@ Immunité contre les sorts mineure	Prê 2	CpA	119	anti-mage,protection	immunise 
 Interdiction divine	Prê 2	CpA	122	renvoi	empêche les renvois ennemis dans une zone	3	150	150	4500	?		ecole:divination,creature:mort-vivant
 Intuition du guérisseur	Prê 2, Dru 2	CpA	122	soins	un soin enlève aussi des malus (5 degrés de Premiers secours)	3	150	150	4500			ecole:divination
 Main divine	Prê 2	CpA	137	saves	+2 aux sauvegardes d'un fidèle de ton dieu	3	150	150	4500	?		ecole:evocation
-Marche rapide	Prê 2	CpA	143	mobilite,fuite	toute l'équipe : +9 m pendant 1 round	3	150	150	4500	?		
+Marche rapide	Prê 2	CpA	143	mobilite,fuite	toute l'équipe : +9 m pendant 1 round	3	150	150	4500	?		ecole:transmutation
 Nimbe de balor	Prê 2, Ens/Mag 2	CpA	154	degats	enflammé en lutte	3	150	150	4500	?		ecole:transmutation
 Nuage d'encre	Prê 2, Ens/Mag 2	CpA	159	eau,fuite	encre sous l'eau : bloque la vue	3	150	150	4500			ecole:invocation,branche:creation
 Os de pierre	Prê 2, Ens/Mag 2	CpA	204	mal	armure naturelle pour morts-vivants	3	150	150	4500			ecole:invocation,branche:creation,creature:mort-vivant
-Poignards corporels	Prê 2	CpA	175	degats,protection	piquants qui blessent qui t'attaque	3	150	150	4500	?		
-Protection contre l'énergie positive	Prê 2	CpA	181	mal	un mort-vivant ignore 10 points d'énergie positive par attaque	3	150	150	4500			creature:mort-vivant
+Poignards corporels	Prê 2	CpA	175	degats,protection	piquants qui blessent qui t'attaque	3	150	150	4500	?		ecole:transmutation
+Protection contre l'énergie positive	Prê 2	CpA	181	mal	un mort-vivant ignore 10 points d'énergie positive par attaque	3	150	150	4500			ecole:abjuration,creature:mort-vivant
 Résistance aux effets planaires	Prê 2, Ens/Mag 3, Dru 2	CpA	199	survie	supporter un plan hostile	3	150	150	4500			ecole:abjuration
-Ronces	Prê 2, Dru 2	CpA	201	degats	arme en bois : +1 dégât par niveau (max. +10)	3	150	150	4500	?		
+Ronces	Prê 2, Dru 2	CpA	201	degats	arme en bois : +1 dégât par niveau (max. +10)	3	150	150	4500	?		ecole:transmutation
 Simulacre de non-vie	Prê 2	CpA	208	protection,idee	immunisé aux critiques et attaques sournoises	3	150	150	4500	300		ecole:necromancie
-Souffle de givre	Prê 2, Ens/Mag 2, Dru 2	CpA	210	degats	cône de froid, 1d4 par 2 niveaux	3	150	150	4500	?		
+Souffle de givre	Prê 2, Ens/Mag 2, Dru 2	CpA	210	degats	cône de froid, 1d4 par 2 niveaux	3	150	150	4500	?		ecole:evocation
 Alarme de portail	Ens/Mag 2	CpA	9	detection	prévient quand on passe un portail	3	150		4500	?		ecole:abjuration
 Alarme suprême	Ens/Mag 2	CpA	9	detection,survie	alarme, aussi contre les plans adjacents	3	150		4500	?		ecole:abjuration
 Chant dissonant	Ens/Mag 2	CpA	44	anti-mage,idee	Concentration plus difficile dans la zone	3	150		4500			ecole:abjuration,registre:son
 Concentration accrue	Ens/Mag 2	CpA	51	sorts	+10 en Concentration sur un sort déjà lancé	3	150		4500			ecole:abjuration
 Écailles scintillantes	Ens/Mag 2	CpA	77	armure	armure naturelle changée en parade	3	150		4500			ecole:abjuration
 Posture enchantelame	Ens/Mag 2, Dru 2	CpA	178	degats,protection	bonus selon ta façon de combattre	3	150		4500			ecole:abjuration
-Rayon distrayant	Ens/Mag 2	CpA	188	anti-mage	force un lanceur à un test de Concentration	3	150		4500	?		
+Rayon distrayant	Ens/Mag 2	CpA	188	anti-mage	force un lanceur à un test de Concentration	3	150		4500	?		ecole:abjuration
 Réaction ectoplasmique	Ens/Mag 2	CpA	194	anti-mort-vivant,degats	les intangibles se blessent en t'attaquant	3	150		4500			ecole:abjuration,creature:mort-vivant
 Verrou tellurique	Ens/Mag 2	CpA	235	acces,controle,fuite	ferme un tunnel	3	150		4500			ecole:abjuration
 Équilibre intuitif	Ens/Mag 2, Dru 2	CpA	85	mobilite	+4 en Équilibre, surfaces difficiles	3	150		4500	?		ecole:divination
@@ -594,29 +594,29 @@ Bouclier de protection	Prê 3	CpA	30	armure	bouclier : +1 par 5 niveaux à la CA
 Bourdonnement sonore	Prê 3, Ens/Mag 3	CpA	30	sorts,idee	un sort à concentration tient tout seul	5	375	375	11250	?		ecole:evocation
 Cadavre régénérant	Prê 3	CpA	35	mal	zombi ou squelette plus résistant ; acte mauvais	5	375	375	11250			ecole:necromancie,registre:mal
 Convocation de morts-vivants III	Prê 3, Ens/Mag 3	CpA	52	mal,invocation	comme le I, plus fort ; acte mauvais	5	375	375	11250			ecole:invocation,creature:mort-vivant
-Coup féroce	Prê 3	CpA	59	degats	dégâts en plus contre plus grand que toi	5	375	375	11250	?		
+Coup féroce	Prê 3	CpA	59	degats	dégâts en plus contre plus grand que toi	5	375	375	11250	?		ecole:transmutation
 Courant d'air descendant	Prê 3, Dru 3	CpA	60	controle	fait tomber les créatures volantes	5	375	375	11250			ecole:evocation,registre:air
 Couronne de froid	Prê 3, Dru 3	CpA	60	protection,degats	aura de froid	5	375	375	11250			ecole:evocation
 Déplacement de cavalier	Prê 3	CpA	71	mobilite,degats	se place d'un coup en tenaille	5	375	375	11250	?		ecole:transmutation,branche:teleportation
-Éveil du péché	Prê 3	CpA	89	degats,controle,idee	1d6 non létaux par niveau à qui a péché : capturer un méchant	5	375	375	11250			
-Flamme sombre	Prê 3	CpA	97	mal,degats	flammes noires, au contact ou lancées, 1d6 par 2 niveaux	5	375	375	11250			
+Éveil du péché	Prê 3	CpA	89	degats,controle,idee	1d6 non létaux par niveau à qui a péché : capturer un méchant	5	375	375	11250			ecole:enchantement
+Flamme sombre	Prê 3	CpA	97	mal,degats	flammes noires, au contact ou lancées, 1d6 par 2 niveaux	5	375	375	11250			ecole:evocation
 Flétrissement diabolique	Prê 3, Ens/Mag 3	CpA	99	anti-fielon,degats	blesse et étourdit les diables	5	375	375	11250			ecole:transmutation,creature:demon
-Grâce	Prê 3	CpA	110	mobilite,force	+2 Dextérité, +3 m, coups bons ; -20 en Discrétion	5	375	375	11250	?		
-Hache de glace	Prê 3	CpA	116	degats	hache de froid, contact	5	375	375	11250			
+Grâce	Prê 3	CpA	110	mobilite,force	+2 Dextérité, +3 m, coups bons ; -20 en Discrétion	5	375	375	11250	?		ecole:transmutation
+Hache de glace	Prê 3	CpA	116	degats	hache de froid, contact	5	375	375	11250			ecole:evocation
 Lame de douleur et de terreur	Prê 3, Ens/Mag 3	CpA	124	degats,peur	lame de force qui effraie	5	375	375	11250			ecole:evocation
-Lumière d'échec	Prê 3	CpA	132	degats,force	arme +1 axiomatique, moral des alliés	5	375	375	11250	750		
+Lumière d'échec	Prê 3	CpA	132	degats,force	arme +1 axiomatique, moral des alliés	5	375	375	11250	750		ecole:evocation
 Maelström d'énergie destructive	Prê 3, Dru 3	CpA	136	degats	explosion autour de toi	5	375	375	11250			ecole:evocation
-Mante du Bien, du Chaos ou de la Loi	Prê 3	CpA	142	anti-mage,protection	RM 12 + niveau contre les sorts de l'alignement opposé	5	375	375	11250	?		
+Mante du Bien, du Chaos ou de la Loi	Prê 3	CpA	142	anti-mage,protection	RM 12 + niveau contre les sorts de l'alignement opposé	5	375	375	11250	?		ecole:abjuration
 Message interplanaire	Prê 3	CpA	148	communication	message mental vers un autre plan	5	375	375	11250			ecole:evocation
 Mur de lumière	Prê 3, Ens/Mag 3	CpA	149	lumiere,controle	mur opaque qui éblouit	5	375	375	11250			ecole:evocation
 Plomb	Prê 3, Dru 3	CpA	175	eau,controle,idee	la cible coule à pic	5	375	375	11250			ecole:transmutation
-Raquettes de groupe	Prê 3, Dru 3	CpA	188	mobilite,survie	tout le groupe sur la neige	5	375	375	11250	?		
+Raquettes de groupe	Prê 3, Dru 3	CpA	188	mobilite,survie	tout le groupe sur la neige	5	375	375	11250	?		ecole:transmutation
 Requiem des démons	Prê 3, Ens/Mag 3	CpA	199	anti-fielon	étourdit les démons	5	375	375	11250			ecole:transmutation,creature:demon
 Respiration aérienne	Prê 3, Ens/Mag 3, Dru 3	CpA	200	eau,survie	créature aquatique hors de l'eau	5	375	375	11250	750		ecole:transmutation
-Résurgence de groupe	Prê 3	CpA	198	saves	nouveau jet de sauvegarde pour plusieurs	5	375	375	11250	?		
+Résurgence de groupe	Prê 3	CpA	198	saves	nouveau jet de sauvegarde pour plusieurs	5	375	375	11250	?		ecole:abjuration
 Sacrifice favorable	Prê 3	CpA	203	protection	protection selon la gemme sacrifiée	5	375	375	11250	750		ecole:abjuration
 Secousse	Prê 3, Dru 3	CpA	205	controle	renverse la cible	5	375	375	11250			ecole:evocation
-Souffle écœurant	Prê 3, Ens/Mag 3	CpA	210	controle	cône de gaz nauséeux	5	375	375	11250			
+Souffle écœurant	Prê 3, Ens/Mag 3	CpA	210	controle	cône de gaz nauséeux	5	375	375	11250			ecole:invocation
 Tempête sacrée	Prê 3	CpA	221	anti-fielon,anti-mort-vivant,degats	pluie bénite sur 6 m de rayon	5	375	375	11250	?		ecole:invocation,branche:creation,registre:eau,creature:demon,creature:mort-vivant
 Tempête anarchique ou axiomatique	Prê 3	CpA	221	anti-fielon,degats	pluie du Chaos ou de la Loi	5	375	375	11250	?		ecole:invocation,branche:creation,registre:eau,creature:demon
 Ténèbres tranchantes	Prê 3	CpA	221	mal,degats	rayon de ténèbres 1d8 par 2 niveaux ; soigne les morts-vivants	5	375	375	11250			ecole:invocation,branche:creation,registre:eau,creature:mort-vivant
@@ -685,29 +685,29 @@ Rayon de rouille	Ens/Mag 3	CpA	188	acces,degats,anti-golem	2d6 à un objet de m�
 Réparation de dégâts importants	Ens/Mag 3	CpA	198	soins	3d8 +1/niveau à une créature artificielle	5	375		11250	?		ecole:transmutation,creature:golem
 Vision dans le noir supérieure	Ens/Mag 3	CpA	237	vision,discretion	27 m, même dans les ténèbres magiques	5	375		11250	750		ecole:transmutation
 Vulnérabilité à la magie	Prê 4, Ens/Mag 3	CpA	240	anti-mage	réduit la résistance à la magie d'une cible	5	375	700	11250	?		ecole:transmutation
-Aura d'énergie négative	Prê 4	CpA	24	mal	1 dégât par 2 ou 3 niveaux chaque round à 3 m (valeur à lire au livre)	7	700	700	21000			
-Aura d'énergie positive	Prê 4	CpA	24	soins,anti-mort-vivant	soigne autour de toi à chaque round	7	700	700	21000			creature:mort-vivant
+Aura d'énergie négative	Prê 4	CpA	24	mal	1 dégât par 2 ou 3 niveaux chaque round à 3 m (valeur à lire au livre)	7	700	700	21000			ecole:necromancie
+Aura d'énergie positive	Prê 4	CpA	24	soins,anti-mort-vivant	soigne autour de toi à chaque round	7	700	700	21000			ecole:invocation,creature:mort-vivant
 Bouclier de la foi de groupe	Prê 4	CpA	30	armure	toute l'équipe : +3 à la CA ou plus	7	700	700	21000			ecole:abjuration
 Champ phtisique	Prê 4	CpA	43	mal	tue tous les mourants à 9 m	7	700	700	21000			ecole:necromancie,registre:mal,registre:mort
 Convocation d'archon canin	Prê 4	CpA	54	invocation	un archon canin combat pour toi	7	700	700	21000			ecole:invocation,registre:bien,registre:loi,branche:convocation
 Convocation de morts-vivants IV	Prê 4, Ens/Mag 4	CpA	52	mal,invocation	comme le I, plus fort ; acte mauvais	7	700	700	21000			ecole:invocation,creature:mort-vivant
 Déclamation	Prê 4	CpA	67	force	bonus à la CA, aux attaques et aux sauvegardes des alliés	7	700	700	21000			ecole:invocation,branche:creation
 Échange planaire mineur	Prê 4	CpA	78	invocation	tu échanges ta place avec un Extérieur	7	700	700	21000			ecole:invocation,branche:appel,registre:air
-Éclair de lune	Prê 4	CpA	77	anti-mort-vivant,controle	Force en moins ; mort-vivant sans défense	7	700	700	21000			creature:mort-vivant
+Éclair de lune	Prê 4	CpA	77	anti-mort-vivant,controle	Force en moins ; mort-vivant sans défense	7	700	700	21000			ecole:evocation,creature:mort-vivant
 Hôpital astral	Prê 4	CpA	117	soins,survie	demi-plan où l'on guérit vite	7	725	725	22250		25	ecole:invocation,branche:teleportation
-Hypothermie	Prê 4, Dru 3	CpA	119	degats	1d6 de froid par niveau et fatigue	5	375	700	11250			
-Main du fidèle	Prê 4	CpA	138	protection,controle	zone qui étourdit ceux d'une autre foi	7	700	700	21000			
+Hypothermie	Prê 4, Dru 3	CpA	119	degats	1d6 de froid par niveau et fatigue	5	375	700	11250			ecole:evocation
+Main du fidèle	Prê 4	CpA	138	protection,controle	zone qui étourdit ceux d'une autre foi	7	700	700	21000			ecole:abjuration
 Manifestation forcée	Prê 4, Ens/Mag 6	CpA	141	anti-mort-vivant,anti-fielon,idee	force un fantôme éthéré à apparaître	7	700	700	21000			ecole:transmutation,creature:mort-vivant,creature:demon
 Mur de sable	Prê 4, Ens/Mag 4, Dru 5	CpA	149	controle,fuite	bloque tirs et passage	7	700	700	21000			ecole:invocation
 Mur du Bien, du Chaos ou de la Loi	Prê 4, Ens/Mag 4	CpA	149	protection,anti-fielon	bloque les créatures d'alignement opposé	7	700	700	21000			ecole:abjuration,creature:demon
 Os de fer	Prê 4, Ens/Mag 4	CpA	165	mal	mort-vivant : +6 d'armure naturelle	7	700	700	21000			ecole:transmutation,creature:mort-vivant
-Protection contre la vie	Prê 4	CpA	181	mal	mort-vivant immunisé aux soins et à l'énergie positive	7	700	700	21000			creature:mort-vivant
+Protection contre la vie	Prê 4	CpA	181	mal	mort-vivant immunisé aux soins et à l'énergie positive	7	700	700	21000			ecole:abjuration,creature:mort-vivant
 Résistance aux énergies destructives à retardement	Prê 4, Ens/Mag 5	CpA	199	protection,idee	se déclenche seule au premier dégât d'énergie	7	700	700	21000			ecole:abjuration
 Retour macabre	Prê 4	CpA	201	info,idee	ramène un mort à la vie quelques minutes : le temps d'un aveu ou d'un dernier combat	7	700	700	21000			ecole:invocation,branche:guerison
-Rudoiement	Prê 4	CpA	201	degats	blesse ceux d'un autre alignement par la voix	7	700	700	21000			
-Souffle d'ombre	Prê 4	CpA	210	degats	contre les natifs du plan de l'Ombre	7	700	700	21000			
+Rudoiement	Prê 4	CpA	201	degats	blesse ceux d'un autre alignement par la voix	7	700	700	21000			ecole:evocation
+Souffle d'ombre	Prê 4	CpA	210	degats	contre les natifs du plan de l'Ombre	7	700	700	21000			ecole:evocation
 Tolérance planaire	Prê 4, Ens/Mag 5	CpA	224	survie	vivre longtemps sur un plan hostile	7	700	700	21000			ecole:abjuration
-Transformation infernale mineure	Prê 4	CpA	221	mal	devient un diable barbu	7	700	700	21000			creature:demon
+Transformation infernale mineure	Prê 4	CpA	221	mal	devient un diable barbu	7	700	700	21000			ecole:transmutation,creature:demon
 Transformation sacrée mineure	Prê 4	CpA	223	force,vol	tu deviens protectar : ailes et pouvoirs	7	700	700	21000			ecole:divination
 Vision aveugle suprême	Prê 4	CpA	237	vision,detection	vision aveugle à 18 m	7	700	700	21000			ecole:transmutation
 Alarme de portail améliorée	Ens/Mag 4	CpA	9	detection	avertit quand un portail est emprunté	7	700		21000			ecole:abjuration
@@ -717,7 +717,7 @@ Protection de force	Ens/Mag 4	CpA	181	protection,anti-mort-vivant	repousse les i
 Rayon d'inertie	Ens/Mag 4	CpA	188	anti-golem,degats	1d6 par niveau aux créatures artificielles	7	700		21000			ecole:abjuration,creature:golem
 Parfum de trésor	Ens/Mag 4, Dru 3	CpA	167	detection,info,idee	sent métaux précieux et gemmes : trouver la salle au trésor	5	375		11250			ecole:divination
 Hymne de guerre	Ens/Mag 4	CpA	118	saves	les alliés rejouent un jet de Volonté par round	7	700		21000			ecole:enchantement,branche:charme,registre:mental
-Remontrance suprême	Ens/Mag 4	CpA	196	controle	la cible se recroqueville 1d4 rounds	7	700		21000			
+Remontrance suprême	Ens/Mag 4	CpA	196	controle	la cible se recroqueville 1d4 rounds	7	700		21000			ecole:enchantement
 Coffre de force	Ens/Mag 4	CpA	50	cache,protection	coffre de force de 60 cm	7	700		21000			ecole:evocation
 Disque flottant suprême	Ens/Mag 4	CpA	73	transport,vol	disque sur lequel on peut monter	7	700		21000			ecole:evocation
 Enchevêtrement aérien	Ens/Mag 4	CpA	81	controle,anti-dragon	filet de force contre un volant	7	700		21000			ecole:evocation,creature:dragon
@@ -748,28 +748,28 @@ Foulée enflammée	Ens/Mag 4	CpA	105	fuite,mobilite,idee	se téléporter d'un fe
 Instabilité corporelle	Ens/Mag 4	CpA	121	controle	la cible devient une masse informe	7	700		21000			ecole:transmutation
 Morsure du loup-garou	Ens/Mag 4, Dru 3	CpA	148	force,degats	Force et attaques d'un loup-garou	5	375		11250	?		ecole:transmutation,creature:lycanthrope
 Renflouage	Ens/Mag 4	CpA	197	eau	fait remonter une épave	7	700		21000			ecole:transmutation,registre:eau
-Souffle aveuglant	Ens/Mag 4	CpA	210	controle	le souffle du lanceur aveugle	7	700		21000			
+Souffle aveuglant	Ens/Mag 4	CpA	210	controle	le souffle du lanceur aveugle	7	700		21000			ecole:transmutation
 Vision dans le noir de groupe	Ens/Mag 4	CpA	237	vision,discretion	toute l'équipe voit dans le noir	7	700		21000			ecole:transmutation
-Voix du dragon	Ens/Mag 4	CpA	239	social,charme,idee	+10 Bluff, Diplomatie, Intimidation, et une suggestion	7	700		21000			creature:dragon
-Vol du dragon	Ens/Mag 4	CpA	239	vol	ailes de dragon, longue durée	7	700		21000			creature:dragon
+Voix du dragon	Ens/Mag 4	CpA	239	social,charme,idee	+10 Bluff, Diplomatie, Intimidation, et une suggestion	7	700		21000			ecole:transmutation,creature:dragon
+Vol du dragon	Ens/Mag 4	CpA	239	vol	ailes de dragon, longue durée	7	700		21000			ecole:transmutation,creature:dragon
 Camouflage	Dru 1	CpA	36	discretion,idee	+10 en Discrétion, 10 min par niveau	1	25		750			ecole:transmutation
 Animation du bois	Dru 1	CpA	13	invocation,distraction,idee	un objet en bois s'anime	1	25		750			ecole:transmutation,ecole:divination
 Esprit des bois	Dru 1	CpA	87	pieges,distraction	comme un serviteur invisible	1	25		750			ecole:invocation,branche:creation
 Varappe	Dru 1	CpA	233	escalade	vitesse d'escalade	1	25		750	50		ecole:transmutation
 Œil de faucon	Dru 1	CpA	161	vision,degats	+5 en Détection, tir plus loin	1	25		750			ecole:transmutation
-Perception de la nature	Dru 0	CpA	172	info	état de santé des bêtes et plantes	1	12.5		375	?		
+Perception de la nature	Dru 0	CpA	172	info	état de santé des bêtes et plantes	1	12.5		375	?		ecole:necromancie
 Rafale de pluie	Dru 1	CpA	185	fuite,discretion	pluie qui gêne la vue et éteint les feux	1	25		750			ecole:evocation,registre:eau
 Camouflage de groupe	Dru 2	CpA	36	discretion,idee	+10 en Discrétion pour toute l'équipe	3	150		4500			ecole:transmutation
 Contre-lune	Dru 2	CpA	53	anti-fielon,idee	un lycanthrope reprend sa vraie forme	3	150		4500	?		ecole:abjuration,creature:demon,creature:lycanthrope
-Partage des sens	Dru 2	CpA	167	info,idee	voir et entendre par un animal touché	3	150		4500	?		
+Partage des sens	Dru 2	CpA	167	info,idee	voir et entendre par un animal touché	3	150		4500	?		ecole:divination
 Odorat	Dru 2	CpA	161	detection,vision	sentir les créatures proches	3	150		4500	300		ecole:transmutation
-Griffes fouisseuses	Dru 2	CpA	113	acces,idee	creuser à 9 m par round	3	150		4500	?		
+Griffes fouisseuses	Dru 2	CpA	113	acces,idee	creuser à 9 m par round	3	150		4500	?		ecole:transmutation
 Maîtrise de l'air	Dru 2	CpA	139	vol,fuite	ailes intangibles : voler	3	150		4500			ecole:transmutation
 Renforcement	Dru 2	CpA	198	acces	rend une paroi de pierre deux fois plus solide	3	150		4500			ecole:transmutation
 Dissimulation forestière	Dru 3	CpA	74	discretion,silence	+10 en Discrétion et Déplacement silencieux dans un milieu	5	375		11250			ecole:transmutation
 Déferlante	Dru 3	CpA	68	eau,transport,fuite	propulse un bateau ou un nageur	5	375		11250			ecole:transmutation
 Rempart de la nature	Dru 3	CpA	197	protection	fortifie le terrain	5	375		11250			ecole:transmutation
-Perception du climat	Dru 3	CpA	172	survie	la météo de la semaine	5	375		11250	?		
+Perception du climat	Dru 3	CpA	172	survie	la météo de la semaine	5	375		11250	?		ecole:divination
 Effritement	Dru 3	CpA	80	acces,degats,idee	abîme un mur ou un bâtiment	5	375		11250			ecole:transmutation
 Rose manteau	Prê 1	MF	127	saves,poison,idee	réservé aux prêtres de Lathandre : +1 par niveau contre terreur, douleur et nausée, et le poison est suspendu	1	25	25	750			ecole:abjuration,registre:lumiere
 Connaissance des protections	Ens/Mag 1, Bard 1	MF	92	info,anti-mage,idee	révèle RD, résistances et immunités d'une créature avant le combat	1	25		750			ecole:divination
@@ -837,7 +837,7 @@ Régénération des blessures modérées	Prê 3, Dru 2	MN	94	soins	guérison acc
 Regard de feu	Dru 0	MN	93	vision,idee	voir à travers fumée, brouillard et flammes : à marier au bâton fumigène	1	12.5		375	25		ecole:transmutation
 Vision puissante	Dru 1	MN	96	info	donne les dés de vie d'une créature	1	25		750			ecole:divination
 Vitesse du vent	Dru 2	MN	96	discretion,force	+4 en Dextérité	3	150		4500	300		ecole:transmutation
-Filtre	Prê 3, Ens/Mag 2, Dru 2	ES	87	poison,survie,idee	bulle d'air pur : immunisé aux gaz et vapeurs, y compris les tiens	3	150	375	4500	?		
+Filtre	Prê 3, Ens/Mag 2, Dru 2	ES	87	poison,survie,idee	bulle d'air pur : immunisé aux gaz et vapeurs, y compris les tiens	3	150	375	4500	?		ecole:abjuration
 Flegme	Ens/Mag 2	ES	87	saves	immunisé à la peur, +4 contre les coercitions	3	150		4500			ecole:enchantement,registre:mental
 Mort simulée	Ens/Mag 3	ES	89	discretion,fuite,idee	passer pour mort de façon indétectable	5	375		11250	750		ecole:necromancie
 Strangulation	Ens/Mag 2	ES	95	controle,degats	mains de force qui étranglent	3	150		4500			ecole:invocation,branche:creation,registre:force,ecole:transmutation
@@ -855,7 +855,7 @@ Tentacule d'ombre mineur	Ens/Mag 3	SdT	189	controle,escalade,idee	ombre changée
 Localisation de node	Prê 3, Ens/Mag 2, Dru 2	Out	60	detection	direction d'un node tellurien	3	150	375	4500			ecole:divination,registre:terre
 Dissipation de la brume	Prê 1, Ens/Mag 2, Dru 1, Rôd 2	SE	46	fuite,vision,idee	chasse brume et brouillard, même magiques	1	25	25	750	?		ecole:abjuration,ecole:divination
 Brindilles et pierres	Prê 3, Ens/Mag 3	SE	44	invocation,distraction	anime un tas de débris en squelette de bois	5	375	375	11250			ecole:necromancie
-Brume électrique	Ens/Mag 4	SE	45	controle,degats	nappe de brouillard qui électrise	7	700		21000			
+Brume électrique	Ens/Mag 4	SE	45	controle,degats	nappe de brouillard qui électrise	7	700		21000			ecole:invocation
 Armure de mage supérieure	Ens/Mag 3	IO	48	armure	+3, plus 1 par 2 niveaux (max. +8)	5	375		11250	750		ecole:invocation,branche:creation,registre:force
 Bâton tonnant	Ens/Mag 2	IO	48	degats	bâton de force	3	150		4500			ecole:invocation,branche:creation,registre:force
 Boule de neige	Ens/Mag 1	IO	49	degats	sphère de froid au contact ou à lancer	1	25		750			ecole:evocation,registre:froid
@@ -876,7 +876,7 @@ Bâton sylvanien	Dru 7	MdJ	204	invocation	ton bâton devient un sylvanien	13	227
 Blasphème	Prê 7	MdJ	205	mal,degats,controle	tue, paralyse ou affaiblit les non-mauvais	13	2275	2275				ecole:evocation,registre:mal,registre:son,domaine:mal
 Blessure légère de groupe	Prê 5	MdJ	205	degats,mal	1d8 +1 par niveau à de nombreuses créatures	9	1125	1125				ecole:necromancie,domaine:destruction
 Blessure modérée de groupe	Prê 6	MdJ	205	degats,mal	2d8 +1 par niveau à de nombreuses créatures	11	1650	1650				ecole:necromancie
-Blessure importante de groupe	Prê 7	MdJ	205	degats,mal	3d8 +1 par niveau à de nombreuses créatures	13	2275	2275				
+Blessure importante de groupe	Prê 7	MdJ	205	degats,mal	3d8 +1 par niveau à de nombreuses créatures	13	2275	2275				ecole:necromancie
 Blessure critique de groupe	Prê 8	MdJ	205	degats,mal	4d8 +1 par niveau à de nombreuses créatures	15	3000	3000				ecole:necromancie
 Bois de fer	Dru 6	MdJ	205	artisanat,armure	un objet de bois devient aussi dur que le fer	11	1650					ecole:transmutation
 Bouclier de la Loi	Prê 8	MdJ	206	protection,saves	+4 à la CA et aux sauvegardes, RM 25 contre le Chaos	15	3000	3000				ecole:abjuration,registre:loi,domaine:loi
@@ -913,7 +913,7 @@ Destruction	Prê 7	MdJ	228	degats,anti-mort-vivant	tue la cible et détruit son 
 Dissipation suprême	Prê 6, Dru 6, Ens/Mag 6, Bard 5	MdJ	234	anti-mage	dissipation de la magie jusqu'à +20	11	1650	1650				ecole:abjuration,ecole:divination
 Doigt de mort	Dru 8, Ens/Mag 7	MdJ	234	degats,mal	tue la cible	13	2275					ecole:necromancie,registre:mort
 Éloignement du bois	Dru 6	MdJ	236	controle,protection	repousse les objets en bois	11	1650					ecole:transmutation
-Éloignement du métal et de la pierre	Dru 8	MdJ	236	controle,protection	repousse le métal et la pierre	15	3000					
+Éloignement du métal et de la pierre	Dru 8	MdJ	236	controle,protection	repousse le métal et la pierre	15	3000					ecole:abjuration
 Éveil	Dru 5	MdJ	239	social	rend un animal ou un arbre intelligent	9	1125					ecole:transmutation
 Exécution	Prê 5	MdJ	240	degats,mal	attaque de contact qui tue	9	1125	1125				ecole:necromancie,registre:mort,domaine:mort
 Explosion de lumière	Dru 8, Ens/Mag 8	MdJ	240	lumiere,degats,anti-mort-vivant	aveugle à 3 m et 6d6 de dégâts	15	3000					ecole:evocation,registre:lumiere,domaine:soleil,creature:mort-vivant
@@ -933,7 +933,7 @@ Interdiction	Prê 6	MdJ	250	protection,anti-fielon	bloque les déplacements plan
 Inversion de la gravité	Dru 8, Ens/Mag 7	MdJ	250	controle	objets et créatures tombent vers le haut	13	2275					ecole:transmutation
 Marque de la justice	Prê 5	MdJ	257	controle,social	une condition qui déclenche une malédiction	9	1125	1125				ecole:necromancie
 Métamorphose animale	Dru 8	MdJ	259	deguisement,mobilite	un allié par niveau prend la forme d'un animal	15	3000					ecole:transmutation
-Miracle	Prê 9	MdJ	260	idee	le dieu intercède	17	3825	3825				
+Miracle	Prê 9	MdJ	260	idee	le dieu intercède	17	3825	3825				ecole:evocation
 Mise à mal	Prê 6	MdJ	260	degats,mal	10 points de dégâts par niveau	11	1650	1650				ecole:necromancie,domaine:destruction
 Mort rampante	Dru 7	MdJ	262	degats,invocation	nuée de mille-pattes qui tue sur son passage	13	2275					ecole:invocation
 Mot de rappel	Prê 6, Dru 8	MdJ	262	transport,fuite	te ramène à un endroit choisi d'avance	11	1650	1650				ecole:invocation,branche:teleportation
@@ -958,7 +958,7 @@ Résistance à la magie	Prê 5	MdJ	283	protection,anti-mage	RM 12 +1 par niveau	
 Restauration suprême	Prê 7	MdJ	284	soins	rend tous les niveaux et points de caractéristique	13	4775	4775			2500	ecole:invocation,branche:guerison,ecole:abjuration
 Résurrection	Prê 7	MdJ	284	soins	ramène un mort à la vie	13	12275	12275			10000	ecole:invocation,branche:guerison
 Résurrection suprême	Prê 9	MdJ	285	soins	ramène un mort, même sans le corps	17	28825	28825			25000	ecole:invocation,branche:guerison,domaine:guerison
-Sanctification	Prê 5, Dru 5	MdJ	285	protection,anti-mort-vivant	rend un site sacré	9	2125	2125			1000	creature:mort-vivant
+Sanctification	Prê 5, Dru 5	MdJ	285	protection,anti-mort-vivant	rend un site sacré	9	2125	2125			1000	ecole:evocation,creature:mort-vivant
 Sanctification maléfique	Prê 5, Dru 5	MdJ	286	mal	rend un site maudit	9	2125	2125			1000	ecole:evocation,registre:mal
 Scrutation suprême	Prê 7, Dru 7, Ens/Mag 7, Bard 6	MdJ	287	info,detection	scrutation plus rapide et plus longue	13	2275	2275				ecole:divination
 Soins légers de groupe	Prê 5, Dru 6, Bard 5	MdJ	289	soins	1d8 pv +1 par niveau à plusieurs	9	1125	1125				ecole:invocation,branche:guerison,domaine:guerison
@@ -1039,8 +1039,8 @@ Héroïsme suprême	Ens/Mag 6, Bard 5	MdJ	247	force,peur	+4 aux attaques et test
 Image permanente	Ens/Mag 6, Bard 6	MdJ	248	illusion,distraction	illusion complète et durable	11	1750				100	ecole:illusion,branche:chimere
 Image prédéterminée	Ens/Mag 5, Bard 5	MdJ	248	illusion,distraction	illusion complète sans concentration	9	1125					ecole:illusion,branche:chimere
 Image programmée	Ens/Mag 6, Bard 6	MdJ	248	illusion,pieges	illusion déclenchée par une condition	11	1675				25	ecole:illusion,branche:chimere
-Immobilisation de monstre de groupe	Ens/Mag 9	MdJ	249	controle	à 9 m à la ronde	17	3825					
-Immobilisation de personne de groupe	Ens/Mag 7	MdJ	249	controle	à 9 m à la ronde	13	2275					
+Immobilisation de monstre de groupe	Ens/Mag 9	MdJ	249	controle	à 9 m à la ronde	17	3825					ecole:enchantement
+Immobilisation de personne de groupe	Ens/Mag 7	MdJ	249	controle	à 9 m à la ronde	13	2275					ecole:enchantement
 Invisibilité de groupe	Ens/Mag 7	MdJ	251	invisibilite	rend plusieurs sujets invisibles	13	2275					ecole:illusion,branche:hallucination
 Invocation instantanée de Drawmij	Ens/Mag 7	MdJ	251	transport,cache	un objet préparé apparaît dans ta main	13	2275					ecole:invocation
 Leurre	Ens/Mag 5, Bard 5	MdJ	252	contre-divination,illusion	trompe la scrutation	9	1375				250	ecole:illusion,branche:hallucination,domaine:duperie
@@ -1216,9 +1216,9 @@ Manipulation de vase	Ens/Mag 6	CpA	142	controle	prendre le contrôle d'une vase	
 Mante marine	Ens/Mag 6, Dru 5	CpA	142	eau,protection,mobilite	flou, liberté de mouvement et respiration sous l'eau	9	1125					ecole:transmutation
 Morsure du tigre-garou	Ens/Mag 6, Dru 5	CpA	148	force	Force et attaques d'un tigre-garou	9	1125					ecole:transmutation
 Subversion planaire	Ens/Mag 6, Prê 5	CpA	220	anti-fielon,anti-mage	réduit la RD et la RM du sujet	9	1125	1125				ecole:transmutation,creature:demon
-Transfert de sorts au familier	Ens/Mag 6	CpA	221	sorts	confie sorts et facultés au familier	11	1650					
+Transfert de sorts au familier	Ens/Mag 6	CpA	221	sorts	confie sorts et facultés au familier	11	1650					ecole:universel
 Remontrance finale	Ens/Mag 7	CpA	197	degats,controle	le sujet meurt s'il rate son jet	13	2275					ecole:enchantement,branche:coercition,registre:mental,registre:terreur
-Sifflement de sommeil	Ens/Mag 6	CpA	207	controle,silence	plonge les sujets dans le coma	11	1650					
+Sifflement de sommeil	Ens/Mag 6	CpA	207	controle,silence	plonge les sujets dans le coma	11	1650					ecole:enchantement
 Assaut lumineux	Ens/Mag 6, Prê 7	CpA	21	degats,lumiere	1d6 par niveau, hébète ou éblouit	11	1650	2275				ecole:evocation
 Griffe glacée	Ens/Mag 6	CpA	113	controle,degats	griffe de glace qui agrippe	11	1650					ecole:evocation
 Œil prismatique	Ens/Mag 6	CpA	159	controle	un orbe qui lance des rayons	11	1650					ecole:evocation
@@ -1235,7 +1235,7 @@ Invisibilité pour les dragons	Ens/Mag 7	CpA	124	invisibilite,anti-dragon	les dr
 Piège spectral	Ens/Mag 7, Prê 6	CpA	174	anti-mort-vivant	les créatures intangibles deviennent tangibles	11	1650	1650				ecole:abjuration,creature:mort-vivant
 Protection de fer	Ens/Mag 7	CpA	181	protection,armure	immunise contre les métaux	13	2275					ecole:abjuration
 Rayon d'antimagie	Ens/Mag 7	CpA	188	anti-mage	la cible perd ses pouvoirs magiques	13	2375				100	ecole:abjuration
-Cauchemar symphonique	Ens/Mag 7, Prê 7	CpA	37	controle,distraction	un bruit hante le sommeil du sujet	13	2275	2275				
+Cauchemar symphonique	Ens/Mag 7, Prê 7	CpA	37	controle,distraction	un bruit hante le sommeil du sujet	13	2275	2275				ecole:enchantement
 Périmètre d'immobilisation	Ens/Mag 7	CpA	172	controle,pieges	immobilise des humanoïdes jusqu'à une condition	13	2275					ecole:enchantement,branche:coercition,registre:mental
 Avascularité	Ens/Mag 7	CpA	25	degats,mal	réduit les pv de moitié et étourdit	13	2275					ecole:necromancie
 Épée des ténèbres	Ens/Mag 7	CpA	83	degats,mal	lame qui draine des niveaux	13	2275					ecole:necromancie
@@ -1289,35 +1289,35 @@ Maelström de réalité	Ens/Mag 9	CpA	136	controle	envoie créatures et objets s
 Refuge instantané	Ens/Mag 9	CpA	194	fuite,transport	te transporte en lieu sûr	17	4075				250	ecole:evocation
 Allié draconique suprême	Ens/Mag 9	CpA	10	invocation	un dragon de 22 DV rend un service	17	3825					ecole:invocation,creature:dragon
 Grâce de la vie	Prê 5	CpA	111	protection,anti-mort-vivant	immunité à de nombreuses attaques de morts-vivants	9	1125	1125				ecole:abjuration,creature:mort-vivant
-Malédiction de la malchance de groupe	Prê 5	CpA	140	controle	-2 aux attaques et sauvegardes des ennemis	9	1125	1125				
-Ombre rampante	Prê 5	CpA	163	discretion,protection	un voile qui dissimule et protège	9	1125	1125				
+Malédiction de la malchance de groupe	Prê 5	CpA	140	controle	-2 aux attaques et sauvegardes des ennemis	9	1125	1125				ecole:necromancie
+Ombre rampante	Prê 5	CpA	163	discretion,protection	un voile qui dissimule et protège	9	1125	1125				ecole:invocation
 Pacte de vigueur	Prê 5	CpA	166	force,soins	bonus quand tu perds la moitié de tes pv	9	1125	1125				ecole:evocation
-Rayonnement incandescent	Prê 5	CpA	188	lumiere,degats	éblouit et brûle à 15 m	9	1125	1125				
+Rayonnement incandescent	Prê 5	CpA	188	lumiere,degats	éblouit et brûle à 15 m	9	1125	1125				ecole:evocation
 Revivification	Prê 5	CpA	201	soins	ramène un mort tout frais sans perte de niveau	9	2125	2125			1000	ecole:invocation,branche:guerison
 Sanctuaire de groupe	Prê 5	CpA	203	protection,discretion	une créature par niveau ne peut être attaquée	9	1125	1125				ecole:abjuration
-Souffle de dragon	Prê 5	CpA	210	degats	reproduit le souffle d'un dragon	9	1125	1125				creature:dragon
-Triade magique	Prê 5	CpA	221	sorts	lance un sort préparé trois fois	9	1125	1125				
-Vigueur suprême	Prê 5, Dru 5	CpA	236	soins	4 pv par round	9	1125	1125				
+Souffle de dragon	Prê 5	CpA	210	degats	reproduit le souffle d'un dragon	9	1125	1125				ecole:evocation,creature:dragon
+Triade magique	Prê 5	CpA	221	sorts	lance un sort préparé trois fois	9	1125	1125				ecole:transmutation
+Vigueur suprême	Prê 5, Dru 5	CpA	236	soins	4 pv par round	9	1125	1125				ecole:invocation
 Zone de révélation	Prê 5	CpA	244	detection,vision	rend visibles l'invisible et l'éthéré	9	1125	1125				ecole:abjuration
-Agilité divine	Prê 5	CpA	8	mobilite,acces	+10 en Dextérité	9	1125	1125				
+Agilité divine	Prê 5	CpA	8	mobilite,acces	+10 en Dextérité	9	1125	1125				ecole:transmutation
 Brume sombre	Prê 5	CpA	34	cache,controle	brume noire qui hébète	9	1125	1125				ecole:illusion,branche:mirage
 Convocation d'éladrin bralani	Prê 5	CpA	54	invocation	un éladrin à tes ordres	9	1125	1125				ecole:invocation,registre:mal,branche:convocation
 Convocation de diable barbu	Prê 5	CpA	54	invocation,mal	un diable à tes ordres	9	1125	1125				ecole:invocation,registre:mal,branche:convocation,creature:demon
 Fureur vertueuse des fidèles	Prê 5	CpA	106	force	une attaque de plus et +3 aux alliés	9	1125	1125				ecole:enchantement,branche:coercition,registre:mental
-Cercle de vigueur	Prê 6, Dru 6	CpA	39	soins	3 pv par round à tout le groupe	11	1650	1650				
+Cercle de vigueur	Prê 6, Dru 6	CpA	39	soins	3 pv par round à tout le groupe	11	1650	1650				ecole:invocation
 Chute de comète	Prê 6, Dru 6	CpA	47	degats,controle	une comète qui renverse	11	1650	1650				ecole:invocation,branche:creation
 Convocation de babau	Prê 6	CpA	54	invocation,mal	un démon babau à tes ordres	11	1650	1650				ecole:invocation,registre:chaos,registre:mal,branche:convocation,creature:demon
 Coup de froid	Prê 6, Dru 5	CpA	59	survie	abaisse la température de la zone	9	1125	1650				ecole:transmutation
 Dissimulation de zone	Prê 6, Dru 6	CpA	74	contre-divination,cache	zone protégée des divinations	11	1650	1650				ecole:abjuration
 Échange planaire	Prê 6	CpA	78	transport,fuite	échange ta place avec une créature d'un plan	11	1650	1650				ecole:invocation,branche:appel,registre:air
-Éclair de gloire	Prê 6	CpA	77	degats,anti-mort-vivant,anti-fielon	énergie positive contre morts-vivants et fiélons	11	1650	1650				creature:mort-vivant,creature:demon
+Éclair de gloire	Prê 6	CpA	77	degats,anti-mort-vivant,anti-fielon	énergie positive contre morts-vivants et fiélons	11	1650	1650				ecole:evocation,creature:mort-vivant,creature:demon
 Fléau d'araignées	Prê 6	CpA	98	invocation	araignées géantes au combat	11	1650	1650				ecole:invocation,branche:convocation
 Fleurs de glace	Prê 6, Dru 5	CpA	100	degats	1d6 par niveau	9	1125	1650				ecole:transmutation
 Mante de l'âme glacée	Prê 6, Dru 5	CpA	142	protection,survie	sous-type froid	9	1135	1660			10	ecole:transmutation
-Pacte du zélote	Prê 6	CpA	166	force	bonus automatiques contre l'alignement opposé	11	1650	1650				
+Pacte du zélote	Prê 6	CpA	166	force	bonus automatiques contre l'alignement opposé	11	1650	1650				ecole:evocation
 Rappel à la vie d'Extérieur	Prê 6	CpA	187	soins	ramène un Extérieur	11	6650	6650			5000	ecole:invocation,branche:guerison
 Rejet	Prê 6	CpA	196	controle	repousse tout ce qui est dans le cône	11	1650	1650				ecole:abjuration
-Sarcophage de pierre	Prê 6	CpA	203	controle	enferme le sujet	11	1650	1650				
+Sarcophage de pierre	Prê 6	CpA	203	controle	enferme le sujet	11	1650	1650				ecole:invocation
 Visage divin	Prê 6	CpA	236	protection,social	devenir céleste ou fiélon	11	1700	1700			50	ecole:transmutation,creature:demon
 Araignée mentale	Prê 7	CpA	15	info,detection	espionne les pensées de huit créatures	13	2275	2275				ecole:divination
 Champ phtisique suprême	Prê 7	CpA	43	degats,mal	tue à 9 m les créatures de moins de 10 pv	13	2275	2275				ecole:necromancie,registre:mal,registre:mort
@@ -1325,31 +1325,31 @@ Dépérissement	Prê 7	CpA	71	degats,mal	For et Con au contact	13	2275	2275				e
 Destin propice	Prê 7	CpA	72	soins,protection	guérison suprême si tu es tué par des dégâts	13	2275	2275				ecole:invocation,branche:guerison
 Dragon funeste	Prê 7	CpA	76	force,protection	armure naturelle, parade et attaques naturelles	13	2275	2275				ecole:necromancie,registre:mal,registre:mental,creature:dragon
 Étoile bénie	Prê 7	CpA	88	protection,degats	particules qui protègent et attaquent	13	2275	2275				ecole:abjuration
-Pacte de regain	Prê 7	CpA	165	soins	soigne dès qu'un état préjudiciable te frappe	13	2275	2275				
+Pacte de regain	Prê 7	CpA	165	soins	soigne dès qu'un état préjudiciable te frappe	13	2275	2275				ecole:invocation
 Résistance à la magie de groupe	Prê 7	CpA	200	anti-mage,protection	RM à plusieurs sujets	13	2275	2275				ecole:invocation,branche:guerison
 Restauration de groupe	Prê 7	CpA	200	soins	restauration pour plusieurs	13	2275	2275				ecole:invocation,branche:guerison
 Sang en eau	Prê 7	CpA	204	degats,mal	2d6 de Constitution	13	2275	2275				ecole:necromancie,registre:eau
-Transformation infernale	Prê 7	CpA	221	deguisement,force,mal	forme de diable osseux	13	2275	2275				creature:demon
-Transformation sacrée	Prê 7	CpA	221	deguisement,force	forme d'archon canin	13	2275	2275				
-Vague de limon	Prê 7, Dru 7	CpA	232	degats,controle	une étendue de limon vert	13	2275	2275				
+Transformation infernale	Prê 7	CpA	221	deguisement,force,mal	forme de diable osseux	13	2275	2275				ecole:transmutation,creature:demon
+Transformation sacrée	Prê 7	CpA	221	deguisement,force	forme d'archon canin	13	2275	2275				ecole:transmutation
+Vague de limon	Prê 7, Dru 7	CpA	232	degats,controle	une étendue de limon vert	13	2275	2275				ecole:invocation
 Absorption de chaleur	Prê 8	CpA	7	degats,soins	froid qui te rend des pv	15	3000	3000				ecole:necromancie
-Échange planaire suprême	Prê 8	CpA	77	transport	version supérieure	15	3000	3000				
+Échange planaire suprême	Prê 8	CpA	77	transport	version supérieure	15	3000	3000				ecole:invocation
 Maître des morts-vivants	Prê 8	CpA	139	mal,anti-mort-vivant	augmente les DV de morts-vivants contrôlés	15	3000	3000				ecole:necromancie,registre:mal,creature:mort-vivant
-Pacte mortel	Prê 8	CpA	166	soins	un dieu te ramène à la vie automatiquement	15	3000	3000				
-Protection contre la mort de groupe	Prê 8, Dru 9	CpA	181	protection,anti-mort-vivant	pour plusieurs sujets	15	3000	3000				creature:mort-vivant
+Pacte mortel	Prê 8	CpA	166	soins	un dieu te ramène à la vie automatiquement	15	3000	3000				ecole:necromancie
+Protection contre la mort de groupe	Prê 8, Dru 9	CpA	181	protection,anti-mort-vivant	pour plusieurs sujets	15	3000	3000				ecole:necromancie,creature:mort-vivant
 Rage tempête	Prê 8, Dru 8	CpA	186	vol,degats	vol et éclairs par les yeux	15	3000	3000				ecole:transmutation
 Regard de bodak	Prê 8	CpA	195	degats,mal	tue d'un regard	15	3000	3000				ecole:necromancie,registre:mal,registre:mort
-Rugissement du lion	Prê 8	CpA	201	degats,force	blesse les ennemis, soutient les alliés	15	3000	3000				
-Armée abyssale	Prê 9	CpA	15	invocation,mal	des démons à tes ordres	17	3825	3825				creature:demon
+Rugissement du lion	Prê 8	CpA	201	degats,force	blesse les ennemis, soutient les alliés	15	3000	3000				ecole:evocation
+Armée abyssale	Prê 9	CpA	15	invocation,mal	des démons à tes ordres	17	3825	3825				ecole:invocation,creature:demon
 Éveil de créature artificielle	Prê 9	CpA	89	social,anti-golem	donne une conscience à une créature artificielle	17	3825	3825				ecole:transmutation,creature:golem
 Appel de marut	Prê 9	CpA	14	invocation	un marut accomplit une mission	17	3825	3825				ecole:invocation,branche:appel
 Ost céleste	Prê 9	CpA	165	invocation	des archons à tes ordres	17	3825	3825				ecole:invocation,registre:bien,registre:loi,branche:convocation
 Horde infernale	Prê 9	CpA	117	invocation,mal	des diables à tes ordres	17	3825	3825				ecole:invocation,registre:mal,branche:convocation,creature:demon
 Chasseurs d'Hadès	Prê 9	CpA	46	invocation,mal	deux fiélons traqueurs	17	3825	3825				ecole:invocation,registre:mal,branche:convocation,creature:demon
 Horde de morts-vivants	Prê 9	CpA	117	invocation,mal	anime une horde	17	3925	3925			100	ecole:necromancie,registre:mal,creature:mort-vivant
-Convocation de monolithe élémentaire	Prê 9, Dru 9	CpA	52	invocation	un monolithe au combat	17	3825	3825				
+Convocation de monolithe élémentaire	Prê 9, Dru 9	CpA	52	invocation	un monolithe au combat	17	3825	3825				ecole:invocation
 Ennemi éternel de la non-vie	Prê 9	CpA	81	protection,anti-mort-vivant	contre l'énergie négative et les morts-vivants	17	3825	3825				ecole:abjuration,creature:mort-vivant
-Mort infecte	Prê 9	CpA	148	mal	un mort-vivant devient fiélon	17	3825	3825				creature:mort-vivant,creature:demon
+Mort infecte	Prê 9	CpA	148	mal	un mort-vivant devient fiélon	17	3825	3825				ecole:invocation,creature:mort-vivant,creature:demon
 Visage divin suprême	Prê 9	CpA	236	protection,social	devenir demi-céleste ou demi-fiélon	17	3825	3825				ecole:transmutation,creature:demon
 Avalanche vengeresse	Ens/Mag 9	CpA	25	degats,controle	une avalanche qui ensevelit	17	3825					ecole:invocation,branche:creation,registre:froid
 Lame noire du désastre	Ens/Mag 9	CpA	125	degats	arme flottante qui désintègre	17	3825					ecole:invocation,branche:creation
@@ -1369,50 +1369,50 @@ Cocon de jouvence	Dru 5	CpA	48	soins,protection	protège puis soigne	9	1125					
 Corps végétal	Dru 5	CpA	59	protection	le sujet devient de type plante	9	1125					ecole:transmutation
 Crâne d'observation	Dru 5	CpA	62	info,detection	voir, entendre et parler par un crâne d'animal	9	1125					ecole:divination
 Déplacement marécageux	Dru 5	CpA	71	transport,eau	voyager d'une étendue d'eau à l'autre	9	1125					ecole:invocation
-Épines empoisonnées	Dru 5	CpA	84	poison,protection	des épines empoisonnent tes adversaires	9	1125					
+Épines empoisonnées	Dru 5	CpA	84	poison,protection	des épines empoisonnent tes adversaires	9	1125					ecole:transmutation
 Explosion de piquants	Dru 5	CpA	93	degats	volée de piquants	9	1125					ecole:invocation,branche:creation
-Faim sanguinaire	Dru 5	CpA	94	controle,distraction	le sujet attaque qui l'entoure	9	1125					
+Faim sanguinaire	Dru 5	CpA	94	controle,distraction	le sujet attaque qui l'entoure	9	1125					ecole:transmutation
 Grâce de la sirène	Dru 5	CpA	111	eau,social,protection	Charisme, Dextérité et respiration sous l'eau	9	1125					ecole:evocation
-Guérison de compagnon animal	Dru 5	CpA	115	soins	guérison suprême sur le compagnon	9	1125					
+Guérison de compagnon animal	Dru 5	CpA	115	soins	guérison suprême sur le compagnon	9	1125					ecole:invocation
 Perspicacité du hibou	Dru 5	CpA	173	saves,detection	bonus de Sagesse égal à la moitié de ton niveau	9	1125					ecole:transmutation
 Pourriture spirituelle	Dru 5	CpA	179	anti-mage,degats	des spores dévorent l'Intelligence	9	1125					ecole:evocation
-Protection contre le feu	Dru 5	CpA	181	protection	éteint et réprime les feux de la zone	9	1125					
+Protection contre le feu	Dru 5	CpA	181	protection	éteint et réprime les feux de la zone	9	1125					ecole:transmutation
 Tunnel de vent	Dru 5	CpA	231	degats	+5 aux armes à distance et portée doublée	9	1125					ecole:evocation
 Animation de la neige	Dru 6	CpA	13	invocation,controle	la neige se bat pour toi	11	1650					ecole:transmutation
 Aspect du chasseur tellurien	Dru 6	CpA	21	deguisement,mobilite	se changer en bulette	11	1650					ecole:transmutation
 Carapace de tortue	Dru 6	CpA	36	protection,armure	+6 en armure naturelle	11	1650					ecole:transmutation
 Cocon enveloppant	Dru 6	CpA	49	controle	prive le sujet de sauvegarde	11	1650					ecole:evocation
-Convocation d'élémentaire noble	Dru 6	CpA	52	invocation	un élémentaire noble à tes ordres	11	1650					
+Convocation d'élémentaire noble	Dru 6	CpA	52	invocation	un élémentaire noble à tes ordres	11	1650					ecole:invocation
 Courroux du soleil de midi	Dru 6	CpA	61	lumiere,degats,anti-mort-vivant	aveugle à 6 m et blesse les morts-vivants	11	1650					ecole:evocation,creature:mort-vivant
-Débandade de dinosaures	Dru 6	CpA	65	degats	dinosaures fantômes	11	1650					
+Débandade de dinosaures	Dru 6	CpA	65	degats	dinosaures fantômes	11	1650					ecole:evocation
 Désorientation imaginaire	Dru 6	CpA	72	controle,illusion	la cible perd le sens de l'orientation	11	1650					ecole:illusion,branche:fantasme
-Emprise de pierre	Dru 6	CpA	81	controle	bras de pierre qui agrippe	11	1650					
+Emprise de pierre	Dru 6	CpA	81	controle	bras de pierre qui agrippe	11	1650					ecole:invocation
 Gel	Dru 6	CpA	108	controle,degats	rayon qui immobilise	11	1650					ecole:invocation,branche:creation
 Gésier affamé	Dru 6	CpA	109	controle,degats	engloutit et agrippe	11	1650					ecole:invocation,branche:creation
 Miasme	Dru 6	CpA	148	controle,degats	un gaz étouffe la créature	11	1650					ecole:evocation
 Noyade	Dru 6	CpA	159	degats,controle	la cible se noie, sans eau	11	1650					ecole:invocation,branche:creation,registre:eau
 Raz-de-marée	Dru 6	CpA	193	degats,eau	vague qui bouscule	11	1650					ecole:evocation,registre:eau
-Sirocco sanguinaire	Dru 6	CpA	208	degats,controle	vent qui renverse et saigne	11	1650					
+Sirocco sanguinaire	Dru 6	CpA	208	degats,controle	vent qui renverse et saigne	11	1650					ecole:evocation
 Aura de vitalité	Dru 7	CpA	24	force	+4 For, Dex et Con à plusieurs	13	2275					ecole:transmutation
 Maître de la terre	Dru 7	CpA	139	transport,fuite	aller n'importe où en passant par la terre	13	2275					ecole:transmutation
 Marche des nuages	Dru 7	CpA	143	vol,transport	le groupe vole à l'extérieur	13	2275					ecole:transmutation
 Orage de fureur élémentaire	Dru 7	CpA	163	degats	pluie, pierres et flammes	13	2275					ecole:invocation,branche:convocation
-Parole d'équilibre	Dru 7	CpA	167	controle,degats	frappe les créatures non neutres	13	2275					
+Parole d'équilibre	Dru 7	CpA	167	controle,degats	frappe les créatures non neutres	13	2275					ecole:evocation
 Poumon marécageux	Dru 7	CpA	179	controle,degats	de l'eau emplit les poumons	13	2275					ecole:invocation,branche:creation
-Tour orageuse	Dru 7	CpA	221	protection,anti-mage	nuages qui arrêtent tirs, électricité et projectiles magiques	13	2275					
-Trombe d'eau	Dru 7	CpA	221	degats,controle,eau	soulève et projette les adversaires	13	2275					
+Tour orageuse	Dru 7	CpA	221	protection,anti-mage	nuages qui arrêtent tirs, électricité et projectiles magiques	13	2275					ecole:abjuration
+Trombe d'eau	Dru 7	CpA	221	degats,controle,eau	soulève et projette les adversaires	13	2275					ecole:invocation
 Bombardement	Dru 8	CpA	28	degats,controle	pluie de pierres qui ensevelit	15	3000					ecole:invocation,branche:creation
 Cocon	Dru 8	CpA	48	soins,survie	préserve un corps et le réincarne	15	3000					ecole:invocation,branche:creation
 Éveil de groupe	Dru 8	CpA	89	social	éveil sur plusieurs créatures	15	3000					ecole:transmutation
 Loup fantôme	Dru 8	CpA	131	invocation	un loup intangible combat pour toi	15	3000					ecole:invocation,branche:convocation
-Marée rouge	Dru 8	CpA	143	controle,eau	eau saumâtre qui renverse et affaiblit	15	3000					
-Racines inébranlables	Dru 8	CpA	185	protection,soins	des racines t'ancrent et te soignent	15	3000					
-Tourbillon	Dru 8	CpA	221	degats,controle,eau	tourbillon qui piège	15	3000					
-Traquenard	Dru 8	CpA	221	degats,pieges	chute de bois qui renverse	15	3000					
-Avatar de la nature	Dru 9	CpA	25	force	un animal devient redoutable	17	3825					
-Cyclone suprême	Dru 9	CpA	65	degats,controle	cyclone plus grand	17	3825					
-Noyade de groupe	Dru 9	CpA	154	degats,controle	noyade sur plusieurs sujets	17	3825					
-Ours fantôme	Dru 9	CpA	165	invocation	un ours intangible combat pour toi	17	3825					
-Paysage d'ombre	Dru 9	CpA	168	controle,pieges	rend un milieu dangereux et gardé	17	3825					
+Marée rouge	Dru 8	CpA	143	controle,eau	eau saumâtre qui renverse et affaiblit	15	3000					ecole:evocation
+Racines inébranlables	Dru 8	CpA	185	protection,soins	des racines t'ancrent et te soignent	15	3000					ecole:transmutation
+Tourbillon	Dru 8	CpA	221	degats,controle,eau	tourbillon qui piège	15	3000					ecole:invocation
+Traquenard	Dru 8	CpA	221	degats,pieges	chute de bois qui renverse	15	3000					ecole:invocation
+Avatar de la nature	Dru 9	CpA	25	force	un animal devient redoutable	17	3825					ecole:transmutation
+Cyclone suprême	Dru 9	CpA	65	degats,controle	cyclone plus grand	17	3825					ecole:evocation
+Noyade de groupe	Dru 9	CpA	154	degats,controle	noyade sur plusieurs sujets	17	3825					ecole:invocation
+Ours fantôme	Dru 9	CpA	165	invocation	un ours intangible combat pour toi	17	3825					ecole:invocation
+Paysage d'ombre	Dru 9	CpA	168	controle,pieges	rend un milieu dangereux et gardé	17	3825					ecole:illusion
 Regard pétrifiant	Dru 9	CpA	196	controle	regard qui change en pierre	17	3825					ecole:transmutation
-Tsunami	Dru 9	CpA	221	degats,eau	vague gigantesque	17	3825					
+Tsunami	Dru 9	CpA	221	degats,eau	vague gigantesque	17	3825					ecole:invocation
