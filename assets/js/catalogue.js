@@ -12,7 +12,13 @@
   var LIVRES = [['', 'Tous les livres'], ['base', 'MdJ et GdM seulement'], ['35', 'Livres 3.5']].concat(
     Object.keys(D.livres).map(function (c) { return [c, D.livres[c][0]]; }));
   var USAGES = Object.keys(D.usages);
-  var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'idees', 'signets'];
+  // Étiquettes « famille:clé », les mêmes que dans le reste du site
+  var FAMILLES = { ecole: 'École', branche: 'Branche', registre: 'Registre', domaine: 'Domaine', type: 'Type d’objet', emplacement: 'Emplacement', bonus: 'Bonus' };
+  var ACCENTS = { necromancie: 'Nécromancie', evocation: 'Évocation', creation: 'Création', guerison: 'Guérison', teleportation: 'Téléportation', chimere: 'Chimère', electricite: 'Électricité', lumiere: 'Lumière', obscurite: 'Obscurité',
+    vegetaux: 'Végétaux', propriete: 'Propriété d’arme ou d’armure', baton: 'Bâton', fleche: 'Flèche', tete: 'Tête', epaules: 'Épaules', saintete: 'Sainteté', resistance: 'Résistance', alteration: 'Altération', inne: 'Inné',
+    'armure-naturelle': 'Armure naturelle', merveilleux: 'Objet merveilleux' };
+  function intitule(e) { var v = e.split(':')[1]; return ACCENTS[v] || (v.charAt(0).toUpperCase() + v.slice(1)).replace(/-/g, ' '); }
+  var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'etiquette', 'idees', 'signets'];
   var etat = lire(), ouverts = {};
 
   function lire() {
@@ -34,10 +40,10 @@
 
   // Chaque entrée : usages dans l'ordre, du principal au secondaire
   var TOUT = D.objets.map(function (o) {
-    return { sorte: 'objet', nom: o[0], prix: o[1], texte: o[2], livre: o[3], page: o[4], usages: o[5], effet: o[6] };
+    return { sorte: 'objet', nom: o[0], prix: o[1], texte: o[2], livre: o[3], page: o[4], usages: o[5], effet: o[6], marques: o[7] };
   }).concat(D.sorts.map(function (s) {
     var n = /Prê (\d)/.exec(s[1]);
-    return { sorte: 'sort', nom: s[0], niveaux: s[1], livre: s[2], page: s[3], usages: s[4], effet: s[5], nls: s[6], parchemin: s[7], divin: s[8], baguette: s[9], potion: s[10], comp: s[11],
+    return { sorte: 'sort', nom: s[0], niveaux: s[1], livre: s[2], page: s[3], usages: s[4], effet: s[5], nls: s[6], parchemin: s[7], divin: s[8], baguette: s[9], potion: s[10], comp: s[11], marques: s[12],
       pretre: n ? +n[1] : null, niveau: Math.min.apply(null, s[1].match(/\d/g).map(Number)) };
   }));
   var PAR_ID = {};
@@ -46,7 +52,7 @@
     var base = clef(x.nom) + '~' + x.livre, id = base, i = 2;
     while (PAR_ID[id]) id = base + '-' + i++;
     PAR_ID[x.id = id] = x;
-    x.cherche = plat([x.nom, x.effet, x.niveaux || '', x.usages.map(function (u) { return D.usages[u]; }).join(' ')].join(' '));
+    x.cherche = plat([x.nom, x.effet, x.niveaux || '', x.usages.map(function (u) { return D.usages[u]; }).join(' '), x.marques.map(intitule).join(' ')].join(' '));
     x.titre = plat(x.nom);
   });
 
@@ -105,9 +111,10 @@
       var l = D.livres[x.livre];
       if (etat.livre === 'base' ? l[1] !== 'base' : etat.livre === '35' ? l[1] === '3.0' : etat.livre !== x.livre) return false;
     }
+    if (etat.etiquette && !etat.etiquette.split(',').every(function (e) { return x.marques.indexOf(e) >= 0; })) return false;
     if (etat.idees && x.usages.indexOf('idee') < 0) return false;
     if (etat.usage) { if (x.usages.indexOf(etat.usage) < 0) return false; }
-    else if (x.usages.indexOf('mal') >= 0 && !etat.q && !etat.livre && !etat.signets) return false;   // refusé par Lathandre : seulement si on le cherche
+    else if (x.usages.indexOf('mal') >= 0 && !etat.q && !etat.livre && !etat.signets && !etat.etiquette) return false;   // refusé par Lathandre : seulement si on le cherche
     if (etat.q) { var mots = plat(etat.q).split(/\s+/).filter(Boolean); if (!mots.every(function (m) { return x.cherche.indexOf(m) >= 0; })) return false; }
     return true;
   }
@@ -148,6 +155,10 @@
     li.appendChild(bas);
     var pied = el('p', 'catalogue__etiquettes');
     x.usages.forEach(function (u) { if (u === 'idee' || u === 'mal') return; var a = el('a', '', D.usages[u]); a.href = '#usage=' + u; pied.appendChild(a); });
+    x.marques.forEach(function (e) {
+      var f = e.split(':')[0], a = el('a', 'catalogue__marque', (f === 'bonus' ? 'Bonus : ' : f === 'domaine' ? 'Domaine : ' : '') + intitule(e));
+      a.href = FAMILLES[f] ? '#etiquette=' + e : 'dossiers/' + e.replace(':', '-') + '.html'; pied.appendChild(a);
+    });
     var sg = el('button', 'catalogue__signet'); sg.type = 'button';
     var dire = function () { sg.textContent = SIGNETS[x.id] ? '★ Gardé' : '☆ Garder'; sg.setAttribute('aria-pressed', String(!!SIGNETS[x.id])); };
     sg.addEventListener('click', function () { marquer(x); dire(); }); dire(); pied.appendChild(sg);
@@ -270,6 +281,11 @@
   choix('Niveau de sort', 'niveau', [['', 'Tous'], ['1', '0 et 1'], ['2', '2 au plus'], ['3', '3 au plus'], ['4', '4 au plus'], ['5', '5 au plus'], ['6', '6 au plus'], ['7', '7 au plus'], ['8', '8 au plus'], ['9', '9 au plus']]);
   choix('Usage', 'usage', [['', 'Tous les usages']].concat(USAGES.filter(function (u) { return u !== 'idee'; }).map(function (u) { return [u, D.usages[u]]; }).sort(function (a, b) { return a[1].localeCompare(b[1], 'fr'); })));
   choix('Livre', 'livre', LIVRES);
+  var toutes = {}; TOUT.forEach(function (x) { x.marques.forEach(function (e) { toutes[e] = 1; }); });
+  choix('Classement', 'etiquette', [['', 'Tous']].concat(Object.keys(FAMILLES).reduce(function (l, f) {
+    return l.concat(Object.keys(toutes).filter(function (e) { return e.indexOf(f + ':') === 0; }).sort(function (a, b) { return intitule(a).localeCompare(intitule(b), 'fr'); })
+      .map(function (e) { return [e, FAMILLES[f] + ' : ' + intitule(e)]; }));
+  }, [])));
   var li = el('label', 'catalogue__case'), idees = el('input'); idees.type = 'checkbox'; li.appendChild(idees); li.appendChild(document.createTextNode('Seulement ce à quoi on pense moins'));
   idees.addEventListener('change', function () { regler('idees', idees.checked ? '1' : ''); }); filtres.appendChild(li);
   hote.appendChild(filtres);

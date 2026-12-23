@@ -829,9 +829,12 @@ if (existsSync(fichierMots)) {
   };
   const { livres, usages } = JSON.parse(lire('reperes.json'));
   const etiquettes = (x) => x.usages.split(',').filter(Boolean);
+  // Étiquettes au format commun du site (famille:clé) ; les familles propres au catalogue
+  const marques = (x) => (x.etiquettes || '').split(',').filter(Boolean);
   const nombre = (v) => (v === '' ? null : v === '?' ? v : Number(v));
   const verifier = (x) => {
     if (!livres[x.livre]) throw new Error(`Catalogue : livre inconnu « ${x.livre} » (${x.nom}).`);
+    for (const e of (x.etiquettes || '').split(',').filter(Boolean)) if (!/^(ecole|branche|registre|domaine|type|emplacement|bonus|intrigue|personnage|lieu|faction|divinite|creature|objet):[a-z0-9-]+$/.test(e)) throw new Error(`Catalogue : étiquette mal écrite « ${e} » (${x.nom}).`);
     for (const u of etiquettes(x)) if (!usages[u]) throw new Error(`Catalogue : usage inconnu « ${u} » (${x.nom}).`);
     return x;
   };
@@ -842,8 +845,8 @@ if (existsSync(fichierMots)) {
   const donnees = {
     livres: Object.fromEntries(Object.entries(livres).filter(([k]) => cites.has(k)).map(([k, [nom, regles]]) => [k, [typo(nom), regles]])),
     usages, missions,
-    objets: objets.map((o) => [typo(o.nom), nombre(o.prix_po), o.prix, o.livre, o.page, etiquettes(o), typo(o.effet)]),
-    sorts: sorts.map((s) => [typo(s.nom), s.niveaux, s.livre, s.page, etiquettes(s), typo(s.effet), Number(s.nls), nombre(s.parchemin), nombre(s.parchemin_divin), nombre(s.baguette), nombre(s.potion), nombre(s.composante)]),
+    objets: objets.map((o) => [typo(o.nom), nombre(o.prix_po), o.prix, o.livre, o.page, etiquettes(o), typo(o.effet), marques(o)]),
+    sorts: sorts.map((s) => [typo(s.nom), s.niveaux, s.livre, s.page, etiquettes(s), typo(s.effet), Number(s.nls), nombre(s.parchemin), nombre(s.parchemin_divin), nombre(s.baguette), nombre(s.potion), nombre(s.composante), marques(s)]),
   };
   ecrire('assets/js/catalogue-donnees.js', '// Généré par src/build.mjs\nwindow.CATALOGUE = ' + JSON.stringify(donnees) + ';\n');
   const page = join(RACINE, 'catalogue.html');

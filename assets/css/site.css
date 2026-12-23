@@ -873,6 +873,7 @@ tr:target > td { background: rgba(200, 150, 58, .16); }
 .catalogue__etiquettes a, .catalogue__signet { display: inline-flex; align-items: center; min-height: 2.5rem; }
 .catalogue__signet { margin-left: auto; font: inherit; border: 0; background: none; color: var(--aurore); cursor: pointer; padding: 0 .2rem; }
 a.catalogue__nom { color: inherit; text-decoration-color: var(--filet); text-underline-offset: .2em; }
+.catalogue__etiquettes a.catalogue__marque { color: var(--encre-douce); }
 .catalogue__mes-signets { margin: 1rem 0 0; }
 @media (min-width: 60rem) { .catalogue__liste { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; } .catalogue__liste--fiche { grid-template-columns: 1fr; } }
 .catalogue__regles dt { font-weight: 700; margin-top: .6rem; }
