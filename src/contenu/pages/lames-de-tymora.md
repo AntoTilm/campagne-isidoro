@@ -15,7 +15,7 @@ La campagne se joue à deux tables, sur la même chronologie.
 - **La table d'Isidoro**, la campagne actuelle : Antoine joue [Isidoro](isidoro.html), François joue **Lucas**. À l'autre table, Thôn et David jouent **Roland** et **Nour**.
 
 ::: hors-jeu
-La table d'Isidoro en est à la fin de Ches 1373 : ce que la table de Théodoric a joué à Mintar, le 15 Tarsakh, reste encore à venir pour Isidoro et Lucas. À terme, Isidoro doit rejoindre les Lames de Tymora et récupérer les documents de l'ancienne table.
+Depuis l'aventure 6, les deux tables en sont à la même date. À terme, Isidoro doit rejoindre les Lames de Tymora et récupérer les derniers documents de l'ancienne table. <!-- jusque: documents-lames -->
 :::
 
 ## Théodoric de Bridgestone

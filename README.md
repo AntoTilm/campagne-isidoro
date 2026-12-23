@@ -54,6 +54,20 @@ Le reste de la section est replié ; un lien vers la section ou vers un de ses p
 3. Dans `pages/prochaine-seance.md`, mettre à jour le pense-bête et les fils : chaque fil est dans sa section (« En cours », « Les fils ouverts », « Les fils résolus ») avec le statut correspondant (`statut--encours`, `statut--ouvert`, `statut--resolu`) ; on le déplace quand il change de statut et on ajoute les nouveaux. L'ancienne page `fils-ouverts.html` renvoie là.
 4. La chronologie, les personnages, la carte et les mots-clés se complètent comme avant.
 
+5. Retirer ce qui est dépassé : passer à « passé » les repères concernés de `src/contenu/reperes.txt`, lancer `node src/perimes.mjs`, puis retirer ou réécrire chaque passage listé.
+
+### Annoter une information qui se périmera
+
+Un plan, un « où il en est », une date de séance ou une question au MJ ne valent qu'un temps. On l'écrit au bout de la ligne, sans que rien s'affiche sur le site :
+
+```
+- **Malakar** : faire confirmer le mot de passe. <!-- jusque: malakar -->
+```
+
+- Les repères (`malakar`, `convoi`, `qurth`…) sont déclarés dans `src/contenu/reperes.txt`, « à venir » ou « passé ». `aventure-7` n'a pas besoin de l'être : il passe dès que la séance existe.
+- `node src/perimes.mjs` liste ce qui est périmé (`--tout` : toutes les annotations). `node src/build.mjs` en donne le nombre.
+- Les séances, le journal et les documents racontent le passé : ils ne se périment pas et ne s'annotent pas. Une page de référence (recoupements, pense-bête, futur, personnages) ne garde que ce qui sert encore ; l'histoire reste dans les séances.
+
 ### Liens automatiques vers les fiches
 
 Dans les séances et le journal, la première mention de chaque personnage et de chaque lieu devient un lien vers sa fiche. Les noms viennent de la première colonne des tableaux de `personnages.md` (le nom entier, ses parties séparées par une virgule ou « et », le nom sans titre comme « Père », et le premier mot s'il fait au moins cinq lettres) et des lieux de `carte.html` (sans l'article). Un nom porté par deux fiches n'est pas lié, pas plus que les fiches dont le nom commence par un article ; la liste `NON_LIES` de `src/build.mjs` écarte les autres (aujourd'hui « Isidoro » et « Vaux »). Chaque fiche de personnage reçoit une ancre `#p-…`. Toucher un nom lié ouvre une bulle d'aperçu (qui c'est, où il en est, ou la description du lieu) ; un second toucher, ou le lien de la bulle, ouvre la fiche. Les aperçus sont générés dans `assets/js/fiches-index.js`.

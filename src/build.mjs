@@ -13,6 +13,7 @@ import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { deflateRawSync } from 'node:zlib';
+import { annotations, sansAnnotations } from './perimes.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -79,7 +80,8 @@ const typo = (s) => s
   .replace(/ ([;:!?»])/g, ' $1')
   .replace(/« /g, '« ');
 
-function lireEnTete(source) {
+function lireEnTete(brut) {
+  const source = sansAnnotations(brut); // <!-- jusque: … --> : voir src/contenu/reperes.txt
   const meta = {};
   let corps = source;
   if (source.startsWith('---\n')) {
@@ -812,6 +814,10 @@ ecrire('assets/js/recherche-index.js', '// Généré par src/build.mjs\nwindow.R
   ecrire('assets/js/fiches-index.js', '// Généré par src/build.mjs\nwindow.FICHES = ' + JSON.stringify(utiles) + ';\n');
 }
 console.log(`Site généré : ${recherche.length} sections indexées.`);
+{
+  const perimees = annotations().filter((a) => a.passes.length).length;
+  if (perimees) console.warn(`${perimees} information(s) périmée(s) à retirer ou à réécrire : node src/perimes.mjs`);
+}
 
 // ------------------------------------------------------------ archive complète
 // registre-isidoro.zip : tout le registre, rangé par sections. Archive déterministe

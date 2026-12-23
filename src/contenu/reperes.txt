@@ -1,0 +1,22 @@
+# Repères : les événements qui périment des informations du site.
+#
+# Dans n'importe quel fichier de src/contenu, on annote une information au bout de sa ligne :
+#     <!-- jusque: malakar -->            valable jusqu'à cet événement
+#     <!-- jusque: malakar, aventure-7 --> à revoir dès que l'un des deux est passé
+# L'annotation est invisible sur le site. Seule sur une ligne sous un titre, elle vaut pour toute la section.
+#
+# Quand l'événement a eu lieu, remplacer « à venir » par « passé » ci-dessous, puis lancer :
+#     node src/perimes.mjs
+# qui liste les passages à retirer ou à réécrire. « aventure-N » n'a pas besoin d'être déclaré :
+# ce repère passe tout seul dès que src/contenu/seances/aventure-N.md existe.
+#
+# clé | à venir ou passé | ce que c'est
+
+malakar          | à venir | Isidoro et Lucas ont rencontré Malakar
+convoi           | à venir | le sort du convoi du phylactère est joué (repris, pillé ou arrivé chez Fzoul)
+monts-nether     | à venir | le phylactère d'Élysia, aux Monts Néther, est joué
+qurth            | à venir | Qurth et le Mini-Mythallar d'Ankharia sont joués
+balagos          | à venir | le dragon Balagos est arrêté, ou l'affaire est close
+memnon           | à venir | Isidoro a reçu le livre de Memnon
+documents-lames  | à venir | Isidoro a reçu les derniers documents de l'ancienne table
+niveau-5         | à venir | la fiche du niveau 5 est faite

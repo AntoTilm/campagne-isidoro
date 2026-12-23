@@ -708,14 +708,8 @@ chute de Saelmur, comte du Clos se soumet, attaque de l'abbaye, 26 Ches, assaut 
 [recoupements.html]
 hypothèses, théories, croisements, analyse, ce qu'on peut deviner, spéculations, indices, suite, pistes
 
-[recoupements.html#la-forteresse-sur-la-falaise]
-forteresse, falaise, rappel, tour, sentier caché, Kzelter, bastions, citadelle, Zhentarim, repérage, maréchal
-
 [recoupements.html#la-rancune-des-bainiens]
 Bainiens, trahison, flotte de Mintar, rats retournés, Morgus, sabotage, Taldanik, Alaster, baguettes corrompues, alliance brisée
-
-[recoupements.html#charles-et-le-rendez-vous-de-bridgestone]
-Charles, Bridgestone, rendez-vous, Ninfaya, comte du Clos, neveux, traîtres, Peter, Jérôme
 
 [recoupements.html#l-abbaye-menacee]
 attaque de l'abbaye, incendie, Peter, hippogriffes, 26 Ches, Patricius, Rayana, fontaine des visions, nouvelles de l'abbaye
