@@ -1297,3 +1297,30 @@ Gantelets à pointes de dragon	28500	28500	Drac	119	force,degats	+4 For, détrui
 Idole du dragon (blanc à or)	15000	15000	Drac	120	invocation,protection,transport	statuette qui devient un dragon, résistance à une énergie
 Lunettes de vision draconique	46000	46000	Drac	120	detection,vision	+10 en Détection, vision dans le noir
 Robe du dracosire d'argent	27000	27000	Drac	120	social,vol,protection	+2 Cha, résistance au froid, vol une fois par jour
+Lame céleste	18335	18335	ChS	113	degats,lumiere	épée bâtarde +3 des planétars, éclaire comme une torche
+Lame-nuit d'Arvandor	44315	44315	ChS	113	degats,lumiere	épée +2 qui projette des étoiles de force
+Masse céleste	50312	50312	ChS	113	degats,lumiere	masse +3 de destruction, redoutable contre les morts-vivants
+Mort-démon	51512	51512	ChS	113	degats,anti-fielon	marteau +2 saint qui aveugle un démon
+Bouclier asura	27180	27180	ChS	115	protection,degats,anti-fielon	écu enflammé qui brûle les créatures maléfiques
+Coque du diable	33165	33165	ChS	115	armure,degats	armure de peau +5 à barbillons pour la lutte
+Anneau de contact d'adamantium	120000	120000	ChS	115	degats,anti-golem	les attaques à mains nues comptent comme l'adamantium
+Bâton solaire	173300	173300	ChS	115	lumiere,anti-mort-vivant,protection	lumière brûlante et protection d'autrui
+Cape étoilée	132000	132000	ChS	116	protection,lumiere	détruit les armes non magiques qui te touchent
+Chaînes d'antimagie	132000	132000	ChS	116	anti-mage,controle	entraves qui annulent la magie du prisonnier
+Trompe de l'anathème	7185	7185	ChS	116	peur	secoue les créatures mauvaises à 30 m
+Trompe de guérison	115440	115440	ChS	116	soins,barde	soigne maladies, poisons et cécité à la ronde
+Ezrylon	64810	64810	ChS	117	degats,protection,anti-fielon	épée courte +2 tueuse de démons, parade +4
+Hwyrr, la Harpe Claironnante	84000	84000	ChS	117	barde,charme,renvoi	harpe parlante : suggestion, renvoi, terreur
+Torvion, le Cinquième Bouclier	49659	49659	ChS	118	protection,vision	rondache +4 angélique, bénédiction
+Zæthwar, l'Écorcheuse de Péchés	134025	134025	ChS	118	degats,detection,anti-fielon	chaîne cloutée +5 sainte intelligente
+Armure démoniaque expiée	88590	88590	ChS	120	armure,degats	harnois +4 à griffes
+Crâne des ténèbres expié	60000	60000	ChS	120	protection	sanctifie le lieu où il se trouve
+Robe de l'archimage expiée	75000	75000	ChS	120	sorts,protection	robe blanche d'archimage
+Gantelets de tempête	52360	52360	GPM	51	degats	décharge électrique ou éclair sur charges
+Lame des vents	97510	97510	GPM	51	degats,vol,mobilite	épée courte +2 dansante qui fait voler une heure par jour
+Bâton de la liche	78950	78950	GPM	54	mal,degats	énergie négative
+Bâton du glouton	58200	58200	GPM	55	degats,controle	brume acide et nuée grouillante
+Bras du naga	56000	56000	GPM	55	idee,artisanat	deux bras de plus pour tenir un objet ou un bouclier
+Collier d'armes naturelles +1	2600	2600	GPM	56	degats	enchante les armes naturelles
+Couvrodeur	33000	33000	GPM	56	discretion,cache	masque l'odeur : impossible à pister au flair
+Fers à cheval enflammés	30240	30240	GPM	56	transport,vol	le cheval devient un destrier volant
