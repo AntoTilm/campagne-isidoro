@@ -158,6 +158,9 @@
     x.marques.forEach(function (e) {
       var f = e.split(':')[0], a = el('a', 'catalogue__marque', (f === 'bonus' ? 'Bonus : ' : f === 'domaine' ? 'Domaine : ' : '') + intitule(e));
       a.href = FAMILLES[f] ? '#etiquette=' + e : 'dossiers/' + e.replace(':', '-') + '.html'; pied.appendChild(a);
+      if (D.dossiers && D.dossiers.indexOf(e) >= 0) {
+        var d = el('a', 'catalogue__marque', 'Dossier →'); d.href = 'dossiers/' + e.replace(':', '-') + '.html'; d.setAttribute('aria-label', 'Dossier : ' + intitule(e)); pied.appendChild(d);
+      }
     });
     var sg = el('button', 'catalogue__signet'); sg.type = 'button';
     var dire = function () { sg.textContent = SIGNETS[x.id] ? '★ Gardé' : '☆ Garder'; sg.setAttribute('aria-pressed', String(!!SIGNETS[x.id])); };
