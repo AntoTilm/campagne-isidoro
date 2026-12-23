@@ -5,12 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Progression · Les Lames de Tymora</title>
 <meta name="description" content="Le build d'Isidoro niveau par niveau, du prêtre cloîtré fragile au Serviteur radieux : dons, compétences, sorts persistés, achats et réserve de renvois.">
-<link rel="stylesheet" href="assets/css/site.css?v=4ec5fe19">
+<link rel="canonical" href="https://antotilm.github.io/campagne-isidoro/progression.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Les Lames de Tymora">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Progression">
+<meta property="og:description" content="Le build d'Isidoro niveau par niveau, du prêtre cloîtré fragile au Serviteur radieux : dons, compétences, sorts persistés, achats et réserve de renvois.">
+<meta property="og:url" content="https://antotilm.github.io/campagne-isidoro/progression.html">
+<meta property="og:image" content="https://antotilm.github.io/campagne-isidoro/assets/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/site.css?v=651f59a6">
+<link rel="stylesheet" id="sombre" href="assets/css/sombre.css?v=3a0ce0f3" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/icone-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1F1C36">
-<script>document.documentElement.classList.add('js');</script>
+<script>(function(d){d.classList.add('js');try{var r=JSON.parse(localStorage.getItem('lames-confort')||'{}');if(r.theme)document.getElementById('sombre').media=r.theme==='sombre'?'screen':'not all';if(r.taille)d.style.fontSize=r.taille+'%'}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="page-progression" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -18,6 +31,7 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
+      <button type="button" class="confort__ouvrir" data-confort="ouvrir" aria-label="Confort de lecture : thème, taille du texte" title="Confort de lecture">Aa</button>
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
@@ -31,7 +45,7 @@
 </header>
 <main id="contenu">
 <nav class="onglets" aria-label="Les héros"><ul><li><a href="isidoro.html">Isidoro</a></li><li><a href="progression.html" aria-current="page">Progression</a></li><li><a href="regles.html">Règles</a></li><li><a href="lames-de-tymora.html">Les Lames de Tymora</a></li></ul></nav>
-<div class="page"><div class="entete"><h1>Progression</h1><p class="entete__sous">« Le Persistant » : un prêtre fragile qui devient, vers le niveau 9, un colosse permanent.</p></div><section class="prochain-niveau" aria-labelledby="le-prochain-niveau">
+<div class="page page--sommaire"><div class="entete"><h1>Progression</h1><p class="entete__sous">« Le Persistant » : un prêtre fragile qui devient, vers le niveau 9, un colosse permanent.</p></div><nav class="sommaire sommaire--cote" aria-label="Sommaire"><div><p>Sommaire</p><ol><li class="n2"><a href="#le-prochain-niveau">Le prochain niveau : le 5</a></li><li class="n2"><a href="#les-trois-premiers-niveaux">Les trois premiers niveaux</a></li><li class="n2"><a href="#armes-et-armure">Armes et armure</a></li><li class="n2"><a href="#comment-jouer-palier-par-palier">Comment jouer, palier par palier</a></li><li class="n2"><a href="#le-pretre-fragile">Le prêtre fragile</a></li><li class="n2"><a href="#la-bascule">La bascule</a></li><li class="n2"><a href="#le-colosse">Le colosse</a></li><li class="n2"><a href="#l-apogee">L’apogée</a></li><li class="n2"><a href="#le-rituel">Le rituel</a></li><li class="n2"><a href="#niveau-1-a-20">Niveau 1 à 20</a></li><li class="n2"><a href="#quoi-acheter-et-quand">Quoi acheter, et quand</a></li><li class="n2"><a href="#ta-reserve-niveau-par-niveau">Ta réserve, niveau par niveau</a></li><li class="n2"><a href="#cinq-questions-pour-ton-mj">Cinq questions pour ton MJ</a></li></ol></div></nav><section class="prochain-niveau" aria-labelledby="le-prochain-niveau">
   <p class="surtitre">Où en est Isidoro</p>
   <h2 id="le-prochain-niveau">Le prochain niveau : le 5</h2>
   <p>Isidoro est au niveau 4 (l’expérience exacte est à reporter d’après la fiche). D’après le guide, voici ce que change le <a class="lien-fiche" href="dossiers/regle-niveau-5.html">niveau 5</a> ; le tableau <a href="#niveau-1-a-20">niveau 1 à 20</a> donne la suite.</p>
@@ -363,9 +377,10 @@
 <aside class="recouper sans-surlignage" aria-label="Pour recouper"><p class="recouper__titre">Pour recouper <span>les dossiers de ce dont parle cette page</span></p><p class="etiquettes"><a class="etiq etiq--regle" href="dossiers/regle-pretre-cloitre.html">Le prêtre cloîtré</a><a class="etiq etiq--regle" href="dossiers/regle-serviteur-radieux.html">Le Serviteur radieux</a><a class="etiq etiq--regle" href="dossiers/regle-renvoi.html">Le renvoi des morts-vivants</a><a class="etiq etiq--regle" href="dossiers/regle-sort-persistant.html">Sort persistant et Métamagie divine</a><a class="etiq etiq--regle" href="dossiers/regle-competences.html">Les jets de Connaissances</a><a class="etiq etiq--creature" href="dossiers/creature-mort-vivant.html">Morts-vivants</a><a class="etiq etiq--regle" href="dossiers/regle-niveau-5.html">Le passage au niveau 5</a><a class="etiq etiq--objet" href="dossiers/objet-baguette-de-soins.html">La baguette de soins légers</a><a class="etiq etiq--divinite" href="dossiers/divinite-lathandre.html">Lathandre</a><a class="etiq etiq--creature" href="dossiers/creature-liche.html">Liches</a><a class="etiq etiq--personnage" href="dossiers/personnage-alcatar.html">Alcatar</a><a class="etiq etiq--regle" href="dossiers/regle-alignement.html">La foi et l’alignement</a><a class="etiq etiq--creature" href="dossiers/creature-demon.html">Démons et diables</a><a class="etiq etiq--creature" href="dossiers/creature-gobelinoide.html">Orques et gobelinoïdes</a></p><p class="etiquettes"><a class="etiq etiq--regle" href="dossiers/regle-divination.html">Voir et se cacher</a><a class="etiq etiq--regle" href="dossiers/regle-domaines.html">Les domaines</a></p></aside></div>
 </main>
 <footer class="pied">
-  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
-  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-<script src="assets/js/site.js?v=67ffabdd"></script>
+<script src="assets/js/site.js?v=e3279411"></script>
+<script src="assets/js/confort.js?v=9e322b65"></script>
 </body>
 </html>

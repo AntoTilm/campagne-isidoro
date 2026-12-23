@@ -4,6 +4,7 @@ titre: La suite
 sous-titre: Ce qui vient : la prochaine séance, le plan, puis tout ce qui reste ouvert.
 description: La suite de la campagne d'Isidoro : les fils en cours (Malakar, le convoi du phylactère, les Monts Néther), ce qu'il faut préparer avant de jouer, les questions au MJ, les alliés à rallier, le phylactère, Qurth et les fils ouverts.
 a-jour: 6
+sommaire: oui
 ---
 
 <!-- maintenant:pense-bete -->

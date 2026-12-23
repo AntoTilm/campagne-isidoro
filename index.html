@@ -3,14 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accueil · Les Lames de Tymora</title>
+<title>Les Lames de Tymora · campagne D&amp;D 3.5</title>
 <meta name="description" content="Les Lames de Tymora, registre de la campagne D&amp;D 3.5 au Lac de Vapeur : les séances des deux tables, le journal d'Isidoro, les documents, les personnages, les lieux et les règles.">
-<link rel="stylesheet" href="assets/css/site.css?v=4ec5fe19">
+<link rel="canonical" href="https://antotilm.github.io/campagne-isidoro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Lames de Tymora">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les Lames de Tymora">
+<meta property="og:description" content="Les Lames de Tymora, registre de la campagne D&amp;D 3.5 au Lac de Vapeur : les séances des deux tables, le journal d'Isidoro, les documents, les personnages, les lieux et les règles.">
+<meta property="og:url" content="https://antotilm.github.io/campagne-isidoro/">
+<meta property="og:image" content="https://antotilm.github.io/campagne-isidoro/assets/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/site.css?v=651f59a6">
+<link rel="stylesheet" id="sombre" href="assets/css/sombre.css?v=3a0ce0f3" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/icone-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1F1C36">
-<script>document.documentElement.classList.add('js');</script>
+<script>(function(d){d.classList.add('js');try{var r=JSON.parse(localStorage.getItem('lames-confort')||'{}');if(r.theme)document.getElementById('sombre').media=r.theme==='sombre'?'screen':'not all';if(r.taille)d.style.fontSize=r.taille+'%'}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="page-index" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -18,6 +31,7 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
+      <button type="button" class="confort__ouvrir" data-confort="ouvrir" aria-label="Confort de lecture : thème, taille du texte" title="Confort de lecture">Aa</button>
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
@@ -42,36 +56,31 @@
 </section>
 
 <div class="page">
-  <h2 id="ou-nous-en-sommes" class="sr">Où nous en sommes</h2>
-  <p class="maintenant"><span class="maintenant__date">Où nous en sommes · La Pinte sans Fond, au sud du Clos, <a href="chronologie.html#calendrier">Mirtul 1373 CV (?)</a></span>
-  À la Pinte sans Fond, une vingtaine de jours après la chute de Mintar, les deux tables sont enfin à la même date. Isidoro et Lucas iront chez Malakar, si le mot de passe vaut encore, puis sur la piste du convoi, pour frapper le Trône de Fer après son attaque, enfin aux Monts Néther par un portail. <a class="maintenant__lien" href="seances/aventure-6.html">L’essentiel de la dernière séance →</a></p>
+  <div class="accueil">
+    <div>
+      <h2 id="ou-nous-en-sommes" class="sr">Où nous en sommes</h2>
+      <p class="maintenant"><span class="maintenant__date">Où nous en sommes · La Pinte sans Fond, au sud du Clos, <a href="chronologie.html#calendrier">Mirtul 1373 CV (?)</a></span>
+  À la Pinte sans Fond, une vingtaine de jours après la chute de Mintar, les deux tables sont enfin à la même date. Isidoro et Lucas iront chez Malakar, si le mot de passe vaut encore, puis sur la piste du convoi, pour frapper le Trône de Fer après son attaque, enfin aux Monts Néther par un portail.</p>
+      <section id="reprendre" class="reprendre" hidden></section>
+      <section class="accueil__dernieres">
+        <h2 id="dernieres-seances" class="accueil__label">Les dernières séances</h2>
+        <ul class="dernieres"><li><a href="seances/aventure-6.html">Aventure 6 — La nuit de Kzelter</a><span>13 décembre 2026 · l’essentiel en 2 min · <a href="journal/aventure-6.html">le journal</a></span></li><li><a href="seances/aventure-5.html">Aventure 5 — Le conseil de la Pinte sans Fond</a><span>1er décembre 2026 · l’essentiel en 2 min · <a href="journal/aventure-5.html">le journal</a></span></li><li><a href="seances/aventure-4.html">Aventure 4 — La belladone de Saelmur</a><span>7 novembre 2026 · l’essentiel en 2 min · <a href="journal/aventure-4.html">le journal</a></span></li></ul>
+      </section>
+    </div>
+    <section class="a-suivre">
+      <h2 id="la-suite"><a href="prochaine-seance.html">La suite</a></h2>
+      <p>Malakar et son mot de passe, le niveau 5, puis le convoi du phylactère et le Trône de Fer.</p>
+      <p class="a-suivre__label">Le convoi, si Teldorn a tenu ses dates</p>
+      <ul class="echeances"><li><a href="chronologie.html#jour=16-mirtul">16 Mirtul</a> <small class="dans" data-jour="5-16" data-depuis="5-4">dans 12 jours</small><span><b>Cimbar</b> : la grande halte du convoi, et un comptoir du Trône de Fer : <strong>notre cible principale</strong>.</span></li><li><a href="chronologie.html#jour=6-kythorn">6 Kythorn</a> <small class="dans" data-jour="6-6" data-depuis="5-4">dans 32 jours</small><span><b>Soorenar</b> : « Soonbar » dans le texte de Teldorn : sans doute Soorenar (?).</span></li><li><a href="chronologie.html#jour=26-kythorn">26 Kythorn</a> <small class="dans" data-jour="6-26" data-depuis="5-4">dans 52 jours</small><span><b>Selgaunt</b> : les coffres passent par les banques de la Sembie, où le Trône de Fer a des entrepôts : le repli, si Cimbar est manquée.</span></li></ul>
+    </section>
+  </div>
 
-  <ul class="entrees">
-    <li class="entree entree--forte">
-      <a href="prochaine-seance.html"><span class="entree__titre">La suite</span>
-      <span class="entree__texte">Malakar et son mot de passe, le convoi du phylactère et le Trône de Fer, le niveau 5, les fils ouverts et le savoir de joueur à ne pas utiliser.</span></a>
-    </li>
-    <li class="entree">
-      <a href="journal/premier-livre.html"><span class="entree__titre">Lire le Premier Livre</span>
-      <span class="entree__texte">Le premier chapitre en cinq pages, de Derlusk à la chute de Saelmur, de la main d’Isidoro : le plus court chemin pour rattraper l’histoire.</span></a>
-    </li>
-    <li class="entree">
-      <a href="journal.html"><span class="entree__titre">Lire le journal</span>
-      <span class="entree__texte">Le récit d’Isidoro, à la première personne, aventure par aventure.</span></a>
-    </li>
-    <li class="entree">
-      <a href="seances.html"><span class="entree__titre">Revoir les séances</span>
-      <span class="entree__texte">Les séances des deux tables : l’essentiel en quelques minutes, puis le journal d’Isidoro et le déroulé complet.</span></a>
-    </li>
-    <li class="entree">
-      <a href="personnages.html"><span class="entree__titre">Consulter le monde</span>
-      <span class="entree__texte">Qui est qui, la famille Bridgestone, les serviteurs d’Alcatar ; le Lac de Vapeur, Mintar et ses plans ; la chronologie, des siècles d’Ankharia à 1373 CV ; les documents de la campagne.</span></a>
-    </li>
-    <li class="entree">
-      <a href="isidoro.html"><span class="entree__titre">Les héros</span>
-      <span class="entree__texte">Isidoro : sa fiche, sa progression vers le Serviteur radieux et les règles vérifiées. Les Lames de Tymora : Théodoric, sa compagnie et l’épée Kismet.</span></a>
-    </li>
-  </ul>
+  <div class="annuaire">
+<section class="annuaire__groupe"><h2 id="la-campagne">La campagne</h2><ul><li><a href="seances.html">Les séances</a> <span>l’essentiel en deux minutes, ou le déroulé complet</span></li><li><a href="journal.html">Le journal</a> <span>le récit d’Isidoro ; pour rattraper l’histoire, <a href="journal/premier-livre.html">le Premier Livre</a></span></li><li><a href="prochaine-seance.html">La suite</a> <span>la prochaine séance, le plan, les fils ouverts</span></li><li><a href="catalogue.html">Objets et sorts</a> <span>quoi emporter, mission par mission</span></li><li><a href="archives.html">Archives</a> <span>ce qui est joué ou résolu</span></li></ul></section>
+<section class="annuaire__groupe"><h2 id="le-monde">Le monde</h2><ul><li><a href="personnages.html">Personnages</a> <span>qui est qui, et où il en est</span></li><li><a href="carte.html">Carte et lieux</a> <span>avec les trajets, étape par étape</span></li><li><a href="chronologie.html">Chronologie</a> <span>le calendrier de 1373 et la frise des siècles</span></li><li><a href="documents.html">Documents</a> <span>journaux, chroniques et plans, en entier</span></li><li><a href="bibliotheque.html">Romans</a> <span>117 livres, et où chercher un nom</span></li></ul></section>
+<section class="annuaire__groupe"><h2 id="dossiers">Dossiers</h2><ul><li><a href="dossiers.html">Tous les dossiers</a> <span>tout ce que le site dit d’un nom, ou de plusieurs à la fois</span></li><li><a href="recoupements.html">Recoupements</a> <span>ce qu’on peut en déduire</span></li><li><a href="signets.html">Mes signets</a> <span>les passages gardés avec ☆, et vos notes</span></li></ul></section>
+<section class="annuaire__groupe"><h2 id="les-heros">Les héros</h2><ul><li><a href="isidoro.html">Isidoro</a> <span>sa fiche, sa foi, sa famille, ses rêves</span></li><li><a href="progression.html">Progression</a> <span>niveau par niveau, jusqu’au Serviteur radieux</span></li><li><a href="regles.html">Règles</a> <span>ce qui a été vérifié dans les livres</span></li><li><a href="lames-de-tymora.html">Les Lames de Tymora</a> <span>Théodoric, sa compagnie et l’épée Kismet</span></li></ul></section>
+  </div>
 
   <h2 id="comment-lire">Comment lire le registre</h2>
   <div class="deux-colonnes">
@@ -79,7 +88,8 @@
       <h3 id="deux-tables">Deux tables, une campagne</h3>
       <p>La campagne des <a href="lames-de-tymora.html">Lames de Tymora</a> se joue à deux tables, sur la même chronologie : celle de Théodoric, l’ancienne campagne, et celle d’Isidoro, la campagne actuelle. Tout ce qu’elles ont découvert est réuni ici, sans filtre.</p>
       <p>La table de Théodoric était allée plus loin dans le temps ; depuis l’<a href="seances/aventure-6.html">aventure 6</a>, les deux tables en sont au même point : la nuit où Théodoric frappait Mintar, Isidoro et Lucas étaient à Kzelter. Les dates disent quand une information devient vraie ; dans la <a href="chronologie.html">chronologie</a>, le point doré marque où en est la table d’Isidoro.</p>
-      <p class="astuce">La touche <kbd>/</kbd> ouvre la recherche.</p>
+      <h3 id="s-y-retrouver">S’y retrouver</h3>
+      <p>Toucher un nom ou une date soulignés dit ce que c’est, sans quitter la page. La recherche accepte les fautes et cherche aussi dans les objets, les sorts et les romans ; au clavier, la touche <kbd>/</kbd> l’ouvre. L’étoile ☆ garde un passage dans <a href="signets.html">vos signets</a>, et « Aa » règle le thème et la taille du texte. Une fois ouvert, le site se lit aussi sans réseau.</p>
     </div>
     <div>
       <h3 id="les-encadres">Les encadrés</h3>
@@ -96,9 +106,10 @@
 
 </main>
 <footer class="pied">
-  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
-  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-<script src="assets/js/site.js?v=67ffabdd"></script>
+<script src="assets/js/site.js?v=e3279411"></script>
+<script src="assets/js/confort.js?v=9e322b65"></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 // Les Lames de Tymora — ce qui sert à toutes les pages : sections repliées, recherche, bulles d'aperçu,
-// surlignage à l'arrivée, signets, barre du bas, coches, lecture hors ligne.
+// surlignage à l'arrivée, signets, barre du bas, coches, lecture hors ligne. Suite dans confort.js.
 // La recherche et les croisements lisent assets/js/passages.js (voir src/index-navigateur.mjs), chargé au premier usage.
 
 // ================================================================ outils communs (aussi pour croiser.js et signets.js)
@@ -120,10 +120,11 @@ window.Lames = (function () {
   }
   // Un mot bref en bas de l'écran
   var message = null, minuterie = 0;
-  function dire(html) {
+  function dire(html, duree) {
     if (!message) { message = document.createElement('div'); message.className = 'message'; message.setAttribute('role', 'status'); document.body.appendChild(message); }
     message.innerHTML = html; message.classList.add('est-visible');
-    clearTimeout(minuterie); minuterie = setTimeout(function () { message.classList.remove('est-visible'); }, 4200);
+    clearTimeout(minuterie); minuterie = setTimeout(function () { message.classList.remove('est-visible'); }, duree || 4200);
+    return message;
   }
   return { racine: racine, charger: charger, echapper: echapper, plier: plier, aplatir: aplatir, regles: regles, trouver: trouver, extrait: extrait, passages: passages, copier: copier, dire: dire };
 })();
@@ -187,14 +188,17 @@ window.Lames = (function () {
   if (liens.length && 'IntersectionObserver' in window) {
     var parId = {};
     liens.forEach(function (a) { parId[decodeURIComponent(a.hash.slice(1))] = a; });
-    var titres = document.querySelectorAll('.texte h2[id], .texte h3[id]');
+    var titres = document.querySelectorAll('.texte h2[id], .texte h3[id], .page--sommaire h2[id], .page--sommaire h3[id]');
     var obs = new IntersectionObserver(function () {
       var courant = null;
       for (var i = 0; i < titres.length; i++) {
-        if (titres[i].getBoundingClientRect().top < window.innerHeight * 0.35) courant = titres[i].id;
+        if (titres[i].offsetParent && titres[i].getBoundingClientRect().top < window.innerHeight * 0.35) courant = titres[i].id;
       }
       liens.forEach(function (a) { a.classList.remove('actif'); });
-      if (courant && parId[courant]) parId[courant].classList.add('actif');
+      if (!courant || !parId[courant]) return;
+      var a = parId[courant], boite = a.closest('.sommaire--cote > div');
+      a.classList.add('actif');
+      if (boite && boite.scrollHeight > boite.clientHeight) boite.scrollTop = a.offsetTop - boite.clientHeight / 2;
     }, { rootMargin: '0px 0px -60% 0px' });
     titres.forEach(function (h) { obs.observe(h); });
   }
@@ -545,11 +549,20 @@ window.Lames = (function () {
     if (loupe) loupe.setAttribute('aria-expanded', String(ouvrir));
     if (ouvrir) { champ.value = q || ''; champ.focus(); if (q) chercher(q); else accueillir(); } else { fermer(); champ.value = ''; }
   }
-  function ouvrir() {
-    if (!petit.matches) { champ.focus(); champ.scrollIntoView({ block: 'nearest' }); return; }
+  function ouvrir(q) {
+    q = typeof q === 'string' ? q : '';
+    if (!petit.matches) { champ.focus(); champ.scrollIntoView({ block: 'nearest' }); if (q) { champ.value = q; chercher(q); } return; }
     if (estOuverte()) return;
-    history.pushState({ lames: 'recherche', q: '' }, '');
-    montrer(true);
+    history.pushState({ lames: 'recherche', q: q }, '');
+    montrer(true, q);
+  }
+  // #chercher=malakar ouvre la recherche sur ces mots (page introuvable, raccourcis de l'application installée).
+  function selonAdresse() {
+    var m = /^#chercher(?:=(.*))?$/.exec(location.hash), q = '';
+    if (!m) return;
+    try { q = decodeURIComponent((m[1] || '').replace(/\+/g, ' ')); } catch (e) { /* adresse mal écrite */ }
+    history.replaceState(null, '', location.pathname + location.search);
+    ouvrir(q);
   }
   function refermer() { if (history.state && history.state.lames === 'recherche') history.back(); else montrer(false); }
   Lames.ouvrirRecherche = ouvrir;
@@ -602,6 +615,8 @@ window.Lames = (function () {
   document.addEventListener('keydown', function (ev) {
     if (ev.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName) && !document.activeElement.isContentEditable) { ev.preventDefault(); ouvrir(); }
   });
+  window.addEventListener('hashchange', selonAdresse);
+  selonAdresse();
 })();
 
 // ================================================================ signets
@@ -649,7 +664,7 @@ Lames.signets = (function () {
 
   // Ce qu'un titre désigne : adresse depuis la racine du site, titre, page
   var base = new URL(Lames.racine || './', location.href).pathname;
-  var page = location.pathname.slice(base.length) || 'index.html';
+  var page = document.body.classList.contains('page-404') ? '404.html' : location.pathname.slice(base.length) || 'index.html';
   try { page = decodeURIComponent(page); } catch (e) { /* adresse mal formée */ }
   var h1 = document.querySelector('main h1');
   function texte(n) { var c = n.cloneNode(true); c.querySelectorAll('.etoile, .statut').forEach(function (x) { x.parentNode.removeChild(x); }); return c.textContent.replace(/\s+/g, ' ').trim(); }
@@ -664,7 +679,7 @@ Lames.signets = (function () {
 
 (function () {
   'use strict';
-  var S = Lames.signets, SANS = /^(index|signets|catalogue|carte)\.html$/;
+  var S = Lames.signets, SANS = /^(index|signets|catalogue|carte|404)\.html$/;
   var h1 = document.querySelector('.entete h1');
   if (h1 && !SANS.test(S.page)) h1.appendChild(S.etoile(S.repere(h1)));
   var titres = Array.prototype.filter.call(document.querySelectorAll('main h2[id], main h3[id], .frise > li[id]'), function (n) { return !n.closest('nav, .catalogue, [hidden]'); });
@@ -679,11 +694,12 @@ Lames.signets = (function () {
   if (sections.length > 60) sections = sections.filter(function (n) { return n.tagName === 'H2'; });
   var ICONES = {
     chercher: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>', sommaire: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
-    signet: '<path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/>', haut: '<path d="M12 20V5M5.5 11.5 12 5l6.5 6.5"/>'
+    signet: '<path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/>', haut: '<path d="M12 20V5M5.5 11.5 12 5l6.5 6.5"/>',
+    confort: '<text x="12" y="18.5" text-anchor="middle" font-size="18" font-family="Georgia, serif" fill="currentColor" stroke="none">Aa</text>'
   };
   var barre = document.createElement('nav');
   barre.className = 'barre'; barre.setAttribute('aria-label', 'Outils de la page');
-  barre.innerHTML = [['chercher', 'Chercher']].concat(sections.length > 2 ? [['sommaire', 'Sommaire']] : [], SANS.test(S.page) ? [['signets', 'Signets']] : [['signet', 'Signet']], [['haut', 'Haut']]).map(function (b) {
+  barre.innerHTML = [['chercher', 'Chercher']].concat(sections.length > 2 ? [['sommaire', 'Sommaire']] : [], SANS.test(S.page) ? [['signets', 'Signets']] : [['signet', 'Signet']], [['confort', 'Lecture'], ['haut', 'Haut']]).map(function (b) {
     var icone = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONES[b[0].replace(/s$/, '')] + '</svg><span>' + b[1] + '</span>';
     return b[0] === 'signets' ? '<a href="' + Lames.racine + 'signets.html">' + icone + '</a>' : '<button type="button" data-outil="' + b[0] + '">' + icone + '</button>';
   }).join('');
@@ -709,27 +725,42 @@ Lames.signets = (function () {
   document.addEventListener('lames:signets', etatSignet);
   etatSignet();
 
-  var feuille = null;
-  function fermerFeuille() { if (feuille) { feuille.parentNode.removeChild(feuille); feuille = null; } }
-  function ouvrirFeuille() {
-    if (feuille) { fermerFeuille(); return; }
-    var ici = courant();
+  // Un panneau : il monte du bas de l'écran sur téléphone (sommaire de la page, confort de lecture).
+  var feuille = null, avant = null;
+  function fermerFeuille() {
+    if (!feuille) return;
+    feuille.parentNode.removeChild(feuille); feuille = null;
+    if (avant && avant.focus) avant.focus({ preventScroll: true });
+  }
+  function ouvrirFeuille(titre, html, classe) {
+    var meme = feuille && feuille.classList.contains(classe);
+    fermerFeuille();
+    if (meme) return null;
+    avant = document.activeElement;
     feuille = document.createElement('div');
-    feuille.className = 'feuille';
-    feuille.innerHTML = '<div class="feuille__fond"></div><nav class="feuille__corps" aria-label="Sommaire de la page"><p class="feuille__titre">Dans cette page <button type="button" aria-label="Fermer">×</button></p><ol>' + sections.map(function (n) {
+    feuille.className = 'feuille ' + classe;
+    feuille.innerHTML = '<div class="feuille__fond"></div><div class="feuille__corps" role="dialog" aria-label="' + Lames.echapper(titre) + '"><p class="feuille__titre">' + Lames.echapper(titre) + ' <button type="button" aria-label="Fermer">×</button></p>' + html + '</div>';
+    document.body.appendChild(feuille);
+    feuille.addEventListener('click', function (ev) { if (ev.target.closest('a, .feuille__titre button, .feuille__fond')) setTimeout(fermerFeuille, 0); });
+    return feuille;
+  }
+  Lames.ouvrirFeuille = ouvrirFeuille; Lames.fermerFeuille = fermerFeuille;
+  Lames.ici = function () { return S.repere(courant() || h1 || document.body); };   // ce qu'on est en train de lire
+  function ouvrirSommaire() {
+    var ici = courant();
+    var f = ouvrirFeuille('Dans cette page', '<ol>' + sections.map(function (n) {
       var r = S.repere(n);
       return '<li class="n' + n.tagName[1] + '"><a href="#' + Lames.echapper(n.id) + '"' + (n === ici ? ' aria-current="true"' : '') + '>' + Lames.echapper(r.t) + (S.rang(r.u) >= 0 ? ' <span class="feuille__signet">★</span>' : '') + '</a></li>';
-    }).join('') + '</ol></nav>';
-    document.body.appendChild(feuille);
-    var actuel = feuille.querySelector('[aria-current]'); if (actuel) actuel.scrollIntoView({ block: 'center' });
-    feuille.addEventListener('click', function (ev) { if (ev.target.closest('a, button, .feuille__fond')) setTimeout(fermerFeuille, 0); });
+    }).join('') + '</ol>', 'feuille--sommaire');
+    var actuel = f && f.querySelector('[aria-current]'); if (actuel) actuel.scrollIntoView({ block: 'center' });
   }
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') fermerFeuille(); });
   barre.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-outil]'); if (!b) return;
     var outil = b.getAttribute('data-outil');
     if (outil === 'chercher') Lames.ouvrirRecherche();
-    else if (outil === 'sommaire') ouvrirFeuille();
+    else if (outil === 'sommaire') ouvrirSommaire();
+    else if (outil === 'confort') Lames.ouvrirConfort();
     else if (outil === 'haut') window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     else if (outil === 'signet') { var r = S.repere(courant()); S.annoncer(S.basculer(r), r); }
   });

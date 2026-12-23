@@ -5,12 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>L'opération Kzelter · Les Lames de Tymora</title>
 <meta name="description" content="La forteresse sur la falaise, du Miracle d'Elrayck à la délivrance du jeune frère — 52 passages.">
-<link rel="stylesheet" href="../assets/css/site.css?v=4ec5fe19">
+<link rel="canonical" href="https://antotilm.github.io/campagne-isidoro/dossiers/intrigue-operation-kzelter.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Les Lames de Tymora">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L'opération Kzelter">
+<meta property="og:description" content="La forteresse sur la falaise, du Miracle d'Elrayck à la délivrance du jeune frère — 52 passages.">
+<meta property="og:url" content="https://antotilm.github.io/campagne-isidoro/dossiers/intrigue-operation-kzelter.html">
+<meta property="og:image" content="https://antotilm.github.io/campagne-isidoro/assets/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/site.css?v=651f59a6">
+<link rel="stylesheet" id="sombre" href="../assets/css/sombre.css?v=3a0ce0f3" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/icone-192.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <meta name="theme-color" content="#1F1C36">
-<script>document.documentElement.classList.add('js');</script>
+<script>(function(d){d.classList.add('js');try{var r=JSON.parse(localStorage.getItem('lames-confort')||'{}');if(r.theme)document.getElementById('sombre').media=r.theme==='sombre'?'screen':'not all';if(r.taille)d.style.fontSize=r.taille+'%'}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="page-dossier" data-racine="../">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -18,6 +31,7 @@
   <div class="bandeau__haut">
     <a class="marque" href="../index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
+      <button type="button" class="confort__ouvrir" data-confort="ouvrir" aria-label="Confort de lecture : thème, taille du texte" title="Confort de lecture">Aa</button>
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
@@ -50,9 +64,10 @@
 </article>
 </main>
 <footer class="pied">
-  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
-  <p class="pied__archive"><a class="telecharger__bouton" href="../registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="../registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-<script src="../assets/js/site.js?v=67ffabdd"></script>
+<script src="../assets/js/site.js?v=e3279411"></script>
+<script src="../assets/js/confort.js?v=9e322b65"></script>
 </body>
 </html>

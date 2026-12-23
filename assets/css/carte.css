@@ -294,3 +294,13 @@
   .carte__fiche--trajet .carte__fiche-corps { min-height: 13.5rem; }
   .carte__plein { right: 8px; bottom: 8px; }
 }
+
+/* au doigt : des cibles plus grandes */
+@media (pointer: coarse) {
+  .carte__zoom button { width: 2.5rem; height: 2.5rem; }
+  .carte__barre button, .carte__calques summary, .carte__cherche input { padding-block: .45rem; }
+  .carte__calques label { padding: .5rem 0; }
+  .carte__calques input { width: 1.15rem; height: 1.15rem; vertical-align: -.2rem; }
+  .carte__note summary { padding: .5rem 0; }
+  .lieu__voir { padding: .5rem 0; margin-block: -.4rem; }
+}

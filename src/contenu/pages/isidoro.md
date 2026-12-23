@@ -3,6 +3,7 @@ rubrique: heros
 titre: Isidoro
 sous-titre: Prêtre cloîtré de Lathandre, fils du Père Théodoro de Derlusk.
 description: La fiche d'Isidoro, prêtre cloîtré de Lathandre : caractéristiques, compétences, sorts, traits, jeu de rôle et chemin vers le Serviteur radieux.
+sommaire: oui
 ---
 
 <p class="chapeau">Un érudit de 24 ans qui n'avait jamais quitté son monastère. Il corrige ce qui est inexact, sépare ce qu'on sait de ce qu'on suppose, et rêve depuis des années d'un elfe d'or qui relève les morts.</p>

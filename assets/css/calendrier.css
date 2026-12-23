@@ -87,14 +87,6 @@
   .cal__liste li { grid-template-columns: 7rem minmax(0, 1fr); }
   .cal__agenda :is(button, a) { grid-template-columns: 5.4rem minmax(0, 1fr); }
 }
-@media (prefers-color-scheme: dark) {
-  .calendrier { --prevu: #CFA9E2; }
-  .cal__convoi button[aria-pressed="true"] { color: #1F1C36; }
-  .calendrier .jour[aria-pressed="true"], .cal__mois button[aria-pressed="true"] { background: var(--sur-nuit); border-color: var(--sur-nuit); color: #1F1C36; }
-  [aria-pressed="true"] .point--frise { background: #A63C5A; }
-  [aria-pressed="true"] .point--prevu { box-shadow: inset 0 0 0 1.6px #6f3a8a; }
-  [aria-pressed="true"] .point--cite { background: #65585F; }
-}
 /* la date d'une entrée de la frise ouvre son jour */
 .frise__an small a { color: inherit; text-decoration: underline dotted; text-decoration-color: var(--filet); text-underline-offset: 3px; }
 .frise__an small a:hover { color: var(--aurore); text-decoration-color: currentColor; }

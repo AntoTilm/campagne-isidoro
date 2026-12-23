@@ -4,6 +4,7 @@ titre: Les Lames de Tymora
 sous-titre: La compagnie fondée par Théodoric de Bridgestone pour abattre Alcatar.
 a-jour: 6
 description: Les Lames de Tymora : la compagnie de Théodoric de Bridgestone, ses membres, la Pinte sans Fond, l'épée Kismet, et les deux tables qui jouent la campagne.
+sommaire: oui
 ---
 
 <p class="chapeau">Une compagnie d'aventuriers placée sous le signe de la Dame de la Chance, fondée par un paladin pour traquer une liche. À la table de Théodoric, elle a payé le prix fort à Mintar ; à celle d'Isidoro, elle se forme à la Pinte sans Fond.</p>

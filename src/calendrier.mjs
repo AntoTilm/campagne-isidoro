@@ -30,7 +30,7 @@ NUMERO.set('eleasis', 8); NUMERO.set('elcinte', 9);
 
 const jourDe = (m, j) => `${m}-${j}`;
 const RANGS = MOIS.flatMap((x, i) => Array.from({ length: x[3] ? 31 : 30 }, (_, j) => jourDe(i + 1, j + 1)));   // les 365 jours, dans l'ordre
-const rang = (jour) => RANGS.indexOf(jour);
+export const rang = (jour) => RANGS.indexOf(jour);
 export const nomJour = (jour) => { const [m, j] = jour.split('-').map(Number); return j === 31 ? MOIS[m - 1][3] : `${j}${j === 1 ? 'er' : ''} ${MOIS[m - 1][0]}`; };
 export const adresseJour = (jour) => `chronologie.html#jour=${slug(nomJour(jour))}`;
 

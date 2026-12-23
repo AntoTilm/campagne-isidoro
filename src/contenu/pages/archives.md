@@ -3,6 +3,7 @@ rubrique: campagne
 titre: Archives
 sous-titre: Ce qui a servi et ne sert plus : anciens plans, fils résolus, recoupements accomplis.
 description: Archives de la campagne : l'opération Kzelter, les fils résolus, les recoupements accomplis et l'ancien plan d'avant l'aventure 6. Rien n'est perdu, mais rien ici n'est à jour.
+sommaire: oui
 ---
 
 Rien n'est perdu : les plans joués et les pistes réglées sont rangés ici, tels qu'ils étaient. Pour ce qui vient, voir [La suite](prochaine-seance.html). Les comptes des aventures 2 à 4 et la fiche du niveau 1 restent repliés sur [la page d'Isidoro](isidoro.html#equipement).

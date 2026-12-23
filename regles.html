@@ -5,12 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Règles · Les Lames de Tymora</title>
 <meta name="description" content="Règles D&amp;D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table et bibliothèque d'Antoine.">
-<link rel="stylesheet" href="assets/css/site.css?v=4ec5fe19">
+<link rel="canonical" href="https://antotilm.github.io/campagne-isidoro/regles.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Les Lames de Tymora">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Règles">
+<meta property="og:description" content="Règles D&amp;D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table et bibliothèque d'Antoine.">
+<meta property="og:url" content="https://antotilm.github.io/campagne-isidoro/regles.html">
+<meta property="og:image" content="https://antotilm.github.io/campagne-isidoro/assets/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/site.css?v=651f59a6">
+<link rel="stylesheet" id="sombre" href="assets/css/sombre.css?v=3a0ce0f3" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/icone-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1F1C36">
-<script>document.documentElement.classList.add('js');</script>
+<script>(function(d){d.classList.add('js');try{var r=JSON.parse(localStorage.getItem('lames-confort')||'{}');if(r.theme)document.getElementById('sombre').media=r.theme==='sombre'?'screen':'not all';if(r.taille)d.style.fontSize=r.taille+'%'}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="page-regles" data-racine="">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -18,6 +31,7 @@
   <div class="bandeau__haut">
     <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
+      <button type="button" class="confort__ouvrir" data-confort="ouvrir" aria-label="Confort de lecture : thème, taille du texte" title="Confort de lecture">Aa</button>
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
@@ -31,7 +45,7 @@
 </header>
 <main id="contenu">
 <nav class="onglets" aria-label="Les héros"><ul><li><a href="isidoro.html">Isidoro</a></li><li><a href="progression.html">Progression</a></li><li><a href="regles.html" aria-current="page">Règles</a></li><li><a href="lames-de-tymora.html">Les Lames de Tymora</a></li></ul></nav>
-<div class="page"><div class="entete"><h1>Règles</h1><p class="entete__sous">Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d’Antoine.</p></div><p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle.</p>
+<div class="page page--sommaire"><div class="entete"><h1>Règles</h1><p class="entete__sous">Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d’Antoine.</p></div><nav class="sommaire sommaire--cote" aria-label="Sommaire"><div><p>Sommaire</p><ol><li class="n2"><a href="#le-moteur-du-build">Le moteur du build</a></li><li class="n2"><a href="#le-serviteur-radieux">Le Serviteur radieux</a></li><li class="n2"><a href="#regles-verifiees-et-lecons">Règles vérifiées et leçons</a></li><li class="n2"><a href="#points-de-regles-notes-a-la-table">Points de règles notés à la table</a></li><li class="n2"><a href="#la-bibliotheque-d-antoine">La bibliothèque d’Antoine</a></li><li class="n2"><a href="#ou-lire-les-sorts-et-les-domaines">Où lire les sorts et les domaines</a></li></ol></div></nav><p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle.</p>
 <h2 id="le-moteur-du-build">Le moteur du build</h2>
 <ul><li><strong><a class="lien-fiche" href="dossiers/regle-sort-persistant.html">Sort persistant</a></strong> (<em>Codex Profane</em> p. 83) : +6 niveaux, portée personnelle ou fixe.</li><li><strong>Métamagie divine</strong> (<em>Codex Divin</em> p. 82) : applique Sort persistant en dépensant 7 <a class="lien-fiche" href="dossiers/regle-renvoi.html">tentatives de renvoi</a> par sort. L’économie des tentatives est le paramètre central de la montée en niveaux.</li><li><strong><a class="lien-fiche lien-objet" href="catalogue.html#fiche=puissance-divine~MdJ">Puissance divine</a></strong> (Prê 4, Guerre 4) : portée personnelle confirmée ; bonus de base à l’attaque égal au niveau de personnage, +6 en Force, +1 pv temporaire par niveau. Persistable.</li><li><strong><a class="lien-fiche lien-objet" href="catalogue.html#fiche=force-du-colosse~MdJ">Force du colosse</a></strong> (Prê 5, Force 5) : portée personnelle confirmée ; taille G, +8 For, +4 Con, +4 armure naturelle, RD 5/Mal puis 10 et 15/Mal. Persistable.</li><li><strong><a class="lien-fiche" href="dossiers/regle-pretre-cloitre.html">Prêtre cloîtré</a></strong> : <a class="lien-fiche" href="dossiers/regle-domaines.html">trois domaines</a> au total ; celui de la Connaissance est accordé d’office (+1 niveau de lanceur aux <a class="lien-fiche" href="dossiers/regle-divination.html">divinations</a>, toutes les Connaissances en compétences de classe).</li><li><strong>Domaines retenus</strong> : Soleil (renvoi suprême, obligatoire pour le <a class="lien-fiche" href="dossiers/regle-serviteur-radieux.html">Serviteur radieux</a>), Force (Force du colosse en sort de domaine 5), Connaissance (Localisation suprême en sort de domaine 8).</li></ul>
 <h2 id="le-serviteur-radieux">Le Serviteur radieux</h2>
@@ -50,9 +64,10 @@
 <p><em>Manuel des Joueurs</em> : la liste des sorts de prêtre commence p. 190, suivie des domaines, dont le Soleil. Pour les <a class="lien-fiche" href="dossiers/creature-tyrannoeil.html">tyrannœils</a>, le gauth et le <a class="lien-fiche" href="personnages.html#p-le-tyramort">tyramort</a> rencontrés à <a class="lien-fiche" href="carte.html#l-mintar">Mintar</a>, voir le <em>Manuel des Monstres</em> et ses suppléments.</p><aside class="recouper sans-surlignage" aria-label="Pour recouper"><p class="recouper__titre">Pour recouper <span>les dossiers de ce dont parle cette page</span></p><p class="etiquettes"><a class="etiq etiq--creature" href="dossiers/creature-mort-vivant.html">Morts-vivants</a><a class="etiq etiq--regle" href="dossiers/regle-domaines.html">Les domaines</a><a class="etiq etiq--regle" href="dossiers/regle-renvoi.html">Le renvoi des morts-vivants</a><a class="etiq etiq--regle" href="dossiers/regle-serviteur-radieux.html">Le Serviteur radieux</a><a class="etiq etiq--regle" href="dossiers/regle-divination.html">Voir et se cacher</a><a class="etiq etiq--regle" href="dossiers/regle-pretre-cloitre.html">Le prêtre cloîtré</a><a class="etiq etiq--divinite" href="dossiers/divinite-lathandre.html">Lathandre</a><a class="etiq etiq--regle" href="dossiers/regle-competences.html">Les jets de Connaissances</a><a class="etiq etiq--regle" href="dossiers/regle-sort-persistant.html">Sort persistant et Métamagie divine</a><a class="etiq etiq--personnage" href="dossiers/personnage-alcatar.html">Alcatar</a><a class="etiq etiq--personnage" href="dossiers/personnage-lucas.html">Lucas « El Tiempo »</a><a class="etiq etiq--personnage" href="dossiers/personnage-tyramort.html">Le tyramort</a><a class="etiq etiq--lieu" href="dossiers/lieu-marches-argent.html">Marches d’argent</a><a class="etiq etiq--intrigue" href="dossiers/intrigue-phylacteres.html">Les phylactères d’Alcatar</a></p><details class="extraits__suite"><summary>Voir les 9 autres</summary><p class="recouper__famille">Lieux</p><p class="etiquettes"><a class="etiq etiq--lieu" href="dossiers/lieu-mintar.html">Mintar</a></p><p class="recouper__famille">Dieux et cultes</p><p class="etiquettes"><a class="etiq etiq--divinite" href="dossiers/divinite-tymora.html">Tymora</a><a class="etiq etiq--divinite" href="dossiers/divinite-velsharoon.html">Velsharoon</a></p><p class="recouper__famille">Créatures</p><p class="etiquettes"><a class="etiq etiq--creature" href="dossiers/creature-liche.html">Liches</a><a class="etiq etiq--creature" href="dossiers/creature-tyrannoeil.html">Tyrannœils</a></p><p class="recouper__famille">Objets de l'histoire</p><p class="etiquettes"><a class="etiq etiq--objet" href="dossiers/objet-eau-benite.html">L’eau bénite</a><a class="etiq etiq--objet" href="dossiers/objet-encensoir.html">L’Encensoir de Lucas</a></p><p class="recouper__famille">Règles</p><p class="etiquettes"><a class="etiq etiq--regle" href="dossiers/regle-alignement.html">La foi et l’alignement</a><a class="etiq etiq--regle" href="dossiers/regle-niveau-5.html">Le passage au niveau 5</a></p></details></aside></div>
 </main>
 <footer class="pied">
-  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
-  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-<script src="assets/js/site.js?v=67ffabdd"></script>
+<script src="assets/js/site.js?v=e3279411"></script>
+<script src="assets/js/confort.js?v=9e322b65"></script>
 </body>
 </html>

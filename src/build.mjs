@@ -21,7 +21,7 @@ import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { lireThemes, listeRomans } from './romans.mjs';
 import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
-import { adresseJour, creerCalendrier, daterFrise, lireDates } from './calendrier.mjs';
+import { adresseJour, creerCalendrier, daterFrise, lireDates, nomJour, rang as rangDuJour } from './calendrier.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -32,14 +32,33 @@ function versionDe(f) {
 }
 const CONTENU = join(RACINE, 'src', 'contenu');
 
-// Quatre rubriques dans la barre de navigation, au nom court pour tenir sur une ligne de téléphone ; chacune peut avoir des onglets.
+// Quatre rubriques dans la barre de navigation, au nom court pour tenir sur une ligne de téléphone ; chacune a ses onglets,
+// que l'accueil reprend avec une phrase (troisième colonne, <!-- annuaire -->).
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', court: 'Campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['catalogue.html', 'Objets et sorts'], ['archives.html', 'Archives']] },
-  monde: { lien: 'personnages.html', titre: 'Le monde', court: 'Monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
-  dossiers: { lien: 'dossiers.html', titre: 'Dossiers', court: 'Dossiers', onglets: [['dossiers.html', 'Tous les dossiers'], ['recoupements.html', 'Recoupements'], ['signets.html', 'Mes signets']] },
-  heros: { lien: 'isidoro.html', titre: 'Les héros', court: 'Héros', onglets: [['isidoro.html', 'Isidoro'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', court: 'Campagne', onglets: [
+    ['seances.html', 'Les séances', 'l’essentiel en deux minutes, ou le déroulé complet'],
+    ['journal.html', 'Le journal', 'le récit d’Isidoro ; pour rattraper l’histoire, <a href="journal/premier-livre.html">le Premier Livre</a>'],
+    ['prochaine-seance.html', 'La suite', 'la prochaine séance, le plan, les fils ouverts'],
+    ['catalogue.html', 'Objets et sorts', 'quoi emporter, mission par mission'],
+    ['archives.html', 'Archives', 'ce qui est joué ou résolu']] },
+  monde: { lien: 'personnages.html', titre: 'Le monde', court: 'Monde', onglets: [
+    ['personnages.html', 'Personnages', 'qui est qui, et où il en est'],
+    ['carte.html', 'Carte et lieux', 'avec les trajets, étape par étape'],
+    ['chronologie.html', 'Chronologie', 'le calendrier de 1373 et la frise des siècles'],
+    ['documents.html', 'Documents', 'journaux, chroniques et plans, en entier'],
+    ['bibliotheque.html', 'Romans', '117 livres, et où chercher un nom']] },
+  dossiers: { lien: 'dossiers.html', titre: 'Dossiers', court: 'Dossiers', onglets: [
+    ['dossiers.html', 'Tous les dossiers', 'tout ce que le site dit d’un nom, ou de plusieurs à la fois'],
+    ['recoupements.html', 'Recoupements', 'ce qu’on peut en déduire'],
+    ['signets.html', 'Mes signets', 'les passages gardés avec ☆, et vos notes']] },
+  heros: { lien: 'isidoro.html', titre: 'Les héros', court: 'Héros', onglets: [
+    ['isidoro.html', 'Isidoro', 'sa fiche, sa foi, sa famille, ses rêves'],
+    ['progression.html', 'Progression', 'niveau par niveau, jusqu’au Serviteur radieux'],
+    ['regles.html', 'Règles', 'ce qui a été vérifié dans les livres'],
+    ['lames-de-tymora.html', 'Les Lames de Tymora', 'Théodoric, sa compagnie et l’épée Kismet']] },
 };
+const annuaire = () => Object.values(RUBRIQUES).map((rub) => `<section class="annuaire__groupe"><h2 id="${slug(rub.titre)}">${typo(echapper(rub.titre))}</h2><ul>${rub.onglets.map(([href, nom, phrase]) => `<li><a href="${href}">${typo(echapper(nom))}</a> <span>${typo(phrase)}</span></li>`).join('')}</ul></section>`).join('\n');
 
 const COLLECTIONS = {
   seances: { titre: 'Séances', index: 'seances.html', rubrique: 'campagne' },
@@ -297,9 +316,17 @@ function preparerTableaux(html) {
   });
 }
 
+// Réglages de lecture (assets/js/confort.js), appliqués avant que la page ne s'affiche
+const REGLAGES = `(function(d){d.classList.add('js');try{var r=JSON.parse(localStorage.getItem('lames-confort')||'{}');if(r.theme)document.getElementById('sombre').media=r.theme==='sombre'?'screen':'not all';if(r.taille)d.style.fontSize=r.taille+'%'}catch(e){}})(document.documentElement)`;
+
+// Adresse publique du site : l'aperçu d'un lien partagé (messagerie, réseaux) et la page introuvable en ont besoin.
+const SITE = 'https://antotilm.github.io/campagne-isidoro/';
+
 function gabarit({ chemin, titre, description, corps, classe = '', rubrique = '', actif = '', scripts = [], styles = [] }) {
   const prof = chemin.split('/').length - 1;
-  const r = prof ? '../'.repeat(prof) : '';
+  // GitHub Pages montre 404.html à la place de n'importe quelle adresse absente : ses liens partent de la racine du site.
+  const r = chemin === '404.html' ? new URL(SITE).pathname : prof ? '../'.repeat(prof) : '';
+  const accueil = chemin === 'index.html', nomPage = accueil ? 'Les Lames de Tymora' : titre;
   const nav = Object.entries(RUBRIQUES).map(([cle, rub]) =>
     `<li><a href="${r}${rub.lien}"${cle === rubrique ? ' aria-current="page"' : ''}>${typo(echapper(rub.court))}</a></li>`).join('');
   return `<!doctype html>
@@ -307,14 +334,27 @@ function gabarit({ chemin, titre, description, corps, classe = '', rubrique = ''
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${echapper(titre)} · Les Lames de Tymora</title>
+<title>${accueil ? 'Les Lames de Tymora · campagne D&amp;D 3.5' : `${echapper(titre)} · Les Lames de Tymora`}</title>
 <meta name="description" content="${echapper(description || '')}">
+${chemin === '404.html' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${SITE}${accueil ? '' : chemin}">
+<meta property="og:type" content="${accueil ? 'website' : 'article'}">
+<meta property="og:site_name" content="Les Lames de Tymora">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="${echapper(nomPage)}">
+<meta property="og:description" content="${echapper(description || '')}">
+<meta property="og:url" content="${SITE}${accueil ? '' : chemin}">
+<meta property="og:image" content="${SITE}assets/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
+<meta name="twitter:card" content="summary_large_image">`}
 ${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/css/${f}?v=${versionDe('assets/css/' + f)}">`).join('\n')}
+<link rel="stylesheet" id="sombre" href="${r}assets/css/sombre.css?v=${versionDe('assets/css/sombre.css')}" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${r}assets/img/icone-192.png">
 <link rel="manifest" href="${r}manifest.webmanifest">
 <meta name="theme-color" content="#1F1C36">
-<script>document.documentElement.classList.add('js');</script>
+<script>${REGLAGES}</script>
 </head>
 <body class="${classe}" data-racine="${r}">
 <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -322,6 +362,7 @@ ${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/cs
   <div class="bandeau__haut">
     <a class="marque" href="${r}index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
     <div class="bandeau__outils">
+      <button type="button" class="confort__ouvrir" data-confort="ouvrir" aria-label="Confort de lecture : thème, taille du texte" title="Confort de lecture">Aa</button>
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
@@ -338,10 +379,10 @@ ${onglets(rubrique, actif, r)}
 ${preparerTableaux(corps)}
 </main>
 <footer class="pied">
-  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
-  <p class="pied__archive"><a class="telecharger__bouton" href="${r}registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="${r}registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-${['site.js', ...scripts].map((f) => `<script src="${r}assets/js/${f}?v=${versionDe('assets/js/' + f)}"></script>`).join('\n')}
+${['site.js', 'confort.js', ...scripts].map((f) => `<script src="${r}assets/js/${f}?v=${versionDe('assets/js/' + f)}"></script>`).join('\n')}
 </body>
 </html>
 `;
@@ -356,6 +397,13 @@ function sommaire(titres) {
   if (titres.length < 3) return '';
   const lis = titres.map((t) => `<li class="n${t.niveau}"${attrSavoir(t.savoir)}><a href="#${t.id}">${t.texte}</a></li>`).join('');
   return `<nav class="sommaire" aria-label="Sommaire"><details open><summary>Sommaire</summary><ol>${lis}</ol></details></nav>`;
+}
+
+// Pages longues (« sommaire: oui ») : sur ordinateur, leurs titres restent à droite pendant la lecture. Sur téléphone, la barre du bas s'en charge.
+function sommaireDeCote(html) {
+  const titres = [...html.matchAll(/<h([23]) id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => ({ niveau: +m[1], id: m[2], texte: typo(echapper(texteBrut(m[3].replace(/<span class="(?:statut|surtitre)[^>]*>[\s\S]*?<\/span>/g, '')))) }));
+  const gardes = titres.length > 34 ? titres.filter((t) => t.niveau === 2) : titres;
+  return `<nav class="sommaire sommaire--cote" aria-label="Sommaire"><div><p>Sommaire</p><ol>${gardes.map((t) => `<li class="n${t.niveau}"><a href="#${t.id}">${t.texte}</a></li>`).join('')}</ol></div></nav>`;
 }
 
 function ficheProvenance(meta, r) {
@@ -472,7 +520,18 @@ function maintenant(type, r = '') {
   }
   if (type === 'accueil') {
     return `<p class="maintenant"><span class="maintenant__date">Où nous en sommes · ${lieuDate}</span>
-  ${texte} <a class="maintenant__lien" href="${r}${s.url}">L’essentiel de la dernière séance →</a></p>`;
+  ${texte}</p>`;
+  }
+  if (type === 'dernieres') {   // les trois dernières séances jouées, pour l'accueil
+    const jouees = collections.seances.filter((x) => +x.meta.ordre > 0).slice(-3).reverse();
+    return `<ul class="dernieres">${jouees.map((x) => {
+      const journal = partenaire('journal', x.meta.ordre), [, jour = ''] = String(x.meta['sous-titre'] || '').match(/^Séance du (\d+(?:er)? \S+ \d{4})/) || [];
+      return `<li><a href="${r}${x.url}">${typo(echapper(x.meta.titre))}</a><span>${[typo(jour), `l’essentiel en ${duree(extraireEssentiel(x.corps).essentiel)}`, journal && `<a href="${r}${journal.url}">le journal</a>`].filter(Boolean).join(' · ')}</span></li>`;
+    }).join('')}</ul>`;
+  }
+  if (type === 'echeances') {   // les trois prochaines dates prévues : étapes à venir des trajets, calendrier.txt
+    const a = CALENDRIER.donnees, suite = a.prevus.filter(([jour]) => !a.aujourdhui || rangDuJour(jour) >= rangDuJour(a.aujourdhui)).slice(0, 3);
+    return suite.length ? `<ul class="echeances">${suite.map(([jour, , lieu, texte]) => `<li><a href="${r}${adresseJour(jour)}">${typo(nomJour(jour))}</a> <small class="dans" data-jour="${jour}" data-depuis="${a.aujourdhui}">${CALENDRIER.ecart(jour)}</small><span><b>${typo(echapper(lieu))}</b> : ${premierePhrase(enLigne(texte))[0].replace(/^./, (c) => c.toLowerCase())}</span></li>`).join('')}</ul>` : '';
   }
   return `<p class="maintenant"><span class="maintenant__date">${lieuDate}</span>
 ${texte} <a class="maintenant__lien" href="${r}${s.url}">${nomSeance} →</a></p>`;
@@ -724,7 +783,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   }
   const source = f.endsWith('.md') ? markdown(corps, []) : typoHtml(corps);
   let html = source.replace(/<!--\s*liste:(\w+)\s*-->/g, (_, n) => liste(n))
-    .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type));
+    .replace(/(?:<p>)?<!--\s*maintenant:([\w-]+)\s*-->(?:<\/p>)?/g, (_, type) => maintenant(type)).replace('<!-- annuaire -->', annuaire);
   if (sortie === 'personnages.html') html = fichesPersonnages(html);
   if (sortie === 'chronologie.html') html = daterFrise(ancrerFrise(html));
   if (sortie === 'recoupements.html') html = etiqueterRecoupements(html);
@@ -746,7 +805,9 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   const entete = meta.titre && meta.entete !== 'non'
     ? enteteDePage({ titre: meta.titre, sousTitre: meta['sous-titre'], r: '' }) : '';
   if (meta['a-jour']) html = `<p class="a-jour">À jour de l’aventure ${echapper(meta['a-jour'])}</p>` + html;
-  const corpsPage = meta.cadre === 'non' ? html : `<div class="page">${entete}${html}</div>`;
+  if (sortie === '404.html') html = html.replace(/href="(?!#|\/|https?:)/g, `href="${new URL(SITE).pathname}`);
+  const cote = meta.sommaire === 'oui' ? sommaireDeCote(html) : '';
+  const corpsPage = meta.cadre === 'non' ? html : `<div class="page${cote ? ' page--sommaire' : ''}">${entete}${cote}${html}</div>`;
   ecrire(sortie, gabarit({ chemin: sortie, titre: meta.titre || "Accueil", description: meta.description, corps: corpsPage, classe: `page-${basename(sortie, '.html')}`, rubrique: meta.rubrique || '', actif: meta.onglet || sortie, scripts: listeDe(meta.scripts), styles: listeDe(meta.styles) }));
   releverAncres(sortie, html);
 }
@@ -849,7 +910,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
 {
   const dossier = (d, motif) => readdirSync(join(RACINE, d)).filter((f) => motif.test(f)).map((f) => (d ? d + '/' : '') + f);
   const gardes = [
-    ...dossier('', /\.html$/).filter((f) => !f.startsWith('bibliotheque')), 'manifest.webmanifest',
+    ...dossier('', /\.html$/).filter((f) => !f.startsWith('bibliotheque-') && f !== '404.html'), 'manifest.webmanifest',
     ...['seances', 'journal', 'documents'].flatMap((d) => dossier(d, /\.html$/)),
     ...dossier('assets/css', /\.css$/), ...dossier('assets/js', /\.js$/).filter((f) => !/passages-romans/.test(f)), ...dossier('assets/fonts', /\.woff2$/),
     'assets/img/soleil.svg', 'assets/img/icone-192.png', 'assets/carte/faerun-apercu.webp', 'assets/carte/traces.svg',

@@ -3,6 +3,7 @@ rubrique: heros
 titre: Règles
 sous-titre: Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d'Antoine.
 description: Règles D&D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table et bibliothèque d'Antoine.
+sommaire: oui
 ---
 
 <p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle.</p>

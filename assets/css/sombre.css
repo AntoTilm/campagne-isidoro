@@ -1,0 +1,55 @@
+/* Thème sombre. La page le charge d'elle-même quand l'appareil est réglé sur sombre ; le réglage « Apparence »
+   (assets/js/confort.js) change l'attribut media de cette feuille pour forcer le clair ou le sombre.
+   Toutes les règles propres au sombre sont ici, y compris celles de la carte et du calendrier. Jamais à l'impression. */
+
+/* couleurs du site */
+:root {
+  --papier: #17151F;
+  --papier-2: #201D2B;
+  --papier-3: #2A2638;
+  --encre: #ECE4DD;
+  --encre-douce: #ADA2A8;
+  --filet: #352F42;
+  --aurore: #E7839C;
+  --aurore-vive: #E7839C;
+  --or: #D9AA52;
+  --nuit: #0F0E1A;
+  --nuit-2: #1C1930;
+  --vision-fond: #262242;
+  color-scheme: dark;
+}
+
+/* journal d’Isidoro */
+.page-journal {
+  --velin: #2A231B; --velin-ombre: rgba(0, 0, 0, .35); --encre-ms: #EADCC3; --encre-ms-douce: #BCA88E;
+  --vermillon: #E0715F; --azur: #8EA6E0; --dorure: #D9AA52; --dorure-claire: #5C4720; --reglure: rgba(224, 113, 95, .35);
+}
+
+/* carte schématique */
+.carte-schema .eau { fill: #22324A; }
+.carte-schema .fleuve { stroke: #36506C; }
+.carte-schema .bois { fill: #26332A; }
+
+/* statuts */
+.statut--verifie { color: #9CCB9F; }
+.statut--verifier { color: #E6B566; }
+
+/* étiquettes */
+.etiq--lieu { --teinte: #86B79C; }
+.etiq--faction { --teinte: #9D9BE0; }
+.etiq--creature { --teinte: #B8947C; }
+.etiq--objet { --teinte: #7FB6CA; }
+
+/* trajets de la carte */
+.trajet--rouge, [data-couleur="rouge"] { --trajet-texte: #f08a93; }
+.trajet--bleu, [data-couleur="bleu"] { --trajet-texte: #9db8ee; }
+.trajet--violet, [data-couleur="violet"] { --trajet-texte: #cfa9e2; }
+.trajet--vert, [data-couleur="vert"] { --trajet-texte: #86cba8; }
+
+/* calendrier */
+.calendrier { --prevu: #CFA9E2; }
+.cal__convoi button[aria-pressed="true"] { color: #1F1C36; }
+.calendrier .jour[aria-pressed="true"], .cal__mois button[aria-pressed="true"] { background: var(--sur-nuit); border-color: var(--sur-nuit); color: #1F1C36; }
+[aria-pressed="true"] .point--frise { background: #A63C5A; }
+[aria-pressed="true"] .point--prevu { box-shadow: inset 0 0 0 1.6px #6f3a8a; }
+[aria-pressed="true"] .point--cite { background: #65585F; }
