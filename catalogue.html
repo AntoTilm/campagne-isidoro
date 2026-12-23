@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objets et sorts · Les Lames de Tymora</title>
+<meta name="description" content="Catalogue des objets, armes, armures, potions, parchemins et baguettes de D&amp;D 3.5 en VF, avec les sorts de niveau 0 à 4, classés par usage : infiltration, assaut, négociation, morts-vivants, dragons, mages.">
+<link rel="stylesheet" href="assets/css/site.css?v=75089155">
+<link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-catalogue" data-racine="">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="bandeau">
+  <div class="bandeau__haut">
+    <a class="marque" href="index.html"><span class="marque__soleil" aria-hidden="true"></span>Les Lames de Tymora</a>
+    <div class="bandeau__outils">
+      <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div class="recherche" id="recherche-zone" role="search">
+        <label class="sr" for="recherche">Rechercher dans le registre</label>
+        <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
+        <div id="recherche-resultats" class="recherche__resultats" hidden></div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav" aria-label="Rubriques du registre"><ul><li><a href="seances.html" aria-current="page">La campagne</a></li><li><a href="personnages.html">Le monde</a></li><li><a href="isidoro.html">Les héros</a></li></ul></nav>
+</header>
+<main id="contenu">
+<nav class="onglets" aria-label="La campagne"><ul><li><a href="seances.html">Les séances</a></li><li><a href="journal.html">Le journal</a></li><li><a href="prochaine-seance.html">La suite</a></li><li><a href="catalogue.html" aria-current="page">Objets et sorts</a></li><li><a href="archives.html">Archives</a></li></ul></nav>
+<div class="page"><div class="entete"><h1>Objets et sorts</h1><p class="entete__sous">Tout ce qu’on peut acheter ou lancer, classé selon ce qu’on veut faire.</p></div><p class="chapeau">Choisissez ce que vous allez faire : le catalogue propose les objets et les sorts qui servent, besoin par besoin. Ou cherchez un mot.</p>
+<div class="catalogue" id="catalogue"><p>Le catalogue se charge…</p><noscript><p>Cette page a besoin de JavaScript pour afficher et filtrer le catalogue.</p></noscript></div>
+<h2 id="lire-le-catalogue">Parchemin, baguette ou potion ?</h2>
+<dl class="catalogue__regles">
+<dt>Potion ou huile</dt><dd>Tout le monde peut la boire, sans test. Une dose. Sorts de niveau 3 au plus, qui visent une créature ou un objet.</dd>
+<dt>Parchemin</dt><dd>Un seul lancement. Isidoro lit ceux de prêtre si le sort est sur sa liste ; au-dessus de son niveau, il doit réussir un test. Lucas peut essayer tous les autres avec Utilisation d’objets magiques : DD 20 + niveau de lanceur, après avoir déchiffré le parchemin.</dd>
+<dt>Baguette</dt><dd>50 charges. Isidoro emploie sans test celles des sorts de prêtre, même de niveau trop haut pour lui. Lucas : Utilisation d’objets magiques, DD 20 à chaque fois. Sorts de niveau 4 au plus.</dd>
+</dl>
+<p>Les prix sont ceux du marché, au plus petit niveau de lanceur (<cite>Guide du Maître</cite>). La composante coûteuse est comprise quand elle est indiquée. Une « propriété +1 » s’ajoute au bonus de l’arme ou de l’armure : une arme +1 dotée d’une propriété +1 coûte autant qu’une arme +2, soit 8 000 po ; une armure, 4 000 po.</p>
+<h2 id="limites">Ce qu’il faut savoir</h2>
+<ul>
+<li>Les sorts vont du niveau 0 au niveau 4. Les niveaux suivants viendront avec ceux d’Isidoro.</li>
+<li>Les prix et les pages ont été relevés sur les scans : vérifiez au livre avant d’acheter.</li>
+<li>Le <cite>Guide du Maître</cite> donne la liste des potions courantes. Pour les autres sorts, la potion est déduite des règles : c’est au MJ de confirmer. « À vérifier » : la fiche du sort n’a pas suffi à trancher.</li>
+<li>Tout ce qui vient d’un autre livre que le <cite>Manuel des Joueurs</cite> et le <cite>Guide du Maître</cite> se demande au MJ, surtout les livres 3.0.</li>
+<li>Reliques, greffes, objets psioniques et objets légendaires sont laissés de côté.</li>
+</ul>
+<script src="assets/js/catalogue-donnees.js?v=033e325a"></script>
+<script src="assets/js/catalogue.js?v=bddb1556"></script>
+</div>
+</main>
+<footer class="pied">
+  <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre tenu pour Antoine et les deux tables ; généré par <code>src/build.mjs</code>.</p>
+  <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>textes des séances, journal et documents, PDF et images d'origine, et le site complet consultable hors ligne.</span></p>
+</footer>
+<script src="assets/js/site.js?v=359ce803"></script>
+</body>
+</html>

@@ -87,9 +87,13 @@ Camps possibles : `allie`, `ennemi`, `neutre`, `mixte` (pas de couleur), `histoi
 
 `pages/ecran-de-jeu.html` (Les héros → En jeu) est un écran de séance pour mobile : points de vie, défense, renvois avec calcul du test, sorts préparés, effets en cours compte à rebours, consommables. Ses valeurs fixes sont dans le bloc JSON `#ecran-donnees` en bas du fichier, à corriger à chaque niveau ; ce qui change en jeu est gardé dans le navigateur (`localStorage`). Le code est en fin de `assets/js/site.js`.
 
-### La liste d'achats
+### Le catalogue des objets et des sorts
 
-`pages/preparer-une-mission.md` (La campagne → Achats et sorts) contient la liste d'objets : un `<li data-prix="50" data-conseil="convoi:2 qurth:1">` par objet, avec `data-magie` si la remise de l'enclave thayenne s'applique. `data-conseil` donne la quantité cochée quand on choisit la mission. Pour ajouter une mission, compléter `MISSIONS` en fin de `assets/js/site.js`, puis les `data-conseil`. Les prix viennent des livres en VF, page indiquée sous l'objet.
+`pages/catalogue.html` (La campagne → Objets et sorts) affiche `src/contenu/catalogue/` : `objets.tsv`, `sorts.tsv` (niveaux 0 à 4, prix en parchemin, baguette et potion), `missions.json` (les besoins de chaque mission et leurs étiquettes) et `reperes.json` (titres des livres, noms des usages). `build.mjs` en tire `assets/js/catalogue-donnees.js` ; l'affichage et les filtres sont dans `assets/js/catalogue.js`.
+
+Les trois premiers fichiers viennent de l'inventaire du projet Claude (`inventaire-missions/`) : corriger là-bas, puis `python3 vers-le-site.py CHEMIN_DU_DEPOT` et `node src/build.mjs`.
+
+L'adresse garde les filtres, pour envoyer une sélection : `catalogue.html#mission=infiltration&max=500&genre=potion`. Clés : `mission`, `q` (mots), `genre` (objet, potion, parchemin, baguette, prepare), `max` (50, 300, 1000, 5000, 20000), `niveau` (1 à 4), `livre` (base, 35 ou un sigle), `usage`, `idees=1`.
 
 ### Deux tables, une campagne
 

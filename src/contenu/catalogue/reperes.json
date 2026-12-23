@@ -1,0 +1,18 @@
+{
+ "livres": {
+  "MdJ": ["Manuel des Joueurs", "base"], "GdM": ["Guide du Maître", "base"],
+  "CpA": ["Compendium Arcanique", "3.5"], "CAv": ["Codex Aventureux", "3.5"], "CD": ["Codex Divin", "3.5"], "CM": ["Codex Martial", "3.5"], "CP": ["Codex Profane", "3.5"],
+  "LM": ["Libris Mortis", "3.5"], "AE": ["Les Arcanes Exhumés", "3.5"], "Drac": ["Draconomicon", "3.5"], "MJF": ["Manuel des Joueurs de Faerûn", "3.5"], "SE": ["Le Sud Étincelant", "3.5"],
+  "RO": ["Les Royaumes Oubliés", "3.0"], "MF": ["Magie de Faerûn", "3.0"], "RF": ["Races de Faerûn", "3.0"], "Out": ["L'Outreterre", "3.0"], "SdT": ["Seigneurs des ténèbres", "3.0"],
+  "DP": ["Dogmes et Panthéon", "3.0"], "IO": ["L'Inaccessible Orient", "3.0"], "CRA": ["La Cité de la Reine Araignée", "3.0"],
+  "ChS": ["Les Chapitres sacrés", "3.0"], "ChI": ["Les Chapitres interdits", "3.0"], "GPM": ["Guide des personnages monstrueux", "3.0"], "MdP": ["Manuel des plans", "3.0"],
+  "OL": ["D'ombre et de lumière", "3.0"], "GF": ["Les Gardiens de la Foi", "3.0"], "MN": ["Les Maîtres de la Nature", "3.0"], "ES": ["Par l'encre et le sang", "3.0"], "FF": ["Fiend Folio", "3.0"], "DDD": ["Dieux et Demi-Dieux", "3.0"]
+ },
+ "usages": {
+  "discretion": "Discrétion", "silence": "Silence", "invisibilite": "Invisibilité", "deguisement": "Déguisement", "social": "Convaincre", "charme": "Charmer", "escalade": "Escalade", "mobilite": "Déplacement", "vol": "Voler dans les airs",
+  "acces": "Ouvrir, forcer, bloquer", "pieges": "Pièges", "fuite": "Fuite", "distraction": "Diversion", "illusion": "Illusion", "controle": "Contrôler, immobiliser", "peur": "Peur", "info": "Renseignement", "detection": "Détection", "vision": "Vision",
+  "lumiere": "Lumière", "communication": "Communication", "contre-divination": "Contre la divination", "cache": "Cacher", "degats": "Dégâts", "anti-mort-vivant": "Contre les morts-vivants", "anti-fielon": "Contre les démons et diables",
+  "anti-mage": "Contre les magiciens", "anti-golem": "Contre les golems", "anti-dragon": "Contre les dragons", "renvoi": "Renvoi", "armure": "Armure", "protection": "Protection", "saves": "Jets de sauvegarde", "soins": "Soins", "poison": "Poison", "force": "Force et combat",
+  "sorts": "Magie et incantation", "survie": "Survie", "eau": "Eau", "transport": "Transport", "invocation": "Invocation", "artisanat": "Artisanat", "barde": "Musique", "conso": "À usage unique", "mal": "Contraire à Lathandre", "idee": "On y pense moins"
+ }
+}

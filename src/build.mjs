@@ -24,7 +24,7 @@ const CONTENU = join(RACINE, 'src', 'contenu');
 // Trois rubriques dans la barre de navigation ; chacune peut avoir des onglets.
 // Le journal d'Isidoro est rangé avec les séances : chaque séance renvoie à son entrée de journal (même « ordre »).
 const RUBRIQUES = {
-  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['preparer-une-mission.html', 'Achats et sorts'], ['archives.html', 'Archives']] },
+  campagne: { lien: 'seances.html', titre: 'La campagne', onglets: [['seances.html', 'Les séances'], ['journal.html', 'Le journal'], ['prochaine-seance.html', 'La suite'], ['catalogue.html', 'Objets et sorts'], ['archives.html', 'Archives']] },
   monde: { lien: 'personnages.html', titre: 'Le monde', onglets: [['personnages.html', 'Personnages'], ['carte.html', 'Carte et lieux'], ['chronologie.html', 'Chronologie'], ['recoupements.html', 'Recoupements'], ['documents.html', 'Documents'], ['bibliotheque.html', 'Romans']] },
   heros: { lien: 'isidoro.html', titre: 'Les héros', onglets: [['isidoro.html', 'Isidoro'], ['ecran-de-jeu.html', 'En jeu'], ['progression.html', 'Progression'], ['regles.html', 'Règles'], ['lames-de-tymora.html', 'Les Lames de Tymora']] },
 };
@@ -814,6 +814,38 @@ if (existsSync(fichierMots)) {
       recherche.push(entree);
     }
   }
+}
+
+// ------------------------------------------------------------ catalogue des objets et des sorts
+// Relevés copiés de l'inventaire (voir README) ; les colonnes deviennent des tableaux courts, lus par assets/js/catalogue.js.
+{
+  const lire = (f) => readFileSync(join(CONTENU, 'catalogue', f), 'utf8');
+  const tableau = (f) => {
+    const [tete, ...lignes] = lire(f).trimEnd().split('\n').map((l) => l.split('\t'));
+    return lignes.map((l) => Object.fromEntries(tete.map((c, i) => [c, l[i] || ''])));
+  };
+  const { livres, usages } = JSON.parse(lire('reperes.json'));
+  const etiquettes = (x) => x.usages.split(',').filter(Boolean);
+  const nombre = (v) => (v === '' ? null : v === '?' ? v : Number(v));
+  const verifier = (x) => {
+    if (!livres[x.livre]) throw new Error(`Catalogue : livre inconnu « ${x.livre} » (${x.nom}).`);
+    for (const u of etiquettes(x)) if (!usages[u]) throw new Error(`Catalogue : usage inconnu « ${u} » (${x.nom}).`);
+    return x;
+  };
+  const objets = tableau('objets.tsv').map(verifier), sorts = tableau('sorts.tsv').map(verifier);
+  const missions = JSON.parse(lire('missions.json'));
+  for (const m of Object.values(missions)) m.besoins = m.besoins.map(([nom, u]) => [nom, u.split(' ')]);
+  const cites = new Set([...objets, ...sorts].map((x) => x.livre));
+  const donnees = {
+    livres: Object.fromEntries(Object.entries(livres).filter(([k]) => cites.has(k)).map(([k, [nom, regles]]) => [k, [typo(nom), regles]])),
+    usages, missions,
+    objets: objets.map((o) => [typo(o.nom), nombre(o.prix_po), o.prix, o.livre, o.page, etiquettes(o), typo(o.effet)]),
+    sorts: sorts.map((s) => [typo(s.nom), s.niveaux, s.livre, s.page, etiquettes(s), typo(s.effet), Number(s.nls), nombre(s.parchemin), nombre(s.parchemin_divin), nombre(s.baguette), nombre(s.potion), nombre(s.composante)]),
+  };
+  ecrire('assets/js/catalogue-donnees.js', '// Généré par src/build.mjs\nwindow.CATALOGUE = ' + JSON.stringify(donnees) + ';\n');
+  const page = join(RACINE, 'catalogue.html');
+  const scripts = ['catalogue-donnees.js', 'catalogue.js'].map((f) => `<script src="assets/js/${f}?v=${versionDe('assets/js/' + f)}"></script>`).join('\n');
+  ecrire('catalogue.html', readFileSync(page, 'utf8').replace('<!-- catalogue:scripts -->', scripts));
 }
 
 ecrire('assets/js/recherche-index.js', '// Généré par src/build.mjs\nwindow.RECHERCHE = ' + JSON.stringify(recherche) + ';\nwindow.SYNONYMES = ' + JSON.stringify(synonymes) + ';\n');
