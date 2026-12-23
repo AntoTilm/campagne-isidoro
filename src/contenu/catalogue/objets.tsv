@@ -255,39 +255,15 @@ Sceptre des enfers	9000	9000	LM	79	mal,controle
 Sceptre de maîtrise des morts-vivants	10000	10000	LM	79	mal,controle	
 Pavois à bandelettes	6330	6330	LM	77	armure,protection	abri total 1/jour
 Grimoire piégé ou mimétique	1000	1000	CP	140	cache,idee	livre qui prend l'aspect d'un autre objet (2 000 po) ou piégé (1 000 po)
-Arôme de songes	1500	1500	CP	146	controle,discretion,conso,idee	parfum invisible : tous dans 3 m s'endorment 1 min puis 1 h (Vig DD 14), le porteur est protégé
-Arôme de mort figée	4500	4500	CP	146	controle,degats,conso	parfum paralysant
-Bouteille de pensées	20000	20000	CP	146	sorts	met ses sorts en réserve
-Carpette de bienvenue	30000	30000	CP	146	pieges,protection	tapis qui garde une pièce et agrippe les intrus
-Ceinture aux poches multiples	11000	11000	CP	147	cache,transport	64 poches extradimensionnelles
-Contrat de Nepthas	1400	1400	CP	147	social,controle,conso,idee	contrat magique : qui le rompt devient aveugle, sourd et muet, sans sauvegarde
 Gilet de résistance +1	1000	1000	CP	147	saves,idee	sauvegardes à l'emplacement du torse, laisse la cape libre
-Lentilles des ténèbres	7700	7700	CP	148	saves	+4 contre mirages, lumière et aveuglement
-Pierres de message (paire)	15000	15000	CP	148	communication	un message entre deux porteurs 1/jour
-Poussière de dispersion	2100	2100	CP	148	protection,conso	nuage qui dévie les attaques à distance
-Poudre du voile noir	750	750	CP	149	fuite,distraction,conso,idee	nuage noir de 3 m : aveugle ou masque un passage
-Bâton d'ouverture	42200	42200	CP	145	acces	déblocage, passe-muraille…
-Bâton de nuit	30000	30000	CP	145	vision,discretion	
 Sceptre de métamagie mineure, coordination	2700	2700	CP	150	sorts	
-Repoussante (arme)	bonus +3		CP	143	controle	repousse la cible
-Tueuse de mages (arme)	bonus +1		CP	143	anti-mage,degats	
-Chemise de mailles en mithral embrumée	21300	21300	CP	144	fuite,discretion,armure	brume 7/jour et état gazeux 1/jour
-Gantelet de lassitude	27000	27000	CM	136	controle	ralentissement au toucher
-Fourreau consacré	4400	4400	CM	136	anti-mort-vivant,degats	bénit l'arme rangée
-Étendard de bravoure	15000	15000	CM	135	saves	alliés à 9 m : +4 contre la peur
-Anti-impact (armure)	2000	2000	CM	135	mobilite,armure,fuite	propriété : chute et constriction réduites de moitié
 Dernier recours (arme)	bonus +1		CM	134	fuite,degats	très forte en situation de lutte
 Désarmante (arme)	bonus +2		CM	134	controle	
 Flèche pénétrante	167	167	CM	135	degats,anti-dragon,conso	bloque la guérison tant qu'elle reste plantée
 Arme ou armure en croc et peau de dragon	300	300	Drac	117	degats	croc-dragon : arme de maître, +300 po
 Cape en peau de dragon	3800	3800	Drac	116	protection	résistance à une énergie
 Idole du dragon	10000	10000	Drac	119	protection,survie	statuette liée à un dragon : résistance
-Potion ou robe de forme draconique	23000	23000	Drac	118	deguisement	
 Luminaire éclatant	15000	15000	Drac	85	lumiere	lumière du jour fixe
-Aigue-marine d'extension de durée	3700	3700	MJF	123	sorts,idee	double la durée d'un sort (niveau 6 ou moins) 1/jour
-Cape de l'arsenal de Najjar	2500	2500	MJF	123	cache,idee	cape qui range des armes hors de vue
-Gant de Taarnahm le Vigilant	10000	10000	MJF	123	degats	lance son arme de corps à corps, elle revient
-Gantelets d'armement profane	9000	9000	MJF	123	cache,degats	arme rangée dans le gantelet
 Foulard de Symrustar	15000	15000	MJF	123	cache,sorts	grimoire sous forme de foulard
 Pénétrante (arme)	bonus +1		MJF	120	degats	ignore la réduction des dégâts par alignement
 Boulette de jour	750	750	Out	72	anti-mort-vivant,lumiere,conso	se brise en lumière du jour
@@ -383,7 +359,6 @@ Masque ailé	13000	13000	MF	164	vol
 Masque de pierre lunaire	12000	12000	MF	164	vision,discretion	vision dans le noir
 Masque miroir	8759	8759	MF	165	protection	
 Pierres de communication	15000	15000	MF	166	communication	un message 1/jour
-Poussière de dispersion	2100	2100	MF	166	protection,conso	
 Pendentif de la licorne	28000	28000	MF	165	soins,poison	
 Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de Malakar ou un cimetière
 Torque de la déesse +1	4500	4500	MF	168	saves,armure	torque de Séluné, contre les lycanthropes
@@ -443,9 +418,6 @@ Essence de nuit	50	50	FF	161	discretion,distraction,conso,idee	fiole à lancer :
 Feu venimeux	220	220	FF	16	mal,degats,conso	
 Gal-ralan	625	625	FF	161	saves	
 Rune d'obsidienne	3300	3300	FF	161	discretion	
-Marque de l'apostat	23400	23400	GF	26	contre-divination,deguisement,mal	fait passer pour un fidèle d'un dieu mauvais
-Fourreau consacré	6400	6400	GF	26	anti-mort-vivant	version 3.0 : prendre celle du CM
-Coupe de contemplation	44800	44800	GF	26	info	divination toujours exacte
 Chausse-trappe ou symbole sacré en bronze	15	15	GF	22	renvoi	
 Potion d'orientation infaillible	150	150	MN	29	survie,conso	ne pas se perdre pendant 1 h
 Potion de compréhension animale	150	150	MN	29	social,conso,idee	amadouer chiens de garde et montures
@@ -649,9 +621,6 @@ Don du sonneur	12700	12700	CAv	132	barde	embouchure : +5 en Représentation
 Flûte du serpent	15400	15400	CAv	133	charme	charme les serpents
 Explosive (arme)	bonus +2		CM	134	degats	dégâts en zone autour de la cible
 Sanguinaire (arme à projectiles)	bonus +1		CM	134	degats	les tirs évitent les obstacles et les alliés
-Stoppe-hache (armure)	bonus +2		CM	135	protection	RD 5/contondant ou perforant
-Stoppe-lance (armure)	bonus +2		CM	135	protection	RD 5/contondant ou tranchant : flèches et lances
-Stoppe-marteau (armure)	bonus +2		CM	135	protection	RD 5/tranchant ou perforant
 Tome de la langue bien pendue	22000	22000	CD	104	social	manuscrit de Vecna sur la persuasion ; objet inquiétant
 Livre imperméable (propriété)	1000	1000	CP	140	survie	grimoire qui ne craint pas l'eau
 Livre de lévitation (propriété)	2000	2000	CP	140	idee	le livre reste en l'air où on le lâche : lire les mains libres
@@ -659,8 +628,6 @@ Livre de mimétisme (propriété)	2000	2000	CP	140	cache,deguisement,idee	le liv
 Livre caustique (propriété)	2000	2000	CP	140	pieges	brûle qui touche le livre sans le mot de commande
 Anneau de puissance profane	20000	20000	CP	141	sorts	+1 NLS aux sorts profanes et aux tests contre la RM
 Anneau de savoir	23250	23250	CP	141	info	mythes et légendes 1 fois/semaine, voit les pièges magiques
-Bâton de vision	42800	42800	CP	145	vision,detection	voir l'invisible, voir dans le noir, vision lucide
-Protection contre la mort (armure)	bonus +1		CP	144	protection,anti-mort-vivant	1 fois/jour, ignore un effet de mort
 Réaction ectoplasmique (armure)	8000	8000	LM	76	anti-mort-vivant	le fantôme qui te touche prend 1d6
 Cornemuse des damnés	3000	3000	LM	78	mal,barde	les morts-vivants résistent mieux au renvoi : savoir que l'ennemi peut l'avoir
 Cape de résistance au renvoi	11000	11000	LM	77	mal	+4 contre le renvoi pour un mort-vivant : à voler ou détruire avant le combat
@@ -675,9 +642,6 @@ Inscriptions du secret	14000	14000	Drac	84	contre-divination,protection	aménage
 Inscriptions du vide	22500	22500	Drac	84	contre-divination,protection	repaire impossible à scruter
 Luminaire noir	6000	6000	Drac	85	protection	ténèbres permanentes sur 6 m
 Voile de dissimulation	25000	25000	Drac	86	illusion,cache	l'entrée du repaire passe pour autre chose
-Bâton de tueur de dragons	5000	5000	Drac	119	anti-dragon	écailles remollies, résistance aux souffles
-Bottes de déplacement draconique	28500	28500	Drac	119	mobilite,anti-dragon	se déplacer comme une espèce de dragon
-Robe du dracosire d'argent	27000	27000	Drac	120	social,protection	+2 en Charisme, résistance au froid 10
 Lumière céleste (arme)	bonus +2		ChS	112	degats,anti-fielon	critique sur le Mal : +3d6 et aveugle
 Paralysante (arme)	bonus +2		ChS	112	controle	Volonté DD 17 ou paralysé : prendre vivant
 Rugissante (arme)	bonus +2		ChS	112	peur,anti-fielon	fait fuir les créatures maléfiques touchées
@@ -693,7 +657,6 @@ Dissipation (arme)	bonus +1		MF	138	anti-mage	1 fois/jour, dissipe la magie de l
 Pénétrante (arme)	bonus +1		MF	139	degats	passe la RD comme une arme +5 (règle 3.0)
 Précision (arme à distance)	bonus +1		MF	139	degats	tirer dans une mêlée sans malus
 Rechargement rapide (arbalète)	bonus +2		MF	139	degats	réserve de 100 carreaux, recharge gratuite
-Saut (arme)	bonus +3		MF	139	mobilite	feuille morte et +30 en Saut
 Venimeuse (arme)	bonus +1		MF	139	poison	poison 1 fois/jour
 Lame gardienne de Sembie	8320	8320	MF	142	armure,social	rapière +1 gardienne, courante chez les nobles : une arme de bal
 Lame elfe de Cormanthor	8315	8315	MF	142	degats	épée longue +1 acérée
@@ -727,8 +690,6 @@ Bâton de vision (MF)	41800	41800	MF	148	vision,detection	voir l'invisible et la
 Livre à piège magique (propriété)	1000	1000	MF	174	pieges,idee	le document frappe quiconque l'ouvre à ta place
 Armure de protection contre la mort	bonus +2		MJF	122	anti-mort-vivant,protection	se déclenche seule, 7 min/jour
 Épée cinglante de Samos le Brigand	56310	56310	MJF	120	anti-mort-vivant,degats	épée courte +1 dont le fouet d'énergie détruit un mort-vivant au contact (Volonté DD 17)
-Dominatrice (arme)	bonus +2		MJF	120	peur	la cible touchée est secouée (Volonté DD 16)
-Couronne de renvoi	113600	113600	MJF	123	renvoi,anti-mort-vivant	renvoie comme un prêtre de niveau 10
 Flûte de Ruehar	15000	15000	MJF	123	barde,cache	une flûte qui a l'air d'un parchemin roulé
 Pisolite	25	25	Out	104	protection	cristal souterrain à structure cloisonnée
 Roche gourde	500	500	Out	105	survie,eau,idee	roche creuse qui donne de l'eau, sans magie
@@ -780,7 +741,6 @@ Armure du nécrophage	26175	26175	GPM	53	discretion,anti-mort-vivant,vision	cuir
 Œil de guenaude	22500	22500	GPM	58	info,mal	gemme par laquelle des guenaudes espionnent : à repérer
 Gants de l'homme	42000	42000	GPM	57	idee	donnent des mains à une créature qui n'en a pas
 Masque du dragon	44000	44000	GPM	58	detection,vision	voir l'invisible en permanence
-Bracelets de contrainte	10800	10800	GF	26	controle,idee	des bracelets offerts qui deviennent menottes sur ordre
 Miroir de révélation	voir livre		GF	26	anti-fielon,detection	dissipe les illusions d'un Extérieur mauvais qui s'y regarde
 Armure terrifiante	bonus +2		GF	24	peur	aura de terreur
 Élixir du sombreverbe	750	750	ChI	115	mal,conso	parler la langue maudite ; à fuir
@@ -793,19 +753,6 @@ Harpe du maestro immortel	51000	51000	CAv	133	barde	harpe de maître aux effets 
 Luth du ménestrel errant	29500	29500	CAv	133	barde	luth de maître aux effets magiques
 Recul (arme à distance)	bonus +3		CM	134	controle,degats	le tir repousse la cible
 Maîtrise (arme)	bonus +2		CP	143	degats	un lanceur profane la manie sans malus
-Dévoreuse de magie (armure)	bonus +3		CP	144	anti-mage,armure	RM 13, et les sorts arrêtés sont dévorés
-Immunité contre la transformation (armure)	bonus +5		CP	144	protection	ni métamorphose, ni pétrification
-Armure cramoisie d'Ilpharzz	28300	28300	CP	144	armure,degats	cuir +4 aux motifs de flammes
-Bâton d'action éthérée	57300	57300	CP	145	acces,fuite	clignotement et forme éthérée : traverser les murs
-Bâton des crânes	39200	39200	CP	145	mal,degats	bâton de nécromancien
-Bâton de piège	36750	36750	CP	145	controle	capturer et enfermer une cible
-Bâton de transport	67500	67500	CP	145	fuite,transport	clignotement, porte dimensionnelle, téléportation
-Bâton des yeux	34700	34700	CP	146	vision,detection	voir l'invisible, guérir la cécité
-Heaume du phénix	53000	53000	CP	147	protection	heaume de feu, renaissance
-Robe toute-puissante de Dyrr	123000	123000	CP	149	armure	bonus d'armure de +9
-Sceptre de fureur	26800	26800	CP	149	armure,degats	bonus de parade et magie de colère
-Sceptre d'interférence	72000	72000	CP	149	anti-mage	3 fois/jour, un rayon éteint les objets magiques d'un ennemi
-Sceptre du sorcier	28000	28000	CP	150	degats,mal	masse +2 d'occultiste
 Sceptre de rupture de Toile	60000	60000	CRA	130	anti-mage	perturbe la magie elle-même
 Affaiblissante (arme)	bonus +1		ChS	112	degats	critique : 1d6+2 en Force perdue
 Arc des solars	100100	100100	ChS	112	degats	chaque tir devient une flèche mortelle
@@ -823,10 +770,7 @@ Lustre noir	15000	15000	Drac	85	protection	ténèbres profondes permanentes sur 
 Orbe des bonnes brises	33000	33000	Drac	85	survie	climat doux sur 3 km
 Plate-forme de guérison	76500	76500	Drac	85	soins,anti-mort-vivant	guérison suprême à qui monte dessus ; blesse un mort-vivant
 Sceaux d'annulation	33000	33000	Drac	85	anti-mage,protection	aucun sort de niveau 4 ou moins dans la salle
-Amulette de l'œil du dragon	85000	85000	Drac	119	peur,vision	le regard d'un dragon
-Antipathie (armure)	bonus +4		GF	22	peur	repousse un type de créature
 Aquatique (armure)	bonus +2		GF	23	eau	se déplacer librement sous l'eau
-Bras de Nyr	1280	1280	GF	26	soins	bras de mithral pour un personnage bon qui a perdu le sien
 Bâton flagellant	10408	10408	GPM	48	degats	bâton à pinces de kuo-toa
 Brise-elfe	26305	26305	GPM	48	degats	morgenstern anti-elfe
 Épée de l'intrigant	32350	32350	GPM	48	social,degats	épée à deux mains +2 qui rend plus malin et charmeur
@@ -876,10 +820,6 @@ Livre à odeur répulsive (propriété)	1000	1000	MF	174	protection	éloigne ins
 Écu du Cormyr	9170	9170	MF	145	armure	écu +1 antiprojectiles
 Anneau de lames d'Akkabar	25920	25920	MJF	119	degats	1 fois/jour, un cercle de lames
 Anneau de Velsharoon	33500	33500	MJF	119	mal	deux anneaux de nécromancien : Velsharoon, un nom à reconnaître
-Cœur de Tasmia	127000	127000	MJF	123	eau,mobilite	bustier : respirer sous l'eau, liberté de mouvement
-Armure cœur-dragon	25400	25400	MJF	122	armure,anti-dragon	écailles +1 de dragon rouge, résiste au feu
-Instrument des vents	22000	22000	MJF	124	barde,mobilite	un luth qui appelle le vent 1 fois/jour
-Pierre surnaturelle	250000	250000	MJF	124	contre-divination	empêche téléportation et scrutation autour d'elle
 Sceptre de divergence	117000	117000	MJF	125	protection	protège d'une énergie
 Forme animale (armure)	bonus +3		MN	28	armure	l'armure compte encore sous forme animale
 Cynégétique (arme)	bonus +1		MN	28	degats	double le bonus d'ennemi juré d'un rôdeur
@@ -894,8 +834,6 @@ Poison assommant des nains sauvages	150	150	RF	160	poison,controle	fléchettes d
 Cimeterre du sirocco	9530	9530	RF	172	degats	cimeterre +1 acéré du désert
 Gantelets de combat ardents	8310	8310	RF	172	degats	poings de feu +1
 Épuisement (arme)	bonus +1		SE	52	controle	fatigue la cible (Vigueur DD 14)
-Confort (armure, SE)	49000	49000	SE	54	survie	ni chaud ni froid
-Image miroir (armure)	10000	10000	SE	55	protection	des doubles 1 fois/jour
 Clignotement (armure)	voir livre		SE	54	fuite,protection	cligner entre deux plans sur ordre
 Pointes empoisonnées (armure)	bonus +1		ChI	112	poison,mal	pointes rétractables et empoisonnées
 Collier de venin	50000	50000	ChI	115	poison,mal	rend toutes les attaques naturelles empoisonnées
@@ -953,23 +891,11 @@ Arc ou épée expiés (voir procédure)	bonus +2		ChS	119	degats	un objet maléf
 Gorgerin de souffle balayant	10000	10000	Drac	83	degats	donne le don Souffle balayant (créature à souffle)
 Armure draconique	3000	3000	Drac	116	armure	armure ou bouclier taillé dans la peau d'un dragon
 Croc-dragon	300	300	Drac	117	degats	arme de maître taillée dans une dent ou une griffe de dragon
-Bâton de puissance draconique	42000	42000	Drac	118	degats,protection	peau de dragon, puissance draconique et souffle de dragon
-Armure de souplesse du serpent	16160	16160	Drac	118	armure,mobilite	cuir +2 donnant le don Souplesse du serpent
-Pavois d'antimagie	27580	27580	Drac	118	anti-mage,protection	zone d'antimagie une fois par jour
-Sceptre de maîtrise des dragons	75000	75000	Drac	119	controle,charme,anti-dragon	commande les dragons d'un alignement
 Orbe de l'ouragan (Œil de l'ouragan)	75000	75000	Drac	85	distraction,controle	vents d'ouragan autour d'un repaire
 Traité de création des golems dracosifers	50000	50000	Drac	121	artisanat	livre pour fabriquer un golem de dragon
 Sentinelle draconique (objet fixe)	3000	3000	Drac	84	detection,illusion	protège un repaire ; l'une masque les auras magiques
 Recul (arme)	bonus +3		CM	134	degats,controle	les coups repoussent la cible
-Armure de la chasse	21500	21500	CM	135	armure,survie	mailles +2 en mithral qui empêchent fatigue et épuisement
 Livre protégé (résistance aux énergies)	3000	3000	CP	141	protection	grimoire ou livre qui résiste aux énergies
-Bâton de maîtrise	223000	223000	CP	145	sorts,controle	bâton +4 axiomatique avec domination
-Bâton de noirceur fiélonne	98200	98200	CP	145	invocation,degats,mal	bâton d'os des serviteurs de démons
-Carpette de garde	30000	30000	CP	146	detection,pieges,protection	tapis qui surveille une zone et attaque les intrus
-Ceinturon de résistance à la magie	90000	90000	CP	147	saves,anti-mage	résistance à la magie 21
-Chasuble de férocité	8000	8000	CP	147	degats,sorts	+1d6 à 2d6 à la décharge fantastique et aux sorts du Chaos
-Livre de sang	21300	21300	CP	148	sorts	grimoire qui absorbe un point de vie pour ses pouvoirs
-Poudre de dispersion	2100	2100	CP	148	protection,conso	disperse (détail au livre)
 Croc scarabée (médaillon)	3500	3500	CRA	129	degats	médaillon de la toile d'araignée, pouvoirs réservés aux crocs de Lolth
 Insigne de maison drow	360	360	CRA	130	social,deguisement	insigne porté par les drows d'une même maison
 Pivafwi	6100	6100	CRA	130	discretion,protection	cape drow, comme la cape elfique, parfois résistante au feu
@@ -1040,20 +966,17 @@ Tentacule d'empoigne (greffe)	20000	20000	Out	77	controle,mal	greffe illithid
 Tentacule extracteur (greffe)	45000	45000	Out	78	degats,mal	greffe illithid
 Roches gourdes	500	500	Out	105	survie,eau	pierres qui donnent jusqu'à 4 L d'eau par jour
 Arme fumante	bonus +1		SdT	180	distraction,fuite	enveloppe le porteur d'un nuage nocif sur commande
-Feuille de fleur rouge (drogue)	300	300	SdT	183	force,mal,conso	+4 à l'attaque contre une cible observée
-Racine de sezarad (drogue)	75	75	SdT	184	soins,mal,conso	1d8 points de vie temporaires
 Ancrage (armure)	bonus +1		SE	54	armure,controle	très difficile à bousculer ou renverser
-Armure à clignotement	bonus +4		SE	54	fuite,armure	passage éthéré une fois par jour
-Flou (armure)	36000	36000	SE	55	discretion,protection	silhouette floue : 10 % de rater
-Armure masquante (anti-divination)	bonus +1		SE	55	contre-divination,armure	protège contre les sorts de divination
-Armure de santé	11110	11110	SE	55	saves,soins	immunisé aux maladies
+Flou (armure)	36000	36000	SE	55	discretion,protection	silhouette floue : 20 % de rater
+Armure masquante (anti-divination)	45000	45000	SE	55	contre-divination,armure	protège contre les sorts de divination
+Armure de santé	11250	11250	SE	55	saves,soins	immunisé aux maladies
 Amulette d'immunité à la pétrification	66000	66000	SE	55	saves	immunité à la pétrification
-Bourse des vents	11000	11000	SE	55	eau,distraction	libère un vent qui pousse ou retient un navire
+Bourse des vents	12000	12000	SE	55	eau,distraction	libère un vent qui pousse ou retient un navire
 Bénie (arme)	bonus +1		ChS	112	anti-fielon,degats	arme bonne, critiques automatiquement confirmés contre le Mal
 Affaiblissement (arme)	bonus +3		SE	52	degats,controle	chaque coup affaiblit la Force de 1
-Amollissante (arme)	bonus +1		SE	52	degats,controle,mal	un critique inflige un niveau négatif
+Amollissante (arme)	bonus +3		SE	52	degats,controle,mal	un critique inflige un niveau négatif
 Paralysante (arme, SE)	bonus +2		SE	52	controle	un critique immobilise (Volonté DD 17)
-Rouille (arme sans fer)	bonus +2		SE	52	degats,anti-golem	fait rouiller les objets métalliques
+Rouille (arme sans fer)	bonus +1		SE	52	degats,anti-golem	fait rouiller les objets métalliques
 Pic de guerre de Blingdenpierre	8308	8308	MF	139	degats,acces	arme magique du Guide de Faerûn (détail au livre)
 Masse du sombre enfant	17000	17000	MF	138	degats,mal	
 Gantelets du valeureux	18302	18302	MF	138	degats,force	
@@ -1129,7 +1052,6 @@ Bâton des ténèbres démoniaques	98200	98200	MF	148	invocation,degats,mal
 Bâton des yeux	84400	84400	MF	149	detection,vision	détection de l'invisibilité, œil du mage
 Sceptre de déplacement	48600	48600	MF	150	eau,protection,mobilite	agit comme une cape de déplacement, bulle d'air sous l'eau
 Sceptre de divergence	31600	31600	MF	150	protection,lumiere	protège contre une énergie et la renvoie une fois par jour
-Sceptre de fureur	26800	26800	MF	150	sorts	
 Sceptre des miroirs	40200	40200	MF	150	info,detection	miroir pour voir derrière soi et au loin
 Livre protégé (imperméable)	1000	1000	MF	174	protection,eau	un grimoire qui ne craint pas l'eau
 Grimoire lévitant	2000	2000	MF	174	cache	le livre reste en l'air là où on le lâche
@@ -1154,3 +1076,224 @@ Armure de mort	75730	75730	Out	71	invisibilite,armure,mal	invisibilité suprême
 Exoarmure	81650	81650	Out	71	force,armure	+4 en Force et en Constitution
 Armure corticale	146650	146650	Out	71	armure,protection,contre-divination	harnois illithid qui protège l'esprit
 Torque de la déesse +2	16500	16500	MF	168	saves,protection	immunité à la lycanthropie, +2 contre les lycanthropes
+Carreau étourdissant (50)	9630	9630	SE	53	controle,conso	carreaux +1 qui étourdissent 1d6 rounds (Volonté DD 20)
+Fouet barbelé de douleur	26320	26320	SE	53	controle,degats	douleur : -4 à tout pendant 1d4 rounds (Vigueur DD 17)
+Fouet de constriction	97381	97381	SE	53	controle,anti-mage	fouet +2 qui enchevêtre et broie ; gêne l'incantation
+Lance des cieux embrasée	14334	14334	SE	53	degats	lance d'arçon +2, cône de feu 5d4 trois fois par jour
+Lance des cieux de force	14334	14334	SE	53	degats	lance d'arçon +2, trois projectiles magiques trois fois par jour
+Pic de guerre perforant	13508	13508	SE	53	degats,anti-mage,acces	détruit mur de force et autres objets de force au contact
+Ancrage suprême (armure)	15000	15000	SE	54	armure,controle	+10 contre bousculade, croc-en-jambe et renversement
+Confort (armure)	5000	5000	SE	54	survie,armure	plus aucun effet du chaud ni du froid, de -45 à +55 degrés
+Contrôle des vermines (armure)	49000	49000	SE	54	controle,charme	contrôle jusqu'à 26 DV de vermines par jour
+Porte d'aliénation	40500	40500	SE	56	pieges,controle	porte piégée : aveugle, sourd et débile
+Porte d'annulation	80000	80000	SE	56	anti-mage,pieges	porte qui éteint les objets magiques de qui la franchit
+Dague de défense	58302	58302	CAv	129	protection	dague gardienne +4 : tenue en main secondaire, on ne peut pas te prendre en tenaille
+Lame chantante	6400	6400	CAv	129	barde,social	rapière +1, +2 en Représentation et une musique de barde de plus
+Épieu de guérilla	32301	32301	CAv	129	degats,discretion	épieu +2, +2d6 contre qui est privé de Dextérité : embuscade
+Griffes du léopard	38305	38305	CAv	129	degats,escalade,vision	gantelets +2 : +10 en Escalade, vision nocturne, charge à outrance
+Lame de la tromperie	19820	19820	CAv	130	distraction,degats,social	rapière +3, +2 pour feinter ; la cible n'a pas d'attaque d'opportunité
+Dominatrice (arme)	bonus +2		MJF	120	peur,controle	la cible touchée est secouée (Volonté DD 16)
+Cheldaorn Katar	8302	8302	MJF	120	poison,degats	dague coup-de-poing +1 venimeuse
+Bâton d'abjuration	99000	99000	ES	76	protection,anti-mage	bouclier, dissipation, renvoi, champ de force
+Bâton de divination (école)	102000	102000	ES	76	info,detection	passages secrets, localisation, don des langues, vision lucide
+Bâton d'enchantement	101000	101000	ES	76	charme,controle	sommeil, suggestion, brume mentale
+Bâton d'évocation	98000	98000	ES	76	degats	projectile magique, boule de feu, mur de force, éclair multiple
+Bâton d'illusion	102000	102000	ES	76	illusion,deguisement,distraction	changement d'apparence, image miroir, images, projection
+Bâton d'invocation	102000	102000	ES	76	invocation,controle	serviteur invisible, brume mortelle, convocation de monstres VI
+Bâton de nécromancie	101000	101000	ES	76	peur,invocation,mal	frayeur, animation des morts, cercle de mort
+Absorption (armure)	bonus +3		GF	23	protection	propriété d'armure (détail au livre)
+Antipathie (armure)	bonus +4		GF	23	distraction,controle	repousse un type de créature
+Autorité (armure)	bonus +2		GF	23	social,saves	+2 au moral des alliés en Volonté, mais -6 en Discrétion
+Aveuglante (armure)	bonus +1		GF	23	controle,lumiere	éclat qui aveugle autour de soi (Réflexes DD 14), deux fois par jour
+Charme (armure)	bonus +3		GF	23	charme,social	qui te frappe peut être charmé
+Destructeur de morts-vivants (armure)	bonus +2		GF	23	anti-mort-vivant,degats	destruction des morts-vivants 4 fois par jour
+Emplumée (armure)	bonus +2		GF	23	vol,mobilite,idee	voler 50 minutes par jour
+Énergie négative (armure)	bonus +2		GF	23	degats,mal	absorbe des niveaux au contact ou au coup de bouclier
+Éthérée soi-même (armure, GF)	bonus +3		GF	23	fuite,cache	forme éthérée
+Glace (armure)	bonus +3		GF	23	protection,controle	ralentit les premiers adversaires et lance des rayons de givre
+Invoquable (armure)	bonus +1		GF	23	transport,cache,idee	armure rappelée à soi
+Lumière du jour (armure)	bonus +2		GF	23	lumiere,anti-mort-vivant	
+Sacrée (armure)	bonus +2		GF	23	renvoi,anti-mort-vivant	
+Vitesse (armure)	bonus +3		GF	23	mobilite,fuite	
+Armure bleue des Brumes cristallines	20960	20960	GF	23	armure,protection	écailles +3, résistance 15 à l'électricité
+Armure du dragon rouge	35200	35200	GF	23	armure,protection	écailles +3, résistance 15 au feu
+Clibanion de stabilité	5845	5845	GF	23	armure,controle	
+Tablier d'or	22200	22200	GF	23	armure	parade +2 ; RD 5/+1 pour un gnome
+Carreau-bélier	3157	3157	GF	23	acces,conso	3d6 et enfonce les portes
+Sceptre des batailles	35712	35712	GF	23	peur,communication	peur aux alliés, et messages à 15 km
+Sceptre d'autorité	20576	20576	GF	23	renvoi,controle	renvoi amélioré et injonction trois fois par jour
+Amulette-portail	64000	64000	GF	23	fuite,transport	ramène au plan natal
+Bandeau noir	8800	8800	GF	23	vision,degats	pour un borgne orque : +2 à distance et contre les illusions
+Bracelets de contrainte	10800	10800	GF	26	controle	des bracelets offerts qui deviennent menottes sur ordre
+Bras de Nyr	12800	12800	GF	23	force	bras de mithral pour un personnage bon : +2 For, +2 Dex, parade +2
+Cape de la forêt	39392	39392	GF	23	escalade,mobilite	pour un elfe : +4 en Escalade et Équilibre, voyage par les arbres
+Coupe de contemplation	44800	44800	GF	26	info	divination toujours exacte
+Fourreau consacré	6400	6400	GF	26	degats,anti-fielon	bénédiction d'arme 3 fois par jour sur l'arme rangée
+Heaume de vision	91600	91600	GF	23	vision,detection	vision lucide
+Marque de l'apostat	38880	38880	GF	23	deguisement,peur,mal	symbole maléfique : terreur 3 fois par jour, renvoi étendu
+Masque des morts	23400	23400	GF	23	info,communication	parler avec les morts 3 fois par jour
+Symbole sacré majeur	5040	5040	GF	23	renvoi	Extension de renvoi à volonté
+Guérison (armure)	32000	32000	SE	55	soins	rend 20 pv quand tu tombes, une fois par jour
+Image miroir (armure)	20000	20000	SE	55	illusion,protection,distraction	six images de toi, trois fois par jour
+Insensibilité aux enchantements (armure)	50000	50000	SE	55	saves,protection	les trois premiers enchantements du jour ne prennent pas
+Liberté de mouvement (armure)	60000	60000	SE	55	fuite,mobilite	liberté de mouvement continue
+Menace (armure)	60000	60000	SE	55	peur,controle	panique les adversaires proches, trois fois par jour
+Navigation (armure)	20000	20000	SE	55	eau	équilibre assuré à bord, +5 en Natation
+Sanctuaire (armure)	bonus +1		SE	55	protection,fuite	sanctuaire 1 minute, trois fois par jour
+Ceinture de puissance sacerdotale	28000	28000	SE	55	force,armure	+2 d'armure naturelle et +4 en Force
+Ceinture de puissance et de protection sacerdotales	41000	41000	SE	55	force,armure,protection	ajoute un cercle magique contre le Mal une fois par jour
+Navire volant halruéen	40000	40000	SE	56	vol,transport	voilier volant à trois mâts
+Porte d'animation	15000	15000	SE	56	pieges,mal	porte piégée qui réanime les morts
+Porte des bêtes	56000	56000	SE	56	pieges,invocation	porte qui libère des monstres si on touche à ses gemmes
+Porte d'immobilisation	90000	90000	SE	56	pieges,controle	porte qui immobilise qui la franchit
+Porte des miroirs	22000	22000	SE	57	pieges,distraction,controle	entoure d'images puis sème la confusion
+Porte du silence	12000	12000	SE	57	silence,discretion	porte qui se referme seule et lance silence
+Porte des visions	8000	8000	SE	57	illusion,distraction	montre une image choisie à qui la franchit
+Solution de calme	9500	9500	SE	57	eau,conso	calme une mer déchaînée
+Urne vaporeuse	5400	5400	SE	57	distraction,fuite,discretion	comme l'urne fumigène, mais avec de la brume
+Bâton de transmutation	101000	101000	ES	77	deguisement,acces,degats	mains brûlantes, clignotement, passe-muraille, désintégration
+Traité de golem d'argile ou de chair (ES)	24000	24000	ES	77	artisanat	livre pour construire un golem
+Gilet de résistance	1000	1000	ES	77	saves	+1 aux jets de sauvegarde (jusqu'à +5 pour 25 000 po)
+Glas du tyran (marteau)	154312	154312	MJF	121	degats,controle	marteau de lancer : tremblement de terre, rapetisse les géants
+Evaelathil (lame tueuse)	161045	161045	MJF	121	degats,anti-mort-vivant,anti-fielon	épée courte sainte pour halfelin
+Mhaorathil (lame tueuse)	150297	150297	MJF	121	degats,anti-mort-vivant,anti-fielon,soins	épée des nains, avec soins et guérison des maladies
+Morvian (lame tueuse)	158389	158389	MJF	121	degats,anti-mort-vivant,anti-fielon,lumiere	épée à deux mains pour loyal bon, lumière du jour
+Faervian (lame tueuse)	134970	134970	MJF	121	degats,anti-mort-vivant,anti-fielon,sorts	épée elfe qui stocke des sorts, pour lanceur profane
+Dragathil (lame tueuse)	125720	125720	MJF	121	degats,anti-mort-vivant,anti-fielon,controle	rapière miséricordieuse, immobilisation de personne
+Keryvian (lame tueuse)	207070	207070	MJF	121	degats,anti-mort-vivant,anti-fielon	la plus puissante des lames de Demron
+Lame de rouille	58302	58302	MJF	121	degats,anti-golem	dague +1 qui réduit le fer en poussière
+Lames jumelles embrasées	82215	82215	MJF	121	degats,anti-fielon	hache en fer froid et adamantium, sainte pour un nain loyal bon
+Lance guérisseuse de Nychyaella	44392	44392	MJF	122	degats,soins	rend au porteur les dégâts infligés, trois fois par jour
+Marteau de Craemmol	43312	43312	MJF	122	detection,degats	sonne quand un drow approche à 18 m
+Armure cœur-dragon	25400	25400	MJF	122	armure,protection	écailles +1, résistance au feu 10
+Bouclier du capitaine Aerad	9170	9170	MJF	122	protection	écu en acier +3
+Collier d'éloquence majeur	24000	24000	CAv	132	social,deguisement	+10 en Bluff, Diplomatie et chant
+Cordes de stockage de sorts	45000	45000	CAv	132	sorts,barde	cinq niveaux de sorts à libérer en jouant
+Mandoline de la muse exaltante	42000	42000	CAv	133	barde,charme	cercle contre le Mal, lévitation ; domination pour un grand musicien
+Aigue-marine d'extension de durée	3700	3700	MJF	122	sorts	une fois par jour, un sort de niveau 6 ou moins dure deux fois plus
+Bracelet d'Ynloeth	70000	70000	MJF	123	armure,protection	comme des bracelets d'armure +8
+Cape de l'arsenal de Najjar	2500	2500	MJF	123	cache,transport,idee	cape-sac sans fond pour des armes : passer une fouille
+Cœur de Tasmia	127000	127000	MJF	123	eau,fuite	respiration aquatique et liberté de mouvement
+Couronne de renvoi	113600	113600	MJF	123	renvoi,anti-mort-vivant,saves	renvoie comme un prêtre de niveau 10
+Gant de Taarnahm le Vigilant	10000	10000	MJF	123	degats	l'arme de corps à corps se lance et revient
+Gantelets d'armement profane	9000	9000	MJF	123	degats	toute arme compte comme de l'argent magique
+Heaume du pégase de Kloeth	20160	20160	MJF	124	vol,invocation,transport	appelle un pégase céleste deux fois par jour
+Instrument des vents	22000	22000	MJF	124	invocation,barde	luth qui appelle un élémentaire de l'Air
+Kiira N'Vaelahr	75040	75040	MJF	124	info,detection,communication	gemme d'espion : enregistre tout, lit les pensées
+Pierre protectrice de Vhyridaan	232560	232560	MJF	124	anti-mage,protection	renvoie les sorts
+Pierre surnaturelle	250000	250000	MJF	124	contre-divination,protection	bloque scrutation et téléportation à 9 km à la ronde
+Calathangas (lame du rat)	15800	15800	MJF	125	invocation,degats,mal	rapière qui appelle des nuées de rats
+Dyerwaen	29335	29335	MJF	125	discretion,survie,social	épée bâtarde +2 des forêts : +5 en Discrétion, passage sans trace
+Elqillar	167315	167315	MJF	125	deguisement,contre-divination,cache	cimeterre qui change de forme, déguisement à volonté, pensées protégées
+Épée noire	131335	131335	MJF	125	silence,anti-mage	épée bâtarde +3 intelligente : silence, ténèbres, dissipation
+Ilbratha, Maîtresse de la Guerre	31115	31115	MJF	126	mobilite,illusion	épée +1 : saut, clignotement, image miroir
+Lame d'Evithyan	72315	72315	MJF	126	degats	épée +3, +5 contre les drows
+Shazzellim	92415	92415	MJF	126	degats,detection,mal	cimeterre intelligent des Magiciens Rouges
+Veillenuit	89315	89315	MJF	126	vision,detection,anti-mage	épée +3 : vision nocturne, dissipe les ténèbres, prévient d'un agresseur
+Sceptre de démultiplication (faible)	27200	27200	ES	78	sorts	démultiplie un sort de niveau 3 ou moins, 3 fois par jour
+Lance d'arçon du dernier cavalier	8306	8306	CM	135	degats	désarçonne l'adversaire monté
+Répartie d'Oglien	26325	26325	CM	135	cache,contre-divination,degats	chaîne cloutée +2 dont la magie est très difficile à détecter
+Armure anti-impact	2000	2000	CM	135	armure,protection	chutes et constriction : dégâts divisés par deux
+Armure stoppe-hache	bonus +2		CM	135	armure,protection	RD 5/contondant ou perforant
+Armure stoppe-lance	bonus +2		CM	135	armure,protection	RD 5/contondant ou tranchant
+Armure stoppe-marteau	bonus +2		CM	135	armure,protection	RD 5/tranchant ou perforant
+Armure de la chasse sans fin	21500	21500	CM	135	armure,survie	cotte de mailles +2 en mithral : ni fatigue ni épuisement
+Bracelets de l'aube	26000	26000	CM	135	lumiere,degats,anti-mort-vivant	lanterne sourde à volonté et lumière brûlante 4 fois par jour
+Étendard de bravoure	15000	15000	CM	135	peur,protection	+4 contre la peur à 9 m
+Étendard de retraite impossible	145000	145000	CM	136	controle,peur	ancre dimensionnelle de zone, l'ennemi ne peut plus fuir
+Étendard d'héroïsme	40000	40000	CM	136	peur,protection	+2 aux attaques, sauvegardes et compétences des alliés
+Fourreau consacré	4400	4400	CM	136	cache,degats	s'adapte à toute arme, bénédiction d'arme 3 fois par jour
+Gantelet de lassitude	27000	27000	CM	136	controle	ralentit au contact
+Gantelet de mort totale	96000	96000	CM	136	degats	réduit en cendres au contact, 3 fois par jour
+Gantelet du forgeron nain	24000	24000	CM	136	degats,lumiere,protection	chauffé à blanc : éclaire et brûle, protège du feu
+Argent pandémoniaque (arme)	9000	9000	CM	136	peur,degats	lame d'argent qui hurle dans le vent (prix en plus, arme légère)
+Maille susalienne (armure)	28000	28000	CM	136	armure,protection	RD 3/perforant (prix en plus, armure légère)
+Pique perforante	28305	28305	Drac	118	degats,anti-dragon	pique +3 qui ignore l'armure naturelle 3 fois par jour
+Armure d'esquive draconique	15675	15675	Drac	118	armure,anti-dragon,saves	esquive totale contre les souffles
+Armure de cavalier draconique	26150	26150	Drac	118	armure,anti-dragon,mobilite	résistance 10 à une énergie, feuille morte en cas de chute
+Armure de forme draconique	23165	23165	Drac	118	armure,deguisement	permet la forme animale de dragon
+Armure de souplesse du serpent	16160	16160	Drac	118	armure,mobilite	cuir +2 qui donne le don Souplesse du serpent
+Pavois d'antimagie	27580	27580	Drac	118	anti-mage,protection	zone d'antimagie une fois par jour
+Anneau d'amitié avec les dragons	28750	28750	Drac	118	social,anti-dragon,charme	+5 en Diplomatie face aux dragons, ils n'attaquent pas
+Anneau de forme draconique	23000	23000	Drac	118	deguisement,vol,mobilite	transforme en jeune dragon une heure par jour
+Bâton de puissance draconique	42000	42000	Drac	118	degats,protection	peau de dragon, puissance draconique, souffle
+Feuilles de fleur rouge (drogue)	300	300	SdT	183	degats,conso,idee	+4 à l'attaque contre une créature observée
+Haunspeir (drogue)	50	50	SdT	183	conso,idee	bonus d'Intelligence pendant quelques minutes, 1d4 de dégâts
+Juild (drogue)	6	6	SdT	183	force,conso,idee	+2 Force ; rend craintif, facile à intimider
+Kammarth (drogue magique)	80	80	SdT	183	mobilite,fuite,conso	repli expéditif puis +2 Dex
+Katakuda (drogue magique)	100	100	SdT	183	protection,conso,idee	+3 d'armure naturelle 30 minutes
+Oruighen (poussière de fantôme)	20	20	SdT	184	distraction,fuite,controle,poison,conso	aveugle 2d4 minutes, prisée des voleurs
+Panaeolo (drogue magique)	250	250	SdT	184	sorts,conso	+2 au DD des sorts profanes
+Racine de sezarad (drogue)	75	75	SdT	184	soins,conso	points de vie temporaires
+Rhul (vin de bataille)	50	50	SdT	184	force,conso	+4 For et Con, -2 CA pendant 1 minute
+Sakrash (drogue magique)	500	500	SdT	184	contre-divination,social,conso	pensées et émotions indétectables : passer un interrogatoire
+Tekkil (drogue)	5	5	SdT	184	protection,conso,idee	insensible à la douleur ; -2 à l'initiative
+Vapeur de mordayn (drogue)	200	200	SdT	185	poison,controle,idee	visions qui font rater une action sur deux ; la poudre pure est un poison mortel
+Ziran (drogue)	100	100	SdT	185	conso,mobilite	+2 Dex quelques heures, très addictive
+Arme de maîtrise	bonus +2		CP	143	degats	maniable sans la formation, attaque de prêtre
+Arme repoussante	bonus +3		CP	143	controle	repousse de 3 m et peut étourdir
+Arme tueuse de mages	bonus +1		CP	143	degats,anti-mage	+2 crans et 2d6 contre un lanceur profane
+Pierres de message (paire)	15000	15000	CP	148	communication,discretion	un message par jour à distance entre les deux porteurs
+Poudre de dispersion	2100	2100	CP	148	fuite,distraction,protection	nuage d'où l'on voit mais où les tirs ratent une fois sur deux
+Lentilles des ténèbres	7700	7700	CP	148	saves,vision	+4 contre les mirages et les effets aveuglants
+Livre de sang	21300	21300	CP	148	invocation,mal	grimoire qui convoque et tue
+Cistre de MacFuirmidh	2900	2900	CP	148	barde,soins	luth de barde : armure de mage, sommeil, soins légers
+Luth de Doss	9800	9800	CP	148	barde,illusion,controle	image miroir, immobilisation de personne, retardement du poison
+Mandoline de Canaith	23400	23400	CP	148	barde,invocation,soins	convocation III, dissipation, soins importants
+Lyre de Cli	37600	37600	CP	148	barde,mobilite,fuite	porte dimensionnelle, cri, annulation d'enchantement
+Harpe d'Anstruth	60000	60000	CP	148	barde,eau,soins	brume mentale, contrôle de l'eau, soins de groupe
+Harpe d'Ollamh	83600	83600	CP	148	barde,protection	champ de force, contrôle du climat, mauvais œil
+Élixir de sang d'argent	1400	1400	Drac	117	mobilite,conso,anti-dragon	marche sur les nuages, +2 Cha, 10 minutes
+Élixir de sang de cuivre	700	700	Drac	117	escalade,conso	pattes d'araignée et +2 Cha
+Élixir de sang noir	700	700	Drac	117	vision,conso	vision dans le noir et +2 For
+Élixir de sang bleu	900	900	Drac	117	distraction,illusion,conso	imitation des sons et +2 For
+Élixir de sang de bronze	1000	1000	Drac	117	eau,conso	respiration aquatique et +2 Cha
+Élixir de sang vert	1200	1200	Drac	117	charme,social,conso	une suggestion et +2 For
+Élixir de sang d'or	1700	1700	Drac	117	deguisement,conso	une métamorphose et +2 Cha
+Élixir de sang d'airain	400	400	Drac	117	communication,conso	parler aux animaux et +2 Cha
+Élixir de sang blanc	600	600	Drac	117	mobilite,conso	marche sur la glace et +2 For
+Arc du redoutable chasseur de dragons	36900	36900	Drac	117	degats,anti-dragon	chaque flèche affaiblit le dragon
+Lame de tueur de dragons	34350	34350	Drac	117	degats,anti-dragon	châtiment contre les dragons 3 fois par jour
+Armure dévoreuse de magie	bonus +3		CP	144	armure,anti-mage	RM 13 ; les sorts arrêtés rendent des points de vie
+Armure immunité contre la transformation	bonus +5		CP	144	armure,protection	ni métamorphose, ni pétrification, ni désintégration
+Armure protection contre la mort	bonus +1		CP	144	armure,protection	ignore un effet de mort ou d'énergie négative par jour
+Armure cramoisie d'Ilpharzz	28300	28300	CP	144	armure,protection,degats,lumiere	s'embrase : +4 à la CA et résistance au feu
+Chemise de mailles en mithral embrumée	21300	21300	CP	144	armure,discretion,cache,fuite	camouflage de brume et état gazeux une fois par jour
+Le diablotin cracheur (targe)	46245	46245	CP	144	protection,poison	targe animée qui crache du venin
+Bâton d'action éthérée	57300	57300	CP	144	fuite,mobilite,acces	clignotement et forme éthérée : passer les murs
+Bâton des crânes	39200	39200	CP	145	soins,anti-mort-vivant,mal	animation, blessures et soins
+Bâton de maîtrise	223000	223000	CP	145	controle,charme	immobilisation, ancre, domination
+Bâton de noirceur fiélonne	98200	98200	CP	145	invocation,mal	ténèbres et convocations
+Bâton de nuit	30000	30000	CP	145	vision,invocation,discretion	ténèbres, vision dans le noir et nocturne
+Bâton d'ouverture	42200	42200	CP	145	acces	déblocage, ouverture, passe-muraille
+Bâton de piège	36750	36750	CP	145	controle,fuite	ancre dimensionnelle et sphère d'isolement
+Bâton de transport	67500	67500	CP	145	transport,fuite,mobilite	clignotement, porte dimensionnelle, téléportation
+Bâton de vision	42800	42800	CP	145	detection,vision	détection de l'invisibilité et vision lucide
+Bâton des yeux	34700	34700	CP	145	detection,info	œil du mage : espionner à distance
+Arôme de mort figée	4500	4500	CP	146	poison,degats,mal	nuage mortel invisible autour du porteur
+Arôme de songes	1500	1500	CP	146	discretion,controle,poison	nuage invisible qui endort : neutraliser sans bruit
+Bouteille de pensées	20000	20000	CP	146	cache,communication,info,contre-divination	range un secret hors de sa mémoire, stocke sorts et messages
+Carpette de bienvenue	30000	30000	CP	146	pieges,controle	tapis qui saisit les intrus
+Ceinture aux poches multiples	11000	11000	CP	147	cache,transport	64 poches extradimensionnelles, l'air d'une ceinture ordinaire
+Ceinture de résistance à la magie	90000	90000	CP	147	protection,anti-mage	RM 21
+Chasuble de férocité mineure	8000	8000	CP	147	degats,idee	+1d6 à la décharge fantastique
+Chasuble de férocité suprême	18000	18000	CP	147	degats,idee	+2d6 à la décharge fantastique
+Contrat de Nepthas	1400	1400	CP	147	social,info,idee	qui trahit le contrat devient aveugle, sourd et muet
+Heaume du phénix	53000	53000	CP	147	vol,vision,protection	vision nocturne, vol et résistance une fois par jour
+Bandoura de Fochluchan	1900	1900	CP	147	barde,communication	illumination, message et réparation
+Poudre du voile noir	750	750	CP	148	fuite,controle,distraction	nuage qui aveugle
+Robe toute-puissante de Dyrr	123000	123000	CP	149	armure,protection	armure +9 et barrière de lames
+Sceptre de fureur +1	26800	26800	CP	149	sorts,protection	parade et extension d'effet d'un sort par jour
+Sceptre d'interférence	72000	72000	CP	149	anti-mage,controle	coupe les objets magiques de la cible
+Sceptre du sorcier	28000	28000	CP	149	degats,idee	renforce la décharge fantastique
+Bâton de tueur de dragons	54000	54000	Drac	119	anti-dragon,protection	écailles ramollies, résistance réduite, souffle réprimé
+Sceptre de maîtrise des dragons	120000	120000	Drac	119	anti-dragon,controle,charme	les dragons alentour obéissent
+Amulette de crocs de dragon	2500	2500	Drac	119	degats	les attaques naturelles comptent comme magiques
+Amulette de l'œil du dragon	85000	85000	Drac	119	detection	+10 en Détection et Fouille, perception aveugle
+Bottes de déplacement draconique	10000	10000	Drac	119	escalade,mobilite	+5 en Escalade et Saut, un saut par jour
+Bracelets de peau de dragon pourpres	5000	5000	Drac	119	armure,protection	armure naturelle +1 à +5 et résistance au feu
+Cor des dragons	75000	75000	Drac	119	invocation,transport	appelle un dragon adulte une fois par mois
+Gantelets à pointes de dragon	28500	28500	Drac	119	force,degats	+4 For, détruisent armes et boucliers
+Idole du dragon (blanc à or)	15000	15000	Drac	120	invocation,protection,transport	statuette qui devient un dragon, résistance à une énergie
+Lunettes de vision draconique	46000	46000	Drac	120	detection,vision	+10 en Détection, vision dans le noir
+Robe du dracosire d'argent	27000	27000	Drac	120	social,vol,protection	+2 Cha, résistance au froid, vol une fois par jour
