@@ -868,3 +868,22 @@ tr:target > td { background: rgba(200, 150, 58, .16); }
 /* titres repliés sur deux lignes : la seconde s'aligne sur le texte, pas sous le chevron */
 .repli > summary > :is(h2, h3, h4, .repli__titre) { padding-left: 1.05em; text-indent: -1.05em; }
 .persistant:has(> .repli:not([open])) { padding-bottom: .3rem; margin-top: .8rem; }
+
+/* Liste d'achats (preparer-une-mission.html) */
+.achats [hidden] { display: none !important; }
+.achats__missions .ecran__bouton[aria-pressed="true"] { background: var(--aurore); color: var(--papier); box-shadow: none; }
+.achats__options { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; align-items: center; margin: .8rem 0; }
+.achats__options label { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; }
+.achats__options input[type="checkbox"] { width: 1.25rem; height: 1.25rem; accent-color: var(--aurore); }
+.achats__groupe { margin: 1.4rem 0 .2rem; }
+.achats__liste { list-style: none; margin: 0; padding: 0; }
+.achats__liste > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .9rem; margin: 0; padding: .7rem .6rem; border-bottom: 1px solid var(--filet); }
+.achats__liste > li.est-choisi { background: var(--papier-2); }
+.achats__prix { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.achats__role { grid-column: 1; }
+.achats__source { grid-column: 1; color: var(--encre-douce); }
+.achats__quantite { grid-column: 2; grid-row: 2 / span 2; display: flex; align-items: center; gap: .3rem; align-self: start; }
+.achats__quantite b { min-width: 1.6rem; text-align: center; }
+.achats__quantite .ecran__bouton { min-width: 2.75rem; padding: .3rem; }
+.achats__total { position: sticky; bottom: 0; z-index: 2; margin: 0; padding: .8rem 1rem; max-width: none; background: var(--nuit); color: var(--sur-nuit); border-radius: 6px 6px 0 0; font-size: 1.1rem; }
+.achats__total.est-trop { background: var(--aurore); color: var(--papier); }

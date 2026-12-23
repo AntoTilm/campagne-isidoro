@@ -932,3 +932,9 @@ carte, carte interactive, map, carte du monde, plan, géographie, Royaumes Oubli
 
 [bibliotheque.html]
 romans, livres, bibliothèque, Royaumes Oubliés, Forgotten Realms, novels, lore, Temps des Troubles, Time of Troubles, Avatar, Ménestrels, Harpers, Ombre-Terre, Reine Araignée, War of the Spider Queen, Elaine Cunningham, Scott Ciencin
+
+[preparer-une-mission.html#la-liste-d-achats]
+achats, acheter, objets à acheter, shopping, boutique, marchand, prix, combien ça coûte, équipement de mission, potions, parchemins, baguettes, budget, bourse, po
+
+[preparer-une-mission.html#les-sorts-a-preparer]
+sorts préparés, préparer ses sorts, quels sorts prendre, liste de sorts du jour, préparation

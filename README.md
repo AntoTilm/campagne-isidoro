@@ -72,6 +72,10 @@ Camps possibles : `allie`, `ennemi`, `neutre`, `mixte` (pas de couleur), `histoi
 
 `pages/ecran-de-jeu.html` (Les héros → En jeu) est un écran de séance pour mobile : points de vie, défense, renvois avec calcul du test, sorts préparés, effets en cours compte à rebours, consommables. Ses valeurs fixes sont dans le bloc JSON `#ecran-donnees` en bas du fichier, à corriger à chaque niveau ; ce qui change en jeu est gardé dans le navigateur (`localStorage`). Le code est en fin de `assets/js/site.js`.
 
+### La liste d'achats
+
+`pages/preparer-une-mission.md` (La campagne → Achats et sorts) contient la liste d'objets : un `<li data-prix="50" data-conseil="convoi:2 qurth:1">` par objet, avec `data-magie` si la remise de l'enclave thayenne s'applique. `data-conseil` donne la quantité cochée quand on choisit la mission. Pour ajouter une mission, compléter `MISSIONS` en fin de `assets/js/site.js`, puis les `data-conseil`. Les prix viennent des livres en VF, page indiquée sous l'objet.
+
 ### Deux tables, une campagne
 
 Le site réunit les deux tables de la campagne des Lames de Tymora (celle de Théodoric, l'ancienne campagne, et celle d'Isidoro) sans filtre : depuis novembre 2026, tout le contenu est commun et il n'y a plus de sélecteur « Point de vue ».
