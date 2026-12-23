@@ -85,6 +85,8 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 
 Les étapes du convoi encore devant nous, si Teldorn a tenu ses dates.
 
+<!-- trajet:convoi -->
+
 | Date | Ce qui se passe | Pour nous |
 | --- | --- | --- |
 | 16 Mirtul | Le convoi à Cimbar, où le Trône de Fer a un comptoir | **Cible principale** |

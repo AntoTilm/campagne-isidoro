@@ -19,6 +19,7 @@ import { VOCABULAIRE, ancrerFrise, lireNomsRomans, lirePassages, sansEtiquettes 
 import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, pageDossier, rassembler } from './dossiers.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
+import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // Version des feuilles de style et scripts (empreinte du contenu) : un changement s'affiche sans attendre le cache du navigateur
@@ -406,6 +407,10 @@ const collections = Object.fromEntries(Object.keys(COLLECTIONS).map((n) => [n, c
 const PASSAGES = lirePassages();
 const DOSSIERS = rassembler(PASSAGES);
 
+// Trajets de la carte (src/contenu/trajets.txt), et ce qu'ils disent des lieux et des séances.
+const TRAJETS = lireTrajets(readFileSync(join(CONTENU, 'trajets.txt'), 'utf8'), new Map([...VOCABULAIRE.values()].filter((e) => e.famille === 'lieu' && e.x).map((e) => [`l-${e.cle}`, e])));
+const voirTrajets = (liste, r) => (liste.length ? `<p class="voir-trajets"><span class="voir-trajets__label">Sur la carte</span>${liste.map(({ trajet, etape }) => `<a class="voir-trajet trajet--${trajet.couleur}" href="${r}${adresseTrajet(trajet, etape && etape.n)}">${typo(echapper(trajet.nom.split(',')[0]))}</a>`).join('')}</p>` : '');
+
 // Liens posés tout seuls (src/liens.mjs) et passages de chaque page, pour ses étiquettes.
 const { lier, pourRecouper, utiles: ADRESSES_LIEES } = creerLiens({ dossiers: DOSSIERS, contenu: CONTENU });
 const parPage = new Map();
@@ -480,6 +485,7 @@ for (const [nom, items] of Object.entries(collections)) {
     const lienPdf = nom !== 'documents' && it.meta.pdf ? `<p class="original"><a href="${r}assets/pdf/${it.meta.pdf}">Ouvrir le document d'origine (PDF)</a></p>` : '';
     const corps = `<article class="lecture lecture--${nom}">
 ${enteteDePage({ rubrique: col.titre, rubriqueHref: col.index, titre: it.meta.titre, sousTitre: it.meta['sous-titre'], r })}
+${nom !== 'bibliotheque' ? voirTrajets(etapesDe(TRAJETS, it.url), r) : ''}
 ${nom === 'journal' ? `<p class="telecharger">${tete}<button type="button" class="telecharger__bouton" data-imprimer>Télécharger en PDF</button></p>` : ''}
 <div class="lecture__grille">
 <div class="lecture__cote">${cote}</div>
@@ -708,6 +714,12 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
   if (sortie === 'personnages.html') html = fichesPersonnages(html);
   if (sortie === 'chronologie.html') html = ancrerFrise(html);
   if (sortie === 'recoupements.html') html = etiqueterRecoupements(html);
+  if (sortie === 'carte.html') html = html.replace('<!-- trajets -->', () => listeTrajets(TRAJETS, enLigne));
+  html = html.replace(/<!-- trajet:([\w-]+) -->/g, (_, cle) => {
+    const trajet = TRAJETS.find((t) => t.cle === cle);
+    if (!trajet) throw new Error(`${sortie} : trajet inconnu « ${cle} »`);
+    return voirTrajets([{ trajet }], '');
+  });
   if (sortie === 'carte.html') html = html.replace(/(<li id="(l-[\w-]+)"[^>]*>[\s\S]*?)<\/li>/g, (_, li, id) => `${li} ${versDossier(etiquetteFiche.get(`carte.html#${id}`))}</li>`);
   if (COUPES[sortie]) html = lier(html, { coupe: COUPES[sortie], page: sortie });
   if (COUPES[sortie] && !['personnages.html', 'carte.html', 'chronologie.html'].includes(sortie)) html += pourRecouper(parPage.get(sortie) || [], { visibles: 14 });
@@ -723,7 +735,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
 // ---------------------------------------------------------------- dossiers
 // Une page par étiquette, remplie d'elle-même (voir src/dossiers.mjs). Un dossier qui n'a plus de passage disparaît.
 {
-  const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU,
+  const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU, trajets: TRAJETS, passages: passagesPar(TRAJETS),
     romans: new Map(collections.bibliotheque.map((it) => [+it.meta.ordre, { titre: it.meta.titre, url: it.url }])) };
   const ecrits = new Set();
   for (const d of DOSSIERS.values()) {

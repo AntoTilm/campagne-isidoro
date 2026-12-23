@@ -1,0 +1,113 @@
+# Trajets de la carte (carte.html#trajet=clé) : qui est passé où, et quand. Lu par src/trajets.mjs.
+#
+#   [clé] Nom | couleur | étiquettes des dossiers qui le montrent | phrase
+#   lieu | date | ce qui s'y passe | sources
+#   ~ x,y x,y              points de passage vers l'étape suivante (repère de la carte, 1585 × 1194)
+#
+# lieu : l'ancre d'un lieu de carte.html, sans « l- » (ankhapur) ; « Nom @ x,y » quand il n'a pas de fiche ;
+#        « Nom @ ? » s'il n'est pas placé : l'étape se lit, mais le trait passe au lieu suivant.
+# « > » devant le lieu : étape prévue, pas encore faite (trait pointillé).
+# Couleurs : rouge, bleu, violet, vert. Texte et sources en Markdown.
+# Après une séance : ajouter les nouvelles étapes à « isidoro » (et à « nour-roland » si l'on sait où ils vont).
+
+[isidoro] Isidoro et Lucas | rouge | | De Derlusk à la Pinte sans Fond, séance après séance.
+derlusk | Hiver 1372 | Le Père Théodoro envoie Isidoro à l'abbaye du Cœur Radieux, faire déchiffrer ses rêves. Lucas l'accompagne. | [Aventure 1](seances/aventure-1.html), [journal](journal/partie-1.html#premier-jour-la-derniere-nuit-a-derlusk)
+~ 981,968 962,960 943,953 929,943 925,930
+ankhapur | Hiver 1372 | Entrés en douce grâce aux dockers du Trône de Fer. Au scriptorium, Isidoro découvre un contrat contre le Père Pascal ; ils le sauvent et fuient par les remparts. | [Aventure 1](seances/aventure-1.html), [journal](journal/partie-1.html#troisieme-jour-ankhapur)
+~ 920,914.5 912,916
+La route de Saelmur @ 906,916.3 | Hiver 1372 | Des mages zhentarim sur hippogriffes attaquent leur convoi. À pied, ils renoncent à Saelmur et prennent droit vers le Clos. | [Aventure 1](seances/aventure-1.html), [journal](journal/partie-1.html#cinquieme-jour-la-route-de-saelmur)
+~ 900.5,916.5 898,911
+ghlinin | Fin de l'hiver, 1373 | Deux jours à pied depuis l'auberge du Pissenlit Bleu, puis deux nuits en ville. Au Baladin Joyeux, Lucas se fait voler deux fois. | [Aventure 2](seances/aventure-2.html#etape-2-ghlinin-et-le-baladin-joyeux)
+~ 897,901.5 902,897.5
+fort-corner | Fin de l'hiver, 1373 | En chemin, ils sauvent cinq hommes d'armes d'une embuscade d'orques. Au fort : primes touchées, butin vendu, laissez-passer achetés. | [L'embuscade](seances/aventure-2.html#etape-3-l-embuscade-des-orques), [Fort Corner](seances/aventure-2.html#etape-4-fort-corner)
+~ 898,894.6 889.5,895.2
+champ-dore | Fin de l'hiver, 1373 | Deux jours de marche. Le prêtre du village leur décrit l'abbaye et le chemin. | [Aventure 2](seances/aventure-2.html#etape-5-vers-le-nord-champ-dore-et-le-comte-du-clos)
+~ 882.6,888 882.3,885.2
+coeur-radieux | Ches 1373 (?) | Les vasques leur montrent des futurs possibles, dont le visage d'Alcatar. | [L'abbaye](seances/aventure-2.html#etape-6-l-abbaye-du-coeur-radieux), [les visions](seances/aventure-2.html#les-visions-des-vasques-futurs-possibles)
+~ 882.6,888 883,891.3 881.8,898 879,906 871.5,911.5
+saelmur | Jusqu'au 20 Ches 1373 | L'hospice du père Damino, puis la rue des Tanneurs, où Mirel meurt. Dans la nuit, un squelette vert s'allume au-dessus de la ville et l'attaque commence. | [L'hospice](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [la rue des Tanneurs](seances/aventure-2.html#etape-8-saelmur-intra-muros-et-la-rue-des-tanneurs-n-6), [aventure 3](seances/aventure-3.html)
+camp-refugies | 21 Ches 1373 | Sortis par les remparts et la douve avec Isola, ils font arrêter quatre hommes de Kzelter. Le maréchal de Saint-Lun les charge de rapporter la belladone. | [La douve](seances/aventure-3.html#etape-9-les-remparts-et-la-douve), [le maréchal](seances/aventure-3.html#etape-13-le-seigneur-de-trefleure-et-le-marechal)
+saelmur | Nuit du 24 au 25 Ches 1373 | Retour à la nage dans la ville morte : goules, nécrophages et Morgus détruits. Ils ressortent avec la belladone, lancés par une catapulte. | [Aventure 4](seances/aventure-4.html#etape-4-l-eau-et-les-docks), [Morgus](seances/aventure-4.html#etape-8-morgus)
+~ 871.5,911.5 879,906 881.8,898 883,891.3 882.6,888 882.3,885.2 879,884.6
+pinte-sans-fond | Fin de Ches 1373 | Les documents laissés par Théodoric, Nour et Roland : Vandor, Teldorn, Barthélemy, le mandat du Trône de Fer. | [Aventure 4](seances/aventure-4.html#etape-13-la-pinte-sans-fond)
+l-enclave | Début de Tarsakh 1373 (?) | À l'enclave thayenne : *pattes d'araignée*, *invisibilité* et une baguette de *silence* pour Kzelter. | [Aventure 6](seances/aventure-6.html#etape-5-l-enclave-thayenne)
+~ 874.5,881 864,880 854,881.8 849,883 841,884
+bridgestone | Tarsakh 1373 (?) | Le conseil de guerre : le même jour, Mintar pour Théodoric, Kzelter pour le maréchal. Isidoro et Lucas partent devant. | [Aventure 6](seances/aventure-6.html#etape-6-l-armee-de-torm-et-le-conseil-de-guerre)
+~ 822,881.5 804,880 786,881 768,881
+La bergerie des ogres @ 754.5,874.5 | Le troisième soir | Lucas finit dans la marmite ; l'*invisibilité* et la baguette de soins l'en tirent. | [Aventure 6](seances/aventure-6.html#etape-8-la-bergerie-des-ogres)
+kzelter | Nuit du 15 Tarsakh 1373 | Entrés par le toit, ils délivrent le jeune frère d'Amaunator. La même nuit, l'armée du maréchal est écrasée sur la route. | [La nuit de Kzelter](seances/aventure-6.html#etape-9-la-nuit-de-kzelter), [le jeune frère](seances/aventure-6.html#etape-10-le-jeune-frere)
+~ 756,880 768,883.5 786,884 804,883 822,883.5
+bridgestone | Quelques jours plus tard | Quelques centaines d'hommes seulement sont revenus. Sébastien de Saint-Lun est mort. | [Aventure 6](seances/aventure-6.html#etape-11-le-retour)
+~ 841,884 849,883 854,881.8 864,880 874.5,881
+pinte-sans-fond | Vers le 22 Tarsakh, puis Mirtul 1373 (?) | Le conseil avec Nour et Roland, puis une vingtaine de jours. La suite : Malakar, le convoi, les Monts Néther. | [Le conseil](seances/aventure-5.html), [vingt jours plus tard](seances/aventure-6.html#etape-13-vingt-jours-plus-tard), [la suite](prochaine-seance.html)
+
+[convoi] Le convoi du phylactère | violet | intrigue:convoi, intrigue:phylacteres | L'itinéraire écrit par Teldorn : six mois de route, de Mintar à la Citadelle du Corbeau.
+mintar | 1er Ches 1373 | Une caravane blindée emporte la boîte d'onyx, qui ferait exploser les portails de l'ombre. En secret, Teldorn paie le Trône de Fer pour la voler en route. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde), [le mandat](documents/mandat-trone-de-fer.html)
+~ 820,914 831,916 844,915.7 856,918.7 865.5,921 878,923.2 886,924.5 892,922 897.5,917 908,916.6 919,914.4
+ankhapur | 16 Ches 1373 selon Teldorn, 16 Tarsakh selon le MJ | Scellés de plomb vérifiés, escorte changée. Si le MJ a raison, le convoi a un mois de retard sur toutes les dates qui suivent. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde), [aventure 5](seances/aventure-5.html#etape-6-les-phylacteres)
+~ 950,905 980,892.5 1003,888 1036,889 1052,868 1043,846 1035,831 1034,797 1014,787 985,783 962,773 966,757 1002,751 1040,747 1062,738 1072,712 1092,688
+> alaghon | 6 Tarsakh 1373 | Entrée discrète dans le port, ravitaillement. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1096,692 1076,716 1064,742
+> hlondeth | 26 Tarsakh 1373 | Passage négocié, sous l'œil des gardes serpentins. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1052,767 1076,781 1108,772 1148,757 1180,748 1206,744 1232,748 1258,741
+> cimbar | 16 Mirtul 1373 | La grande halte du convoi, et un comptoir du Trône de Fer : **notre cible principale**. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde), [la suite](prochaine-seance.html#le-calendrier-du-convoi)
+> soorenar | 6 Kythorn 1373 | « Soonbar » dans le texte de Teldorn : sans doute Soorenar (?). La garde magique y est renforcée. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1324,741 1327,716 1308,690 1258,652 1190,606 1120,563 1062,535
+> selgaunt | 26 Kythorn 1373 | Les coffres passent par les banques de la Sembie, où le Trône de Fer a des entrepôts : le repli, si Cimbar est manquée. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde), [la suite](prochaine-seance.html#le-calendrier-du-convoi)
+~ 1040,498
+> ordulin | 16 Flamerule 1373 | La cavalerie du Réseau Noir rejoint le convoi : la fenêtre se ferme. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1066,470
+> ville-de-valbalafre | 6 Eleasias 1373 | « Val-Balafré » : les derniers scellés de la Main Noire. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1093,438 1099,410 1101,380 1092,362 1062,348
+> chateau-zhentil | 26 Eleasias 1373 | Entrée dans la capitale de Fzoul. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 1010,323
+> citadelle-corbeau | 11 Eleint 1373 | Remis en main propre à Fzoul : trop tard. | [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+
+[nour-roland] Nour et Roland | bleu | personnage:roland-et-nour | L'autre table, telle qu'Isidoro la connaît.
+saelmur | Ches 1373 | À l'hospice du camp, ils démasquent cinq lycanthropes déguisés en miliciens, qui répandaient la maladie. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur)
+~ 871.5,911.5 879,906 881.8,898 883,891.3 882.6,888 882.3,885.2
+coeur-radieux | Ches 1373 | Dans les vasques, Nour voit un elfe sauvage dans les égouts de Saelmur. Isidoro et Lucas les croisent sur la route. | [Aventure 2](seances/aventure-2.html#etape-7-depart-de-l-abbaye-et-hospice-de-saelmur), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve)
+~ 882.6,888 883,891.3 881.8,898 879,906 871.5,911.5
+saelmur | 20 – 25 Ches 1373 | Revenus à cheval en deux jours, ils voient l'attaque du dehors, puis entrent : nécrophages, vampires, et la piste de Famaruth. | [Aventure 3](seances/aventure-3.html#notes-hors-jeu), [aventure 4](seances/aventure-4.html#etape-3-sur-la-greve)
+~ 871.5,911.5 879,906 881.8,898 883,891.3 882.6,888 882.3,885.2 879,884.6
+pinte-sans-fond | Fin de Ches 1373 | Ils y laissent pour Isidoro une copie du carnet d'Urth, l'histoire de Velsharoon et trois documents de Mintar. | [Aventure 4](seances/aventure-4.html#etape-13-la-pinte-sans-fond)
+~ 874.5,881 864,880 854,881.8 849,883 841,884 836,883.5 824,890 811,899
+Une mine à l'ouest de Mintar @ 799,906 | 15 Tarsakh 1373 | Nour s'est chargée d'en libérer les esclaves, le jour où Mintar brûle. La mission réussit. | [Aventure 4](seances/aventure-4.html#etape-12-le-marechal), [aventure 6](seances/aventure-6.html#etape-11-le-retour)
+~ 811,899 824,890 836,883.5 841,884 849,883 854,881.8 864,880 874.5,881
+pinte-sans-fond | Vers le 22 Tarsakh 1373 (?) | Le conseil des quatre. Ils rapportent la statuette d'Alcatar. | [Aventure 5](seances/aventure-5.html)
+~ 879,884.6 882.3,885.2 883,891.3 881.8,898 879,906 895.6,904.6 899,912 903,916.5 919,914.4 924,916.5 940,927 952,937 965,939 978,938 1010,948 1036,952 1070,945
+> innarlith | En route | Retrouver le troll Arrk ; puis Qurth ou le Shaar, selon ce qu'il dira. | [Le partage](seances/aventure-5.html#etape-9-le-partage)
+
+[alcatar] Alcatar, d'après les documents | vert | personnage:alcatar, intrigue:phylacteres | Où l'ont vu ceux qui l'ont servi ou surveillé : là où il s'est arrêté, il a pu laisser un phylactère. Les témoins ne s'accordent pas toujours sur les dates.
+lunargent | 1355 | Venu d'Éternelle-Rencontre, il s'impose à la Sombre Académie, protégé par Dame Alustriel. | [Dreadnis](documents/chroniques-dreadnis-barthelemy.html#i-l-arrivee-de-l-exile-et-les-faveurs-de-la-haute-cite)
+~ 610,82 645,94
+loge-ossement | 22 Eleasias 1360 | Avec Faeltar, il détruit le vampire Malakor dans la crypte de Thargor Barbe-de-Fer. Vandor et Élysia se rallient. | [Vandor](documents/journal-vandor.html#22-de-eleasias-l-annee-de-la-tourelle-1360-cv)
+~ 640,190 590,330 550,460
+chateau-suif | 1364 | Des lunes entières sur les prophéties d'Alaundo et de Baine, et sur l'emplacement des avant-postes néthérisiens. | [Barthélemy](documents/chroniques-dreadnis-barthelemy.html#iii-les-secrets-de-chateau-suif-et-la-cartographie-de-l-empi)
+~ 600,690 720,830 860,960
+ankharia | 1365 | Selon Urth le Jeune : avec le troll Arrk, il tue la Nagahydra et prend la communauté en main. Vandor place ce voyage en 1371. | [Carnet d'Urth](documents/carnet-urth.html#chapitre-2-l-arrivee-du-liberateur-et-le-combat-des-geants)
+~ 980,860 960,680 975,500
+citadelle-corbeau | 1365 – 1366 | Il fréquente Manshoon, et obtient l'accès aux portails du Zhentarim. | [Barthélemy](documents/chroniques-dreadnis-barthelemy.html#iii-les-secrets-de-chateau-suif-et-la-cartographie-de-l-empi)
+~ 900,420 760,540 860,760 980,960
+crypte-shaar | 1367, avant Eleasias | La crypte des géants nécromanciens, avec Faeltar. Il en revient avec l'âme de son corbeau dans un bâton d'onyx. | [Vandor](documents/journal-vandor.html#17-de-eleasias-l-annee-du-bouclier-1367-cv)
+~ 1010,900 900,640 850,400
+crypte-anauroch | Vers Eleint 1367 | Il y devient liche. À la Loge, il confie à Élysia un premier **phylactère**, et parle d'un second sanctuaire à double fond. | [Vandor](documents/journal-vandor.html#18-de-eleint-l-annee-du-bouclier-1367-cv)
+L'Ermitage du Roc Noir @ ? | 1369 | Chez Barthélemy, il propose à Fzoul de renverser Manshoon. | [Barthélemy](documents/chroniques-dreadnis-barthelemy.html#ii-les-entretiens-secrets-du-roc-noir-1369-1370-cv)
+~ 910,240
+citadelle-corbeau | 1370 | Fzoul tue Manshoon. Les cuves sabotées par Alcatar réveillent tous les clones à la fois. | [Barthélemy](documents/chroniques-dreadnis-barthelemy.html#iii-l-apocalypse-des-clones-et-l-avenement-de-la-main-noire-)
+~ 960,420 1010,620 1080,860
+crypte-shaar | Printemps 1371 | Retour aux cryptes des géants. En chemin, il découvre que Faeltar espionne pour le Zhentarim, et l'exécute. | [Vandor](documents/journal-vandor.html#20-de-kythorn-l-annee-de-la-lune-rouge-1371-cv)
+~ 1050,1060 1000,1030
+qurth | Été 1371 | Débarqué avec Arrk par le pirate Maelstrom, il en tire des trésors et soumet des spriggans de l'ombre. Il rentre à la Loge par la mer, le 9 Uktar. | [Vandor](documents/journal-vandor.html#28-de-mirtul-l-annee-de-la-magie-sauvage-1372-cv)
+~ 900,970 838,1000 790,1015 690,1050 560,980 495,860 480,700 445,560 385,400 400,270 480,170 580,130 720,150
+crypte-anauroch | Hiver 1371 – 1372 | Talos lui ouvre une bibliothèque interdite, au prix de Saelmur, dans l'année. Il y apprend à diviser les âmes. | [Vandor](documents/journal-vandor.html#4-de-ches-l-annee-de-la-magie-sauvage-1372-cv)
+~ 720,120
+lunargent | 4 Ches 1372 | Il vient y chercher Vandor : ils partent vers le sud, à bord du *Briseur de Vagues*. | [Vandor](documents/journal-vandor.html#4-de-ches-l-annee-de-la-magie-sauvage-1372-cv)
+~ 500,150 410,260 385,400 445,560 480,700 495,860 560,980 690,1050 790,1015 838,1000 838,960 822,932
+mintar | 12 – 14 Kythorn 1372 | Le pacte avec Teldorn : Saelmur contre de l'or. Il laisse en gage un **phylactère**, celui du convoi. | [Vandor](documents/journal-vandor.html#14-de-kythorn-l-annee-de-la-magie-sauvage-1372-cv), [Teldorn](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde)
+~ 850,955 910,985
+ankharia | 1372 | Il lie une part de son **âme** au Mini-Mythallar, puis demande à Urth des nécrophages contre Saelmur. | [Carnet d'Urth](documents/carnet-urth.html#chapitre-5-l-emergence-de-la-liche-et-le-sacrifice-de-l-ame)
+~ 900,975 838,950 790,905
+kzelter | Nightal 1372 | Chez Brixen Sombrespoir, il expose son plan : deux mille rats morts-vivants et des baguettes d'explosion. | [Morgus](documents/journal-morgus.html#fragment-iii-la-rencontre-avec-le-cadavre-d-or-nightal-1372-)
+~ 790,895 830,900
+saelmur | 20 Ches 1373 | Il décapite le grand prêtre de Torm, puis s'enfuit par les terres vers Mintar. Vandor, resté dans les égouts, n'a plus de nouvelles. | [Vandor](documents/journal-vandor.html#20-de-ches-l-annee-des-dragons-regardants-1373-cv)

@@ -6,6 +6,7 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { adresseTrajet } from './trajets.mjs';
 import { FAMILLES, GENRES, VOCABULAIRE, lireNomsRomans, reperer } from './etiquettes.mjs';
 import { echapper, sansAccents, slug, typo } from './outils.mjs';
 
@@ -166,7 +167,7 @@ const RANGES = [   // les groupes d'un dossier, dans l'ordre
   { id: 'archives', titre: 'Archives', genres: ['archive'], parPage: true },
 ];
 
-export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu }) {
+export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu, trajets, passages }) {
   const { e } = d, r = '../', groupes = [];
   const petit = d.sections.length <= 14;
   for (const g of RANGES) {
@@ -217,6 +218,10 @@ export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu 
   } else if (lieu) {
     tete = `<div class="dossier__lieu">${vignette(e, r)}<div><p>${rebaser(lieu.desc, 'carte.html', r)}</p><p class="dossier__vers"><a href="${r}${e.ancre}">Voir sur la carte →</a></p></div></div>`;
   }
+  // Sur la carte : le trajet qu'on lui connaît, et qui est passé par ce lieu
+  const siens = trajets.filter((t) => t.etiquettes.includes(e.id)), passes = lieu ? passages.get(e.ancre.split('#')[1]) || [] : [];
+  const carte = (siens.length ? `<p class="voir-trajets"><span class="voir-trajets__label">Sur la carte</span>${siens.map((t) => `<a class="voir-trajet trajet--${t.couleur}" href="${r}${adresseTrajet(t)}">${e_(t.nom.split(',')[0])} <span>${t.etapes.length} étapes</span></a>`).join('')}</p>` : '') +
+    (passes.length ? `<p class="voir-trajets"><span class="voir-trajets__label">Sont passés ici</span>${passes.map(({ trajet: t, etapes }) => `<a class="voir-trajet trajet--${t.couleur}" href="${r}${adresseTrajet(t, etapes[0].n)}">${e_(t.nom.split(',')[0])} <span>${e_(etapes.every((x) => x.prevu) ? `prévu, ${etapes[0].date}` : etapes[0].date)}${etapes.length > 1 ? `, et ${etapes.length - 1} autre${etapes.length > 2 ? 's' : ''} fois` : ''}</span></a>`).join('')}</p>` : '');
   const premiere = d.sections.filter((s) => s.genre === 'seance'), dernier = premiere[premiere.length - 1];
   const debut = premiere.length ? `<p class="dossier__reperes">Première mention : <a href="${r}${premiere[0].url}">${e_(titreCourt(premiere[0].page))}</a>${dernier.fichier !== premiere[0].fichier ? ` ; dernière : <a href="${r}${dernier.url}">${e_(titreCourt(dernier.page))}</a>` : ''}.</p>` : '';
   const voir = e.voir.map((v) => VOCABULAIRE.get(v)).filter((v) => !['usage', 'mission'].includes(v.famille));
@@ -229,7 +234,7 @@ export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu 
   const corps = `<article class="page dossier" data-etiquette="${e.id}" data-nom="${echapper(nomCourt(e))}" data-surligner="${echapper(formesLisibles(e).join('|'))}">
 <div class="entete"><p class="fil"><a href="${r}dossiers.html#famille-${e.famille}">${e_(FAMILLES.get(e.famille).titre)}</a></p><h1>${e_(e.nom)}</h1>${phrase ? `<p class="entete__sous">${e_(phrase)}</p>` : ''}</div>
 <div class="dossier__grille">
-<div class="dossier__tete">${tete}${debut}</div>
+<div class="dossier__tete">${tete}${carte}${debut}</div>
 <div class="dossier__cote">${cote}${croiser}${sauts}</div>
 <div class="dossier__corps">
 ${groupes.map((g) => `<section class="dossier__groupe"><h2 id="${g.id}">${g.titre}</h2>${g.html}</section>`).join('\n')}

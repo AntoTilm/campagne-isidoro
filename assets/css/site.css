@@ -1110,3 +1110,21 @@ mark.trouve.est-ici { background: var(--or-clair); color: #1F1C36; box-shadow: 0
 .feuille__signet { color: var(--or); }
 @media print { .barre, .surligne, .message, .etoile, .recouper, .feuille, .vers-dossier { display: none !important; } body { padding-bottom: 0; } mark.trouve { background: none; } }
 @media (prefers-reduced-motion: reduce) { .barre, .message { transition: none; } }
+
+/* ------------------------------------------------ trajets de la carte : couleurs, et liens depuis les séances, les documents et les dossiers */
+.trajet--rouge, [data-couleur="rouge"] { --trajet: #b02a37; --trajet-texte: #b02a37; }
+.trajet--bleu, [data-couleur="bleu"] { --trajet: #2f559f; --trajet-texte: #2f559f; }
+.trajet--violet, [data-couleur="violet"] { --trajet: #6f3a8a; --trajet-texte: #6f3a8a; }
+.trajet--vert, [data-couleur="vert"] { --trajet: #22704e; --trajet-texte: #22704e; }
+@media (prefers-color-scheme: dark) {
+  .trajet--rouge, [data-couleur="rouge"] { --trajet-texte: #f08a93; }
+  .trajet--bleu, [data-couleur="bleu"] { --trajet-texte: #9db8ee; }
+  .trajet--violet, [data-couleur="violet"] { --trajet-texte: #cfa9e2; }
+  .trajet--vert, [data-couleur="vert"] { --trajet-texte: #86cba8; }
+}
+.voir-trajets { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; margin: 0 0 1.2rem; }
+.voir-trajets__label { margin-right: .2rem; font-family: var(--capitales); font-size: .88rem; letter-spacing: .04em; color: var(--encre-douce); }
+.dossier__tete .voir-trajets { margin: .9rem 0; }
+.voir-trajet { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 .4rem; padding: .35rem .8rem .35rem .7rem; border: 1px solid var(--filet); border-left: 4px solid var(--trajet); border-radius: 4px; background: var(--papier-2); color: var(--encre); font-size: .95rem; text-decoration: none; }
+.voir-trajet:hover { border-color: var(--trajet); }
+.voir-trajet span { color: var(--encre-douce); font-size: .9em; }

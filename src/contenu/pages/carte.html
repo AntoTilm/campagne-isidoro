@@ -8,7 +8,7 @@ description: Carte interactive de Faerûn et lieux de la campagne d'Isidoro : co
 cadre: non
 ---
 <div class="page page--carte">
-<div class="entete"><p class="fil"><a href="personnages.html">Le monde</a></p><h1>Carte et lieux</h1><p class="entete__sous">Les Royaumes Oubliés en 1373 CV et tous les lieux de la campagne. Cliquez sur un nom pour sa fiche ; molette, pincement ou boutons pour zoomer. En zoomant sur la rive nord du Lac de Vapeur apparaissent les comtés, leurs routes, leurs ruisseaux et leurs villages.</p></div>
+<div class="entete"><p class="fil"><a href="personnages.html">Le monde</a></p><h1>Carte et lieux</h1><p class="entete__sous">Les Royaumes Oubliés en 1373 CV, tous les lieux de la campagne et les trajets de chacun, étape par étape.</p></div>
 
 <div class="carte" id="carte" data-tuiles="assets/carte/tuiles" data-niveaux='{"1":[0,0,7,5],"2":[0,0,13,10],"3":[0,0,25,19],"4":[[23,23,37,35],[12,0,27,13],[25,5,37,20]],"5":[[49,51,60,59]]}' data-livre="assets/carte/faerun-reference.jpg" data-cadre="0 0 1585 1194" data-traces="assets/carte/traces.svg">
   <div class="carte__vue" tabindex="0" role="application" aria-label="Carte de Faerûn : flèches pour se déplacer, + et − pour zoomer">
@@ -17,7 +17,7 @@ cadre: non
   </div>
   <div class="carte__barre">
     <div class="carte__zoom"><button type="button" data-zoom="1" aria-label="Zoomer">+</button><button type="button" data-zoom="-1" aria-label="Dézoomer">−</button></div>
-    <div class="carte__aller"><button type="button" data-aller="tout">Faerûn</button><button type="button" data-aller="vapeur">Lac de Vapeur</button><button type="button" data-aller="comtes">Les comtés</button><button type="button" data-aller="haute-foret">Haute-Forêt</button><button type="button" data-aller="cormyr">Cormyr et Vaux</button></div>
+    <div class="carte__vues"><div class="carte__aller" role="group" aria-label="Aller à une région"><button type="button" data-aller="tout">Faerûn</button><button type="button" data-aller="vapeur">Lac de Vapeur</button><button type="button" data-aller="comtes">Les comtés</button><button type="button" data-aller="haute-foret">Haute-Forêt</button><button type="button" data-aller="cormyr">Cormyr et Vaux</button></div><div class="carte__trajets" role="group" aria-label="Voir un trajet"></div></div>
     <label class="carte__cherche"><span class="sr">Chercher un lieu</span><input type="search" placeholder="Chercher un lieu…" list="carte-noms" autocomplete="off"><datalist id="carte-noms"></datalist></label>
     <details class="carte__calques"><summary>Calques</summary>
       <label><input type="checkbox" data-calque="campagne" checked> La campagne</label>
@@ -28,11 +28,14 @@ cadre: non
       <label><input type="checkbox" data-calque="livre"> Carte de référence</label>
     </details>
   </div>
+  <button type="button" class="carte__plein" aria-label="Carte en plein écran" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <aside class="carte__fiche" hidden aria-live="polite"><button type="button" class="carte__fermer" aria-label="Fermer la fiche">×</button><div class="carte__fiche-corps"></div></aside>
   <p class="carte__echelle" aria-hidden="true"></p>
 </div>
 
-<p class="carte__note">Fond redessiné d'après la carte de Faerûn en version française fournie par Antoine (calque « Carte de référence ») : côtes, fleuves, forêts, montagnes et cités en suivent le tracé. Autour du Lac de Vapeur, le tracé suit la carte imprimée du Lac de Vapeur et les cartes dessinées par le MJ (la rive nord et les comtés de Bridgestone, du Clos, d'Arsogne, de Saelmur et de Mintar) : routes, pistes, rivières, ruisseaux, frontières et villages en viennent. La Haute-Forêt et le Cormyr suivent les cartes officielles de ces régions. Les noms sont ceux de la version française ; le nom anglais figure en petit dans chaque fiche. Les lieux marqués « position supposée » sont placés d'après les séances.</p>
+<details class="carte__note"><summary>D’où vient cette carte, et comment s’en servir</summary><p>Touchez un nom pour ouvrir sa fiche ; la molette, le pincement ou les boutons zooment. En zoomant sur la rive nord du Lac de Vapeur apparaissent les comtés, leurs routes, leurs ruisseaux et leurs villages.</p><p>Fond redessiné d'après la carte de Faerûn en version française fournie par Antoine (calque « Carte de référence ») : côtes, fleuves, forêts, montagnes et cités en suivent le tracé. Autour du Lac de Vapeur, le tracé suit la carte imprimée du Lac de Vapeur et les cartes dessinées par le MJ (la rive nord et les comtés de Bridgestone, du Clos, d'Arsogne, de Saelmur et de Mintar) : routes, pistes, rivières, ruisseaux, frontières et villages en viennent. La Haute-Forêt et le Cormyr suivent les cartes officielles de ces régions. Les noms sont ceux de la version française ; le nom anglais figure en petit dans chaque fiche. Les lieux marqués « position supposée » sont placés d'après les séances.</p></details>
+
+<!-- trajets -->
 
 <div class="lieux-index">
 <details class="repli"><summary><h2 id="la-campagne">La campagne d’Isidoro</h2></summary><div class="repli__corps">
@@ -427,6 +430,7 @@ cadre: non
 
 <details class="repli"><summary><h2 id="cites">Cités</h2></summary><div class="repli__corps">
 <ul class="lieux-carte">
+<li id="l-alaghon" data-carte="capitale" data-x="1125.7" data-y="662.7" data-niv="3"><b class="lieu__nom">Alaghôn</b> <span class="lieu__vo" lang="en">Alaghôn</span><span class="lieu__desc">Capitale et port du Turmish, la plus vieille colonie du Bief de Vilhon, fondée en −37 CV. Étape du convoi du phylactère, selon Teldorn.</span> <span class="lieu__liens"><a href="documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde">Teldorn</a>, <i>Royaumes Oubliés</i>, p. 104 et 109</span></li>
 <li id="l-almraiven" data-carte="ville" data-x="747" data-y="975" data-niv="3"><b class="lieu__nom">Almraiven</b> <span class="lieu__vo" lang="en">Almraiven</span><span class="lieu__desc">Port de l’est du Calimshan.</span></li>
 <li id="l-arabel" data-carte="ville" data-x="868.1" data-y="480.0" data-niv="3"><b class="lieu__nom">Arabel</b> <span class="lieu__vo" lang="en">Arabel</span> <span class="lieu__approx">position supposée</span><span class="lieu__desc">Grande cité marchande du nord du Cormyr, au carrefour des routes de Tilverton, de Suzail et de l’ouest.</span></li>
 <li id="l-athkatla" data-carte="capitale" data-x="540" data-y="646" data-niv="2"><b class="lieu__nom">Athkatla</b> <span class="lieu__vo" lang="en">Athkatla</span><span class="lieu__desc">Capitale de l’Amn, cité des marchands et des guildes.</span></li>
@@ -462,6 +466,7 @@ cadre: non
 <li id="l-scornubel" data-carte="ville" data-x="674" data-y="495" data-niv="3"><b class="lieu__nom">Scornubel</b> <span class="lieu__vo" lang="en">Scornubel</span><span class="lieu__desc">La Cité des Caravanes.</span></li>
 <li id="l-selgaunt" data-carte="ville" data-x="1033.1" data-y="521.2" data-niv="3"><b class="lieu__nom">Selgaunt</b> <span class="lieu__vo" lang="en">Selgaunt</span><span class="lieu__desc">Le plus riche port de la Sembie (« Selgonte » sur la carte régionale), au fond de sa baie.</span></li>
 <li id="l-skuld" data-carte="capitale" data-x="1521" data-y="811" data-niv="3"><b class="lieu__nom">Skuld</b> <span class="lieu__vo" lang="en">Skuld</span><span class="lieu__desc">Capitale de Mulhorande.</span></li>
+<li id="l-soorenar" data-carte="ville" data-x="1307.7" data-y="738.3" data-niv="3"><b class="lieu__nom">Soorenar</b> <span class="lieu__vo" lang="en">Soorenar</span><span class="lieu__desc">Métropole portuaire et belliqueuse du Chessenta, alliée à Airspur et à Luthcheq contre Cimbar. Peut-être le « Soonbar » de l’itinéraire du convoi (?).</span> <span class="lieu__liens"><i>Royaumes Oubliés</i>, p. 223</span></li>
 <li id="l-suzail" data-carte="capitale" data-x="840.0" data-y="521.2" data-niv="2"><b class="lieu__nom">Suzail</b> <span class="lieu__vo" lang="en">Suzail</span><span class="lieu__desc">Capitale du Cormyr, sur le Lac des Dragons.</span></li>
 <li id="l-unthalass" data-carte="capitale" data-x="1468" data-y="858" data-niv="3"><b class="lieu__nom">Unthalass</b> <span class="lieu__vo" lang="en">Unthalass</span><span class="lieu__desc">Capitale d’Unther.</span></li>
 <li id="l-valombre" data-carte="ville" data-x="1004" data-y="410" data-niv="3"><b class="lieu__nom">Valombre</b> <span class="lieu__vo" lang="en">Shadowdale</span><span class="lieu__desc">Le plus célèbre des Vaux, demeure de l’archimage Elminster.</span></li>
