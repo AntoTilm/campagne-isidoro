@@ -55,7 +55,8 @@ function lirePersonnages() {
     if (!/^\|/.test(ligne)) continue;
     const [brut] = cellules(ligne), nom = texteCellule(brut);
     if (!nom || nom === 'Nom' || /^:?-+:?$/.test(nom)) continue;
-    let cle = clePersonnage(nom);
+    // Deux fiches qui donneraient la même clé : on l'écrit au bout de la ligne, <!-- clé: aurelia-bridgestone -->.
+    let cle = (ligne.match(/<!--\s*clé:\s*([a-z0-9-]+)\s*-->/) || [])[1] || clePersonnage(nom);
     if (VOCABULAIRE.has(`personnage:${cle}`)) cle = slug(nom);
     if (VOCABULAIRE.has(`personnage:${cle}`)) continue;
     declarer({ famille: 'personnage', cle, nom: nom.replace(/\s*\(\?\)/, ''), section, camp, ancre: `personnages.html#p-${slug(nom)}`, automatiques: formesPersonnage(nom) });
@@ -135,12 +136,13 @@ const PROPRES = new Set(['personnage', 'lieu']);   // un nom complet (« Charles
 
 const parMot = new Map(), parDebut = new Map(), brutes = [];
 function enregistrer(e, brut, { auto = false } = {}) {
-  let forme = brut, exclue = false, partagee = false;
+  let forme = brut, exclue = false, partagee = false, exacte = false;
   if (forme.startsWith('!')) { exclue = true; forme = forme.slice(1); }
   if (forme.startsWith('~')) { partagee = true; forme = forme.slice(1); }
+  if (forme.startsWith('=')) { exacte = true; forme = forme.slice(1); }
   const regle = { e, exclue, partagee, auto, forme };
   if (/[«»(]|\*[^\s,]+\*/.test(forme)) { regle.texte = plier(forme).replace(/[’]/g, "'"); brutes.push(regle); return; }
-  regle.jetons = forme.split(/[\s'’-]+/).filter(Boolean).map((j) => ({ mot: plier(j.replace(/\*$/, '')), debut: j.endsWith('*'), maj: majuscule(j) }));
+  regle.jetons = forme.split(/[\s'’-]+/).filter(Boolean).map((j) => ({ mot: plier(j.replace(/\*$/, '')), debut: j.endsWith('*'), maj: majuscule(j), exact: exacte ? j : '' }));
   const [t] = regle.jetons, table = t.debut ? parDebut : parMot, cle = t.debut ? t.mot.slice(0, 4) : t.mot;
   if (t.debut && t.mot.length < 4) throw new Error(`etiquettes.txt : « ${brut} » (${e.id}) : il faut au moins quatre lettres avant « * ».`);
   if (!table.has(cle)) table.set(cle, []);
@@ -159,12 +161,12 @@ function preparer() {
 
 // Renvoie les mentions : [{ e, debut, fin, partagee }], dans l'ordre du texte.
 export function reperer(texte) {
-  const mots = [...texte.matchAll(MOT)].map((m) => ({ d: m.index, f: m.index + m[0].length, mot: plier(m[0]), maj: majuscule(m[0]) }));
+  const mots = [...texte.matchAll(MOT)].map((m) => ({ d: m.index, f: m.index + m[0].length, brut: m[0], mot: plier(m[0]), maj: majuscule(m[0]) }));
   const trouvees = [], exclues = [];
   const essayer = (r, i) => {
     for (let k = 0; k < r.jetons.length; k++) {
       const j = r.jetons[k], m = mots[i + k];
-      if (!m || (j.maj && !m.maj) || (j.debut ? !m.mot.startsWith(j.mot) : m.mot !== j.mot)) return 0;
+      if (!m || (j.maj && !m.maj) || (j.exact && m.brut !== j.exact) || (j.debut ? !m.mot.startsWith(j.mot) : m.mot !== j.mot)) return 0;
       if (k && !/^[\s'’\u2011-]{1,3}$/.test(texte.slice(mots[i + k - 1].f, m.d))) return 0;
     }
     return r.jetons.length;

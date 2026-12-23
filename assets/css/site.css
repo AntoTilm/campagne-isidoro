@@ -1190,12 +1190,34 @@ mark.trouve.est-ici { background: var(--or-clair); color: #1F1C36; box-shadow: 0
 .dans { display: block; font-size: .86rem; font-weight: 400; font-style: italic; color: var(--encre-douce); white-space: nowrap; }
 .maintenant__date a { color: inherit; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 
+/* ---------------------------------------------------------------- liens entre les noms (src/contenu/relations.txt) */
+/* Un nom et sa preuve : le nom mène au dossier, le nombre aux passages qui parlent des deux. */
+.liens { max-width: 52rem; margin: .2rem 0 1rem; border-top: 1px solid var(--filet); }
+.liens__rang { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 0 1rem; padding: .5rem 0 .45rem; border-bottom: 1px solid var(--filet); }
+.liens dt { padding-top: .22rem; font-family: var(--capitales); font-size: .95rem; line-height: 1.3; color: var(--encre-douce); }
+.liens dd { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; margin: 0; }
+.liens__groupe { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .4rem; max-width: 100%; }
+.liens__groupe--seul { flex-wrap: nowrap; }
+.liens__note { min-width: 0; font-size: .95rem; font-style: italic; line-height: 1.3; color: var(--encre-douce); }
+.lie { flex: none; display: inline-flex; align-items: stretch; max-width: 100%; border: 1px solid var(--filet); border-radius: 999px; background: var(--papier); font-size: .95rem; line-height: 1.3; }
+.lie__nom { display: inline-flex; align-items: center; gap: .42rem; padding: .28rem .7rem .32rem .6rem; border-radius: 999px; color: var(--encre); text-decoration: none; }
+.lie__nom:not(:last-child) { padding-right: .5rem; border-radius: 999px 0 0 999px; }
+.lie__nom::before { content: ""; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--teinte, var(--encre-douce)); }
+.lie__n { display: inline-flex; align-items: center; justify-content: center; min-width: 1.9rem; padding: 0 .6rem 0 .45rem; border-left: 1px solid var(--filet); border-radius: 0 999px 999px 0; color: var(--encre-douce); font-size: .84rem; font-variant-numeric: tabular-nums; text-decoration: none; }
+a.lie__nom:hover, .lie__n:hover { background: var(--papier-2); color: var(--encre); }
+@media (max-width: 599px) {
+  .liens__rang { grid-template-columns: 1fr; padding: .55rem 0 .6rem; }
+  .liens dt { padding: 0 0 .3rem; font-size: .92rem; }
+  .liens dd { gap: .45rem .9rem; }
+}
+
 /* ---------------------------------------------------------------- au doigt : des cibles plus grandes */
 @media (pointer: coarse) {
   .marque, .en-ce-moment a, .annuaire li > a, .dernieres li > a { padding-block: .45rem; margin-block: -.45rem; }
   .en-ce-moment ul { gap: .7rem 1.3rem; }
   .fiche__plus > summary { padding: .55rem 0; margin: -.2rem 0; }
-  .etiq { padding-block: .42rem; }
+  .etiq, .lie__nom { padding-block: .42rem; }
+  .lie__n { min-width: 2.3rem; }
   .vers-dossier { display: inline-block; padding: .55rem 0; }
   h1 .etoile { min-width: 2.5rem; min-height: 2.5rem; margin-block: -.4rem; font-size: 1.35rem; }
   .telecharger__bouton { padding-block: .6rem; }

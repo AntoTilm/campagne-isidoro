@@ -1,0 +1,335 @@
+# Relations : les liens entre les noms, lus dans les séances et les documents.
+#
+# Un seul endroit où écrire « qui sert qui », « qui est parent de qui », « qui est où ». Le site s'en sert partout :
+# en tête des dossiers, quand on croise deux noms, sur la page « Les liens » (liens.html), sur la carte, et avec
+#     node src/recouper.mjs mirel          les liens de Mirel, puis tout ce que le site en dit
+#     node src/recouper.mjs lucas alcatar  par qui les deux sont liés
+#
+# Une ligne :  a, b > c, d | précision | source
+#   a et b sont chacun liés à c et à d. Dans une sorte qui vaut dans les deux sens, « a, b, c » les lie tous entre eux.
+#   Un nom sans famille est un personnage (mirel) ; les autres s'écrivent en entier (lieu:derlusk, faction:zhentarim).
+#   Le début d'une clé suffit s'il ne laisse pas de doute (vandor pour vandor-d-hauterive).
+#   précision : quelques mots, qui doivent se lire des deux côtés (« en 1360 », « bras armé », pas « son maître »).
+#   source : une adresse (seances/aventure-6.html#ankhapur). Inutile quand un passage du site cite les deux noms :
+#   le site renvoie alors à ces passages. La construction signale les liens qui n'ont ni l'un ni l'autre.
+#   « ? » au début de la ligne : le lien est supposé, ou un personnage l'affirme sans preuve.
+#
+# Une sorte :  [clé] titre chez a | titre chez b | dit de a à b | dit de b à a     (« = » : la même chose dans les deux sens)
+#
+# Après une séance : relire surtout [ou] (qui est où), puis ce qui a changé. La ligne « a-jour » dit quelle aventure est
+# prise en compte ; node src/perimes.mjs prévient quand il y en a une plus récente.
+a-jour: 6
+
+[parent] Enfants | Parents | a pour enfant | a pour parent
+theodoro, mere-d-isidoro > isidoro | | isidoro.html#la-famille
+antonio > lucas
+elrayck, aurelia-bridgestone > bertrand, peter, jerome, charles, theodoric
+elrayck, isoline > marius | né en 1348, hors mariage
+vieux-comte-de-bridgestone > aurelia-bridgestone | fille unique
+gaelenath > urth-le-pere
+urth-le-pere > urth-le-jeune
+traqueur > prisonnier-de-kzelter
+
+[fratrie] Frères et sœurs | = | frères ou sœurs
+bertrand, peter, jerome, charles, theodoric
+marius > bertrand, peter, jerome, charles, theodoric | demi-frères
+comte-du-clos, elrayck | l'aîné et le cadet
+vandor, elysia
+vandor, elysia > valentin | mort vers 1368, père de Valérie et d'Adrien
+
+[couple] Mariage et amours | = | mariage ou amours
+elrayck, aurelia-bridgestone | mariage arrangé, en 1348
+elrayck, isoline | amours secrètes
+
+[parente] Autres parents | = | de la même famille
+teldorn, brixen | cousins
+teldorn, scyllua | oncle et nièce
+comte-du-clos > theodoric, marius, peter, jerome, charles | oncle et neveu
+? garrick > theodoric, peter, jerome, charles, marius | cousins, selon le MJ
+
+[sert] Sert, ou a servi | À son service | sert | est servi par
+mirel > alcatar | envoyé à Saelmur
+vandor > alcatar | bras armé, depuis 1360
+elysia > alcatar | gardienne du premier phylactère
+famaruth > alcatar | multipliait les nécrophages à Saelmur
+urth-le-jeune > alcatar | converti en 1365
+malekth > alcatar | dans la Sombre Académie
+f > alcatar | infiltré au Zhentarim
+faeltar > alcatar | jusqu'en 1371 ; en fait un espion
+arrk > alcatar | mercenaire, payé puis enfui
+mirel > brixen | payé par son or
+morgus > brixen | conseiller occulte, qui le manipule
+famaruth > urth-le-jeune | disciple
+orc-de-mirel > mirel | garde
+madame-irma > mirel | servante
+brant, kaelen-de-vandor > vandor | homme de main
+isolda > vandor | vampirisée
+vandor, elysia > malakor | jusqu'à sa destruction, en 1360
+garrick > teldorn, brixen | lieutenant
+brixen > teldorn | tient Kzelter
+tyramort > teldorn | sentinelle
+peter, jerome > teldorn | lui ont livré Bridgestone
+teldorn > fzoul | en complotant contre lui
+scyllua > fzoul | Haute Capitaine de Château-Zhentil
+barthelemy > fzoul | inquisiteur du Roc Noir
+traqueur > elrayck | lui a livré Morgus
+vardak > elrayck | maître d'armes
+vieux-maitre-d-armes > elrayck | de l'ancienne garde
+urth-le-jeune > nagahydra | prêtre, avant 1365
+gaelenath > nagahydra | traducteur
+
+[allie] Alliés et pactes | = | alliés
+isidoro > roland-et-nour | conseil de la Pinte sans Fond | seances/aventure-5.html#l-essentiel
+lucas > roland-et-nour | conseil de la Pinte sans Fond
+isidoro > theodoric | rencontrés sur la grève, le 24 Ches 1373 | seances/aventure-4.html#etape-3-sur-la-greve
+lucas > theodoric | rencontrés sur la grève, le 24 Ches 1373
+isidoro > patricius | depuis Derlusk | seances/aventure-2.html#etape-6-l-abbaye-du-coeur-radieux
+isidoro > lissa | depuis Derlusk | seances/aventure-6.html#ankhapur
+theodoric, sebastien | confiance du maréchal
+theodoric, comte-du-clos | protégé et protecteur
+theodoric, malakar | un accord, dont on ne sait rien
+charles, ninfaya | réfugiée chez lui
+janol, khelben | venus ensemble à Ankhapur
+alcatar, fzoul | pacte du Roc Noir
+alcatar, divinite:talos | Saelmur en tribut
+alcatar, barthelemy | amis
+alcatar, teldorn | en 1372 ; pacte rompu après Saelmur
+mirel, morgus | dans la cave de la rue des Tanneurs
+mirel, kaelen | par le mot joint au carnet d'Urth
+morgus, radagar | pacte de sang
+teldorn, faction:trone-de-fer | payé pour piller le convoi
+peter, jerome | complices
+
+[aide] A aidé | Aidé par | a aidé | a été aidé par
+lissa > janol | contre son père mort-vivant
+isidoro > prisonnier-de-kzelter | délivré le 15 Tarsakh 1373 | seances/aventure-6.html#etape-10-le-jeune-frere
+lucas > prisonnier-de-kzelter | délivré le 15 Tarsakh 1373
+isidoro > isola | sauvée de Saelmur | seances/aventure-3.html#etape-5-isola
+lucas > isola | sauvée de Saelmur
+isidoro > pascal | assassins tués | journal/partie-1.html#quatrieme-jour-la-nuit-du-sauvetage-et-la-fuite
+lucas > pascal | assassins tués
+isidoro > radagar | une lettre de recommandation | seances/aventure-2.html#etape-3-l-embuscade-des-orques
+damino > isola | recueillie au camp
+patrick > isidoro | soins, au camp de Torm | seances/aventure-3.html#etape-14-patrick-le-niveau-3-et-les-achats
+patrick > lucas | soins, au camp de Torm
+rayana > lucas | des leçons, à l'abbaye
+vieux-maitre-d-armes > isidoro | a décrit Kzelter | seances/aventure-6.html#etape-3-le-vieux-maitre-d-armes
+vieux-maitre-d-armes > lucas | a décrit Kzelter
+marchand-de-l-enclave > isidoro | équipement pour Kzelter | seances/aventure-6.html#etape-5-l-enclave-thayenne
+marchand-de-l-enclave > lucas | équipement pour Kzelter
+vardak > marius, theodoric | formés aux armes
+georborg-et-lindil > theodoric, marius | Mintar, dans leurs tonneaux
+georborg-et-lindil > bern, ninfaya | Mintar, dans leurs tonneaux
+taldanik > morgus | les notes d'Alaster
+maelstrom > alcatar | sur son navire
+corvaux > alcatar | les routes du Grand Shaar
+corvus-corvath > famaruth | passage des nécrophages par le lac
+
+[compagnon] Compagnons de route | = | compagnons de route
+isidoro, lucas
+theodoro, antonio, malakar | l'ancienne compagnie du père
+theodoric, marius, bern, ninfaya | commando de Mintar
+morgus, taldanik | au Donjon d'Alaster
+
+[ennemi] Ennemis | = | ennemis
+isidoro > alcatar | vu sur les ruines de Saelmur, le 20 Ches 1373 | seances/aventure-3.html#etape-9-les-remparts-et-la-douve
+lucas, theodoric, marius > alcatar
+malakar, alcatar
+? garrick, isidoro | l'homme à la rose de ses visions | seances/aventure-6.html#etape-2-les-visions-de-kzelter
+morgus, alcatar | trahison secrète : les baguettes corrompues
+morgus > elrayck, traqueur | qui l'ont pris et emmuré
+vandor, faeltar | rivaux
+vandor, elysia | depuis 1371
+theodoric, vandor | combat des égouts, le 24 Ches 1373
+jerome, theodoric | trois tentatives de meurtre
+teldorn, elrayck | depuis le Miracle de Kzelter, en 1348
+theodoric > teldorn, peter
+f, alcatar > faction:corvath | famille à exterminer
+famaruth, corvus-corvath | sa famille traquée
+divinite:velsharoon, faction:magiciens-rouges | veulent le remettre dans leurs fers
+divinite:velsharoon, divinite:talos | la tempête volée, selon Thay
+khelben, faction:penombre | la guerre du Nord
+
+[tue] A tué | Tué par | a tué | a été tué par
+lucas > mirel | rue des Tanneurs, le 20 Ches 1373
+lucas > morgus | dans la cave de Mirel, le 24 Ches 1373
+theodoric > teldorn, tyramort | avec son commando, le 15 Tarsakh 1373
+teldorn > elrayck, bertrand | par ses troupes, à la chute de Bridgestone
+kismet > bern | pour sauver les documents
+alcatar, faeltar > malakor | en 1360
+alcatar > faeltar | en 1371, selon Vandor
+alcatar > nagahydra | en 1365, puis momifiée
+faction:zhentarim > sebastien | embuscade du 15 Tarsakh 1373
+? faction:menestrels > dreadnis | un collier en forme de harpe près du corps
+
+[membre] Fait partie de | En font partie | fait partie de | compte parmi les siens
+isidoro > faction:soleil-glorieux | | isidoro.html#la-foi
+theodoric > faction:lames-de-tymora | fondateur
+marius, ninfaya > faction:lames-de-tymora | commando de Mintar
+bern > faction:lames-de-tymora | commando de Mintar | lames-de-tymora.html#les-membres-et-leurs-allies
+micheline > faction:lames-de-tymora | leur quartier général
+fzoul > faction:zhentarim | à sa tête depuis 1370
+scyllua > faction:zhentarim | Haute Capitaine
+kaelen-de-rougemeleze > faction:zhentarim | cellule de Rougemélèze
+andbar > faction:zhentarim | agent à Rougemélèze
+faeltar > faction:zhentarim | espion chez Alcatar
+f > faction:zhentarim | infiltré pour Alcatar
+orc-de-mirel > faction:zhentarim | en porte le symbole
+teldorn > faction:main-noire | vicaire, à Mintar
+brixen > faction:main-noire | à Kzelter
+garrick > faction:main-noire | à Kzelter
+peter, jerome > faction:main-noire | ralliés à Teldorn
+barthelemy > faction:main-noire | inquisiteur, au Roc Noir
+dreadnis > faction:main-noire | inquisiteur
+khelben > faction:menestrels | à la tête de la branche d'Eauprofonde
+? rayana > faction:menestrels | une harpe en pendentif
+alcatar > faction:sombre-academie | à sa tête depuis 1368
+malekth > faction:sombre-academie | archimage
+mirel > faction:sombre-academie | nécromancien
+valentin > faction:sombre-academie | Adrien, qui y étudie l'illusion
+dreadnis > faction:sombre-academie | infiltré
+morgus > faction:cyricistes
+sebastien > faction:coalition | maréchal
+gareth > faction:coalition | la commande depuis le désastre du phare
+patrick > faction:coalition | prêtre du camp
+seigneur-de-trefleure > faction:coalition
+caius > faction:coalition | tient le bastion du phare
+legionnaires > faction:coalition | venus du Chessenta
+gaelenath, urth-le-pere > faction:elfes-de-qurth
+urth-le-jeune > faction:elfes-de-qurth | Grand Prêtre d'Ankharia
+famaruth > faction:elfes-de-qurth | prêtre d'Ankharia
+nagahydra > faction:elfes-de-qurth | protectrice, puis tyran, jusqu'en 1365
+alcatar > faction:elfes-d-or
+corvus-corvath > faction:corvath
+elrayck, bertrand, peter, jerome, charles, theodoric, marius, comte-du-clos, aurelia-bridgestone, vieux-comte-de-bridgestone > faction:bridgestone
+garrick > faction:bridgestone | cousin, passé à Baine
+marchand-de-l-enclave > faction:magiciens-rouges | leur enclave du Clos
+
+[fidele] Prie | Fidèles | prie | est prié par
+isidoro, theodoro, blaise, pascal, patricius, damino, lissa > divinite:lathandre
+prisonnier-de-kzelter > divinite:amaunator
+malachie > divinite:tyr
+aurelia, el-mundo > divinite:oghma
+rayana > divinite:deneir
+theodoric, gaspard > divinite:tymora
+lucas > divinite:tymora | et Milil
+elrayck > divinite:tymora | en secret, sous la foi de Torm
+elrayck > divinite:torm | en apparence
+sebastien, aurelia-bridgestone > divinite:torm
+peter > divinite:torm | avant de passer à Teldorn
+teldorn > divinite:baine | Xvim, puis Baine revenu
+jerome, peter > divinite:baine | par Xvim
+garrick > divinite:baine
+fzoul > divinite:baine | Élu
+barthelemy, dreadnis > divinite:baine | inquisiteur
+brixen > divinite:baine | détourné par Morgus
+alcatar > divinite:velsharoon | Élu depuis 1368
+elysia > divinite:velsharoon | grande prêtresse
+urth-le-jeune, famaruth > divinite:velsharoon | convertis par Alcatar
+alcatar > divinite:myrkul | jusqu'à sa mort, en 1358
+urth-le-jeune > divinite:myrkul | en 1365
+morgus > divinite:cyric | comme mohrg
+morgus, traqueur > divinite:bhaal | assassin
+nagahydra > divinite:sseth | se dit Élue
+urth-le-jeune > divinite:sseth | avant 1365
+faction:lames-de-tymora > divinite:tymora
+faction:coalition > divinite:torm, divinite:tyr, divinite:heaume
+faction:soleil-glorieux > divinite:lathandre, divinite:amaunator | un seul dieu, pour elle
+faction:main-noire > divinite:baine
+faction:cyricistes > divinite:cyric
+faction:penombre > divinite:shar
+
+[detient] Détient | Aux mains de | détient | est aux mains de
+isidoro > objet:carnet-d-urth | l'original | isidoro.html#butin-et-finances-de-l-aventure-3
+isidoro > objet:grimoire-de-mirel | dix livres ; le grimoire est au camp | isidoro.html#butin-et-finances-de-l-aventure-3
+lucas > objet:encensoir
+micheline > kismet | à la Pinte sans Fond, avec les documents de Teldorn
+alcatar > objet:baton-d-onyx
+fzoul > objet:sceptre-de-fzoul
+marchand-de-l-enclave > objet:anneau-de-morgus | racheté
+? roland-et-nour > objet:statuette | l'ont rapportée ; on ne sait pas qui la garde
+
+[nature] Nature | Ceux qu'on connaît | est de l'espèce | compte parmi eux
+alcatar > creature:liche | depuis 1367 environ
+vandor, elysia, isolda > creature:vampire
+malakor > creature:vampire | détruit en 1360
+morgus > creature:mohrg
+tyramort > creature:tyrannoeil | mort-vivant
+arrk > creature:geant | troll
+radagar > creature:lycanthrope | rat-garou, et sa meute
+balagos > creature:dragon | dracosire rouge
+nagahydra > creature:naga
+
+[origine] Vient de | Viennent d'ici | vient de | a vu partir
+isidoro, lucas, patricius, lissa > lieu:derlusk
+roland-et-nour > lieu:derlusk | Nour
+prisonnier-de-kzelter > lieu:derlusk | élevé chez les prêtres d'Amaunator
+mirel > lieu:lunargent
+morgus > lieu:kzelter | emmuré, puis relevé
+maelstrom > lieu:luskan
+khelben > lieu:eauprofonde
+legionnaires > lieu:chessenta
+georborg-et-lindil > lieu:mintar
+
+[ou] Se trouve | On y trouve | se trouve à | abrite
+isidoro, lucas, micheline, barde-de-derlusk > lieu:pinte-sans-fond
+prisonnier-de-kzelter > lieu:pinte-sans-fond | envoyé par Isidoro
+kismet > lieu:pinte-sans-fond | gardée par Micheline
+theodoro, mere-d-isidoro, antonio, lily > lieu:derlusk
+janol, lissa, blaise > lieu:ankhapur
+khelben > lieu:ankhapur | venu avec le roi Janol
+damino, isola > lieu:camp-refugies
+seigneur-de-trefleure, patrick, gareth > lieu:camp-militaire
+vandor, isolda > lieu:saelmur | dans les égouts
+el-mundo > lieu:saelmur | avant la chute
+? famaruth > lieu:saelmur | dans les égouts, le 24 Ches 1373
+caius > lieu:saelmur | bastion du phare
+brixen > lieu:kzelter
+charles, ninfaya > lieu:bridgestone
+fzoul, scyllua > lieu:chateau-zhentil
+? alcatar > lieu:chateau-zhentil | en fuite ; puis peut-être la Vaasie, selon Teldorn
+barthelemy > lieu:anauroch | au Roc Noir, sur sa bordure
+malekth, valentin, brant > lieu:lunargent
+elysia > lieu:monts-netheres | à la Loge de l'Ossement
+elysia > lieu:loge-ossement
+? arrk > lieu:innarlith | vu dans ses tavernes, selon Teldorn
+urth-le-jeune > lieu:ankharia | en 1372
+nagahydra > lieu:ankharia | gardienne momifiée
+andbar, kaelen-de-rougemeleze > lieu:rougemeleze
+corvaux > lieu:iriaebor
+? roland-et-nour > lieu:qurth | en route, selon le MJ
+comte-du-clos > lieu:le-clos
+marchand-de-l-enclave > lieu:l-enclave | | seances/aventure-6.html#etape-5-l-enclave-thayenne
+pretre-de-champ-dore > lieu:champ-dore
+tom-martino > lieu:ghlinin
+faction:lames-de-tymora > lieu:pinte-sans-fond | quartier général
+faction:coalition > lieu:camp-militaire
+faction:zhentarim > lieu:chateau-zhentil, lieu:rougemeleze
+faction:main-noire > lieu:kzelter, lieu:mintar
+faction:trone-de-fer > lieu:cimbar | comptoir fortifié
+faction:trone-de-fer > lieu:selgaunt | entrepôts
+faction:magiciens-rouges > lieu:thay, lieu:l-enclave, lieu:innarlith
+faction:sombre-academie > lieu:lunargent
+faction:longue-mort > lieu:longue-mort | leur monastère
+faction:cyricistes > lieu:innarlith | une grande église
+faction:elfes-de-qurth > lieu:qurth, lieu:ankharia
+faction:penombre > lieu:anauroch
+faction:menestrels > lieu:eauprofonde, lieu:lunargent
+faction:bridgestone > lieu:bridgestone
+
+[temple] Temples et sanctuaires | Dieux qu'on y prie | a un temple à | a un temple de
+divinite:lathandre > lieu:derlusk | grand temple, fondé par le père d'Isidoro
+divinite:lathandre > lieu:ankhapur | en chantier
+divinite:lathandre > lieu:saelmur | vendu par le père Damino pour nourrir les pauvres
+divinite:lathandre, divinite:tyr, divinite:oghma, divinite:deneir, divinite:tymora > lieu:coeur-radieux | l'abbaye, qu'on dit détruite
+divinite:amaunator > lieu:derlusk | un monastère
+divinite:tymora > lieu:derlusk
+divinite:amaunator > lieu:ankharia | avec le Mini-Mythallar
+divinite:shar > lieu:ankharia | sur le puits d'ombres
+divinite:torm > lieu:saelmur | grand temple, détruit
+divinite:heaume > lieu:saelmur | détruit
+divinite:oghma > lieu:saelmur | bibliothèque, incendiée
+divinite:kelemvor, divinite:tyr > lieu:saelmur
+divinite:baine > lieu:mintar | grand temple, brûlé par Balagos
+divinite:velsharoon > lieu:loge-ossement
+divinite:cyric > lieu:innarlith | une grande église

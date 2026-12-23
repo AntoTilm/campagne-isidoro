@@ -17,6 +17,7 @@ import { annotations, pagesEnRetard, sansAnnotations } from './perimes.mjs';
 import { echapper, sansAccents, slug, typo, typoHtml } from './outils.mjs';
 import { VOCABULAIRE, ancrerFrise, lireNomsRomans, lirePassages, sansEtiquettes } from './etiquettes.mjs';
 import { NOM_FAMILLE, adresse, lienEtiquette, lireCatalogue, listeDossiers, pageDossier, rassembler } from './dossiers.mjs';
+import { compteur, lireRelations } from './relations.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { lireThemes, listeRomans } from './romans.mjs';
@@ -476,6 +477,8 @@ const collections = Object.fromEntries(Object.keys(COLLECTIONS).map((n) => [n, c
 // Étiquettes : tous les passages du site, et le dossier de chaque étiquette (src/etiquettes.mjs, src/dossiers.mjs).
 const PASSAGES = lirePassages();
 const DOSSIERS = rassembler(PASSAGES);
+// Liens entre les noms (src/contenu/relations.txt) ; EN_COMMUN(a, b) : combien d'endroits du site parlent des deux.
+const RELATIONS = lireRelations(), EN_COMMUN = compteur(PASSAGES);
 
 // Trajets de la carte (src/contenu/trajets.txt), et ce qu'ils disent des lieux et des séances.
 const TRAJETS = lireTrajets(readFileSync(join(CONTENU, 'trajets.txt'), 'utf8'), new Map([...VOCABULAIRE.values()].filter((e) => e.famille === 'lieu' && e.x).map((e) => [`l-${e.cle}`, e])));
@@ -815,7 +818,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
 // ---------------------------------------------------------------- dossiers
 // Une page par étiquette, remplie d'elle-même (voir src/dossiers.mjs). Un dossier qui n'a plus de passage disparaît.
 {
-  const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU, trajets: TRAJETS, passages: passagesPar(TRAJETS),
+  const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU, trajets: TRAJETS, passages: passagesPar(TRAJETS), relations: RELATIONS, commun: EN_COMMUN,
     romans: new Map(collections.bibliotheque.map((it) => [+it.meta.ordre, { titre: it.meta.titre, url: it.url }])) };
   const ecrits = new Set();
   for (const d of DOSSIERS.values()) {
@@ -824,6 +827,13 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
     ecrits.add(basename(p.chemin));
   }
   for (const f of readdirSync(join(RACINE, 'dossiers'))) if (f.endsWith('.html') && !ecrits.has(f)) unlinkSync(join(RACINE, 'dossiers', f));
+}
+
+// Un lien entre deux noms doit pouvoir se vérifier : une source qui existe, ou au moins un passage du site qui cite les deux.
+for (const l of RELATIONS.liens) {
+  const [page, ancre] = l.source.split('#'), ou = `relations.txt, ligne ${l.ligne} (${l.a.nom}, ${l.b.nom})`;
+  if (l.source && !(existsSync(join(RACINE, page)) && (!ancre || readFileSync(join(RACINE, page), 'utf8').includes(` id="${ancre}"`)))) console.warn(`${ou} : la source « ${l.source} » n'existe pas dans le site.`);
+  if (!l.source && !EN_COMMUN(l.a.id, l.b.id)) console.warn(`${ou} : aucun passage ne cite les deux, il faut une source.`);
 }
 
 // ---------------------------------------------------------------- recherche et croisements

@@ -8,6 +8,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { adresseTrajet } from './trajets.mjs';
 import { FAMILLES, GENRES, VOCABULAIRE, lireNomsRomans, reperer } from './etiquettes.mjs';
+import { poses, voisins } from './relations.mjs';
 import { echapper, sansAccents, slug, typo } from './outils.mjs';
 
 // Les familles qui ont des dossiers, dans l'ordre où le site les montre. Les autres (usage, mission, école…) vivent dans le catalogue.
@@ -49,18 +50,12 @@ export function rassembler(passages) {
   // Ce qui revient à ses côtés : même section, pondéré pour que les noms cités partout ne passent pas devant.
   // On compte comme assets/js/croiser.js (reunir), pour que le nombre annoncé soit celui qu'on trouve en touchant.
   const ensemble = new Map(), compter = (a, b) => { if (!ensemble.has(a)) ensemble.set(a, new Map()); ensemble.get(a).set(b, (ensemble.get(a).get(b) || 0) + 1); };
-  const sections = new Map(), pages = new Map();
-  for (const p of passages) {
-    if (p.genre === 'roman') continue;
-    if (!sections.has(p.url)) sections.set(p.url, { fichier: p.fichier, ids: new Set() });
-    if (!pages.has(p.fichier)) pages.set(p.fichier, new Set());
-    for (const [id, m] of p.etiquettes) if (dossiers.has(id)) (m.page ? pages.get(p.fichier) : sections.get(p.url).ids).add(id);
-  }
+  const { sections, pages } = poses(passages), garder = (ids) => [...ids].filter((id) => dossiers.has(id));
   for (const { fichier, ids } of sections.values()) {
-    const dePage = pages.get(fichier), tous = new Set([...ids, ...dePage]);
+    const dePage = pages.get(fichier), tous = garder(new Set([...ids, ...dePage]));
     for (const a of tous) for (const b of tous) if (a !== b && !(dePage.has(a) && dePage.has(b))) compter(a, b);
   }
-  for (const dePage of pages.values()) for (const a of dePage) for (const b of dePage) if (a !== b) compter(a, b);
+  for (const dePage of pages.values()) for (const a of garder(dePage)) for (const b of garder(dePage)) if (a !== b) compter(a, b);
   for (const [id, d] of dossiers) {
     d.avec = [...(ensemble.get(id) || [])].filter(([, k]) => k >= 2).map(([autre, k]) => ({ id: autre, n: k, score: k / Math.sqrt(d.nombre * dossiers.get(autre).nombre) }))
       .sort((a, b) => b.score - a.score || b.n - a.n);
@@ -140,6 +135,32 @@ export function lienEtiquette(e, dossiers, r, plus = '') {
   return e.ancre ? `<a class="etiq etiq--${e.famille}" href="${r}${e.ancre}">${nom}${plus}</a>` : `<span class="etiq etiq--${e.famille}">${nom}${plus}</span>`;
 }
 
+// ---------------------------------------------------------------- liens entre les noms (src/contenu/relations.txt)
+
+// Un nom lié, et la preuve juste à côté : le nombre d'endroits qui parlent des deux (toucher pour les lire), ou la source écrite.
+export function nomLie(de, { autre: e, suppose, source }, { dossiers, commun, r }) {
+  const nom = e_(nomCourt(e)) + (suppose ? '\u00A0(?)' : ''), n = source || SANS_DOSSIER.has(de.id) || SANS_DOSSIER.has(e.id) ? 0 : commun(de.id, e.id);
+  const href = dossiers.has(e.id) ? adresse(e) : e.ancre || '';
+  const preuve = source ? `<a class="lie__n" href="${r}${source}" aria-label="${echapper(nomCourt(de))} et ${echapper(nomCourt(e))} : le passage qui le dit">voir</a>`
+    : n ? `<a class="lie__n" href="${r}dossiers.html#croiser=${de.id},${e.id}" aria-label="${echapper(nomCourt(de))} et ${echapper(nomCourt(e))} : ${pluriel(n, 'endroit parle des deux', 'endroits parlent des deux')}">${n}</a>` : '';
+  return `<span class="lie etiq--${e.famille}">${href ? `<a class="lie__nom" href="${r}${href}">${nom}</a>` : `<span class="lie__nom">${nom}</span>`}${preuve}</span>`;
+}
+// Les noms qui ont la même précision se suivent, et la précision ne s'écrit qu'une fois.
+export function groupesLies(de, liens, contexte) {
+  const parNote = new Map();
+  for (const v of liens) { if (!parNote.has(v.note)) parNote.set(v.note, []); parNote.get(v.note).push(v); }
+  // Un nom court et sa précision restent sur la même ligne, même au téléphone.
+  const seul = (note, l) => (note && l.length === 1 && nomCourt(l[0].autre).length <= 24 ? ' liens__groupe--seul' : '');
+  return [...parNote].map(([note, l]) => `<span class="liens__groupe${seul(note, l)}">${l.map((v) => nomLie(de, v, contexte)).join('')}${note ? `<span class="liens__note">${e_(note)}</span>` : ''}</span>`).join('');
+}
+// Tout ce qui relie un nom aux autres, une ligne par sorte de lien.
+function blocLiens(e, contexte, sauf = []) {
+  const rangs = new Map();
+  for (const v of voisins(contexte.relations, e.id)) if (!sauf.includes(v.sorte.cle)) { if (!rangs.has(v.titre)) rangs.set(v.titre, []); rangs.get(v.titre).push(v); }
+  if (!rangs.size) return '';
+  return `<p class="dossier__label">Liens <span>un nombre ouvre les passages qui parlent des deux</span></p><dl class="liens">${[...rangs].map(([titre, l]) => `<div class="liens__rang"><dt>${e_(titre)}</dt><dd>${groupesLies(e, l, contexte)}</dd></div>`).join('')}</dl>`;
+}
+
 // Liens d'une page de la racine, repris dans un dossier.
 const rebaser = (html, page, r) => html.replace(/\b(href|src)="([^"]*)"/g, (tout, a, u) => (/^([a-z]+:|\/|\.\.\/)/i.test(u) ? tout : `${a}="${r}${u.startsWith('#') ? page + u : u}"`));
 
@@ -167,7 +188,7 @@ const RANGES = [   // les groupes d'un dossier, dans l'ordre
   { id: 'archives', titre: 'Archives', genres: ['archive'], parPage: true },
 ];
 
-export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu, trajets, passages }) {
+export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu, trajets, passages, relations, commun }) {
   const { e } = d, r = '../', groupes = [];
   const petit = d.sections.length <= 14;
   for (const g of RANGES) {
@@ -224,17 +245,19 @@ export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu,
     (passes.length ? `<p class="voir-trajets"><span class="voir-trajets__label">Sont passés ici</span>${passes.map(({ trajet: t, etapes }) => `<a class="voir-trajet trajet--${t.couleur}" href="${r}${adresseTrajet(t, etapes[0].n)}">${e_(t.nom.split(',')[0])} <span>${e_(etapes.every((x) => x.prevu) ? `prévu, ${etapes[0].date}` : etapes[0].date)}${etapes.length > 1 ? `, et ${etapes.length - 1} autre${etapes.length > 2 ? 's' : ''} fois` : ''}</span></a>`).join('')}</p>` : '');
   const premiere = d.sections.filter((s) => s.genre === 'seance'), dernier = premiere[premiere.length - 1];
   const debut = premiere.length ? `<p class="dossier__reperes">Première mention : <a href="${r}${premiere[0].url}">${e_(titreCourt(premiere[0].page))}</a>${dernier.fichier !== premiere[0].fichier ? ` ; dernière : <a href="${r}${dernier.url}">${e_(titreCourt(dernier.page))}</a>` : ''}.</p>` : '';
-  const voir = e.voir.map((v) => VOCABULAIRE.get(v)).filter((v) => !['usage', 'mission'].includes(v.famille));
-  const avec = d.avec.filter((a) => !e.voir.includes(a.id)).slice(0, 10);
+  // Les liens écrits passent d'abord ; « Voir aussi » et « Souvent avec » ne redisent pas ces noms. « Où il en est » dit déjà où il se trouve.
+  const liens = blocLiens(e, { relations, dossiers, commun, r }, fiche ? ['ou'] : []), lies = new Set(voisins(relations, e.id).map((v) => v.autre.id));
+  const voir = e.voir.map((v) => VOCABULAIRE.get(v)).filter((v) => !['usage', 'mission'].includes(v.famille) && !lies.has(v.id));
+  const avec = d.avec.filter((a) => !e.voir.includes(a.id) && !lies.has(a.id)).slice(0, 10);
   const cote = (voir.length ? `<div class="dossier__avec"><p class="dossier__label">Voir aussi</p><p class="etiquettes">${voir.map((v) => lienEtiquette(v, dossiers, r)).join('')}</p></div>` : '') +
-    (avec.length ? `<div class="dossier__avec dossier__avec--souvent"><p class="dossier__label">Souvent avec <span>toucher pour voir les passages qui parlent des deux</span></p><p class="etiquettes">${avec.map((a) => { const v = VOCABULAIRE.get(a.id); return `<a class="etiq etiq--${v.famille}" href="${r}dossiers.html#croiser=${e.id},${v.id}">${e_(nomCourt(v))} <span class="etiq__n">${a.n}</span></a>`; }).join('')}</p></div>` : '');
+    (avec.length ? `<div class="dossier__avec dossier__avec--souvent"><p class="dossier__label">${liens ? 'Souvent avec, aussi' : 'Souvent avec <span>toucher pour lire les passages qui parlent des deux</span>'}</p><p class="etiquettes">${avec.map((a) => { const v = VOCABULAIRE.get(a.id); return `<a class="etiq etiq--${v.famille}" href="${r}dossiers.html#croiser=${e.id},${v.id}">${e_(nomCourt(v))} <span class="etiq__n">${a.n}</span></a>`; }).join('')}</p></div>` : '');
   const sauts = groupes.length > 2 ? `<nav class="dossier__sauts" aria-label="Dans ce dossier"><ul>${groupes.map((g) => `<li><a href="#${g.id}">${g.titre.replace(/^Dans (la |le |les )?/, (_, a = '') => '').replace(/^./, (c) => c.toUpperCase())}${g.n ? ` <span class="etiq__n">${g.n}</span>` : ''}</a></li>`).join('')}</ul></nav>` : '';
   const phrase = e.phrase || (fiche ? [fiche.campNom, fiche.section].filter(Boolean).join(' · ') : lieu ? lieu.zone : '');
   const croiser = `<p class="dossier__croiser"><a href="${r}dossiers.html#croiser=${e.id}">Croiser avec un autre nom →</a></p>`;
   const corps = `<article class="page dossier" data-etiquette="${e.id}" data-nom="${echapper(nomCourt(e))}" data-surligner="${echapper(formesLisibles(e).join('|'))}">
 <div class="entete"><p class="fil"><a href="${r}dossiers.html#famille-${e.famille}">${e_(FAMILLES.get(e.famille).titre)}</a></p><h1>${e_(e.nom)}</h1>${phrase ? `<p class="entete__sous">${e_(phrase)}</p>` : ''}</div>
 <div class="dossier__grille">
-<div class="dossier__tete">${tete}${carte}${debut}</div>
+<div class="dossier__tete">${tete}${liens}${carte}${debut}</div>
 <div class="dossier__cote">${cote}${croiser}${sauts}</div>
 <div class="dossier__corps">
 ${groupes.map((g) => `<section class="dossier__groupe"><h2 id="${g.id}">${g.titre}</h2>${g.html}</section>`).join('\n')}
@@ -246,7 +269,7 @@ ${groupes.map((g) => `<section class="dossier__groupe"><h2 id="${g.id}">${g.titr
 
 const titreCourt = (t) => t.replace(/\s—.*$/, '');
 // Les mots à surligner quand on arrive sur un passage depuis un dossier (assets/js/site.js)
-export const formesLisibles = (e) => [...new Set([...(e.automatiques || []), ...e.formes].filter((f) => !f.startsWith('!')).map((f) => f.replace(/^~/, '')))];
+export const formesLisibles = (e) => [...new Set([...(e.automatiques || []), ...e.formes].filter((f) => !f.startsWith('!')).map((f) => f.replace(/^[~=]/, '')))];
 
 // Les livres dont l'index des noms cite cette étiquette : numéro -> chapitres
 function livresDuNom(e, noms) {

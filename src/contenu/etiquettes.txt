@@ -23,6 +23,7 @@
 #   « * » à la fin d'un mot accepte toutes ses terminaisons (phylactère* : phylactère, phylactères).
 #   « ! » devant une forme l'écarte (!livre de Memnon : ce n'est pas le lieu Memnon).
 #   « ~ » devant une forme : le nom est porté par plusieurs ; il compte dans le dossier, mais ne fait pas de lien.
+#   « = » devant une forme : à la lettre, accents compris (=Aurelia, la mère de Théodoric, n'est pas Aurélia, la prêtresse).
 
 [intrigue] Intrigues | Les fils de l'histoire, du premier indice à aujourd'hui.
 
@@ -188,6 +189,8 @@ madame-irma | | Madame Irma |
 pretre-de-champ-dore | | prêtre de Champ-Doré |
 traqueur | | traqueur |
 f | | « F. » |
+aurelia | | =Aurélia, Sœur Aurélia |
+aurelia-bridgestone | | =Aurelia |
 kaelen | | ~Kaelen |
 kaelen-de-rougemeleze | | ~Kaelen |
 kaelen-de-vandor | | ~Kaelen |
