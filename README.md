@@ -12,7 +12,7 @@ Le contenu se modifie dans `src/contenu`, jamais dans les pages HTML à la racin
 |---|---|
 | `node src/build.mjs` | régénère tout le site en quelques secondes, et signale ce qui cloche (étiquette inconnue, lien sans preuve, information périmée) |
 | `node src/perimes.mjs` | liste ce qui est dépassé et les pages en retard d'une séance |
-| `node src/recouper.mjs malakar` | tout ce que le site dit d'un nom, avec le fichier et la ligne ; `alcatar talos` : ce qui les lie ; `--regles`, `--catalogue`, `--romans` : voir l'en-tête du fichier |
+| `node src/recouper.mjs malakar` | tout ce que le site dit d'un nom, avec le fichier et la ligne : ses liens, les passages, les règles, les objets et les sorts, les romans ; `alcatar talos` : ce qui les lie. Sans rien derrière, la commande donne son mode d'emploi |
 
 Les pages générées se commitent aussi. Chaque `push` sur `main` publie le site. Sans rien installer, `index.html` s'ouvre aussi directement dans un navigateur.
 
