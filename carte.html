@@ -17,7 +17,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/css/site.css?v=4ca616d8">
+<link rel="preload" href="assets/fonts/spectral-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/im-fell-english-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/spectral-sc-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=74877439">
 <link rel="stylesheet" href="assets/css/carte.css?v=4a03bf17">
 <link rel="stylesheet" id="sombre" href="assets/css/sombre.css?v=3a0ce0f3" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="assets/img/soleil.svg" type="image/svg+xml">
@@ -51,7 +54,7 @@
 
 <div class="carte" id="carte" data-tuiles="assets/carte/tuiles" data-niveaux='{"1":[0,0,7,5],"2":[0,0,13,10],"3":[0,0,25,19],"4":[[23,23,37,35],[12,0,27,13],[25,5,37,20]],"5":[[49,51,60,59]]}' data-livre="assets/carte/faerun-reference.jpg" data-cadre="0 0 1585 1194" data-traces="assets/carte/traces.svg">
   <div class="carte__vue" tabindex="0" role="application" aria-label="Carte de Faerûn : flèches pour se déplacer, + et − pour zoomer">
-    <div class="carte__plan"><img class="carte__fond" src="assets/carte/faerun-apercu.webp" width="1585" height="1194" alt="Carte illustrée de Faerûn" draggable="false"><div class="carte__tuiles"></div></div>
+    <div class="carte__plan"><img class="carte__fond" src="assets/carte/faerun-apercu.webp" width="1585" height="1194" alt="Carte illustrée de Faerûn" draggable="false" fetchpriority="high" style="background:url(data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAABQCQCdASo4ACoAPt1mp06opaMiKBVeMRAbiWMAvgxLfFGFFgJ760SLA4e6qd7xN9gyuuSLy664SPWfzLy4XrKF+3l/sFV1EQSr2QdahOVbS0yaUAD9+raP5Rel3hgVCcHqDbH6hquMLmWsIk5j5ABokpsnOVA9s+7epqnpaWMXYFUzSdf3Gg9lORvqbzYJZ/Rx3HudRREjFMrSV4qk/Pu+49Ye+W6F3krHQOLokgh1hnSYMp3c08sWJ6jJNGrYmHhsKYe7rK41e3d8NTWg9ssg/rww50xMT2mIafAlgYFVjaKMlYiXfLhq2t4srlCJ/sMm0kUYEDkCADqTIBbQoTQrjL8fwIslZEl3atro7UUEziDBu06LnfiRb/TGZMPYUfmCEqriSXNGY4K5EKtVLkSc1wiq41sUBs0yh55M5kF8DV5H1DzJErQsBqsO81zvEHxDByO+zuF56AAA) 0 0/100% 100%"><div class="carte__tuiles"></div></div>
     <div class="carte__calque" aria-hidden="false"></div>
   </div>
   <div class="carte__barre">
@@ -560,8 +563,8 @@
   <p>Les Lames de Tymora, campagne D&amp;D 3.5 au Lac de Vapeur. Registre des deux tables.</p>
   <p class="pied__archive"><a class="telecharger__bouton" href="registre-isidoro.zip" download>Tout télécharger (.zip)</a> <span>le site entier, avec les textes, les PDF et les images d’origine.</span></p>
 </footer>
-<script src="assets/js/site.js?v=d9c0e62e"></script>
-<script src="assets/js/confort.js?v=9e322b65"></script>
-<script src="assets/js/carte.js?v=d752a3ee"></script>
+<script src="assets/js/site.js?v=09c14758"></script>
+<script src="assets/js/confort.js?v=43fe26f9"></script>
+<script src="assets/js/carte.js?v=26310448"></script>
 </body>
 </html>

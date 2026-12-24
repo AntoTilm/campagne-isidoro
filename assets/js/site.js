@@ -292,6 +292,9 @@ window.Lames = (function () {
   var champ = document.getElementById('recherche'), boite = document.getElementById('recherche-resultats');
   if (!champ || !boite) return;
   var racine = Lames.racine, h = Lames.echapper, plat = Lames.aplatir;
+  var annonce = document.createElement('p');
+  annonce.className = 'sr'; annonce.setAttribute('role', 'status');
+  boite.parentNode.appendChild(annonce);
   var VIDES = plat('a au aux avec c ce ces cette d dans de des du elle elles en est et fait il ils j je l la le les leur leurs lui m ma mes mon n ne nous on ont ou par pas pour qu que quel quelle quels quelles qui quoi s sa se ses son sont sur t un une vers y comment pourquoi quand combien');
   var PREMIERS = 12;
   var tour = 0, actif = -1, filtre = '', tous = false, avecRomans = false, courante = null;
@@ -494,7 +497,8 @@ window.Lames = (function () {
     boite.setAttribute('data-surligner', formesDe(c.mots).join('|'));
     boite.setAttribute('data-nom', champ.value.trim());
     boite.hidden = false; actif = -1;
-    champ.setAttribute('aria-expanded', 'true');
+    var n = c.sections.length, d = c.etiquettes.length;   // pour qui écoute la page au lieu de la voir
+    annonce.textContent = (n ? n + ' passage' + (n > 1 ? 's' : '') : 'Aucun passage') + ' dans la campagne' + (d ? ', ' + d + ' dossier' + (d > 1 ? 's' : '') : '') + (c.regles.length ? ', ' + c.regles.length + ' dans l’index des règles' : '') + '.';
   }
 
   function chercher(q) {
@@ -555,7 +559,7 @@ window.Lames = (function () {
       '<p class="recherche__groupe">Ou par ici</p><p class="etiquettes recherche__dossiers"><a class="etiq" href="' + racine + 'dossiers.html">Tous les dossiers</a><a class="etiq" href="' + racine + 'signets.html">Mes signets</a><a class="etiq" href="' + racine + 'catalogue.html">Objets et sorts</a><a class="etiq" href="' + racine + 'index-regles.html">Index des règles</a></p>';
     boite.hidden = false; actif = -1;
   }
-  function fermer() { tour++; boite.hidden = true; boite.innerHTML = ''; champ.setAttribute('aria-expanded', 'false'); }
+  function fermer() { tour++; boite.hidden = true; boite.innerHTML = annonce.textContent = ''; }
   function deplacer(d) {
     var items = boite.querySelectorAll('a');
     if (!items.length) return;

@@ -22,7 +22,7 @@ Georborg dissimulera le commando dans les grands tonneaux de chœur à double fo
 
 **Le Piège des Gardes (Le Système d'Alarme)** : Les sentinelles de la porte des docks sont d'une paranoïa maladive. Ils n'inspectent pas seulement les manifestes. Ils utilisent de lourdes Vrilles de Sondage télescopiques en acier fin qu'ils enfoncent avec violence à travers la bonde de *chaque* tonneau pour percer les compartiments. Pire encore, la Main Noire dresse des Chiens d'Ombre, des bêtes infernales dont l'odorat surhumain perçoit la signature thermique et la sueur à travers le bois massif. Si un molosse grogne, si la tige rencontre de la chair, ou si le garde sent la pointe mordre dans une planche de bois nue au lieu du véritable fond métallique, le piège se refermera. Les gardes frapperont instantanément sur le Grand Gong de Bronze de la porte. La herse magique s'abaissera, et le convoi sera verrouillé et encerclé par une demi-brigade de fanatiques en moins d'une minute.
 
-#### Les réflexions d'Elrayck (le matériel recommandé)
+### Les réflexions d'Elrayck (le matériel recommandé)
 
 - *Des Plaques de Plomb ou du Cuir Épais pour tapisser le dessus du double fond.* Si la vrille descend, elle doit glisser sur une surface métallique ou une couche de cuir dense sans que le garde ne sente qu'il transperce un bouclier ou un corps, simulant ainsi le "vrai" fond métallique du tonneau au toucher.
 
@@ -42,7 +42,7 @@ Une fois les chariots en sécurité dans l'entrepôt de Lindil, aux docks, elle 
 
 **La Montée du Puits** : lorsque vous aurez atteint le local technique il faudra passer par la chambre de visite qui donne sur le puits. La cheminée de pierre verticale du château s'élève sur 18 mètres à partir de la chambre de visite. Les parois de maçonnerie sont saturées d'une mousse noire, grasse et hautement glissante. Une seule chute ou le bruit d'une botte de fer qui glisse contre la pierre résonnera dans le puits comme un coup de tonnerre, alertant les sentinelles de la cour haute.
 
-#### Les réflexions d'Elrayck (le matériel recommandé)
+### Les réflexions d'Elrayck (le matériel recommandé)
 
 - *Des sorts ou objets d'Invisibilité.* Le Gauth et les gardes doivent être évité à tout prix, ou abattu dès la première seconde avant qu'il ne puisse projeter son alarme mentale ou que les gardes ne puissent alerter la caserne.
 
@@ -56,7 +56,7 @@ En sortant la tête du puits, vous émergerez au cœur de la cour intérieur de 
 
 **Le Verrouillage du Château (Le Système d'Alarme)** : La porte monumentale de la chapelle est gardée par quatre Gardiens Noirs, des colosses en armures de plates complètes magiques dotés d'une détection permanente des intrus. Tenter de passer par là est un suicide. La seule option est d'escalader la façade arrière de l'édifice qui surplombe directement les falaises abruptes du Lac de la Vapeur. Une corniche de pierre de trente centimètres de large, balayée par des vents côtiers violents, mène aux grands vitraux situés à quatre mètres au-dessus du vide. Si une seule armure heurte le mur, ou si un vitrail explose, les mages de guerre d'élite qui patrouillent en permanence dans le ciel sur leurs Hippogriffes de Combat plongeront sur la chapelle en lançant des magies de feu pour illuminer la cour et piéger le commando sur la corniche.
 
-#### Les réflexions d'Elrayck (le matériel recommandé)
+### Les réflexions d'Elrayck (le matériel recommandé)
 
 - *Des Potions de Grâce Féline ou de Vol stationnaire*. Pour maintenir l'équilibre sur une corniche glissante sous des rafales de vent en portant du fer, la magie est indispensable pour alléger vos pas.
 
@@ -74,7 +74,7 @@ Une fois à l'intérieur, vous pénétrerez dans le sanctuaire baigné d'une bru
 
 **Le gardien personnel de Teldorn** : Nous ne savons rien de ce gardien, il faut donc s’attendre aux pires. On peut imaginer un tyrannoeils comme celui qui se promène à l’occasion dans la citadelle ou un mort-vivant intelligent. Toujours est-il qu’il faudra le vaincre d’une manière ou d’un autre.
 
-#### Les réflexions d'Elrayck (le matériel recommandé)
+### Les réflexions d'Elrayck (le matériel recommandé)
 
 - *Des Parchemins de Liberté de Mouvement ou des Potions de Résistance Mentale*. Vous devez être immunisés contre les sorts d'immobilisation de masse de Teldorn, sous peine d'être exécutés sans pouvoir lever vos armes.
 

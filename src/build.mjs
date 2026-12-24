@@ -196,7 +196,7 @@ function markdown(source, titres, idsPris = new Set(), herite = '') {
       if (type === 'bloc') { out.push(`<div class="bloc-savoir"${attrSavoir(savoir)}>${interieur}</div>`); continue; }
       if (type === 'repli' || type === 'repli-ouvert') { out.push(repli(interieur, type === 'repli-ouvert')); continue; }
       const aide = AIDES[type] ? `<p class="registre__aide">${typo(AIDES[type])}</p>` : '';
-      out.push(`<aside class="registre registre--${type}"${attrSavoir(savoir)}><p class="registre__etiquette">${ETIQUETTES[type] || type}</p>${aide}${interieur}</aside>`);
+      out.push(`<aside class="registre registre--${type}" role="note"${attrSavoir(savoir)}><p class="registre__etiquette">${ETIQUETTES[type] || type}</p>${aide}${interieur}</aside>`);
       continue;
     }
     if (/^<[a-zA-Z!\/]/.test(l)) {
@@ -353,6 +353,7 @@ ${chemin === '404.html' ? '<meta name="robots" content="noindex">' : `<link rel=
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Les Lames de Tymora, sur un lever de soleil">
 <meta name="twitter:card" content="summary_large_image">`}
+${['spectral-latin-400', 'im-fell-english-latin-400', 'spectral-sc-latin-500'].map((f) => `<link rel="preload" href="${r}assets/fonts/${f}-normal.woff2" as="font" type="font/woff2" crossorigin>`).join('\n')}
 ${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/css/${f}?v=${versionDe('assets/css/' + f)}">`).join('\n')}
 <link rel="stylesheet" id="sombre" href="${r}assets/css/sombre.css?v=${versionDe('assets/css/sombre.css')}" media="screen and (prefers-color-scheme: dark)">
 <link rel="icon" href="${r}assets/img/soleil.svg" type="image/svg+xml">

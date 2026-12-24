@@ -1,6 +1,7 @@
 /* Index des règles (index-regles.html) : des lignes courtes, en colonnes, comme l'index à la fin d'un livre.
    assets/js/index-regles.js les filtre. */
 .regles [hidden] { display: none !important; }
+html:not(.js) .regles__filtres { display: none; }
 .regles__filtres { grid-template-columns: minmax(0, 5fr) minmax(0, 2fr); margin-top: .4rem; }
 @media (max-width: 40rem) { .regles__filtres { grid-template-columns: minmax(0, 1fr); padding: .8rem; } }
 .regles__compte { scroll-margin-top: 1rem; margin: 1rem 0 0; min-height: 1.7rem; color: var(--encre-douce); }

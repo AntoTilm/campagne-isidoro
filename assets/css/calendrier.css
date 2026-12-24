@@ -23,6 +23,7 @@
 .jour { position: relative; min-height: 3.1rem; padding: .3rem .1rem; border: 1px solid transparent; border-radius: 5px; background: var(--papier-2); text-align: center; line-height: 1; }
 .jour:hover { border-color: var(--aurore); }
 .jour__n { display: block; font-size: 1.02rem; font-variant-numeric: lining-nums; }
+.jour__n sup { font-size: .62em; line-height: 0; }
 .jour--vide { background: none; border-color: var(--filet); }
 .jour--vide .jour__n { color: var(--encre-douce); }
 .jour--ici { box-shadow: 0 0 0 2px var(--papier), 0 0 0 4px var(--or-clair); z-index: 1; }

@@ -141,7 +141,7 @@ export function lienEtiquette(e, dossiers, r, plus = '') {
 export function nomLie(de, { autre: e, suppose, source }, { dossiers, commun, r }) {
   const nom = e_(nomCourt(e)) + (suppose ? '\u00A0(?)' : ''), n = source || SANS_DOSSIER.has(de.id) || SANS_DOSSIER.has(e.id) ? 0 : commun(de.id, e.id);
   const href = dossiers.has(e.id) ? adresse(e) : e.ancre || '';
-  const preuve = source ? `<a class="lie__n" href="${r}${source}" aria-label="${echapper(nomCourt(de))} et ${echapper(nomCourt(e))} : le passage qui le dit">voir</a>`
+  const preuve = source ? `<a class="lie__n" href="${r}${source}" aria-label="Voir le passage sur ${echapper(nomCourt(de))} et ${echapper(nomCourt(e))}">voir</a>`
     : n ? `<a class="lie__n" href="${r}dossiers.html#croiser=${de.id},${e.id}" aria-label="${echapper(nomCourt(de))} et ${echapper(nomCourt(e))} : ${pluriel(n, 'endroit parle des deux', 'endroits parlent des deux')}">${n}</a>` : '';
   return `<span class="lie etiq--${e.famille}">${href ? `<a class="lie__nom" href="${r}${href}">${nom}</a>` : `<span class="lie__nom">${nom}</span>`}${preuve}</span>`;
 }
@@ -294,6 +294,7 @@ function livresDuNom(e, noms) {
 
 // Un coin de carte autour du lieu : les tuiles du niveau 2 (4 pixels par unité), sur l'aperçu qui reste lisible hors ligne.
 function vignette(e, r) {
+  if (!e.x) return '';   // hors du cadre de la carte, comme le Halruaa
   const L = 150, H = 80, pas = 128;
   const x0 = Math.min(Math.max(0, e.x - L / 2), 1585 - L), y0 = Math.min(Math.max(0, e.y - H / 2), 1194 - H);
   const pc = (v, t) => `${+(100 * v / t).toFixed(2)}%`;

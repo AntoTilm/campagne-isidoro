@@ -72,7 +72,7 @@
     var dit = [d.frise.length ? d.frise.length + ' événement' + (d.frise.length > 1 ? 's' : '') : '', prevu ? 'prévu' : '', !d.frise.length && !prevu && d.cites.length ? 'cité' : '', enJeu || livre ? 'pleine lune' : '', ici ? 'aujourd’hui' : ''].filter(Boolean);
     var points = d.frise.slice(0, 3).map(function () { return '<i class="point point--frise"></i>'; }).join('') + (prevu ? '<i class="point point--prevu"></i>' : '') + (!d.frise.length && !prevu && d.cites.length ? '<i class="point point--cite"></i>' : '');
     return '<button type="button" class="jour' + (n === 31 ? ' jour--fete' : '') + (rang(j) > rang(aujourdhui()) ? ' jour--apres' : '') + (ici ? ' jour--ici' : '') + (dit.length ? '' : ' jour--vide') + '" data-jour="' + j + '" aria-pressed="' + (j === jour) + '" aria-label="' + h(nom(j) + (dit.length ? ' : ' + dit.join(', ') : '')) + '">' +
-      '<span class="jour__n">' + (n === 31 ? h(nom(j)) : n) + '</span>' + (enJeu || livre ? '<i class="lune' + (enJeu ? ' lune--jeu' : '') + '"></i>' : '') + '<span class="jour__points">' + points + '</span></button>';
+      '<span class="jour__n">' + (n === 31 ? h(nom(j)) : n === 1 ? '1<sup>er</sup>' : n) + '</span>' + (enJeu || livre ? '<i class="lune' + (enJeu ? ' lune--jeu' : '') + '"></i>' : '') + '<span class="jour__points">' + points + '</span></button>';
   }
   function dessiner() {
     var m = J.mois[mois - 1];

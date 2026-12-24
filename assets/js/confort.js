@@ -40,7 +40,7 @@
   function ouvrir() {
     var f = Lames.ouvrirFeuille('Confort de lecture', '<div class="confort">' +
       '<div class="confort__ligne"><span id="confort-theme">Apparence</span><div class="segments" role="group" aria-labelledby="confort-theme">' + [['', 'Automatique'], ['clair', 'Clair'], ['sombre', 'Sombre']].map(function (t) { return '<button type="button" data-theme="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div></div>' +
-      '<div class="confort__ligne"><span id="confort-taille">Taille du texte</span><div class="segments" role="group" aria-labelledby="confort-taille"><button type="button" data-taille="-1" aria-label="Plus petit">A−</button><button type="button" data-taille="0" aria-label="Taille normale"></button><button type="button" data-taille="1" aria-label="Plus grand">A+</button></div></div>' +
+      '<div class="confort__ligne"><span id="confort-taille">Taille du texte</span><div class="segments" role="group" aria-labelledby="confort-taille"><button type="button" data-taille="-1" aria-label="A− : plus petit">A−</button><button type="button" data-taille="0" title="Taille normale"></button><button type="button" data-taille="1" aria-label="A+ : plus grand">A+</button></div></div>' +
       '<p class="confort__actions">' + (replis().length ? '<button type="button" class="ecran__bouton ecran__bouton--discret" data-confort="deplier"></button>' : '') +
       '<button type="button" class="ecran__bouton ecran__bouton--discret" data-confort="partager">Partager</button><button type="button" class="ecran__bouton ecran__bouton--discret" data-confort="imprimer">Imprimer, PDF</button></p></div>', 'feuille--confort');
     if (!f) return;

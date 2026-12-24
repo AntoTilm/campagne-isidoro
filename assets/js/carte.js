@@ -32,17 +32,22 @@
     }
     return couches[L];
   }
-  function majTuiles() {
+  // L'aperçu suffit tant qu'un point de la carte tient dans un point de l'écran. Ensuite, d'abord le niveau qu'on regarde ;
+  // celui du dessous, qui sert à reculer sans flou, attend que la carte soit au repos.
+  var repos = null;
+  function majTuiles(dessous) {
     if (!DOSSIER) return;
     var dpr = window.devicePixelRatio || 1;
-    var voulu = Math.max(1, Math.min(NMAX, Math.ceil(Math.log2(k * dpr) - 0.15)));
+    var voulu = Math.max(0, Math.min(NMAX, Math.ceil(Math.log2(k * dpr) - 0.15)));
+    clearTimeout(repos);
+    if (!dessous && voulu > 1 && voulu < 4) repos = setTimeout(function () { majTuiles(true); }, 1500);
     var a = versCarte(-64, -64), b = versCarte(vue.clientWidth + 64, vue.clientHeight + 64);
     for (var L = 1; L <= NMAX; L++) {
       var gs = GRILLES[L];
       // Les deux niveaux voulus, plus le niveau 3 (toute la carte) dessous, là où un niveau fin n'existe pas.
       var montre = (L <= voulu && L >= voulu - 1) || L === Math.min(3, voulu);
       if (couches[L]) couches[L].style.display = montre ? '' : 'none';
-      if (!montre || !gs) continue;
+      if (!montre || !gs || (L < voulu && voulu < 4 && !dessous)) continue;
       if (typeof gs[0] === 'number') gs = [gs];   // une ou plusieurs zones par niveau
       var u = 512 / Math.pow(2, L);
       for (var zg = 0; zg < gs.length; zg++) {
@@ -53,7 +58,7 @@
         var cle = L + '/' + i + '_' + j;
         if (posees[cle]) continue;
         var img = new Image();
-        img.className = 'carte__tuile'; img.alt = ''; img.draggable = false; img.decoding = 'async';
+        img.className = 'carte__tuile'; img.alt = ''; img.draggable = false; img.decoding = 'async'; img.fetchPriority = 'low';   // l'aperçu d'abord
         img.style.left = (i * u) + 'px'; img.style.top = (j * u) + 'px';
         img.style.width = img.style.height = (u + 1 / Math.pow(2, L)) + 'px';
         img.onload = function () { this.classList.add('carte__tuile--ok'); };
@@ -67,7 +72,7 @@
   var attenteTuiles = null;
   function planifieTuiles() {
     if (attenteTuiles) return;
-    attenteTuiles = setTimeout(function () { attenteTuiles = null; majTuiles(); }, 120);
+    attenteTuiles = setTimeout(function () { attenteTuiles = null; majTuiles(false); }, 120);
   }
   // Seuils de zoom (relatifs à la vue d'ensemble) pour les niveaux 2 à 6 (5 et 6 : les comtés de la rive nord).
   var SEUILS = [0, 0, 1.7, 3, 5.2, 11, 19];
@@ -340,7 +345,7 @@
     var h = Lames.echapper, nom = '<p class="carte__fiche-type voyage__nom trajet--' + t.couleur + '">' + (n ? h(t.nom.split(',')[0]) : 'Trajet') + '</p>';
     fiche.classList.add('carte__fiche--trajet');
     var pied = '<div class="voyage__pied"><button type="button" data-pas="-1"' + (n ? '' : ' disabled') + ' aria-label="Étape précédente">‹</button>' +
-      '<span>' + (n ? n + ' sur ' + total : total + ' étapes') + '</span><button type="button" data-pas="1"' + (n === total ? ' disabled' : '') + ' aria-label="Étape suivante">' + (n ? '›' : 'Commencer ›') + '</button></div>';
+      '<span>' + (n ? n + ' sur ' + total : total + ' étapes') + '</span><button type="button" data-pas="1"' + (n === total ? ' disabled' : '') + (n ? ' aria-label="Étape suivante">›' : '>Commencer ›') + '</button></div>';
     if (!n) ficheCorps.innerHTML = nom + '<h2 class="carte__fiche-titre">' + h(t.nom.split(',')[0]) + '</h2><p class="carte__fiche-desc">' + t.phrase + '</p>' + pied;
     else {
       var q = function (c) { var x = e.li.querySelector(c); return x ? x.innerHTML : ''; }, approx = e.li.querySelector('.lieu__approx');

@@ -8,13 +8,17 @@
   zone.querySelectorAll('[data-filtre]').forEach(function (c) { champs[c.getAttribute('data-filtre')] = c; });
   var replis = Array.prototype.map.call(zone.querySelectorAll('details'), function (d) { return { d: d, ouvert: d.open }; });
   var titre = function (d) { return d ? d.querySelector('summary > :first-child').textContent : ''; };
-  var lignes = Array.prototype.map.call(zone.querySelectorAll('.regles__liste > li'), function (li) {
-    var tete = li.querySelector('.regle__tete'), bloc = li.closest('.regles__bloc'), rubrique = li.closest('.regles__rubrique');
-    return {
-      li: li, nom: plat(tete.querySelector('b').textContent), livres: ' ' + li.getAttribute('data-l') + ' ',
-      texte: plat(li.textContent + ' ' + (li.getAttribute('data-m') || '')), autour: plat(titre(rubrique) + ' ' + titre(bloc)), bloc: bloc, rubrique: rubrique
-    };
-  });
+  // Toutes les lignes, lues à la première recherche seulement : la page s'ouvre plus vite.
+  var lignes = null;
+  function lireLignes() {
+    lignes = Array.prototype.map.call(zone.querySelectorAll('.regles__liste > li'), function (li) {
+      var tete = li.querySelector('.regle__tete'), bloc = li.closest('.regles__bloc'), rubrique = li.closest('.regles__rubrique');
+      return {
+        li: li, nom: plat(tete.querySelector('b').textContent), livres: ' ' + li.getAttribute('data-l') + ' ',
+        texte: plat(li.textContent + ' ' + (li.getAttribute('data-m') || '')), autour: plat(titre(rubrique) + ' ' + titre(bloc)), bloc: bloc, rubrique: rubrique
+      };
+    });
+  }
   var comptes = Array.prototype.map.call(zone.querySelectorAll('.regles__rubrique, .regles__bloc'), function (d) { var c = d.querySelector('.repli__compte'); return { d: d, c: c, n: c.textContent }; });
   var familles = zone.querySelectorAll('.regles__famille'), filtre = false;
   var VIDES = ' de du des la le les un une et ou en au aux the of ';
@@ -25,6 +29,7 @@
     // Un mot au pluriel trouve aussi le singulier ; un mot peut être dans le titre de la rubrique (« domaine force »).
     var formes = mots.map(function (m) { return m.length > 4 ? m.replace(/[sx]$/, '') : m; });
     if (!mots.length && !livre) { if (filtre) ranger(); adresser(''); return; }
+    if (!lignes) lireLignes();
     var n = 0, nommees = 0, cle = ' ' + formes.join(' ');
     lignes.forEach(function (l) {
       l.ici = (!livre || l.livres.indexOf(' ' + livre + ' ') >= 0) && formes.every(function (m) { return l.texte.indexOf(' ' + m) >= 0 || l.autour.indexOf(' ' + m) >= 0; });
@@ -86,7 +91,7 @@
   champs.livre.addEventListener('change', montrer);
   compte.addEventListener('click', function (ev) { if (ev.target.closest('[data-effacer]')) { effacer(); montrer(); champs.mots.focus(); } });
   window.addEventListener('hashchange', lireAdresse);
-  zone.querySelector('.catalogue__filtres').hidden = false;
+  if (champs.mots.value) montrer();   // on a tapé avant que la page soit prête
   lireAdresse();
   zone.querySelectorAll('details[open]').forEach(etoiler);   // le navigateur a pu ouvrir lui-même celle de l'adresse
 })();

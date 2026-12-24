@@ -15,6 +15,11 @@
 @font-face { font-family: 'IM Fell DW Pica'; font-style: italic; font-weight: 400; font-display: swap; src: url(../fonts/im-fell-dw-pica-latin-400-italic.woff2) format('woff2'); }
 @font-face { font-family: 'IM Fell English SC'; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/im-fell-english-sc-latin-400-normal.woff2) format('woff2'); }
 @font-face { font-family: 'Spectral SC'; font-style: normal; font-weight: 500; font-display: swap; src: url(../fonts/spectral-sc-latin-500-normal.woff2) format('woff2'); }
+/* Le temps que ces polices arrivent, au premier passage : celle du téléphone, ramenée à la même largeur pour que les lignes ne
+   sautent pas. Georgia (ordinateurs, iPhone) a déjà la largeur de Spectral. */
+@font-face { font-family: 'Attente texte'; src: local('Noto Serif'), local('NotoSerif'); size-adjust: 92.7%; }
+@font-face { font-family: 'Attente titres'; src: local('Noto Serif'), local('NotoSerif'); size-adjust: 86.4%; }
+@font-face { font-family: 'Attente capitales'; src: local('Noto Serif'), local('NotoSerif'); size-adjust: 115%; }
 
 :root {
   --papier: #F6F0EC;
@@ -35,9 +40,9 @@
   --vision-texte: #E9E2EE;
   --mesure: 68ch;
   --gouttiere: clamp(16px, 4vw, 40px);
-  --display: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
-  --texte: 'Spectral', 'Iowan Old Style', Georgia, serif;
-  --capitales: 'Spectral SC', 'Spectral', Georgia, serif;
+  --display: 'IM Fell English', 'Attente titres', Georgia, serif;
+  --texte: 'Spectral', 'Attente texte', Georgia, serif;
+  --capitales: 'Spectral SC', 'Attente capitales', Georgia, serif;
   color-scheme: light;
 }
 
@@ -142,6 +147,7 @@ code { font-family: ui-monospace, Consolas, monospace; font-size: .85em; }
 .recherche__detail { font-family: var(--capitales); font-size: .82rem; color: var(--encre-douce); margin-left: .3rem; }
 .recherche__extrait { display: block; font-size: .96rem; color: var(--encre-douce); line-height: 1.45; margin-top: .1rem; }
 mark { background: rgba(230, 181, 102, .45); color: inherit; padding: 0 1px; border-radius: 2px; }
+.recherche__extrait mark { color: var(--encre); }
 .recherche__groupe { font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); margin: 0; padding: .7rem 1rem .1rem; }
 .recherche__resultats .etiquettes { margin: .25rem 0 .3rem; padding: 0 1rem; }
 .recherche__note { margin: 0; padding: .6rem 1rem .2rem; font-size: .96rem; font-style: italic; }
@@ -630,6 +636,7 @@ h2.accueil__label { margin-top: 1.6rem; }
 .recoupement__paire > div { font-size: 1rem; line-height: 1.55; }
 .recoupement__paire p { margin: 0 0 .4rem; }
 .recoupement__source { font-family: var(--capitales); font-size: .9rem; color: var(--encre-douce); display: block; }
+.recoupement__source a { display: inline-block; min-height: 24px; }
 .recoupement__lecture { font-style: italic; margin: .6rem 0 0; }
 .recoupement__lecture b { font-style: normal; font-family: var(--capitales); font-weight: 500; color: var(--aurore); }
 
@@ -773,7 +780,7 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: .85em; padding:
 .age { border-top: 2px solid var(--encre); padding-top: 1rem; margin-top: 2.2rem; }
 .age-tete { display: flex; align-items: baseline; gap: .9rem; flex-wrap: wrap; }
 .age-tete h2 { margin: 0; }
-.age-niv { font-family: var(--capitales); font-size: .9rem; color: var(--sur-nuit); background: var(--aurore); padding: .1rem .6rem; border-radius: 3px; }
+.age-niv { font-family: var(--capitales); font-size: .9rem; color: var(--papier); background: var(--aurore); padding: .1rem .6rem; border-radius: 3px; }
 .age-concept { font-size: 1.15rem; font-style: italic; color: var(--encre-douce); margin: .6rem 0 .4rem; }
 ol.jeu { counter-reset: r; list-style: none; padding-left: 0; }
 ol.jeu li { position: relative; padding-left: 2.2rem; }
@@ -905,6 +912,7 @@ a.ecran__bouton { display: inline-block; line-height: 2.1rem; text-decoration: n
 .catalogue__rangee { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: 0 0 1rem; }
 .catalogue__etiquette { flex-basis: 100%; font-family: var(--capitales); color: var(--encre-douce); }
 .catalogue .ecran__bouton[aria-pressed="true"] { background: var(--aurore); color: var(--papier); box-shadow: none; }
+.js .catalogue:has(> noscript) { min-height: 100vh; }   /* pendant qu'il se charge : la suite de la page ne saute pas */
 .catalogue__filtres { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: .7rem .9rem; margin: 1.4rem 0 0; padding: 1rem; background: var(--papier-2); border-radius: 6px; }
 .catalogue__champ { display: grid; gap: .2rem; min-width: 0; }
 .catalogue__champ > span { font-family: var(--capitales); font-size: .92rem; color: var(--encre-douce); }

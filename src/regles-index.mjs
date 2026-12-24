@@ -141,7 +141,7 @@ export function listeRegles({ dossiers, enLigne, nomsDePages }) {
   const choix = `<label class="catalogue__champ"><span>Livre</span><select data-filtre="livre"><option value="">Tous les livres</option>${cites.map((l) => `<option value="${l.code}">${e_(l.vf)} (${l.n})</option>`).join('')}</select></label>`;
   const parVersion = Object.entries(VERSIONS).map(([v, titre]) => `<h3 id="livres-${v.replace(/\./g, '-')}">${e_(titre)}</h3><ul class="regles__livres">${[...livres.values()].filter((l) => l.version === v).map((l) => `<li><b>${e_(l.vf)}</b>${l.vo !== l.vf ? ` <i lang="en">${e_(l.vo)}</i>` : ''}${ABREGES.has(l.code) ? ` <span class="regle__ou">${l.code}</span>` : ''}</li>`).join('')}</ul>`).join('');
   return `<div class="regles" id="regles">
-<div class="catalogue__filtres regles__filtres" role="search" aria-label="Chercher dans l’index" hidden>
+<div class="catalogue__filtres regles__filtres" role="search" aria-label="Chercher dans l’index">
 <label class="catalogue__champ"><span>Chercher, en français ou en anglais</span><input type="search" data-filtre="mots" autocomplete="off" placeholder="bousculade, turn undead, fantôme…"></label>
 ${choix}
 </div>
