@@ -82,7 +82,7 @@ Surtout des vivants : les soldats de Brixen, des fidèles de Baine, le Zhentarim
 5. **Reboucher derrière soi**, même grossièrement : une cellule vide qu'on découvre, c'est l'alerte.
 
 ::: note
-*Silence* ne dure qu'un round par niveau : 4 rounds pour Isidoro, 8 avec Extension de durée. Il ne couvre pas plusieurs minutes de travail sur un mur. On le garde pour le moment le plus bruyant, quand on fait sauter les pierres. Isidoro se tient hors de la zone pour pouvoir lancer ses sorts.
+*Silence* dure une minute par niveau (*Manuel des Joueurs*, p. 288) : 4 minutes pour Isidoro, 8 avec Extension de durée, à partir du niveau 5. Il ne couvre pas tout le travail sur un mur. On le garde pour le moment le plus bruyant, quand on fait sauter les pierres. Isidoro se tient hors de la zone pour pouvoir lancer ses sorts.
 :::
 
 ### Aider l'assaut du maréchal sans se trahir
@@ -204,7 +204,7 @@ Classés par famille ; la plupart se combinent. Les noms entre guillemets vienne
 - **« Faire du bruit à l'est, attaquer à l'ouest »** : au même moment, les troupes du maréchal font du vacarme devant la grande porte, torches et cors, sans entrer à portée de flèche. C'est ce qu'a fait Randolph à Édimbourg en 1314 : une fausse attaque à une porte, pendant qu'une trentaine d'hommes, guidés par un ancien de la garnison qui connaissait un passage, escaladaient de nuit la face nord du rocher.
 - **Le Roc sogdien** (327 av. J.-C.) : Alexandre a fait grimper de nuit trois cents volontaires, avec des piquets de tente et des cordes de lin ; une trentaine sont tombés. Au matin, en voyant des soldats au-dessus d'eux, les défenseurs se sont rendus. Leçon : une fois en haut, on se montre et l'on appelle à la reddition.
 - **Les règles** : monter ou descendre une corde est un test d'Escalade, DD 5 avec une paroi pour prendre appui, DD 0 avec une corde à nœuds. La falaise nue est à DD 25, ou DD 15 garnie de pitons ; +5 si la roche est glissante. Cinq degrés de Maîtrise des cordes donnent +2 sur une corde. Le malus d'armure s'applique, et une chute coûte 1d6 par tranche de 3 m.
-- **Le silence** : le sort *silence* ne dure qu'un round par niveau. On le garde pour l'assaut de la tour, pas pour la descente. Isidoro peut le doubler grâce à Extension de durée.
+- **Le silence** : le sort *silence* ne dure qu'une minute par niveau. On le garde pour l'assaut de la tour, pas pour la descente. À partir du niveau 5, Isidoro peut le doubler grâce à Extension de durée.
 - **Le signal** : visible de la vallée, invisible des remparts (lanterne sourde, sort de lumière sur un caillou, ou un linge blanc à l'aube comme sur le Roc sogdien), et un second signal pour tout annuler.
 - **La lune** : une nuit claire trahit les grimpeurs. Mieux vaut l'orage, le brouillard ou une nuit sans lune. Une fois à la tour, *brume de dissimulation* forme un nuage fixe autour d'Isidoro qui la cache aux archers des remparts.
 
@@ -242,7 +242,7 @@ Classés par famille ; la plupart se combinent. Les noms entre guillemets vienne
 [Le plan d'Elrayck](documents/plan-elrayck-attaque-mintar.html) et [son testament](documents/testament-comte-elrayck.html#19-de-uktar-1365-cv) ajoutent que ces « Chemins de Pierre » sont ancrés dans le Noyau de Jacinthe, une pierre de la chapelle de Teldorn qui contrôle et stabilise toutes leurs téléportations et ne les permet qu'aux personnes autorisées ; le détruire couperait le réseau pour de bon. Le 15 Tarsakh, Théodoric brise la pierre de jade du bouclier anti-dragon, pas forcément le Noyau : le réseau pourrait encore fonctionner.
 :::
 
-**Comment ça marche, d'après les règles** : dans les Royaumes, beaucoup de portails ont une clé, qui peut être un objet, un mot, un geste ou un moment (*Forgotten Realms Campaign Setting*, chapitre 2, « Portals »). Une *détection de la magie* trahit leur aura. Le sort *analyse de portail* (*analyze portal* : barde 3, ensorceleur et magicien 3 ; *Manual of the Planes* et *Planar Handbook*) étudie un portail jusqu'à 18 m : à chaque round, sur un test de niveau de lanceur DD 17, il révèle la clé ou le mot de commande, les conditions d'usage, le sens de passage et un aperçu de la destination. Ni Isidoro ni Lucas ne peuvent le lancer : il faut un mage de la coalition.
+**Comment ça marche, d'après les règles** : dans les Royaumes, beaucoup de portails ont une clé, qui peut être un objet, un mot, un geste ou un moment (*Les Royaumes Oubliés*, p. 59-61). Une *détection de la magie* trahit leur aura. Le sort *analyse de portail* (barde 3, ensorceleur et magicien 3 ; *Manuel des Plans*, p. 33-34) étudie un portail jusqu'à 18 m : à chaque round, sur un test de niveau de lanceur DD 17, il révèle la clé ou le mot de commande, les conditions d'usage, le sens de passage et un aperçu de la destination. Ni Isidoro ni Lucas ne peuvent le lancer : il faut un mage de la coalition.
 
 **Notre hypothèse** : un réseau en étoile, centré sur Mintar. Pour passer de Kzelter aux Pics ou aux Collines, il faudrait sans doute traverser Mintar. À confirmer par l'analyse ou par un prisonnier.
 
@@ -322,7 +322,7 @@ Le risque : Brixen s'enferme au lieu de partir, ou la fausse lettre est démasqu
 | Brume de dissimulation | 1 | Un nuage fixe autour d'Isidoro, qui cache la tour ou un passage |
 | Sanctuaire | 1 | Traverser une mêlée pour atteindre le prisonnier |
 | Détection des passages secrets | 1 (Connaissance) | Trouver le passage oublié des souterrains |
-| Silence | 2 | Étouffer l'assaut de la tour (1 round par niveau) |
+| Silence | 2 | Étouffer l'assaut de la tour (1 minute par niveau) |
 | Immobilisation de personne | 2 | Brixen ou une sentinelle (Volonté, nouvelle chance chaque round) |
 | Zone de vérité | 2 | Faire parler Garrick, un garde, Brixen |
 | Détection de pensées | 2 (Connaissance) | Le mot de passe dans la tête d'une sentinelle |
@@ -339,15 +339,15 @@ Les sorts du niveau 3 demandent le niveau 5 de prêtre. Lucas apporte ses compé
 
 ## Règles utiles
 
-- **Escalade** (*Manuel des Joueurs*) : corde à nœuds avec appui, DD 0 ; corde avec appui ou corde à nœuds, DD 5 ; paroi à corniches, DD 10 ; prises suffisantes, arbre ou corde lisse, DD 15 ; mur de donjon, DD 20 ; roche naturelle ou mur de briques, DD 25. −10 dans une cheminée, −5 dans un angle, +5 si la surface est glissante. Une paroi garnie de pitons est à DD 15, et cinq degrés de Maîtrise des cordes donnent +2 pour grimper à une corde.
-- **Portes et murs** (*Guide du Maître*) : herse de fer, solidité 10 et 60 points de résistance, DD 25 pour la soulever ; herse de bois, solidité 5 et 30 points ; serrure, solidité 15 et 30 points ; gond, solidité 10 et 30 points. Mur de maçonnerie de 30 cm : solidité 8, 90 points par pan de 3 m sur 3, DD 35 pour l'enfoncer, Escalade DD 20. Pierre taillée de 90 cm : 540 points, DD 50, Escalade DD 25.
-- **Contrefaçon** (*Manuel des Joueurs*) : imiter l'écriture d'une personne précise demande un large échantillon de sa main. Le lecteur fait un test opposé : +2 s'il connaît intimement l'écriture, −2 s'il ne fait que survoler le document. Une lettre qui contredit ce qu'il sait ou lui demande un sacrifice éveille ses soupçons.
-- **Sac sans fond** (*Guide du Maître*) : 250 livres pour le plus petit modèle.
-- **Portails** : les clés dans le *Forgotten Realms Campaign Setting* (chapitre 2) ; *analyse de portail* dans le *Manual of the Planes* et le *Planar Handbook*.
+- **Escalade** (*Manuel des Joueurs*, p. 77-78) : corde à nœuds avec appui, DD 0 ; corde avec appui ou corde à nœuds, DD 5 ; paroi à corniches, DD 10 ; prises suffisantes, arbre ou corde lisse, DD 15 ; mur de donjon, DD 20 ; roche naturelle ou mur de briques, DD 25. −10 dans une cheminée, −5 dans un angle, +5 si la surface est glissante. Une paroi garnie de pitons est à DD 15, et cinq degrés de Maîtrise des cordes donnent +2 pour grimper à une corde.
+- **Portes et murs** (*Guide du Maître*, p. 59-61) : herse de fer, solidité 10 et 60 points de résistance, DD 25 pour la soulever ; herse de bois, solidité 5 et 30 points ; serrure, solidité 15 et 30 points ; gond, solidité 10 et 30 points. Mur de maçonnerie de 30 cm : solidité 8, 90 points par pan de 3 m sur 3, DD 35 pour l'enfoncer, Escalade DD 20. Pierre taillée de 90 cm : 540 points, DD 50, Escalade DD 25.
+- **Contrefaçon** (*Manuel des Joueurs*, p. 71-72) : imiter l'écriture d'une personne précise demande un large échantillon de sa main. Le lecteur fait un test opposé : +2 s'il connaît intimement l'écriture, −2 s'il ne fait que survoler le document. Une lettre qui contredit ce qu'il sait ou lui demande un sacrifice éveille ses soupçons.
+- **Sac sans fond** (*Guide du Maître*, p. 254) : 125 kg pour le plus petit modèle.
+- **Portails** : les clés dans *Les Royaumes Oubliés* (p. 59-61) ; *analyse de portail* dans le *Manuel des Plans* (p. 33-34), un livre 3.0.
 - **Grandes batailles** : *Heroes of Battle* (2005).
 
 ::: note
-Ces règles ne figurent pas dans les pages du *Manuel des Joueurs* photographiées pour le projet : elles viennent du document de référence officiel (SRD 3.5) et des suppléments cités. À vérifier dans les livres en VF si un point fait débat à la table.
+Ces règles ont été relues dans les livres en VF en décembre 2026. Un détail à trancher si l'on grimpe : pour les murs, le texte du *Guide du Maître* (p. 59) donne DD 20 (maçonnerie) et 25 (pierre taillée), sa table 3-9 donne 15 et 22.
 :::
 
 ## Pour aller plus loin

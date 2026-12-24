@@ -356,7 +356,7 @@ td:first-child { font-weight: 600; }
   border-radius: 3px;
   box-shadow: 0 1px 0 var(--filet), 0 10px 30px -18px rgba(60, 35, 10, .45);
   position: relative;
-  text-align: justify; hyphens: auto; -webkit-hyphens: auto;
+  text-align: justify; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 8 3 4;   /* jamais Kzel-ter ni La-thandre */
   font-variant-numeric: oldstyle-nums;
 }
 /* réglure : double filet rouge du cadre de justification */
@@ -368,7 +368,7 @@ td:first-child { font-weight: 600; }
 .page-journal .texte a { color: var(--vermillon); }
 .page-journal .texte strong { font-weight: 400; }
 /* incipit : la qualité de l'auteur et la date, en rubrique centrée */
-.page-journal .texte > p:first-of-type { text-align: center; font-family: 'IM Fell English SC', var(--manuscrit); font-size: 1.15em; color: var(--vermillon); margin-top: 0; }
+.page-journal .texte > p:first-of-type { text-align: center; hyphens: manual; font-family: 'IM Fell English SC', var(--manuscrit); font-size: 1.15em; color: var(--vermillon); margin-top: 0; }
 .page-journal .texte > p:nth-of-type(2) { text-align: center; color: var(--encre-ms-douce); }
 /* rubriques (titres de section) : rouge, centrés, précédés d'un fleuron */
 .page-journal .texte h2 {

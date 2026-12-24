@@ -220,6 +220,7 @@ Types de bonus | bonus types | GdM 21 | ~theBasics.htm | = altération parade ch
 Échec des sorts en armure | arcane spell failure | MdJ 41, MdJ 122-123 | pour les sorts profanes seulement | ~classes/sorcererWizard.htm
 Échec d’un sort | spell failure | MdJ 171
 Écoles et branches de magie | schools and subschools | MdJ 172-174 | ~magicOverview/spellDescriptions.htm#school | = abjuration divination enchantement évocation illusion invocation nécromancie transmutation
+Le plomb contre les divinations | lead | MdJ 172, MdJ 229, MdJ 252 | une mince feuille arrête *détection de la magie*, *localisation d’objet* et les sorts de scrutation | ~- | @regle:divination, @intrigue:convoi
 Registres | descriptors | MdJ 174 | ~magicOverview/spellDescriptions.htm | = Bien Mal feu mort terreur mental
 Composantes, focaliseur | components | MdJ 174, MdJ 140 | ~magicOverview/spellDescriptions.htm#components | = verbale gestuelle matérielle focaliseur divin
 Temps d’incantation | casting time | MdJ 174, MdJ 143 | un sort d’un round entier prend effet juste avant le tour suivant | ~magicOverview/spellDescriptions.htm#castingTime
@@ -386,7 +387,7 @@ Objets maudits | cursed items | 272-277 | ~magicItems/cursedItems.htm
 Artefacts | artifacts | 277-281 | ~magicItems/artifacts.htm
 Fabriquer un objet magique | creating magic items | 282-286 | moitié du prix en matières, 1/25 en PX, un jour par tranche de 1 000 po | ~magicItems/creatingMagicItems.htm
 Prix d’un objet, enchaîner les propriétés | estimating magic item prices | 287 | ~magicItems/creatingMagicItems.htm
-Adamantium, argent, fer froid, mithral | special materials | 287-288 | l’adamantium ignore la solidité « jusqu’à 20 » en français, « moins de 20 » en anglais : à voir avec le MJ | ~specialMaterials.htm | @objet:adamantium
+Adamantium, argent, fer froid, mithral | special materials | 287-288 | l’adamantium ignore la solidité « jusqu’à 20 » en français, « moins de 20 » en anglais : à voir avec le MJ | ~specialMaterials.htm | @objet:adamantium, @intrigue:phylacteres
 
 [[Le personnage]]
 
@@ -1172,7 +1173,7 @@ Retrouver ses niveaux perdus | | LM 22 | restauration, restauration suprême, et
 Propagation : devenir mort-vivant | create spawn | LM 11 | @creature:mort-vivant
 Ce que les morts-vivants absorbent ou affaiblissent | | LM 138-139 | par monstre, avec le DD et la caractéristique | @creature:mort-vivant
 Liche | lich | MM 168-170, LM 153 | toucher paralysant, aura de terreur, RD 15/contondant et magique | ~monsters/lich.htm | @creature:liche
-Phylactère | phylactery | MM 170, LM 153 | la liche revient en 1d10 jours tant qu’il n’est pas détruit ; solidité 20, 40 points de résistance (MM) ; dix exemples dans LM | ~monsters/lich.htm | @creature:liche
+Phylactère | phylactery | MM 170, LM 153 | la liche revient en 1d10 jours tant qu’il n’est pas détruit ; solidité 20, 40 points de résistance, DD 40 pour le briser ; une liche n’en crée qu’un seul, et il ne la ramène pas depuis une *zone d’antimagie* (LM) | ~monsters/lich.htm | @creature:liche, @intrigue:phylacteres
 Variantes de liches | | LM 158, MoF 88-90, CL 180 | dont la demi-liche (CL) et la liche bonne (MoF) | ~- | @creature:liche
 Dracoliche | dracolich | Drac 150-152 | ~- | @creature:liche, @creature:dragon
 Vampire, vampirien | vampire, vampire spawn | MM 251-254, LM 164, LM 39 | ~monsters/vampire.htm | @creature:vampire
@@ -1323,7 +1324,7 @@ Les événements récents | | MJF 166-171 | l’attaque d’Evereska, le retour 
 livre: RO
 Anauroch | Anauroch | 99-102 | @lieu:anauroch
 Bief de Vilhon | Vilhon Reach | 103-108 | Chondath et Hlondeth 104, Arrabar 105, Séspech 106, Ormpetarr 107, Turmish et Alaghôn 108 | @lieu:bief-vilhon, lieu:chondath, lieu:hlondeth, lieu:sespech, lieu:ormpetarr, lieu:turmish, lieu:alaghon
-Contrées du Mitan occidentales | Western Heartlands | 109-117 | Haute Lande et Mécage de Chélimbre 112, Château-Suif 113, Porte de Baldur, Iriaebor et Evereska 114, Sombrefort et Sécombre 115 | @lieu:haute-lande, lieu:mecage-de-chelimbre, lieu:chateau-suif, lieu:porte-baldur, lieu:iriaebor, lieu:evereska, lieu:secombre
+Contrées du Mitan occidentales | Western Heartlands | 109-117 | Haute Lande et Marécage de Chélimbre 112, Château-Suif 113, Porte de Baldur, Iriaebor et Evereska 114, Sombrefort et Sécombre 115 | @lieu:haute-lande, lieu:mecage-de-chelimbre, lieu:chateau-suif, lieu:porte-baldur, lieu:iriaebor, lieu:evereska, lieu:secombre
 Cormyr | Cormyr | 118-121 | Arabel 119, Suzail et Tilverton 120 | @lieu:cormyr, lieu:arabel, lieu:suzail, lieu:tilverton
 Côte des Dragons | Dragon Coast | 122-125 | @lieu:lac-dragons
 Rashéménie | Rashemen | 130 | @lieu:rashemenie

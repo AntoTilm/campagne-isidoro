@@ -223,7 +223,7 @@ export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu,
   const lus = regles.par.get(e.id) || [];
   if (lus.length) {
     const ligne = (x) => `<li><a class="extraits__titre" href="${r}${regles.adresse(x)}">${regles.nom(x)}</a><span class="extraits__nature">${e_(x.rubrique.nature)}</span><p>${x.bref ? `${regles.bref(x)} ` : ''}<span class="dossier__source">${e_(regles.source(x))}</span></p></li>`;
-    const monde = !['regle', 'creature', 'objet'].includes(e.famille);
+    const monde = !['regle', 'creature', 'objet'].includes(e.famille) && lus.some((x) => ['Faerûn', 'Royaumes', 'dieu'].includes(x.rubrique.nature));
     groupes.push({ id: 'livres-officiels', titre: 'Dans les livres officiels', n: lus.length, html:
       (monde ? '<p class="dossier__reserve">Ce que les livres disent des Royaumes, vers 1372. Le MJ a pu tout changer, et Isidoro ne le sait pas forcément.</p>' : '') +
       `<ul class="extraits">${lus.slice(0, 6).map(ligne).join('')}</ul>${lus.length > 6 ? `<details class="extraits__suite"><summary>Voir ${lus.length === 7 ? 'l’autre' : `les ${lus.length - 6} autres`}</summary><ul class="extraits">${lus.slice(6).map(ligne).join('')}</ul></details>` : ''}` });

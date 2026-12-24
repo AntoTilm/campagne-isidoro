@@ -268,15 +268,15 @@ Le MJ avance l'horloge d'une vingtaine de jours, peut-être davantage, jusqu'à 
 
 ## Règles vues à la table
 
-Les règles de référence viennent du document officiel (SRD 3.5) : à vérifier dans le *Manuel des Joueurs* en VF si un point fait débat.
+Relu dans les livres en VF, en décembre 2026. Les pages sont celles du *Manuel des Joueurs*, sauf pour les prix.
 
 | Point | À la table | Selon les règles |
 | --- | --- | --- |
-| *Invisibilité* | 50 % de chances de rater ; l'ennemi doit d'abord situer la case ; boire, soigner ou lancer un objet ne rompt pas le sort | Conforme : camouflage total, 50 % d'échec ; seul le fait d'attaquer rompt le sort. Durée de la potion : 3 minutes |
-| *Silence* | une minute par niveau, 6 m de rayon | un round par niveau, 6 m de rayon |
-| *Pattes d'araignée* | 10 minutes par niveau, 6 m par round | conforme |
-| Utilisation d'objets magiques | baguette DD 20 ; parchemin DD 20 + niveau du sort | baguette DD 20 ; parchemin DD 20 + niveau de lanceur de sorts |
-| Prix | potion de niveau 2 : 300 po ; baguette de niveau 2 : 4 500 po les 50 charges ; parchemin de niveau 2 : 150 po | conforme (*Guide du Maître*) |
+| *Invisibilité* | 50 % de chances de rater ; l'ennemi doit d'abord situer la case ; boire, soigner ou lancer un objet ne rompt pas le sort | conforme (p. 250 et 152) : camouflage total, 50 % d'échec ; seul le fait d'attaquer rompt le sort. Durée de la potion : 3 minutes |
+| *Silence* | une minute par niveau, 6 m de rayon | conforme (p. 288) |
+| *Pattes d'araignée* | 10 minutes par niveau, 6 m par round | conforme (p. 269) |
+| Utilisation d'objets magiques | baguette DD 20 ; parchemin DD 20 + niveau du sort | baguette DD 20 ; parchemin DD 20 + niveau de lanceur de sorts (p. 85) |
+| Prix | potion de niveau 2 : 300 po ; baguette de niveau 2 : 4 500 po les 50 charges ; parchemin de niveau 2 : 150 po | conforme (*Guide du Maître*, p. 263, 232 et 262) |
 
 ## Recoupements avec l'histoire
 

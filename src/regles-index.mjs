@@ -112,7 +112,9 @@ export function ouLire(x, sauf = '') {
 }
 // « Codex Divin, p. 85 ; Libris Mortis, p. 30–31 », comme les autres sources du site
 export const sourceRegle = (x) => x.pages.map(({ code, pages }) => `${lireRegles().livres.get(code).vf}, p.\u00A0${pages.join(', ')}`).join(' ; ');
-export const natureDe = (x) => x.rubrique.nature.replace(/^./, (c) => c.toUpperCase());
+const capitale = (s) => s.replace(/^(\*?)(\p{Ll})/u, (_, avant, c) => avant + c.toUpperCase());
+export const natureDe = (x) => capitale(x.rubrique.nature);
+export const brefDe = (x) => capitale(x.bref);   // en minuscule dans le fichier, où il suit le nom
 
 // ---------------------------------------------------------------- la page
 
@@ -124,7 +126,7 @@ export function listeRegles({ dossiers, enLigne, nomsDePages }) {
   const ligne = (x, seul) => {
     const liens = [...x.etiquettes.map((e) => lienEtiquette(e, dossiers, '')), ...x.site.map(versSite)];
     return `<li id="${x.id}" data-l="${x.pages.map((p) => p.code).join(' ')}"${x.mots ? ` data-m="${echapper(x.mots)}"` : ''}><p class="regle__tete"><b>${enLigne(x.nom)}</b>${x.vo ? ` <i lang="en">${e_(x.vo)}</i>` : ''} <span class="regle__ou">${e_(ouLire(x, seul))}</span>${x.srd ? ` <a class="regle__srd" href="${echapper(x.srd)}" rel="external">SRD</a>` : ''}</p>` +
-      (x.bref ? `<p>${enLigne(x.bref)}</p>` : '') + (liens.length ? `<p class="etiquettes">${liens.join('')}</p>` : '') + `</li>`;
+      (x.bref ? `<p>${enLigne(brefDe(x))}</p>` : '') + (liens.length ? `<p class="etiquettes">${liens.join('')}</p>` : '') + `</li>`;
   };
   const corps = (b, dejaDit = '') => {
     const seul = livreDe(b), dire = seul && seul !== dejaDit && !b.titre.includes(livres.get(seul).vf);

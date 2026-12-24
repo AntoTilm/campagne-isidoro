@@ -22,7 +22,7 @@ import { listeLiens } from './page-liens.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { lireThemes, listeRomans } from './romans.mjs';
-import { adresseRegle, lireRegles, listeRegles, natureDe, ouLire, reglesParEtiquette, sourceRegle } from './regles-index.mjs';
+import { adresseRegle, brefDe, lireRegles, listeRegles, natureDe, ouLire, reglesParEtiquette, sourceRegle } from './regles-index.mjs';
 import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
 import { adresseJour, creerCalendrier, daterFrise, lireDates, nomJour, rang as rangDuJour } from './calendrier.mjs';
 
@@ -372,7 +372,7 @@ ${['site.css', ...styles].map((f) => `<link rel="stylesheet" href="${r}assets/cs
       <button type="button" class="recherche__ouvrir" aria-label="Rechercher dans le registre" aria-expanded="false" aria-controls="recherche-zone"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <div class="recherche" id="recherche-zone" role="search">
         <label class="sr" for="recherche">Rechercher dans le registre</label>
-        <input id="recherche" type="search" placeholder="Rechercher un nom, un lieu…" autocomplete="off" aria-controls="recherche-resultats">
+        <input id="recherche" type="search" placeholder="Nom, lieu, sort, règle…" autocomplete="off" aria-controls="recherche-resultats">
         <button type="button" class="recherche__fermer" aria-label="Fermer la recherche">×</button>
         <div id="recherche-resultats" class="recherche__resultats" hidden></div>
       </div>
@@ -833,7 +833,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
 // Une page par étiquette, remplie d'elle-même (voir src/dossiers.mjs). Un dossier qui n'a plus de passage disparaît.
 {
   const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU, trajets: TRAJETS, passages: passagesPar(TRAJETS), relations: RELATIONS, commun: EN_COMMUN,
-    regles: { par: reglesParEtiquette(), adresse: adresseRegle, source: sourceRegle, nom: (x) => enLigne(x.nom), bref: (x) => enLigne(x.bref) },
+    regles: { par: reglesParEtiquette(), adresse: adresseRegle, source: sourceRegle, nom: (x) => enLigne(x.nom), bref: (x) => enLigne(brefDe(x)) },
     romans: new Map(collections.bibliotheque.map((it) => [+it.meta.ordre, { titre: it.meta.titre, url: it.url }])) };
   const ecrits = new Set();
   for (const d of DOSSIERS.values()) {
@@ -917,7 +917,7 @@ for (const l of RELATIONS.liens) {
   const textes = {};
   for (const u of [...ADRESSES_LIEES].sort()) {
     const e = etiquetteFiche.get(u), d = e ? DOSSIERS.get(e.id) : parAdresse.get(u), x = catalogue.get(u);
-    if (regles.has(u)) { const l = regles.get(u); textes[u] = { n: texteCellule(typo(l.nom)), c: natureDe(l), q: texteBrut(enLigne(l.bref)).replace(/^./, (c) => c.toUpperCase()), e: '', s: typo(ouLire(l)) }; }
+    if (regles.has(u)) { const l = regles.get(u); textes[u] = { n: texteCellule(typo(l.nom)), c: natureDe(l), q: texteBrut(enLigne(brefDe(l))), e: '', s: typo(ouLire(l)) }; }
     else if (x) textes[u] = { n: typo(x.nom), c: x.sorte === 'sort' ? 'Sort' : 'Objet', q: typo(x.effet ? x.effet[0].toUpperCase() + x.effet.slice(1) : ''), e: '', s: typo([x.sorte === 'sort' ? x.niveaux : /^\d+$/.test(x.prix_po) ? `${x.prix_po} po` : x.prix, `${(livres[x.livre] || [x.livre])[0]}, p. ${x.page}`].filter(Boolean).join(' · ')) };
     else if (e && apercus[u]) textes[u] = { ...apercus[u], ...(d ? { i: e.id, d: d.nombre } : {}) };
     else if (d) textes[u] = { n: typo(d.e.nom), c: NOM_FAMILLE[d.e.famille], q: typo(d.e.phrase || ''), e: '', d: d.nombre };

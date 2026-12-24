@@ -64,7 +64,7 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 ### Les autres questions au MJ
 
 1. Où sont les Pics des Crépuscules ?
-2. Le phylactère du convoi peut-il être détruit, et comment ?
+2. Le phylactère du convoi peut-il être détruit, et comment ? L'adamantium suffit-il contre sa solidité de 20 ([les règles](#le-phylactere-d-alcatar)) ?
 3. Le père d'Isidoro, ancien fouilleur de ruines néthérisiennes, a-t-il fouillé Ankharia ?
 :::
 
@@ -76,8 +76,9 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 - **Le choix** : ne pas devancer le Trône de Fer. On le laisse affronter l'escorte, puis on reprend le coffre aux marchands.
 - **La cible : Cimbar, le 16 Mirtul**. C'est la grande halte du convoi et le comptoir du Trône de Fer, au Chessenta, d'où venaient les légions de Tyr. Ruse : faire saisir le comptoir par la justice de Tyr pour recel au profit du Zhentarim, comme le procès de la grenadine, en plus grand.
 - **Le repli : Selgaunt, le 26 Kythorn**. Si le Trône de Fer n'a pas frappé, la fenêtre se ferme à Ordulin, le 16 Flamerule.
-- **Les runes de plomb** : ne pas les briser avant de pouvoir détruire le phylactère. Elles masquent sans doute son aura (hypothèse).
-- **Le détruire** : de mémoire, d'après le *Manuel des Monstres* (gabarit de la liche, à vérifier), un phylactère a une solidité de 20 et 40 points de résistance, DD 40 pour le briser, et l'adamantium n'ignore que les solidités inférieures à 20 (*Guide du Maître*). Piste de campagne : le pousser dans un portail de l'Ombre, qui exploserait selon Teldorn. Au MJ de trancher.
+- **Les runes de plomb** : ne pas les briser avant de pouvoir détruire le phylactère. Elles masquent sans doute son aura (hypothèse). Le coffre est lui aussi de plomb, et le plomb arrête *détection de la magie*, *localisation d'objet* et les sorts de scrutation (*Manuel des Joueurs*, p. 229, 252 et 172) : inutile de chercher le coffre par la magie, il faut suivre le convoi.
+- **Le détruire** : un phylactère a une solidité de 20, 40 points de résistance et un DD 40 pour le briser (*Manuel des Monstres*, p. 170). Une arme d'adamantium ignore « jusqu'à 20 points de solidité » d'après le *Guide du Maître* en français (p. 288), mais « moins de 20 » d'après le texte anglais : au MJ de dire si elle suffit. Piste de campagne : le pousser dans un portail de l'Ombre, qui exploserait selon Teldorn.
+- **Le neutraliser** : dans une *zone d'antimagie*, un phylactère ne peut pas ramener sa liche ; elle ne revient qu'une fois la zone disparue (*Libris Mortis*, p. 153).
 - **Ce n'est pas le seul** : Élysia garde un autre phylactère dans les Monts Nethères, et Alcatar a un second sanctuaire sous l'Anauroch ([journal de Vandor](documents/journal-vandor.html#18-de-eleint-l-annee-du-bouclier-1367-cv)) ; une part de son âme est liée au Mini-Mythallar d'Ankharia ([carnet d'Urth](documents/carnet-urth.html#chapitre-5-l-emergence-de-la-liche-et-le-sacrifice-de-l-ame)). Le coffre du convoi n'est qu'un réceptacle parmi d'autres : le reprendre sert surtout à l'enlever à Fzoul et à Thay.
 
 ### Le calendrier du convoi
