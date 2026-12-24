@@ -1219,7 +1219,7 @@ a.lie__nom:hover, .lie__n:hover { background: var(--papier-2); color: var(--encr
 .liens--noms dt a { color: var(--encre); text-decoration-color: var(--or); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .liens--noms dt a:hover { color: var(--aurore); }
 .liens--noms .liens__ensemble { font-size: 1rem; font-style: italic; }
-.liens__croiser { font-size: .95rem; }
+.liens__croiser { display: inline-block; padding: .35rem 0; font-size: .95rem; }
 .hierarchie { max-width: 52rem; margin: .2rem 0 1rem; padding: 0; list-style: none; border-top: 1px solid var(--filet); }
 .hierarchie li { margin: 0; }
 .hierarchie > li { padding: .55rem 0 .6rem; border-bottom: 1px solid var(--filet); }

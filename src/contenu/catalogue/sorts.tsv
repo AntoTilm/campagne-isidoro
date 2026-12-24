@@ -197,7 +197,7 @@ Fondations de pierre	Prê 1	CpA	100	armure	+2 à la CA et +4 contre bousculade e
 Acier silencieux	Prê 2	CpA	6	silence,discretion,idee	plus de malus d'armure en Discrétion et Déplacement silencieux, 1 h par niveau : Isidoro devient furtif	3	150	150	4500	?		ecole:transmutation
 Armure spectrale	Prê 2, Ens/Mag 2	CpA	20	anti-mort-vivant,armure	l'armure compte contre les intangibles	3	150	150	4500	300		ecole:transmutation,creature:mort-vivant
 Intuition divine	Prê 2	CpA	122	social,info,acces,idee	+5 + niveau à UN test de compétence au choix : réussir le Bluff ou la Fouille décisive	3	150	150	4500	?		ecole:divination
-Linceul de mort-vivant	Prê 2, Ens/Mag 2	CpA	130	deguisement,anti-mort-vivant,idee	se faire passer pour un mort-vivant : s'infiltrer chez Malakar	3	150	150	4500			ecole:necromancie,creature:mort-vivant
+Linceul de mort-vivant	Prê 2, Ens/Mag 2	CpA	130	deguisement,anti-mort-vivant,idee	se faire passer pour un mort-vivant : s'infiltrer chez une liche comme Alcatar	3	150	150	4500			ecole:necromancie,creature:mort-vivant
 Lumière de Mercuria	Prê 2	CpA	132	degats,anti-mort-vivant,lumiere	deux éclairs dorés, 4d6 aux morts-vivants	3	150	150	4500	?		ecole:evocation,creature:mort-vivant
 Malédiction de la malchance	Prê 2	CpA	140	controle	-3 aux attaques, tests et sauvegardes	3	150	150	4500			ecole:transmutation
 Marque du paria	Prê 2	CpA	145	social,controle	-5 au Bluff et à la Diplomatie d'un rival	3	150	150	4500			ecole:necromancie
@@ -820,7 +820,7 @@ Accordage précis	Bard 0	OL	88	barde	+2 en Représentation	1	12.5		375	?		ecole:
 Repos réparateur	Bard 3	OL	95	soins,survie	le groupe récupère mieux en dormant	7	525		15750			ecole:abjuration,branche:guerison
 Absorption d'arme	Asn 3	OL	88	cache,idee	cache une arme légère dans son bras ; sort d'assassin, rare en parchemin	5	375		11250			ecole:transmutation
 Masque des bêtes	Dru 2	GF	89	deguisement,discretion,idee	les animaux te prennent pour l'un des leurs	3	150		4500	?		ecole:illusion,branche:hallucination
-Paix du défunt	Prê 1	GF	89	anti-mort-vivant,idee	un corps ne peut plus être animé ni profané : après chaque combat contre Malakar	1	25	25	750	?		ecole:abjuration,registre:bien,creature:mort-vivant
+Paix du défunt	Prê 1	GF	89	anti-mort-vivant,idee	un corps ne peut plus être animé ni profané : après un combat, si un nécromancien rôde	1	25	25	750	?		ecole:abjuration,registre:bien,creature:mort-vivant
 Flamme divine	Prê 2	GF	86	protection,degats	cercle qui brûle les créatures du froid	3	150	150	4500			ecole:abjuration
 Zéphyr divin	Prê 2	GF	92	protection,degats	cercle qui blesse les créatures du feu	3	150	150	4500			ecole:abjuration
 Tempête divine	Prê 4	GF	91	degats,protection	barrière tournante faite de l'arme de ton dieu	7	700	700	21000			ecole:evocation

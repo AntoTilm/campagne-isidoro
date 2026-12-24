@@ -360,7 +360,7 @@ Masque de pierre lunaire	12000	12000	MF	164	vision,discretion	vision dans le noi
 Masque miroir	8759	8759	MF	165	protection		type:merveilleux
 Pierres de communication	15000	15000	MF	166	communication	un message 1/jour	type:merveilleux
 Pendentif de la licorne	28000	28000	MF	165	soins,poison		type:merveilleux,emplacement:cou
-Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de Malakar ou un cimetière	type:merveilleux,emplacement:cou,creature:mort-vivant,creature:dragon
+Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de liche ou un cimetière	type:merveilleux,emplacement:cou,creature:mort-vivant,creature:dragon
 Torque de la déesse +1	4500	4500	MF	168	saves,armure	torque de Séluné, contre les lycanthropes	type:merveilleux,emplacement:cou,creature:lycanthrope
 Tatouage (protection)	80000	80000	MF	167	protection		type:merveilleux
 Anneau du Dragon Pourpre	215	215	MF	145	social,lumiere,idee	insigne des officiers du Cormyr	type:anneau,emplacement:doigts,creature:dragon

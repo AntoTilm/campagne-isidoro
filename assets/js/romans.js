@@ -110,7 +110,11 @@
   }
   var minuterie;
   champs.nom.addEventListener('input', function () { clearTimeout(minuterie); minuterie = setTimeout(filtrer, 140); });
-  champs.nom.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') champs.nom.blur(); });
+  champs.nom.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter') return;
+    clearTimeout(minuterie); filtrer(); champs.nom.blur();
+    if (champs.nom.value.trim() && compte.getBoundingClientRect().top > innerHeight / 3) compte.scrollIntoView({ block: 'start' });   // au téléphone, les romans d'abord
+  });
   ['theme', 'serie', 'lien'].forEach(function (c) { champs[c].addEventListener('change', filtrer); });
   boutonSuite.addEventListener('click', function () { tout = true; montrer(); });
   compte.addEventListener('click', function (ev) { if (ev.target.closest('[data-effacer]')) { Object.keys(champs).forEach(function (c) { champs[c].value = ''; }); filtrer(); } });

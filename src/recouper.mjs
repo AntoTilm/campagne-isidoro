@@ -1,5 +1,6 @@
 // Recoupe tout ce que le site sait d'un nom, d'une étiquette ou d'un mot : ses liens (src/contenu/relations.txt), chaque
-// passage, avec son fichier et sa ligne, puis où les livres officiels en parlent (src/contenu/regles-index.txt).
+// passage, avec son fichier et sa ligne, puis où les livres officiels en parlent (src/contenu/regles-index.txt), les
+// objets et les sorts du catalogue, et les romans.
 //
 //   node src/recouper.mjs malakar                     tout ce qui parle de Malakar
 //   node src/recouper.mjs alcatar talos               ce qui lie les deux, directement ou par d'autres, et les passages qui en parlent
@@ -18,7 +19,8 @@
 //   --liste [famille]        les étiquettes d'une famille, avec leur nombre de passages
 //   --sans-etiquette         les passages qui n'ont aucune étiquette, pour en poser à la main
 //   --regles                 cherche seulement dans l'index des règles, en français ou en anglais : --regles turn undead
-//   --catalogue              cherche dans les objets et les sorts : node src/recouper.mjs --catalogue ecole:illusion discretion
+//   --catalogue              cherche seulement dans les objets et les sorts, et les donne tous :
+//                            node src/recouper.mjs --catalogue ecole:illusion discretion
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -41,24 +43,31 @@ const plier = (s) => sansAccents(s).replace(/œ/g, 'oe').replace(/[’]/g, "'").
 const imprimer = (...l) => console.log(l.join('\n'));
 
 if (!demandes.length && !options.liste && !options['sans-etiquette']) {
-  imprimer(readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').filter((l) => l.startsWith('//')).map((l) => l.slice(3)).join('\n'));
+  imprimer(readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n\n')[0].replace(/^\/\/ ?/gm, ''));
   process.exit(0);
 }
 
 // ---------------------------------------------------------------- objets et sorts
-if (options.catalogue) {
+// Chaque demande est une étiquette du catalogue (ecole:illusion, discretion) ou un mot du nom ou de l'effet. Ceux dont
+// le nom est ce qu'on cherche viennent d'abord.
+function chercherCatalogue(demandes) {
   const dossier = join(dirname(fileURLToPath(import.meta.url)), 'contenu', 'catalogue');
-  const lire = (f) => { const [tete, ...l] = readFileSync(join(dossier, f), 'utf8').trimEnd().split('\n').map((x) => x.split('\t')); return l.map((x) => ({ f, ...Object.fromEntries(tete.map((c, i) => [c, x[i] || ''])) })); };
+  const lire = (f) => { const [tete, ...l] = readFileSync(join(dossier, f), 'utf8').trimEnd().split('\n').map((x) => x.split('\t')); return l.map((x) => Object.fromEntries(tete.map((c, i) => [c, x[i] || '']))); };
   const { usages } = JSON.parse(readFileSync(join(dossier, 'reperes.json'), 'utf8'));
-  const tout = [...lire('objets.tsv'), ...lire('sorts.tsv')], cles = new Set(tout.flatMap((x) => [...(x.etiquettes || '').split(','), ...x.usages.split(',').map((u) => `usage:${u}`)]));
+  const tout = [...lire('sorts.tsv'), ...lire('objets.tsv')];
+  for (const x of tout) x.cles = new Set([...x.usages.split(',').map((u) => `usage:${u}`), ...(x.etiquettes || '').split(',')]);
+  const cles = new Set(tout.flatMap((x) => [...x.cles]));
   const teste = demandes.map((d) => {
-    const cle = plier(d), voulues = [...cles].filter((c) => c === cle || c.split(':')[1] === cle || (c.startsWith('usage:') && slug(usages[c.slice(6)] || '') === slug(d)));
-    return voulues.length ? { nom: voulues.join(' ou '), garde: (x) => voulues.some((v) => (v.startsWith('usage:') ? x.usages.split(',').includes(v.slice(6)) : (x.etiquettes || '').split(',').includes(v))) }
-      : { nom: `« ${d} »`, garde: (x) => plier(`${x.nom} ${x.effet}`).includes(cle) };
+    const mot = plier(d), voulues = [...cles].filter((c) => c === mot || c.split(':')[1] === mot || (c.startsWith('usage:') && slug(usages[c.slice(6)] || '') === slug(d)));
+    return { mot, nom: voulues.length ? voulues.join(' ou ') : `« ${d} »`, garde: (x) => voulues.some((v) => x.cles.has(v)) || plier(voulues.length ? x.nom : `${x.nom} ${x.effet}`).includes(mot) };
   });
-  const trouves = tout.filter((x) => teste.every((t) => t.garde(x)));
-  imprimer(`${teste.map((t) => t.nom).join(' + ')} : ${trouves.length} objet(s) et sort(s)`, '');
-  for (const x of trouves) imprimer(`- ${x.nom} (${x.niveaux || x.prix + (/\d$/.test(x.prix) ? ' po' : '')} ; ${x.livre} p. ${x.page}) : ${x.effet || '—'}  [${[...x.usages.split(','), ...(x.etiquettes || '').split(',')].filter(Boolean).join(', ')}]`);
+  const rang = (x) => { const n = plier(x.nom); return teste.some((t) => n === t.mot) ? 0 : teste.some((t) => n.includes(t.mot)) ? 1 : 2; };
+  return { nom: teste.map((t) => t.nom).join(' + '), trouves: tout.filter((x) => teste.every((t) => t.garde(x))).map((x) => [rang(x), x]).sort((a, b) => a[0] - b[0]).map(([, x]) => x) };
+}
+const ligneCatalogue = (x) => `  ${x.nom} (${x.niveaux || x.prix + (/\d$/.test(x.prix) ? ' po' : '')} ; ${x.livre} p. ${x.page}) : ${x.effet || '—'}  [${[...x.usages.split(','), ...(x.etiquettes || '').split(',')].filter(Boolean).join(', ')}]`;
+if (options.catalogue) {
+  const { nom, trouves } = chercherCatalogue(demandes);
+  imprimer(`${nom} : ${trouves.length} objet(s) et sort(s)`, '', ...trouves.map(ligneCatalogue));
   process.exit(0);
 }
 
@@ -105,9 +114,11 @@ function comprendre(d) {
       if (!ids.length) ids = [...VOCABULAIRE.values()].filter((e) => e.cle.startsWith(cle + '-')).map((e) => e.id);
     }
   }
-  if (ids.length) return { exclu, ids, nom: ids.join(' ou '), garde: (p) => ids.some((id) => p.etiquettes.has(id)), ou: (p) => { const m = ids.map((id) => p.etiquettes.get(id)).find((x) => x && x.fin); return m ? [m.debut, m.fin] : null; } };
-  const cherche = plier(mot);
-  return { exclu, ids: [], nom: `« ${mot} »`, garde: (p) => plier(p.texte).includes(cherche) || plier(p.section).includes(cherche), ou: (p) => { const i = plier(p.texte).indexOf(cherche); return i < 0 ? null : [i, i + cherche.length]; } };
+  // Une étiquette qui ne sert qu'au catalogue (usage:silence) ne marque aucun passage : là, c'est le mot qu'on cherche.
+  const marque = ids.length && passages.some((p) => ids.some((id) => p.etiquettes.has(id)));
+  if (marque) return { exclu, mot, ids, nom: ids.join(' ou '), garde: (p) => ids.some((id) => p.etiquettes.has(id)), ou: (p) => { const m = ids.map((id) => p.etiquettes.get(id)).find((x) => x && x.fin); return m ? [m.debut, m.fin] : null; } };
+  const cherche = plier(mot.replace(/^[a-z]+:/, ''));
+  return { exclu, mot, ids, nom: `${ids.length ? `${ids.join(' ou ')}, ou le mot ` : ''}« ${mot.replace(/^[a-z]+:/, '')} »`, garde: (p) => plier(p.texte).includes(cherche) || plier(p.section).includes(cherche), ou: (p) => { const i = plier(p.texte).indexOf(cherche); return i < 0 ? null : [i, i + cherche.length]; } };
 }
 const criteres = demandes.map(comprendre), voulus = criteres.filter((c) => !c.exclu), exclus = criteres.filter((c) => c.exclu);
 let trouves;
@@ -175,8 +186,14 @@ for (const [genre, titre] of Object.entries(GENRES)) {
 
 // ---------------------------------------------------------------- dans les livres officiels
 if (!options.genre) {
-  const l = lireRegles().lignes.filter((x) => voulus.every((c) => (c.ids.length ? x.etiquettes.some((e) => c.ids.includes(e.id)) : plier(`${x.nom} ${x.vo} ${x.bref}`).includes(plier(c.nom.replace(/^« | »$/g, ''))))));
+  const l = lireRegles().lignes.filter((x) => voulus.every((c) => (c.ids.length && x.etiquettes.some((e) => c.ids.includes(e.id))) || (!c.ids.length && plier(`${x.nom} ${x.vo} ${x.bref}`).includes(plier(c.mot)))));
   if (l.length) imprimer('', `== Dans les livres officiels (${l.length})`, ...l.slice(0, 25).map(ligneRegle), ...(l.length > 25 ? [`  … et ${l.length - 25} autres`] : []));
+}
+
+// ---------------------------------------------------------------- dans les objets et les sorts
+if (!options.genre && voulus.length) {
+  const { trouves: l } = chercherCatalogue(voulus.map((c) => c.mot));
+  if (l.length) imprimer('', `== Dans les objets et les sorts (${l.length}${l.length > 12 ? ' ; ajouter --catalogue pour les avoir tous' : ''})`, ...l.slice(0, 12).map(ligneCatalogue));
 }
 
 // ---------------------------------------------------------------- dans les romans : livres et chapitres, d'après l'index des noms
@@ -184,7 +201,7 @@ if (!options.romans && (!options.genre || options.genre.includes('roman'))) {
   const lignes = [];
   for (const [nom, { livres }] of lireNomsRomans()) {
     const court = nom.replace(/\s*\(.*$/, '');
-    if (!voulus.some((c) => (c.ids.length ? reperer(court).some((m) => c.ids.includes(m.e.id) && !m.partagee && m.fin - m.debut >= court.length - 4) : plier(court).includes(plier(c.nom.replace(/[«»\s]/g, '')))))) continue;
+    if (!voulus.some((c) => (c.ids.length ? reperer(court).some((m) => c.ids.includes(m.e.id) && !m.partagee && m.fin - m.debut >= court.length - 4) : plier(court).includes(plier(c.mot))))) continue;
     lignes.push(`  ${nom} : ${livres.map((l) => `n° ${l.n}${l.chapitres ? ` ch. ${l.chapitres}` : ''}`).join(' ; ')}`);
   }
   if (lignes.length) imprimer('', `== Dans les romans (${lignes.length} noms ; ajouter --romans pour lire les fiches)`, ...lignes.slice(0, 25), ...(lignes.length > 25 ? [`  … et ${lignes.length - 25} autres`] : []));
