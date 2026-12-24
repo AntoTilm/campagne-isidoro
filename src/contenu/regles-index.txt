@@ -1,0 +1,1467 @@
+# Index des règles : où trouver une règle dans les livres. Lu par src/regles-index.mjs, montré sur index-regles.html,
+# dans la loupe, dans les dossiers et dans les bulles des noms de dons.
+#
+#   [[En combat]]                 une famille de rubriques
+#   [Titre | nature] Une phrase.  une rubrique ; la nature (« don », « domaine ») accompagne le nom hors de la page
+#   livre: GdM                    les pages sans code de livre, jusqu'à la prochaine rubrique, sont du Guide du Maître
+#   srd: feats.htm#*              lien vers d20srd.org ; * est remplacé par le nom anglais (powerAttack) ; « srd: - » : aucun
+#   == Codex Divin : une phrase   un sous-titre dans la rubrique
+#   Nom français | nom anglais | MdJ 137, GdM 22-23 | en bref | @regle:renvoi | ~classes/cleric.htm | = mots cachés
+#
+# Après les pages, l'ordre est libre : @ pour une étiquette du site (la règle entre dans son dossier) ou une page du site,
+# ~ pour une autre page de d20srd.org (~- pour aucune), = pour des mots de recherche qui ne s'affichent pas ; le reste est
+# le résumé, avec nos mots. On cite un livre et une page qu'on a lus, jamais le texte du livre.
+
+# Les livres : code = titre VF | titre VO | version des règles. « 3.0-3.5 » : paru au moment du passage à la 3.5 et déjà à
+# ses règles (Races de Faerûn p. 3, L'Inaccessible Orient p. 6, Fiend Folio p. 10 et le Guide des personnages monstrueux
+# p. 2 le disent ; Les Chapitres sacrés et L'Outreterre ont les fiches de créatures de la 3.5).
+[livres]
+MdJ = Manuel des Joueurs | Player's Handbook | 3.5
+GdM = Guide du Maître | Dungeon Master's Guide | 3.5
+MM = Manuel des Monstres | Monster Manual | 3.5
+CD = Codex Divin | Complete Divine | 3.5
+CM = Codex Martial | Complete Warrior | 3.5
+CP = Codex Profane | Complete Arcane | 3.5
+CAv = Codex Aventureux | Complete Adventurer | 3.5
+CpA = Compendium Arcanique | Spell Compendium | 3.5
+LM = Libris Mortis | Libris Mortis | 3.5
+AE = Les Arcanes Exhumés | Unearthed Arcana | 3.5
+Drac = Draconomicon | Draconomicon | 3.5
+GMP = Grand Manuel des Psioniques | Expanded Psionics Handbook | 3.5
+ChS = Les Chapitres sacrés | Book of Exalted Deeds | 3.0-3.5
+ChI = Les Chapitres interdits | Book of Vile Darkness | 3.0
+CL = Campagnes Légendaires | Epic Level Handbook | 3.0
+FF = Fiend Folio | Fiend Folio | 3.0-3.5
+MdP = Manuel des Plans | Manual of the Planes | 3.0
+GPM = Guide des personnages monstrueux | Savage Species | 3.0-3.5
+RO = Les Royaumes Oubliés | Forgotten Realms Campaign Setting | 3.0
+MJF = Manuel des Joueurs de Faerûn | Player's Guide to Faerûn | 3.5
+MF = Magie de Faerûn | Magic of Faerûn | 3.0
+DP = Dogmes et Panthéon | Faiths and Pantheons | 3.0
+RF = Races de Faerûn | Races of Faerûn | 3.0-3.5
+MoF = Monstres de Faerûn | Monsters of Faerûn | 3.0
+SdT = Seigneurs des ténèbres | Lords of Darkness | 3.0
+Out = L’Outreterre | Underdark | 3.0-3.5
+SE = Le Sud étincelant | Shining South | 3.5
+MA = Les Marches d’argent | Silver Marches | 3.0
+IO = L’Inaccessible Orient | Unapproachable East | 3.0-3.5
+
+[[En combat]]
+
+[Combat : le round et les actions | combat] Ce qu’on peut faire à son tour, et ce que cela coûte.
+srd: combat/actionsInCombat.htm
+Initiative | initiative | MdJ 136 | 1d20 + Dextérité ; l’ordre obtenu vaut pour tout le combat | ~combat/initiative.htm
+Round de surprise | surprise round | MdJ 137, GdM 22 | une action simple, pour ceux qui ont repéré l’autre camp ; les autres sont pris au dépourvu | ~combat/initiative.htm#surprise
+Types d’actions | action types | MdJ 138
+Table des actions | actions in combat | MdJ 141 | ce que coûte chaque geste, et s’il provoque une attaque d’opportunité
+Action simple | standard action | MdJ 139 | attaquer, lancer un sort, activer un objet, renvoyer les morts-vivants
+Action de mouvement | move action | MdJ 142 | se déplacer, dégainer, sortir un objet d’un sac, ouvrir une porte, se relever
+Action complexe | full-round action | MdJ 143 | attaque à outrance, course, retraite ; seul un pas de placement reste possible
+Action libre | free action | MdJ 144 | parler, lâcher un objet, se jeter à terre
+Action rapide | swift action | CAv 137, CP 86 | une par round, en plus du reste ; un sort à incantation rapide en est une | ~- | = quicken quickened
+Action immédiate | immediate action | CAv 137, CP 86 | comme une action rapide, mais même hors de son tour ; Feuille morte en est une | ~-
+Pas de placement | 5-foot step | MdJ 144 | 1,50 m sans attaque d’opportunité, si on ne se déplace pas autrement pendant le round
+Attaque | attack | MdJ 139 | 1d20 + bonus d’attaque contre la CA ; un 20 touche toujours, un 1 rate toujours
+Attaque à outrance | full attack | MdJ 143 | toutes ses attaques, sans autre déplacement qu’un pas de placement
+Attaque à mains nues | unarmed attack | MdJ 139 | expose à l’attaque d’opportunité d’un adversaire armé
+Attaque de contact | touch attack | MdJ 136 | ignore l’armure, le bouclier et l’armure naturelle | ~combat/combatStatistics.htm#touchAttacks
+Attaque d’opportunité | attack of opportunity | MdJ 137 | une attaque de plus contre qui baisse sa garde dans une case contrôlée | ~combat/attacksOfOpportunity.htm | = AO
+Case contrôlée, espace contrôlé | threatened square | MdJ 137, GdM 29 | les cases où l’on peut frapper au corps à corps | ~combat/attacksOfOpportunity.htm
+Armes à allonge | reach weapons | MdJ 113, MdJ 137 | touchent à 3 m, pas un adversaire adjacent | ~equipment/weapons.htm#reachWeapons
+Taille, espace occupé et allonge | size, space, reach | MdJ 149, GdM 29 | ~combat/movementPositionAndDistance.htm
+Coup critique | critical hit | MdJ 140, GdM 26 | un 20 naturel (ou la zone de l’arme), puis un second jet qui touche ; les dés en plus ne se multiplient pas | ~combat/actionsInCombat.htm#criticalHits
+Bonus d’attaque | attack bonus | MdJ 134 | ~combat/combatStatistics.htm#attackBonus | = BBA bonus de base à l’attaque
+Classe d’armure | armor class | MdJ 135-136 | 10 + armure + bouclier + Dextérité + taille | ~combat/combatStatistics.htm#armorClass | = CA
+Dégâts | damage | MdJ 134 | ~combat/combatStatistics.htm#damage
+Portée des armes à distance | range increment | MdJ 134, MdJ 139 | −2 par facteur de portée ; cinq facteurs pour une arme de jet, dix pour un projectile | ~equipment/weapons.htm
+Tir dans la mêlée | shooting into a melee | MdJ 140 | −4 si la cible est au corps à corps avec un allié | = tir dans le tas
+Combattre sur la défensive | fighting defensively | MdJ 140, MdJ 143 | −4 à l’attaque, +2 d’esquive à la CA
+Défense totale | total defense | MdJ 142 | action simple : +4 à la CA, mais aucune attaque
+Retraite | withdraw | MdJ 143 | action complexe : deux fois sa vitesse ; la case de départ ne provoque pas d’attaque d’opportunité
+Course | run | MdJ 143-144 | action complexe : quatre fois sa vitesse en ligne droite, trois en armure lourde
+Se relever | stand up | MdJ 143 | action de mouvement, qui provoque une attaque d’opportunité
+Dégainer, ranger une arme | draw or sheathe a weapon | MdJ 142 | action de mouvement ; libre si on se déplace et que le bonus de base est d’au moins +1
+Activer un objet magique | activate a magic item | MdJ 142 | action simple en général ; un parchemin se lit comme on lance un sort
+Préparer une action | ready | MdJ 160 | action simple ; elle se déclenche quand la condition annoncée se produit | ~combat/specialInitiativeActions.htm
+Retarder son action | delay | MdJ 160 | agir plus tard dans le round, et garder cette place ensuite | ~combat/specialInitiativeActions.htm
+Abri | cover | MdJ 149-150 | +4 à la CA, +2 aux jets de Réflexes | ~combat/combatModifiers.htm#cover
+Camouflage | concealment | MdJ 152 | 20 % de chances de rater, 50 % s’il est total | ~combat/combatModifiers.htm#concealment
+Prise en tenaille | flanking | MdJ 152 | +2 à l’attaque quand un allié est du côté opposé | ~combat/combatModifiers.htm#flanking
+Modificateurs d’attaque et de CA (tables) | combat modifiers | MdJ 151 | ~combat/combatModifiers.htm
+Vitesses, distances et cases | movement and distance | MdJ 146-149 | ~combat/movementPositionAndDistance.htm
+Nouveaux combattants en cours de combat | new combatants | GdM 24 | ~-
+
+[Attaques spéciales | attaque spéciale] Ce qu’on peut tenter à la place d’un coup ordinaire.
+srd: combat/specialAttacks.htm#*
+Table des attaques spéciales | special attacks | MdJ 154 | ~combat/specialAttacks.htm
+Aider quelqu’un | aid another | MdJ 153-154 | toucher une CA 10 : +2 à la prochaine attaque ou à la CA d’un allié
+Attaque sournoise | sneak attack | MdJ 57 | dégâts en plus si la cible est prise en tenaille ou perd sa Dextérité ; à distance, à 9 m au plus ; sans effet sur un mort-vivant | ~classes/rogue.htm#sneakAttack | = roublard
+Bousculade | bull rush | MdJ 154 | test de Force opposé pour repousser l’adversaire de 1,50 m ou plus
+Charge | charge | MdJ 154 | +2 à l’attaque, −2 à la CA jusqu’au tour suivant ; en ligne droite, deux fois sa vitesse
+Combat à deux armes | two-weapon fighting | MdJ 154-155 | −6 et −10 ; −2 et −2 avec le don et une arme légère | = ambidextrie
+Combat monté | mounted combat | MdJ 155 | ~combat/specialAttacks.htm#mountedCombat
+Coup de grâce | coup de grace | MdJ 153 | sur une cible sans défense : critique automatique, puis Vigueur DD 10 + dégâts ou la mort | ~combat/combatModifiers.htm#helplessDefenders
+Croc-en-jambe | trip | MdJ 155-156 | attaque de contact, puis Force contre Force ou Dextérité
+Désarmement | disarm | MdJ 156 | jets d’attaque opposés ; +4 pour une arme à deux mains, −4 pour une arme légère
+Destruction d’arme ou d’objet | sunder | MdJ 156, MdJ 165 | jets d’attaque opposés, puis dégâts moins la solidité
+Feinte | feint | MdJ 156-157, MdJ 70 | Bluff contre Psychologie ; la cible perd sa Dextérité à la CA contre la prochaine attaque
+Lancer une arme à impact | throw splash weapon | MdJ 157 | contact à distance ; ce qui est à 1,50 m reçoit les dégâts d’aspersion | = eau bénite feu grégeois acide fiole
+Lutte | grapple | MdJ 157-158 | attaque de contact, puis tests de lutte opposés : bonus de base + Force + taille | = saisir agripper immobiliser
+Renversement | overrun | MdJ 158-159 | traverser la case d’un adversaire pendant son déplacement
+
+[États | état] Aveuglé, étourdi, secoué… : ce que l’état retire, et ce qui en sort. Le tableau est au chapitre 8 du livre.
+livre: GdM
+srd: conditionSummary.htm#*
+À terre | prone | 300 | −4 à l’attaque ; CA −4 au corps à corps, +4 à distance ; se relever provoque une attaque d’opportunité | = allongé couché renversé
+Affaibli de façon temporaire | ability damaged | 300 | se résorbe d’un point par jour ; à 0, Force : au sol, Dextérité : paralysé, Constitution : mort, le reste : inconscient | = affaiblissement caractéristique
+Agrippé | grappling | 300 | ne contrôle plus de case ; perd sa Dextérité à la CA, sauf contre ceux qui luttent avec lui | = lutte
+Assourdi | deafened | 300 | −4 à l’initiative ; 20 % de chances de rater un sort à composante verbale | = sourd
+Aveuglé | blinded | 300 | CA −2, Dextérité perdue, vitesse réduite de moitié, 50 % de chances de rater | = aveugle cécité
+Chancelant | staggered | 300 | une seule action simple ou de mouvement par round
+Confus | confused | 300 | un jet de pourcentage décide de ce qu’il fait à chaque round | = confusion
+Diminué de façon permanente | ability drained | 300 | ne guérit pas seul : il faut de la magie | = diminution caractéristique restauration
+Ébloui | dazzled | 300 | −1 à l’attaque, en Détection et en Fouille
+Effrayé | frightened | 300 | fuit s’il le peut ; −2 à l’attaque, aux sauvegardes et aux tests | = terreur peur
+Emporté par le vent | blown away | 300 | = vent tempête
+Enchevêtré | entangled | 300 | vitesse réduite de moitié, −2 à l’attaque, −4 en Dextérité ; Concentration DD 15 + niveau du sort | = filet immobilisante
+Épuisé | exhausted | 300 | −6 en Force et en Dextérité ; une heure de repos et il n’est plus que fatigué
+Étourdi | stunned | 300 | lâche ce qu’il tient, n’agit pas, CA −2 et Dextérité perdue
+Fasciné | fascinated | 300 | reste sur place ; −4 aux tests pour remarquer le reste
+Fatigué | fatigued | 301 | −2 en Force et en Dextérité ; ni course ni charge ; huit heures de repos
+Fiévreux | sickened | 301 | −2 à l’attaque, aux dégâts, aux sauvegardes et aux tests
+Hébété | dazed | 301 | n’agit pas, mais se défend normalement
+Hors de combat | disabled | MdJ 145, GdM 301 | à 0 point de vie : une seule action par round ; une action simple coûte un point de vie
+Immobilisé en lutte | pinned | MdJ 158, GdM 301 | = lutte plaqué
+Inconscient | unconscious | 301 | de −1 à −9 points de vie, ou quand les dégâts non-létaux les dépassent
+Intangible | incorporeal | GdM 293, GdM 301 | sans corps : voir aussi « Intangibilité » | @creature:fantome
+Invisible | invisible | GdM 294, GdM 301 | +2 à l’attaque, et la cible perd sa Dextérité
+Mort | dead | MdJ 145, GdM 301 | à −10 points de vie ou à 0 en Constitution
+Mourant | dying | MdJ 145, GdM 301 | de −1 à −9 : perd un point par round, avec 10 % de chances de se stabiliser | = agonie
+Nauséeux | nauseated | 301 | une action de mouvement par round, rien d’autre : ni attaque ni sort
+Paniqué | panicked | 301 | lâche ce qu’il tient et fuit au hasard ; −2 à l’attaque, aux sauvegardes et aux tests | = terreur peur
+Paralysé | paralyzed | GdM 295, GdM 301 | Force et Dextérité à 0 : sans défense, mais les actions mentales restent possibles | = paralysie goule
+Pétrifié | petrified | 301 | = pierre méduse
+Pris au dépourvu | flat-footed | MdJ 137, GdM 301 | n’a pas encore agi : perd sa Dextérité à la CA, pas d’attaque d’opportunité
+Recroquevillé | cowering | 301 | n’agit pas, CA −2 et Dextérité perdue | = terreur
+Renversé par le vent | knocked down | 301 | = vent tempête
+Renvoyé (repoussé) | turned | MdJ 159, GdM 301 | un mort-vivant qui fuit pendant dix rounds | @regle:renvoi
+Sans défense | helpless | MdJ 152, GdM 301 | Dextérité à 0, +4 pour le toucher au corps à corps, coup de grâce possible | = coup de grâce endormi ligoté
+Secoué | shaken | 301 | −2 à l’attaque, aux sauvegardes et aux tests | = terreur peur intimidation
+Stable | stable | MdJ 145, GdM 301
+Stoppé par le vent | checked | 302 | = vent tempête
+Vidé de son énergie | energy drained | GdM 289, GdM 302 | par niveau négatif : −1 aux jets, −5 points de vie, un sort du plus haut niveau en moins | = absorption d’énergie niveaux négatifs
+
+[Blessures, mort et guérison | blessures] De 0 point de vie au retour parmi les vivants.
+srd: combat/injuryandDeath.htm
+Dégâts excessifs | massive damage | MdJ 145, GdM 27 | 50 points ou plus en une attaque : Vigueur DD 15 ou la mort | = dégâts massifs
+Stabiliser un mourant | stabilize | MdJ 145 | Premiers secours DD 15, ou n’importe quel soin ; seul, 10 % de chances par round
+Guérison naturelle | natural healing | MdJ 146 | son niveau en points de vie par nuit de repos, le double en restant couché toute la journée
+Points de vie temporaires | temporary hit points | MdJ 146 | perdus en premier ; aucun soin ne les rend
+Dégâts non-létaux | nonlethal damage | MdJ 146 | inconscient quand ils dépassent les points de vie ; ils partent d’un point par heure et par niveau | = dégâts temporaires assommer
+Affaiblissement et diminution de caractéristique | ability damage, ability drain | GdM 290, LM 139 | l’affaiblissement se résorbe d’un point par jour ; la diminution, seulement par la magie | ~specialAbilities.htm#abilityScoreLoss
+Revenir d’entre les morts | bringing back the dead | MdJ 171, CD 125-129 | un niveau perdu (ou 2 de Constitution au niveau 1) ; jamais contre le gré de l’âme | ~magicOverview/castingSpells.htm#bringingBackTheDead | = rappel à la vie résurrection
+Les PX d’un personnage mort | | GdM 41 | ~-
+
+[Déplacement, vision et exploration | exploration] Voyager, porter, voir dans le noir, enfoncer une porte.
+srd: movement.htm
+Terrain difficile, obstacles, diagonales | difficult terrain | MdJ 147, MdJ 163 | ~combat/movementPositionAndDistance.htm
+Voyage à pied, à cheval, en bateau | overland movement | MdJ 162-164
+Charge transportable (encombrement) | carrying capacity | MdJ 161-162 | ~carryingCapacity.htm | = poids léger moyen lourd
+Vol et manœuvrabilité | flying, maneuverability | GdM 20 | ~movement.htm
+Poursuite | evasion and pursuit | GdM 20
+Lumière et vision | vision and light | MdJ 164-165 | rayon éclairé par une torche, une lanterne, un sort | ~exploration.htm | = éclairage torche lanterne
+Vision nocturne | low-light vision | GdM 300, MM 317 | voit deux fois plus loin sous une faible lumière | ~specialAbilities.htm#lowLightVision
+Vision dans le noir | darkvision | GdM 299 | ~specialAbilities.htm#darkvision | = infravision
+Casser un objet, enfoncer une porte | breaking items | MdJ 165-166, GdM 60 | ~exploration.htm | = solidité points de résistance
+Solidité des matériaux | hardness | MdJ 165-166, GdM 288 | se retire des dégâts à chaque coup | ~exploration.htm | = phylactère adamantium
+Ligne de mire | line of sight | GdM 21 | ~-
+Se perdre, s’orienter | getting lost | GdM 86 | ~wilderness.htm
+Combat sous l’eau | underwater combat | GdM 92-93 | ~wilderness.htm | = noyade nage aquatique
+
+[Dangers et environnement | danger] Tomber, se noyer, avoir froid, traverser un désert.
+livre: GdM
+srd: environment.htm
+Acide | acid effects | 302 | 1d6 par round ; 10d6 en immersion
+Asphyxie, suffocation | suffocation | 302
+Chaleur, lave | heat dangers, lava effects | 302-303
+Chutes | falling | 303 | 1d6 par tranche de 3 m, 20d6 au plus
+Chutes d’objets | falling objects | 303
+Eau, noyade | water dangers, drowning | 303
+Faim et soif | starvation and thirst | 304 | un jour sans eau, trois sans manger, puis un test de Constitution
+Froid, glace | cold dangers, ice effects | 304
+Fumée | smoke effects | 304
+Obscurité | darkness | 304 | comme aveuglé, sauf vision dans le noir
+Pièges | traps | 67-75 | trouver, désamorcer, concevoir ; exemples par FP à partir de la page 70 | ~traps.htm
+Donjon : murs, portes, éboulements | dungeons | 57-66 | ~exploration.htm
+Forêts, marécages, collines, montagnes, déserts, plaines | terrain | 87-91 | avalanches page 90 | ~wilderness.htm
+En mer, sous l’eau | aquatic terrain | 92-93 | ~wilderness.htm
+Climat, vent, tempêtes | weather, winds | 93-95 | ~wilderness.htm
+Ville : rues, toits, gardes | urban adventures | 98-101 | ~wilderness.htm
+
+[[Magie et foi]]
+
+[Lancer un sort | magie] De la préparation au jet de sauvegarde.
+srd: magicOverview/castingSpells.htm
+Lancer un sort au combat | casting in combat | MdJ 140-141, MdJ 170 | provoque une attaque d’opportunité, sauf sur la défensive ou par action rapide
+Incantation sur la défensive | casting defensively | MdJ 140, MdJ 170 | Concentration DD 15 + niveau du sort ; raté, le sort est perdu | ~skills/concentration.htm
+Concentration | concentration | MdJ 70, MdJ 170 | blessé pendant l’incantation : DD 10 + dégâts + niveau du sort ; en lutte : 20 + niveau | ~skills/concentration.htm
+Préparer ses sorts (prêtre, druide…) | preparing divine spells | MdJ 179-180 | ~magicOverview/divineSpells.htm
+Préparer ses sorts (magicien) | preparing wizard spells | MdJ 177-178 | ~magicOverview/arcaneSpells.htm
+Grimoire | spellbook | MdJ 178-179 | ~magicOverview/arcaneSpells.htm | = copier livre de sorts
+Incantation spontanée | spontaneous casting | MdJ 52, MdJ 179 | un prêtre bon échange un sort préparé contre un sort de soins de même niveau | ~classes/cleric.htm#spontaneousCasting | @regles.html#le-moteur-du-build
+Sorts en bonus selon la caractéristique | bonus spells | MdJ 8 | ~theBasics.htm
+Niveau de lanceur de sorts | caster level | MdJ 171 | ~magicOverview/castingSpells.htm#casterLevel | = NLS
+DD d’un sort, jets de sauvegarde | saving throw DC | MdJ 176-177 | 10 + niveau du sort + bonus de Sagesse, d’Intelligence ou de Charisme | ~magicOverview/spellDescriptions.htm#savingThrow
+Résistance à la magie | spell resistance | MdJ 177, GdM 298 | 1d20 + niveau de lanceur doit l’atteindre | ~magicOverview/spellDescriptions.htm#spellResistance | = RM
+Contresort | counterspell | MdJ 170-171 | reconnaître le sort (Art de la magie, DD 15 + niveau), puis le dépenser soi-même | ~magicOverview/castingSpells.htm#counterspells
+Dissipation de la magie | dispel magic | MdJ 233, MdJ 171 | sert aussi de contresort, sans reconnaître le sort adverse | ~spells/dispelMagic.htm
+Cumul des bonus et des effets | stacking, combining magical effects | MdJ 171-172, GdM 21 | deux bonus du même type ne s’ajoutent pas, sauf l’esquive et la plupart des bonus de circonstances | ~magicOverview/castingSpells.htm#combiningMagicalEffects | = types de bonus altération moral chance
+Types de bonus | bonus types | GdM 21 | ~theBasics.htm | = altération parade chance moral résistance sacré malfaisant
+Échec des sorts en armure | arcane spell failure | MdJ 41, MdJ 122-123 | pour les sorts profanes seulement | ~classes/sorcererWizard.htm
+Échec d’un sort | spell failure | MdJ 171
+Écoles et branches de magie | schools and subschools | MdJ 172-174 | ~magicOverview/spellDescriptions.htm#school | = abjuration divination enchantement évocation illusion invocation nécromancie transmutation
+Registres | descriptors | MdJ 174 | ~magicOverview/spellDescriptions.htm | = Bien Mal feu mort terreur mental
+Composantes, focaliseur | components | MdJ 174, MdJ 140 | ~magicOverview/spellDescriptions.htm#components | = verbale gestuelle matérielle focaliseur divin
+Temps d’incantation | casting time | MdJ 174, MdJ 143 | un sort d’un round entier prend effet juste avant le tour suivant | ~magicOverview/spellDescriptions.htm#castingTime
+Portée | range | MdJ 174-175 | ~magicOverview/spellDescriptions.htm#range | = contact courte moyenne longue
+Cibles, effets et zones d’effet | target, effect, area | MdJ 175-176 | ~magicOverview/spellDescriptions.htm#aimingaSpell | = cône rayon ligne rayonnement émanation étendue
+Ligne d’effet | line of effect | MdJ 176 | une ligne sans barrière solide ; le brouillard et le noir ne l’arrêtent pas | ~magicOverview/spellDescriptions.htm#lineofEffect
+Durée | duration | MdJ 176 | ~magicOverview/spellDescriptions.htm#duration | = instantanée permanente concentration
+Sorts de contact | touch spells | MdJ 140-141, MdJ 176 | la charge se garde tant qu’on ne lance pas un autre sort | ~magicOverview/spellDescriptions.htm#duration
+Appel, convocation, création | calling, summoning, creation | MdJ 173 | ~magicOverview/spellDescriptions.htm#conjuration | = invocation guérison téléportation
+Métamagie : la règle | metamagic feats | MdJ 88 | un emplacement plus haut, le même DD, sauf avec Augmentation d’intensité | ~feats.htm#metamagicFeats | @regle:sort-persistant
+Pouvoirs magiques, surnaturels, extraordinaires | spell-like, supernatural, extraordinary abilities | MdJ 180, MdJ 142, GdM 290 | ~specialAbilities.htm | = Mag Sur Ext antimagie
+Sorts armés | weaponlike spells | CP 85-86 | un sort qui demande un jet d’attaque peut faire un critique ou une attaque sournoise | ~- | = rayon
+Dégâts maximums d’un sort | damage caps | GdM 36 | ~-
+Créer un sort | researching new spells | GdM 35 | ~-
+Listes de sorts : prêtre | cleric spells | MdJ 190-192, CD 139-140, MJF 89-90 | ~spellLists/clericSpells.htm
+Listes de sorts : domaines | domains | MdJ 192-195, CpA 273-287 | ~spellLists/clericDomains.htm
+Listes de sorts : druide, magicien, paladin, rôdeur | spell lists | MdJ 183-189, MdJ 195-196 | ~-
+
+[Prêtre, renvoi et religion | prêtre] Ce qui sert à Isidoro à chaque séance.
+srd: classes/cleric.htm
+Prêtre | cleric | MdJ 49-52 | @isidoro.html
+Prêtre cloîtré | cloistered cleric | AE 56-57 | d6 de vie, 6 points de compétence par niveau, bonus d’attaque faible, domaine de la Connaissance en plus | @regle:pretre-cloitre | ~variant/classes/variantCharacterClasses.htm
+Renvoi des morts-vivants | turn undead | MdJ 159-160 | 1d20 + Charisme donne les DV maximums, 2d6 + niveau + Charisme le total de DV, à 18 m | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Tentatives de renvoi par jour | turning attempts | MdJ 159, MdJ 95 | 3 + Charisme, et 4 de plus par Emprise sur les morts-vivants | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Destruction des morts-vivants | destroying undead | MdJ 159 | repoussés et de DV au plus la moitié du niveau du prêtre : détruits | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Table du renvoi | turning undead (table) | MdJ 159 | de −4 à +4 niveaux selon le test | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Intimidation et contrôle des morts-vivants | rebuke, command undead | MdJ 159-160 | le pendant mauvais du renvoi : des morts-vivants aux ordres du prêtre | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Dissiper un renvoi, moral des morts-vivants | dispelling turning, bolstering undead | MdJ 159-160 | un prêtre mauvais peut libérer ses morts-vivants, ou les endurcir d’avance | @regle:renvoi | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Résistance au renvoi | turn resistance | GdM 299, MM 315, LM 140 | s’ajoute aux DV pour le renvoi | @regle:renvoi | ~specialAbilities.htm#turnResistance
+Renvoi suprême | greater turning | MdJ 195 | une fois par jour, domaine du Soleil : détruit au lieu de repousser | @regle:renvoi | ~spellLists/clericDomains.htm#sunDomain
+Renvoi d’autres créatures | turning other creatures | MdJ 160 | celles d’un élément, avec les domaines de l’Air, de l’Eau, du Feu et de la Terre | ~combat/specialAttacks.htm#turnOrRebukeUndead
+Option : un renvoi qui blesse au lieu de repousser | | CD 87 | 1d6 par niveau de prêtre à tous les morts-vivants à 9 m, Volonté pour moitié ; au choix du MJ | @regle:renvoi | ~-
+Renvoi par un paladin | paladins and undead | MdJ 47, MdJ 160 | dès le niveau 4, trois niveaux de moins (p. 47) ; la p. 160 dit niveau 3 et deux de moins | @regle:renvoi | ~classes/paladin.htm#turnUndead
+Dieux et religion | deities | MdJ 106-108 | ~-
+Reliques | relics | CD 91-92 | ~- | = Vraie foi
+Organisations religieuses | religious organizations | CD 130-134 | ~-
+Ce qui suit la mort | when you die | CD 125-129 | ~- | = âme plan jugement
+
+[Domaines de prêtre | domaine] Le pouvoir accordé par chaque domaine ; les sorts sont à la même page. Les six de Lathandre sont le Bien, la Force, la Noblesse, la Protection, le Renouvellement et le Soleil.
+== Manuel des Joueurs
+livre: MdJ
+srd: spellLists/clericDomains.htm#*Domain
+Air | Air | 192 | renvoie les créatures de la Terre, intimide celles de l’Air
+Bien | Good | 192 | sorts du Bien à +1 niveau de lanceur | @divinite:lathandre
+Chance | Luck | 192 | rejouer un de ses jets, une fois par jour | @divinite:tymora
+Chaos | Chaos | 192 | sorts du Chaos à +1 niveau de lanceur
+Connaissance | Knowledge | 193 | toutes les Connaissances en compétences de classe ; divinations à +1 niveau de lanceur | @regle:pretre-cloitre, @regle:divination
+Destruction | Destruction | 193 | un châtiment par jour : +4 à l’attaque, + son niveau de prêtre aux dégâts
+Duperie | Trickery | 193 | Bluff, Déguisement et Discrétion en compétences de classe
+Eau | Water | 193 | renvoie les créatures du Feu, intimide celles de l’Eau
+Faune | Animal | 193 | communication avec les animaux, une fois par jour ; Connaissances (nature)
+Feu | Fire | 193 | renvoie les créatures de l’Eau, intimide celles du Feu
+Flore | Plant | 194 | intimide les plantes ; Connaissances (nature)
+Force | Strength | 194 | + son niveau en Force pendant un round, une fois par jour | @divinite:lathandre
+Guérison | Healing | 194 | sorts de guérison à +1 niveau de lanceur
+Guerre | War | 194 | maniement et Arme de prédilection pour l’arme de son dieu
+Loi | Law | 194 | sorts de la Loi à +1 niveau de lanceur
+Magie | Magic | 194 | parchemins et baguettes comme un magicien de la moitié de son niveau | @regle:parchemins-et-baguettes
+Mal | Evil | 194 | sorts du Mal à +1 niveau de lanceur
+Mort | Death | 195 | caresse mortelle, une fois par jour : 1d6 par niveau, mortel si le total atteint les points de vie | @divinite:velsharoon
+Protection | Protection | 195 | une fois par jour, + son niveau à la prochaine sauvegarde d’une créature touchée | @divinite:lathandre
+Soleil | Sun | 195 | renvoi suprême, une fois par jour : les morts-vivants sont détruits | @regle:renvoi, @divinite:lathandre
+Terre | Earth | 195 | renvoie les créatures de l’Air, intimide celles de la Terre
+Voyage | Travel | 195 | liberté de mouvement, un round par niveau et par jour | @divinite:tymora
+== Royaumes Oubliés, Codex Divin et Compendium Arcanique
+srd: -
+Araignées | Spider | MJF 90, CpA 273, RO 62 | intimide les araignées
+Artisanat | Craft | MJF 91, CpA 273, RO 62 | sorts de création à +1 niveau de lanceur ; Talent en Artisanat
+Cavernes | Cavern | MJF 91, CpA 273, RO 62 | connaissance de la pierre, comme un nain
+Célérité | Celerity | CD 140, CpA 273 | +3 m de vitesse
+Charme | Charm | MJF 91, CpA 273, RO 62 | +4 en Charisme pendant une minute, une fois par jour
+Climat (Tempêtes de vent) | Weather, Windstorm | CD 140, CpA 284 | la pluie, la neige et le vent gênent peu ses tests et ses tirs
+Commerce | Trade | MJF 91, CpA 274, RO 62 | détection de pensées, une fois par jour
+Communauté | Community | CD 141, CpA 274 | apaisement des émotions, une fois par jour ; +2 en Diplomatie
+Compétition | Competition | CD 141, CpA 274 | +1 aux tests opposés
+Convocation | Summoner | CD 141, CpA 274 | sorts de convocation et d’appel à +2 niveaux de lanceur
+Courage | Courage | CpA 274 | aura de +4 contre la terreur, à 3 m
+Courroux | Wrath | CpA 275 | Sagesse échangée contre de la Force
+Création | Creation | CD 141, CpA 275 | sorts de création à +1 niveau de lanceur
+Cupidité | Greed | CpA 275 | +2 en Crochetage, Escamotage et Estimation
+Destin | Fate | MJF 92, CpA 275, RO 62 | esquive instinctive | @divinite:kelemvor
+Domination | Domination | CD 141, CpA 275 | École renforcée (enchantement)
+Dragons | Dragon | CpA 275 | Bluff et Intimidation en compétences de classe
+Drows | Drow | MJF 92, CpA 276, RO 63 | Réflexes surhumains
+Elfes | Elf | MJF 92, CpA 276, RO 63 | Tir à bout portant
+Envie | Envy | CpA 276 | Bluff ; affaiblissements et niveaux négatifs à +1 niveau de lanceur
+Équilibre | Balance | MJF 92, CpA 276 | Sagesse ajoutée à la CA, un round par niveau, une fois par jour
+Esprit | Mentalism | MJF 92, CpA 276, RO 63 | protection mentale
+Faim | Hunger | CpA 276 | une attaque de morsure
+Famille | Family | MJF 93, CpA 277, RO 63 | bonus d’esquive à la CA pour des alliés : +2 (MJF) ou +4 (Compendium)
+Folie | Madness | CD 142, CpA 277 | −1 en Volonté et aux tests de Sagesse ; une fois par jour, + la moitié de son niveau à l’un d’eux
+Forces | Force | CD 142, CpA 277 | rejouer un jet de dégâts, une fois par jour
+Froid | Cold | MJF 93, CD 142, CpA 277 | renvoie les créatures du Feu, intimide celles du Froid
+Gloire | Glory | CD 142, CpA 277 | renvoi : +2 au test et +1d6 à l’efficacité | @regle:renvoi, @regle:serviteur-radieux
+Gloutonnerie | Gluttony | CpA 278 | agrandissement
+Gnomes | Gnome | MJF 93, CpA 278, RO 63 | illusions à +1 niveau de lanceur
+Haine | Hatred | MJF 94, CpA 278, RO 63 | +2 contre un adversaire pendant une minute
+Halfelins | Halfling | MJF 94, CpA 278, RO 63 | + Charisme en Discrétion, Déplacement silencieux, Escalade et Saut, dix minutes par jour
+Illusion | Illusion | MJF 94, CpA 278, RO 64 | illusions à +1 niveau de lanceur
+Inquisition | Inquisition | CD 143 | +4 aux tests de dissipation
+Justice | Retribution | MJF 94, RO 64 | après une blessure, une attaque aux dégâts maximums, une fois par jour | @divinite:tyr | = Jugement
+Libération | Liberation | CD 143 | un second jet contre le charme, la coercition et la terreur
+Lune | Moon | MJF 94, RO 64 | renvoie les lycanthropes | @divinite:selune, @creature:lycanthrope
+Métal | Metal | MJF 95, CpA 279, RO 64 | maniement et Arme de prédilection pour un marteau
+Mort aqueuse | Watery Death | MJF 95 | domaine de prestige : étouffer une créature, une fois par jour
+Morts-vivants | Undeath | MJF 95, CpA 280, RO 64 | Emprise sur les morts-vivants | @regle:renvoi, @divinite:velsharoon
+Mysticisme | Mysticism | CD 143, CpA 280 | Charisme ajouté aux sauvegardes, un round par niveau, une fois par jour
+Nains | Dwarf | MJF 95, CpA 280, RO 64 | Vigueur surhumaine
+Noblesse | Nobility | MJF 95, CpA 280, RO 64 | encourager ses alliés une fois par jour : +2 de moral (+1 dans MJF) | @divinite:lathandre
+Obscurité | Darkness | MJF 96, CpA 280, RO 64 | Combat en aveugle | @divinite:shar
+Océan | Ocean | MJF 96, CD 143, CpA 281, RO 65 | respiration aquatique
+Oracles | Oracle | CD 144, CpA 281 | divinations à +2 niveaux de lanceur | @regle:divination
+Organisation | Planning | MJF 96, CpA 281, RO 65 | Extension de durée
+Orgueil | Pride | CpA 281 | rejoue un 1 obtenu en sauvegarde
+Orques | Orc | MJF 96, CpA 281, RO 65 | un châtiment par jour
+Pactes | Pact | CD 144, CpA 281 | Estimation, Intimidation et Psychologie en compétences de classe
+Paresse | Sloth | CpA 282 | pas de malus à la CA quand il est à terre
+Pensée | Mind | CD 144, CpA 282 | +2 en Bluff, Diplomatie et Psychologie
+Pestilence | Pestilence | CD 144, CpA 282 | immunité aux maladies
+Portails | Portal | MJF 96, CpA 282, RO 65 | repère les portails, actifs ou non, comme des passages secrets (DD 20) | @regle:portails
+Purification | Purification | CD 144, CpA 282 | abjurations à +1 niveau de lanceur | @regle:serviteur-radieux
+Renouvellement | Renewal | MJF 97, CpA 283, RO 65 | sous 0 point de vie : 1d8 + Charisme rendus, une fois par jour | @divinite:lathandre
+Repos éternel | Repose | MJF 97 | caresse mortelle | @divinite:kelemvor
+Reptiles | Scalykind | MJF 97, CpA 283, RO 65 | intimide les reptiles et les serpents
+Rêves | Dream | CD 145, CpA 283 | immunité à la terreur
+Richesse | Wealth | CpA 283 | Estimation en compétence de classe, et Talent (Estimation)
+Runes | Rune | MJF 97, CpA 283, RO 65 | Écriture de parchemins | @divinite:deneir, @regle:parchemins-et-baguettes
+Sépulcre | Deathbound | CpA 283 | 3 DV de morts-vivants animés par niveau, au lieu de 2 | @creature:mort-vivant
+Sorts | Spell | MJF 97, CpA 284, RO 65 | +2 en Art de la magie et en Concentration | @divinite:mystra
+Souffrance | Suffering | MJF 98, CpA 284, RO 65 | contact douloureux, une fois par jour
+Tempête | Storm | MJF 98, CpA 284, RO 66 | résistance à l’électricité 5 | @divinite:talos
+Temps | Time | MJF 98, CpA 284, RO 66 | Science de l’initiative
+Tyrannie | Tyranny | MJF 98, CpA 284, RO 66 | DD des coercitions : +2 (MJF) ou +1 (Compendium) | @divinite:baine
+Vases | Slime | MJF 98, CpA 285, RO 66 | intimide les vases
+== Domaines planaires (Compendium Arcanique) : un seul remplace les deux domaines habituels, avec deux sorts au choix par niveau
+livre: CpA
+Abysses | Abyss | 285 | +4 en Force et −2 à la CA pendant cinq rounds, une fois par jour ; chaotique mauvais
+Arborée | Arborea | 285 | + Charisme aux dégâts et contre charme et terreur, un round par jour ; chaotique bon
+Baator | Baator | 286 | voit dans toutes les ténèbres, même magiques ; loyal mauvais
+Céleste | Celestia | 286 | aura de menace, une fois par jour ; loyal bon
+Élysée | Elysium | 286 | châtiment du Mal, une fois par jour ; neutre bon
+Hadès | Hades | 287 | châtiment du Bien, une fois par jour ; neutre mauvais
+Limbes | Limbo | 287 | châtiment de la Loi, une fois par jour ; chaotique neutre
+Méchanus | Mechanus | 287 | châtiment du Chaos, une fois par jour ; loyal neutre
+
+[Objets magiques | objets magiques] Les trouver, les identifier, les fabriquer, les vendre.
+livre: GdM
+srd: magicItems/magicItemBasics.htm
+Identifier un objet | identifying items | 212
+Emplacements sur le corps | body slots | 214, 286 | = tête cou épaules mains taille pieds
+Sauvegardes, dégâts et réparation des objets | saving throws, damaging items | 214
+Taille des objets magiques | size and magic items | 213
+Armes magiques | magic weapons | 219-226 | propriétés 222 et 223, armes spécifiques 224 | ~magicItems/magicWeapons.htm
+Armures et boucliers magiques | magic armor | 227-231 | propriétés 228 et 229, armures spécifiques 230 | ~magicItems/magicArmor.htm
+Anneaux | rings | 216-218 | ~magicItems/rings.htm
+Baguettes | wands | 232-233, 213 | 50 charges ; il suffit que le sort soit sur la liste de sa classe, quel que soit son niveau | ~magicItems/wands.htm | @regle:parchemins-et-baguettes
+Bâtons | staffs | 233-235 | ils prennent le niveau et le DD de qui s’en sert | ~magicItems/staffs.htm
+Objets merveilleux | wondrous items | 235-257 | ~magicItems/wondrousItems.htm
+Parchemins | scrolls | 257-262 | niveau de lanceur plus haut que le sien : test de niveau de lanceur, DD celui du parchemin + 1 | ~magicItems/scrolls.htm | @regle:parchemins-et-baguettes
+Potions et huiles | potions and oils | 263 | sorts de niveau 3 au plus | ~magicItems/potionsAndOils.htm
+Sceptres, sceptres de métamagie | rods, metamagic rods | 264-267 | ~magicItems/rods.htm
+Objets intelligents | intelligent items | 268-272 | ~magicItems/intelligentItems.htm | @personnage:kismet
+Objets maudits | cursed items | 272-277 | ~magicItems/cursedItems.htm
+Artefacts | artifacts | 277-281 | ~magicItems/artifacts.htm
+Fabriquer un objet magique | creating magic items | 282-286 | moitié du prix en matières, 1/25 en PX, un jour par tranche de 1 000 po | ~magicItems/creatingMagicItems.htm
+Prix d’un objet, enchaîner les propriétés | estimating magic item prices | 287 | ~magicItems/creatingMagicItems.htm
+Adamantium, argent, fer froid, mithral | special materials | 287-288 | l’adamantium ignore la solidité « jusqu’à 20 » en français, « moins de 20 » en anglais : à voir avec le MJ | ~specialMaterials.htm | @objet:adamantium
+
+[[Le personnage]]
+
+[Création et progression | personnage] Le créer, le faire progresser, le changer de classe.
+livre: MdJ
+Créer un personnage | character creation | 6 | ~theBasics.htm
+Caractéristiques et modificateurs | ability scores | 8 | ~theBasics.htm
+Achat des caractéristiques par points | point buy | GdM 169 | ~-
+Faire évoluer une caractéristique | | 10 | +1 tous les quatre niveaux | ~theBasics.htm
+Races | races | 11-19, RF 4-150 | humains 12, demi-elfes 14, demi-orques 15, elfes 16, gnomes 17, halfelins 18, nains 19 | ~races.htm
+Table d’expérience et d’avantages | experience and level-dependent benefits | 22 | PX, degrés maximums, dons, caractéristiques | ~theBasics.htm
+Passer un niveau | level advancement | 58 | ~theBasics.htm
+Multiclassage et malus d’expérience | multiclassing | 59-60 | un écart de plus d’un niveau entre deux classes coûte 20 % de l’expérience, sauf pour la classe de prédilection | ~-
+Barbare | barbarian | 24 | ~classes/barbarian.htm
+Barde | bard | 26 | savoir bardique 28 | ~classes/bard.htm
+Druide | druid | 30 | compagnon animal 32 | ~classes/druid.htm
+Ensorceleur, magicien | sorcerer, wizard | 34, 40 | école de prédilection 42 | ~classes/sorcererWizard.htm
+Familier | familiar | 34, GdM 200-204 | ~classes/sorcererWizard.htm#familiars
+Guerrier | fighter | 37 | ~classes/fighter.htm
+Moine | monk | 43 | ~classes/monk.htm
+Paladin, destrier | paladin, special mount | 46, 48 | ~classes/paladin.htm
+Rôdeur, ennemis jurés | ranger, favored enemy | 52, 54 | ~classes/ranger.htm
+Roublard | rogue | 55 | ~classes/rogue.htm
+Classes de base des Codex | base classes | CD 6-18, CM 5-12, CP 6-16, CAv 6-20 | chaman spiritiste, élu divin, shugenja ; samouraï, spadassin, tourmenteur ; mage de bataille, sorcier, wu jen ; éclaireur, kleptomage, ninja | ~- | = spirit shaman favored soul hexblade swashbuckler warmage warlock scout spellthief
+Alignement, changement d’alignement | alignment | 103-104, GdM 134 | ~- | @regle:alignement
+Âge, taille et poids | vital statistics | 109 | ~-
+Argent de départ | starting gold | 111 | ~-
+Richesse par niveau | wealth by level | GdM 135 | niveau 5 : 9 000 po ; niveau 8 : 27 000 po | ~-
+Expérience gagnée | experience awards | GdM 36-41 | ~-
+Entraînement entre deux niveaux | training | GdM 197 | ~-
+Commencer au-dessus du niveau 1 | | GdM 42, GdM 198-199 | ~-
+Prestige, compagnon d’armes et suivants | leadership | GdM 106, GdM 199-200 | niveau 6, don Prestige | ~feats.htm#leadership
+Montures, compagnons animaux et familiers hors norme | | GdM 200-205 | ~-
+Jouer un monstre, niveau effectif | monsters as races | GdM 172, GPM 5 | ~monstersAsRaces.htm
+Personnages épiques (niveau 21 et plus) | epic levels | GdM 206-210, CL 5 | ~-
+
+[Compétences | compétence] Les 36 compétences, avec leurs DD ; le Codex Aventureux leur ajoute des usages (pages 97 à 103).
+livre: MdJ
+srd: skills/*.htm
+Utiliser une compétence, table des compétences | using skills | 62-65 | ~skills/usingSkills.htm
+Faire 10, faire 20, s’entraider | taking 10, taking 20, aid another | 65 | ~skills/usingSkills.htm
+Synergies | synergy | 66 | cinq degrés dans l’une : +2 dans l’autre | ~skills/usingSkills.htm
+Tests de caractéristique | ability checks | 66 | ~skills/usingSkills.htm
+Acrobaties | Tumble | 67 | traverser des cases contrôlées sans attaque d’opportunité : DD 15
+Artisanat | Craft | 68
+Art de la magie | Spellcraft | 68 | reconnaître un sort qu’on lance : DD 15 + niveau du sort
+Bluff | Bluff | 69
+Concentration | Concentration | 70 | voir « Lancer un sort »
+Connaissances | Knowledge | 71 | reconnaître une créature et ses points faibles : DD 10 + ses dés de vie ; (religion) pour les morts-vivants | @regle:competences | = religion mystères plans nature histoire folklore local
+Contrefaçon | Forgery | 71
+Crochetage | Open Lock | 72
+Décryptage | Decipher Script | 72
+Déguisement | Disguise | 72
+Déplacement silencieux | Move Silently | 73
+Désamorçage/sabotage | Disable Device | 73
+Détection | Spot | 74
+Diplomatie | Diplomacy | 74 | table des attitudes, de hostile à très amical | = influencer PNJ
+Discrétion | Hide | 75
+Dressage | Handle Animal | 75
+Équilibre | Balance | 76
+Équitation | Ride | 77
+Escalade | Climb | 77
+Escamotage | Sleight of Hand | 78
+Estimation | Appraise | 79
+Évasion | Escape Artist | 79
+Fouille | Search | 79-80 | au-dessus de DD 20, un piège n’est trouvé que par un roublard ou par le sort Détection des pièges
+Intimidation | Intimidate | 80 | en combat, une action simple pour secouer un adversaire un round
+Langue | Speak Language | 80
+Maîtrise des cordes | Use Rope | 81
+Natation | Swim | 81
+Perception auditive | Listen | 81
+Premiers secours | Heal | 82 | stabiliser un mourant : DD 15 ; soigner un poison ou une maladie
+Profession | Profession | 82
+Psychologie | Sense Motive | 83
+Renseignements | Gather Information | 83
+Représentation | Perform | 83
+Saut | Jump | 84
+Survie | Survival | 85
+Utilisation d’objets magiques | Use Magic Device | 85 | baguette : DD 20 ; parchemin : DD 20 + son niveau de lanceur | @regle:parchemins-et-baguettes
+Usages étendus et DD épiques | | CAv 97-103, CL 38-47 | ~epic/skills.htm
+
+[Dons du Manuel des Joueurs | don] Les 109 dons du livre de base. En tête du résumé, la condition ; BBA : bonus de base à l’attaque. La table qui les réunit est aux pages 90 et 91.
+livre: MdJ
+srd: feats.htm#*
+Affinité magique | Magical Aptitude | 89 | +2 en Art de la magie et en Utilisation d’objets magiques
+Amélioration des créatures convoquées | Augment Summoning | 89 | École renforcée (invocation) : +4 en Force et en Constitution pour ce qu’on convoque
+Arme de prédilection | Weapon Focus | 89 | BBA +1 : +1 à l’attaque avec une arme
+Arme de prédilection supérieure | Greater Weapon Focus | 89 | guerrier 8 : +1 de plus
+Arme en main | Quick Draw | 89 | BBA +1 : dégainer est une action libre
+Athlétisme | Athletic | 89 | +2 en Escalade et en Natation
+Attaque au galop | Ride-By Attack | 89 | Combat monté : avancer avant et après une charge à cheval
+Attaque éclair | Spring Attack | 89 | Souplesse du serpent, BBA +4 : avancer avant et après l’attaque
+Attaque en finesse | Weapon Finesse | 89 | BBA +1 : la Dextérité à la place de la Force, avec une arme légère
+Attaque en puissance | Power Attack | 89 | Force 13 : un malus à l’attaque devient un bonus aux dégâts
+Attaque en rotation | Whirlwind Attack | 92 | Attaque éclair, Expertise du combat : une attaque contre chaque ennemi à portée
+Attaques réflexes | Combat Reflexes | 92 | autant d’attaques d’opportunité de plus que son bonus de Dextérité
+Augmentation d’intensité | Heighten Spell | 92 | métamagie : le sort compte vraiment comme étant du niveau plus élevé
+Autonome | Self-Sufficient | 92 | +2 en Premiers secours et en Survie
+Charge dévastatrice | Spirited Charge | 92 | Attaque au galop : dégâts doublés en chargeant à cheval, triplés à la lance d’arçon
+Combat à deux armes | Two-Weapon Fighting | 92 | Dextérité 15 : malus réduits
+Combat en aveugle | Blind-Fight | 92 | un second jet quand le camouflage fait rater
+Combat monté | Mounted Combat | 93 | Équitation 1 : éviter un coup porté à sa monture, une fois par round
+Coup étourdissant | Stunning Fist | 93 | Dextérité et Sagesse 13, Science du combat à mains nues, BBA +8
+Course | Run | 93 | court à cinq fois sa vitesse ; +4 aux sauts avec élan
+Création d’anneaux magiques | Forge Ring | 93 | niveau de lanceur 12
+Création d’armes et armures magiques | Craft Magic Arms and Armor | 93 | niveau de lanceur 5
+Création d’objets merveilleux | Craft Wondrous Item | 93 | niveau de lanceur 3
+Création de baguettes magiques | Craft Wand | 94 | niveau de lanceur 5 | @regle:parchemins-et-baguettes
+Création de bâtons magiques | Craft Staff | 94 | niveau de lanceur 12
+Création de sceptres magiques | Craft Rod | 94 | niveau de lanceur 9
+Défense à deux armes | Two-Weapon Defense | 94 | Combat à deux armes : +1 de bouclier à la CA
+Discret | Stealthy | 94 | +2 en Déplacement silencieux et en Discrétion
+Dispense de composantes matérielles | Eschew Materials | 94 | plus besoin des composantes qui valent 1 po ou moins
+Doigts de fée | Deft Hands | 94 | +2 en Escamotage et en Maîtrise des cordes
+Dur à cuire | Diehard | 94 | Endurance : reste conscient, et stable, de −1 à −9 points de vie
+École renforcée | Spell Focus | 94 | +1 au DD des sorts d’une école
+École supérieure | Greater Spell Focus | 94 | École renforcée : +1 de plus
+Écriture de parchemins | Scribe Scroll | 94 | niveau de lanceur 1 | @regle:parchemins-et-baguettes
+Efficacité des sorts accrue | Spell Penetration | 95 | +2 contre la résistance à la magie
+Efficacité des sorts supérieure | Greater Spell Penetration | 95 | Efficacité des sorts accrue : +2 de plus
+Emprise sur les morts-vivants | Extra Turning | 95 | quatre tentatives de renvoi de plus par jour ; peut se prendre plusieurs fois | @regle:renvoi, @regle:serviteur-radieux
+Enchaînement | Cleave | 95 | Attaque en puissance : une attaque de plus quand un ennemi tombe
+Endurance | Endurance | 95 | +4 pour courir, nager, retenir son souffle, résister au froid, à la faim…
+Esquive | Dodge | 96 | Dextérité 13 : +1 à la CA contre un adversaire désigné
+Expertise du combat | Combat Expertise | 96 | Intelligence 13 : jusqu’à 5 points d’attaque échangés contre de la CA
+Extension d’effet | Empower Spell | 96 | métamagie, +2 niveaux : effets chiffrés augmentés de moitié
+Extension de durée | Extend Spell | 96 | métamagie, +1 niveau : durée doublée | @regle:sort-persistant
+Extension de portée | Enlarge Spell | 96 | métamagie, +1 niveau : portée doublée
+Extension de zone d’effet | Widen Spell | 96 | métamagie, +3 niveaux : zone doublée
+Feu nourri | Manyshot | 96 | Dextérité 17, Tir rapide, BBA +6 : plusieurs flèches d’un seul tir
+Fin limier | Investigator | 96 | +2 en Fouille et en Renseignements
+Fourberie | Deceitful | 97 | +2 en Contrefaçon et en Déguisement
+Fraternité animale | Animal Affinity | 97 | +2 en Dressage et en Équitation
+Funambule | Agile | 97 | +2 en Équilibre et en Évasion
+Incantation animale | Natural Spell | 97 | Sagesse 13, forme animale : lancer ses sorts sous cette forme
+Incantation rapide | Quicken Spell | 97 | métamagie, +4 niveaux : le sort se lance par une action rapide
+Incantation silencieuse | Silent Spell | 97 | métamagie, +1 niveau : sans composante verbale
+Incantation statique | Still Spell | 97 | métamagie, +1 niveau : sans geste, donc sans échec en armure
+Interception de projectiles | Snatch Arrows | 97 | Parade de projectiles : attraper le projectile, et le renvoyer
+Magie de guerre | Combat Casting | 97 | +4 en Concentration pour lancer sur la défensive ou en lutte
+Maîtrise des sorts | Spell Mastery | 97 | magicien : quelques sorts préparés sans grimoire
+Maîtrise du combat à deux armes | Greater Two-Weapon Fighting | 97 | Dextérité 19, BBA +11 : troisième attaque de l’autre main
+Maniement d’une arme de guerre | Martial Weapon Proficiency | 97 | retire le −4 avec cette arme
+Maniement d’une arme exotique | Exotic Weapon Proficiency | 97 | BBA +1 : retire le −4 avec cette arme
+Maniement des armes courantes | Simple Weapon Proficiency | 98
+Maniement des boucliers | Shield Proficiency | 98
+Maniement du pavois | Tower Shield Proficiency | 98
+Méticuleux | Diligent | 98 | +2 en Décryptage et en Estimation
+Négociation | Negotiator | 98 | +2 en Diplomatie et en Psychologie
+Parade de projectiles | Deflect Arrows | 98 | Dextérité 13, Science du combat à mains nues : dévie un tir par round
+Persuasion | Persuasive | 98 | +2 en Bluff et en Intimidation
+Piétinement | Trample | 98 | Combat monté : la cible ne peut pas éviter le renversement
+Pistage | Track | 98 | suivre une piste avec Survie
+Port des armures légères | Light Armor Proficiency | 99
+Port des armures intermédiaires | Medium Armor Proficiency | 99
+Port des armures lourdes | Heavy Armor Proficiency | 99
+Préparation de potions | Brew Potion | 99 | niveau de lanceur 3 (le texte du don ; la table dit 6)
+Prestige | Leadership | 99, GdM 106 | niveau 6 : un compagnon d’armes et des suivants
+Quintessence des sorts | Maximize Spell | 99 | métamagie, +3 niveaux : effets chiffrés au maximum
+Rechargement rapide | Rapid Reload | 99 | recharger son arbalète plus vite
+Réflexes surhumains | Lightning Reflexes | 100 | +2 en Réflexes
+Robustesse | Toughness | 100 | +3 points de vie
+Savoir-faire mécanique | Nimble Fingers | 100 | +2 en Crochetage et en Désamorçage
+Science de la bousculade | Improved Bull Rush | 100 | Attaque en puissance : +4, sans attaque d’opportunité
+Science de la destruction | Improved Sunder | 100 | Attaque en puissance : +4, sans attaque d’opportunité
+Science de la feinte | Improved Feint | 100 | Expertise du combat : feinter par une action de mouvement
+Science de la lutte | Improved Grapple | 100 | Science du combat à mains nues : +4, sans attaque d’opportunité
+Science de l’initiative | Improved Initiative | 100 | +4 à l’initiative
+Science du combat à deux armes | Improved Two-Weapon Fighting | 100 | Dextérité 17, BBA +6 : deuxième attaque de l’autre main
+Science du combat à mains nues | Improved Unarmed Strike | 100 | compte comme armé, même à mains nues
+Science du contresort | Improved Counterspell | 100 | contrer avec un sort plus élevé de la même école
+Science du coup de bouclier | Improved Shield Bash | 100 | garde la CA du bouclier en frappant avec
+Science du critique | Improved Critical | 100 | BBA +8 : zone de critique doublée pour une arme
+Science du croc-en-jambe | Improved Trip | 101 | Expertise du combat : +4, sans attaque d’opportunité, et une attaque sur la cible tombée
+Science du désarmement | Improved Disarm | 101 | Expertise du combat : +4, sans attaque d’opportunité
+Science du renversement | Improved Overrun | 101 | Attaque en puissance : +4, et la cible ne peut pas s’écarter
+Science du renvoi | Improved Turning | 101 | renvoie comme s’il avait un niveau de plus | @regle:renvoi
+Science du tir de précision | Improved Precise Shot | 101 | Dextérité 19, Tir de précision, BBA +11 : seuls l’abri et le camouflage totaux comptent
+Souplesse du serpent | Mobility | 101 | Esquive : +4 à la CA contre les attaques d’opportunité dues au déplacement
+Spécialisation martiale | Weapon Specialization | 101 | guerrier 4, Arme de prédilection : +2 aux dégâts
+Spécialisation martiale supérieure | Greater Weapon Specialization | 101 | guerrier 12 : +2 de plus
+Succession d’enchaînements | Great Cleave | 102 | Enchaînement, BBA +4 : autant d’enchaînements qu’il tombe d’ennemis
+Talent | Skill Focus | 102 | +3 à une compétence
+Tir à bout portant | Point Blank Shot | 102 | +1 à l’attaque et aux dégâts à 9 m au plus
+Tir de loin | Far Shot | 102 | Tir à bout portant : portée augmentée de moitié, doublée pour une arme de jet
+Tir de précision | Precise Shot | 102 | Tir à bout portant : pas de −4 en tirant dans une mêlée
+Tir en mouvement | Shot on the Run | 102 | Souplesse du serpent, Tir à bout portant, BBA +4 : avancer avant et après le tir
+Tir monté | Mounted Archery | 102 | Combat monté : malus de tir à cheval réduits de moitié
+Tir rapide | Rapid Shot | 102 | Dextérité 13, Tir à bout portant : un tir de plus, tous à −2
+Vigilance | Alertness | 102 | +2 en Détection et en Perception auditive
+Vigueur surhumaine | Great Fortitude | 102 | +2 en Vigueur
+Volonté de fer | Iron Will | 102 | +2 en Volonté
+Voltigeur | Acrobatic | 102 | +2 en Acrobaties et en Saut
+
+[Dons des Codex et du Libris Mortis | don] Ceux qui servent à un prêtre qui renvoie les morts-vivants ou persiste ses sorts sont résumés ; les autres ont seulement leur page.
+== Codex Divin
+livre: CD
+Alignement renforcé | Spell Focus (alignment) | 79 | +1 au DD des sorts du Bien, du Mal, de la Loi ou du Chaos
+Amélioration de la magie curative | Augment Healing | 79 | 4 degrés en Premiers secours : +2 points de vie par niveau du sort de soins
+Armes glorieuses | Glorious Weapons | 79 | une tentative de renvoi : les armes de ses alliés deviennent alignées jusqu’à la fin de son prochain tour | @regle:renvoi
+Blessure spontanée | Spontaneous Wounder | 79
+Châtiment des élémentaires | Elemental Smiting | 79
+Contact magique à distance | Reach Spell | 80 | métamagie, +2 niveaux : un sort de contact devient un rayon de 9 m
+Convocation spontanée | Spontaneous Summoner | 80
+Disciple du soleil | Disciple of the Sun | 80 | deux tentatives de renvoi au lieu d’une : les morts-vivants sont détruits | @regle:renvoi, regles.html#regles-verifiees-et-lecons
+Disciple profane | Arcane Disciple | 80
+Domaine de prédilection | Domain Focus | 80 | +1 niveau de lanceur aux sorts d’un domaine
+Dons de forme animale | wild feats | 78-86
+Dons pieux et points de Foi | faith feats | 86-87 | au choix du MJ
+Extension de renvoi | Empower Turning | 80, LM 26 | jet d’efficacité multiplié par 1,5 | @regle:renvoi
+Guérison des élémentaires | Elemental Healing | 81
+Guérison sainte | Sacred Healing | 81 | 8 degrés en Premiers secours, une tentative de renvoi : guérison accélérée 3 autour de soi | @regle:renvoi
+Incantation accélérée | Rapid Spell | 81 | métamagie : un sort long se lance plus vite
+Lanceur de sorts polyvalent | Practiced Spellcaster | 81, CP 78 | +4 niveaux de lanceur, sans dépasser son niveau global
+Métamagie divine | Divine Metamagic | 82 | un don de métamagie payé en tentatives de renvoi : une, plus une par niveau d’augmentation | @regle:sort-persistant, @regle:renvoi, regles.html#le-moteur-du-build
+Puissance magique divine | Divine Spell Power | 82 | une tentative de renvoi modifie le niveau de lanceur du sort suivant | @regle:renvoi
+Renforcement malfaisant | Profane Boost | 82
+Renforcement saint | Sacred Boost | 82 | une tentative de renvoi : les sorts de soins lancés à 18 m rendent le maximum | @regle:renvoi
+Renvoi rapide | Quicken Turning | 82, LM 29 | renvoyer par une action libre, une fois par round | @regle:renvoi
+Sanctification de reliques | Sanctify Relic | 83
+Science du châtiment | Improved Smiting | 83
+Soins spontanés | Spontaneous Healer | 84
+Sort consacré | Consecrate Spell | 84 | métamagie : le sort devient du Bien, et la moitié des dégâts passe toute résistance
+Sort corrompu | Corrupt Spell | 84
+Sort transdimensionnel | Transdimensional Spell | 84, CP 83 | métamagie, +1 niveau : touche les créatures intangibles et éthérées
+Spontanéité de domaine | Domain Spontaneity | 86 | échanger un sort préparé contre un sort d’un domaine choisi | @regles.html#regles-verifiees-et-lecons
+Vraie foi | True Believer | 86 | un dieu unique : +3 à une sauvegarde par jour, et l’usage des reliques
+== Libris Mortis
+livre: LM
+Absorption funeste | Fell Drain | 26 | métamagie, +2 niveaux : un niveau négatif à qui le sort blesse
+Affaiblissement funeste | Fell Weaken | 26
+Agilité funeste | Nimble Bones | 26
+Âme souillée | Tomb-Tainted Soul | 26 | l’énergie négative soigne, la positive blesse
+Animation funeste | Fell Animate | 26
+Chasseur de vampires | Vampire Hunter | 26 | 6 degrés en Connaissances (religion) : repérer un vampire à 9 m, immunité à leur domination | @creature:vampire
+Destruction vengeresse | Destruction Retribution | 26
+Dons réservés aux monstres | monstrous feats | 25-31
+Façonneur de cadavres | Corpsecrafter | 27
+Familier couturé | Stitched Flesh Familiar | 27
+Flamme inextinguible de vie | Unquenchable Flame of Life | 27 | +2 aux sauvegardes contre les pouvoirs des morts-vivants | @creature:mort-vivant
+Frisson mortel | Deadly Chill | 27
+Implant | Graft Flesh | 27
+Kyste mère | Mother Cyst | 27
+Nécropotent | Necropotent | 28 | Spécialisation martiale : +4 aux dégâts contre les morts-vivants | @creature:mort-vivant
+Peau dure | Hardened Flesh | 28
+Peur funeste | Fell Frighten | 28
+Précision divine | Divine Accuracy | 28 | une tentative de renvoi : ses alliés rejouent leurs coups ratés contre les intangibles | @regle:renvoi, @creature:fantome
+Présence intimidante | Daunting Presence | 28
+Présence nécromantique | Necromantic Presence | 29
+Prestige mort-vivant | Undead Leadership | 29
+Protection vitale | Lasting Life | 29 | Endurance, Résistance vitale : un jet de Volonté pour ôter un niveau négatif
+Puissance nécromantique | Necromantic Might | 29
+Rejet de la mort | Spurn Death’s Touch | 29 | une tentative de renvoi : rendre 1d4 de caractéristique, ou ôter une paralysie ou un niveau négatif | @regle:renvoi
+Renvoi culminant | Heighten Turning | 29 | déplacer des points de l’efficacité vers le test de renvoi | @regle:renvoi
+Requiem | Requiem | 29 | la musique de barde agit sur les morts-vivants
+Résistance au renvoi accrue | Bolster Resistance | 29
+Résistance tombale | Tomb-Born Resilience | 30
+Résistance vitale | Enduring Life | 30 | ignore les malus d’un niveau négatif, une minute par point de bonus de Constitution
+Sangsue malfaisante | Profane Lifeleech | 30
+Science de la robustesse | Improved Toughness | 30, CM 105 | un point de vie de plus par dé de vie
+Sort négatif | Enervate Spell | 30
+Sort positif | Energize Spell | 30-31 | métamagie, +1 niveau : +50 % aux morts-vivants, moitié moins aux autres | @creature:mort-vivant
+Terreur des fantômes | Ghost Scarred | 31 | 8 degrés en Connaissances (religion) : +2 à l’attaque, aux dégâts et aux sauvegardes contre les intangibles | @creature:fantome
+Vengeance sacrée | Sacred Vengeance | 31 | une tentative de renvoi : +2d6 aux dégâts contre les morts-vivants pendant le round | @regle:renvoi
+Vigueur malfaisante | Profane Vigor | 31
+Vigueur tombale | Tomb-Born Fortitude | 31
+Vitalité sacrée | Sacred Vitality | 31 | une tentative de renvoi : une minute d’immunité aux affaiblissements, aux diminutions et à l’absorption d’énergie | @regle:renvoi, regles.html#regles-verifiees-et-lecons
+Vitalité tombale | Tomb-Born Vitality | 31
+== Codex Profane
+livre: CP
+Ajout d’énergie destructive | Energy Admixture | 73
+Altération de zone d’effet | Sculpt Spell | 73 | métamagie, +1 niveau : change la forme de la zone
+Âme du Nord | Soul of the North | 73
+Communicateur | Communicator | 75
+Connaissances occultes de Moil | Black Lore of Moil | 75
+Coordination de sort | Cooperative Spell | 76
+Coup de baguette | Wandstrike | 76
+Création de sorts de prévoyance | Craft Contingent Spell | 76
+Dédoublement de rayon | Split Ray | 76 | métamagie, +2 niveaux : un second rayon
+Démultiplication de sort | Chain Spell | 77 | métamagie, +3 niveaux : le sort se propage de cible en cible
+Dons draconiques | draconic feats | 77-84
+Emplacement de sort supplémentaire | Extra Slot | 77
+Enfant des trois tonnerres | Born of the Three Thunders | 77
+Esprit gardien | Guardian Spirit | 77
+Extension d’effet soudaine | Sudden Empower | 77 | une fois par jour, sans monter le niveau du sort
+Extension de durée soudaine | Sudden Extend | 77 | une fois par jour, sans monter le niveau du sort
+Extension de zone d’effet soudaine | Sudden Widen | 77 | une fois par jour, sans monter le niveau du sort
+Incantation rapide soudaine | Sudden Quicken | 78 | une fois par jour, sans monter le niveau du sort
+Incantation silencieuse soudaine | Sudden Silent | 78 | une fois par jour, sans monter le niveau du sort
+Incantation statique soudaine | Sudden Still | 78 | une fois par jour, sans monter le niveau du sort
+Invocation supplémentaire | Extra Invocation | 78
+Lanceur de sorts de guerre | Battle Caster | 78
+Magie affiliée supérieure | Extra Edge | 79
+Main magique | Spell Hand | 79
+Maîtrise de la magie profane | Arcane Mastery | 79
+Maniement de double baguette | Double Wand Wielder | 79 | @regle:parchemins-et-baguettes
+Manieur de baguettes intrépide | Reckless Wand Wielder | 79 | @regle:parchemins-et-baguettes
+Nécropolitain | Necropolis Born | 79
+Obtention de familier | Obtain Familiar | 79
+Perspicace | Insightful | 79
+Pouvoir magique amélioré | Empower Spell-Like Ability | 79
+Préparation profane | Arcane Preparation | 80
+Protection profane | Arcane Defense | 80
+Quintessence des pouvoirs magiques | Maximize Spell-Like Ability | 80
+Quintessence des sorts soudaine | Sudden Maximize | 80 | une fois par jour, sans monter le niveau du sort
+Répétition de sort | Repeat Spell | 81 | métamagie, +3 niveaux : le sort se relance seul au round suivant
+Résistance à la protection magique | Pierce Magical Protection | 81
+Résistance au camouflage magique | Pierce Magical Concealment | 81
+Retardement de sort | Delay Spell | 81 | métamagie, +3 niveaux : effet reporté de un à cinq rounds
+Secret magique supplémentaire | Extra Spell Secret | 81
+Seigneur du froid absolu | Lord of the Uttercold | 81
+Sort en sanctuaire | Sanctum Spell | 82
+Sort explosif | Explosive Spell | 82
+Sort inné | Innate Spell | 82
+Sort jumeau | Twin Spell | 82 | métamagie, +4 niveaux : le sort prend effet deux fois
+Sort persistant | Persistent Spell | 83 | métamagie, +6 niveaux, Extension de durée : un sort personnel ou de portée fixe dure vingt-quatre heures | @regle:sort-persistant, regles.html#le-moteur-du-build
+Sort robuste | Fortify Spell | 83
+Sort supplémentaire | Extra Spell | 83
+Spécialisation magique à distance | Ranged Spell Specialization | 83
+Spécialisation magique de contact | Touch Spell Specialization | 83
+Spectre de la nuit | Night Haunt | 84
+Substitution d’énergie destructive | Energy Substitution | 84
+Substitution non-létale | Nonlethal Substitution | 84
+Tueur de mages | Mage Slayer | 84
+== Codex Martial
+livre: CM
+Art du lancer | Throw Anything | 96
+Attaque au sol | Prone Attack | 96
+Attaque en puissance sur ennemi juré | Favored Power Attack | 96
+Bouclier divin | Divine Shield | 106 | une tentative de renvoi : + Charisme au bonus du bouclier | @regle:renvoi
+Charge au bouclier | Shield Charge | 96
+Châtiments supplémentaires | Extra Smiting | 97
+Combat en nuée | Swarmfighting | 97
+Combat en phalange | Phalanx Fighting | 97
+Contact affaiblissant | Weakening Touch | 97
+Contact douloureux | Pain Touch | 97
+Contre-charge | Hold the Line | 97
+Coup brutal de bouclier | Shield Slam | 98
+Coup de pied circulaire | Roundabout Kick | 98
+Coup de pied en vol | Flying Kick | 98
+Coup engourdissant | Freezing the Lifeblood | 98
+Coupe-jarret | Hamstring | 98
+Coups étourdissants rapides | Rapid Stunning | 98
+Coups étourdissants supplémentaires | Extra Stunning | 98
+Cri kiaï, Grand cri kiaï | Kiai Shout, Greater Kiai Shout | 98, 101
+Désarmement à distance | Ranged Disarm | 98
+Destruction à distance | Ranged Sunder | 99
+Dons de styles d’armes | weapon style feats | 112-114
+Dons tactiques | tactical feats | 108-111
+Étreinte de la terre | Earth’s Embrace | 99
+Familier supérieur | Improved Familiar | 99
+Frappe axiomatique | Axiomatic Strike | 100
+Frappe défensive | Defensive Strike | 100
+Frappe hémorragique | Arterial Strike | 101
+Frappe karmique | Karmic Strike | 101
+Frappe profane | Arcane Strike | 101 | un sort sacrifié : bonus à l’attaque et aux dégâts pendant le round
+Grande poigne | Monkey Grip | 101
+Grande vitalité | Greater Resiliency | 101
+Guérison rapide | Faster Healing | 101
+Immobilisation à distance | Ranged Pin | 101
+Lutteur habile | Clever Wrestling | 102
+Maîtrise de la défense à deux armes | Greater Two-Weapon Defense | 103
+Maîtrise du critique | Power Critical | 103
+Œil de faucon | Sharp-Shooting | 103
+Pancrace | Close-Quarters Fighting | 103
+Passe-garde | Pin Shield | 103
+Pied léger | Fleet of Foot | 103
+Poignet rapide | Flick of the Wrist | 103
+Poings de fer | Fists of Iron | 103
+Projection défensive | Defensive Throw | 104
+Puissance divine (don) | Divine Might | 106 | une tentative de renvoi : + Charisme aux dégâts pendant un round | @regle:renvoi
+Purge divine | Divine Cleansing | 106 | une tentative de renvoi : +2 en Vigueur pour ses alliés à 18 m | @regle:renvoi
+Rage destructive, instantanée, intimidante | Destructive, Instantaneous, Intimidating Rage | 104
+Rages supplémentaires | Extra Rage | 104
+Résistance divine | Divine Resistance | 106 | Purge divine, une tentative de renvoi : résistance 5 au froid, à l’électricité et au feu pour ses alliés | @regle:renvoi
+Science de la défense à deux armes | Improved Two-Weapon Defense | 105
+Science de la défense à la targe | Improved Buckler Defense | 105
+Science de l’ennemi juré | Improved Favored Enemy | 105
+Science de l’expertise du combat | Improved Combat Expertise | 105
+Science des armes familières | Improved Weapon Familiarity | 105
+Science du tir monté | Improved Mounted Archery | 105
+Science du tir rapide | Improved Rapid Shot | 105
+Serre de l’aigle | Eagle Claw Attack | 105
+Sixième sens | Eyes in the Back of Your Head | 105
+Tir instinctif | Zen Archery | 106 | Sagesse 13, BBA +1 : la Sagesse à la place de la Dextérité pour tirer
+Vélocité | Dash | 106
+Vengeance divine | Divine Vengeance | 108 | une tentative de renvoi : +2d6 aux dégâts contre les morts-vivants pendant le round | @regle:renvoi
+Vigueur divine | Divine Vigor | 108 | une tentative de renvoi : +3 m de vitesse et 2 points de vie temporaires par dé de vie | @regle:renvoi
+== Codex Aventureux
+livre: CAv
+Agilité du singe | Brachiation | 103
+Arme secondaire disproportionnée | Oversized Two-Weapon Fighting | 103
+Artiste dévot | Devoted Performer | 105
+Artiste polyvalent | Versatile Performer | 105
+Attaque double | Dual Strike | 106
+Attaque sautée | Leap Attack | 106
+Chasseur, Chevalier, Mage, Roublard ascétique | Ascetic Hunter, Knight, Mage, Rogue | 106, 109, 111
+Concentration extraordinaire | Extraordinary Concentration | 107
+Coup final | Death Blow | 107
+Coup habile | Deft Strike | 107
+Dons de forme animale | wild feats | 113-114
+Dons de musique de barde | bardic music feats | 112-113
+Estimation de nature magique | Appraise Magic Value | 107
+Expert tacticien | Expert Tactician | 107
+Flair du combattant | Combat Intuition | 107
+Forte personnalité | Force of Personality | 107 | le Charisme à la place de la Sagesse contre les sorts et pouvoirs mentaux
+Frappe débilitante | Staggering Strike | 107
+Incantation mobile | Mobile Spellcasting | 108 | se déplacer et lancer un sort par une seule action simple
+Influx de démolition | Razing Strike | 108 | un sort sacrifié : attaque sournoise possible contre morts-vivants et créatures artificielles
+Inquisiteur dévot | Devoted Inquisitor | 108
+Inspection instantanée | Quick Reconnoiter | 109
+Lancer brutal | Brutal Throw | 109
+Lancer en puissance | Power Throw | 109
+Lien naturel | Natural Bond | 109
+Musica additius | Extra Music | 109
+Musique persistante | Lingering Song | 109
+Musique subliminale | Subsonics | 110
+Oreille verte | Green Ear | 110
+Ouïe féline | Hear the Unseen | 110
+Ouvert d’esprit | Open Minded | 110
+Plongeon salvateur | Dive for Cover | 110
+Prospection tactile | Tactile Trapsmith | 110
+Provocateur | Goad | 111
+Savoir rare | Obscure Lore | 111
+Science de la diversion | Improved Diversion | 111
+Science de la nage | Improved Swimming | 111
+Science du vol | Improved Flight | 111
+Sens de l’opportunité | Deft Opportunist | 111
+Sens du danger | Danger Sense | 111
+Sort déguisé | Disguise Spell | 111
+Touche-à-tout | Jack of All Trades | 112
+Traqueur dévot | Devoted Tracker | 112
+Vivacité d’esprit | Insightful Reflexes | 112
+== Dans les autres livres
+Dons régionaux et dons de Faerûn | regional feats | MJF 33-46, RO 28-33
+Dons des races de Faerûn | | RF 160-164
+Dons de l’Outreterre | | Out 24-27
+Dons des utilisateurs de la magie | | MF 21-22
+Dons exaltés et vœux | exalted feats | ChS 40-48 | réservés au Bien ; un acte mauvais les fait perdre
+Renvoi exalté | Exalted Turning | ChS 45 | 3d6 points de dégâts de plus à tout mort-vivant repoussé ; don exalté | @regle:renvoi
+Dons maléfiques | vile feats | ChI 47-50
+Dons psioniques | psionic feats | GMP 39-52
+Dons de dragons et de chasseurs de dragons | | Drac 66-75
+Dons épiques | epic feats | GdM 209-210, CL 48-63
+Dons d’empreinte magique, familles d’armes | spelltouched feats, weapon group feats | AE 92-95
+
+[Classes de prestige | classe de prestige] Celles des livres 3.5 du projet et des livres de Faerûn. « Sorts 10/10 » : chaque niveau de la classe fait aussi progresser les sorts de prêtre ; « renvoi cumulé » : ses niveaux comptent pour le renvoi.
+srd: -
+== Pour un prêtre qui renvoie les morts-vivants
+Serviteur radieux de Pélor | Radiant Servant of Pelor | CD 70-72 | sorts 10/10, renvoi cumulé, renvois suprêmes : 3 + Charisme de plus par jour ; neutre bon, domaine du Soleil | @regle:serviteur-radieux, regle:renvoi
+Seigneur de l’aube de Lathandre | Morninglord of Lathander | MJF 76-77 | sorts 10/10, renvoi cumulé, renvoi suprême au niveau 5 ; un bon, dévot de Lathandre, avec Science du renvoi, *lumière du jour*, 8 degrés en Connaissances (religion), 7 en Diplomatie, 4 en Artisanat, 2 en Représentation | @divinite:lathandre, regle:renvoi, regle:serviteur-radieux
+Exorciste consacré | Sacred Exorcist | CD 32-34 | sorts 10/10, renvoi cumulé, chasse les esprits d’un corps ; bon, sort *renvoi* ou *rejet du Mal* | @regle:renvoi
+Garde mortuaire | Doomguide | DP 194-195 | sorts 10/10, renvoi cumulé, dons de renvoi en plus ; pour un dévot de Kelemvor, loyal neutre | @divinite:kelemvor, regle:renvoi
+Maître de la lumière | Master of Radiance | LM 47-48 | sorts 4/5, renvoi cumulé ; une tentative de renvoi pour *lumière brûlante* ou un rayon de soleil | @regle:renvoi
+Purificateur sacré | Sacred Purifier | LM 52-53 | sorts 4/5, renvoi cumulé, un renvoi suprême par jour, puis une explosion d’énergie positive ; il faut Emprise sur les morts-vivants | @regle:renvoi
+Prêtre de guerre | Warpriest | CD 57-59 | sorts 5/10, renvoi cumulé, domaine de la Gloire | @regle:renvoi
+Chasseur de morts-vivants | Hunter of the Dead | CM 26-28 | pour un combattant qui renvoie : bonus d’attaque +5, et avoir subi une perte de niveau ou de caractéristique face à un mort-vivant | @regle:renvoi, creature:mort-vivant
+Hiérophante | Hierophant | GdM 188-189 | pas de nouveaux sorts, mais le niveau de lanceur monte et chaque niveau donne un pouvoir ; à partir des sorts de niveau 7 | ~prestigeClasses/hierophant.htm
+Maître contemplatif | Contemplative | CD 48-49 | sorts 10/10, deux domaines de plus ; 13 degrés en Connaissances (religion) | @regle:domaines
+Disciple divin | Divine Disciple | MJF 56-57, RO 45 | sorts à chaque niveau, un domaine de plus au niveau 4 ; il faut des sorts de niveau 4 | @regle:domaines
+Oracle divin | Divine Oracle | CD 50-51 | sorts 10/10 ; il faut deux sorts de divination | @regle:divination
+Prêtre ménestrel | Harper Priest | MF 39-40 | sorts à chaque niveau, sans le renvoi | @faction:menestrels
+Émissaire de Myrkul | Horned Harbinger | DP 190-191 | @divinite:myrkul
+Maître blême, Maître des suaires, Nécromancien véritable | Pale Master, Master of Shrouds, True Necromancer | LM 44, LM 48, LM 50 | les adversaires : ceux qui lèvent les morts | @creature:mort-vivant
+== Guide du Maître
+livre: GdM
+srd: prestigeClasses/*.htm
+Archer-mage | Arcane Archer | 176
+Archimage | Archmage | 177
+Arpenteur d’horizon | Horizon Walker | 178
+Assassin | Assassin | 180
+Champion occultiste | Eldritch Knight | 181
+Chevalier noir | Blackguard | 182
+Disciple draconien | Dragon Disciple | 185
+Duelliste | Duelist | 186
+Gardien du savoir | Loremaster | 187
+Magicien rouge | Red Wizard | 190 | ~- | @faction:magiciens-rouges
+Maître des ombres | Shadowdancer | 191
+Mystificateur profane | Arcane Trickster | 192
+Protecteur nain | Dwarven Defender | 193
+Thaumaturge | Thaumaturgist | 195
+Théurge mystique | Mystic Theurge | 196 | progresse en magie profane et en magie divine à la fois
+== Codex Divin
+livre: CD
+srd: -
+Chevalier hospitalier | Hospitaler | 21
+Croisé divin | Divine Crusader | 23
+Disciple du Vide | Void Disciple | 24
+Entropomancien | Entropomancer | 27
+Évangéliste errant | Evangelist | 29
+Fanatique de la Flamme noire | Black Flame Zealot | 34
+Géomancien | Geomancer | 37
+Inquisiteur de la Foi | Church Inquisitor | 41
+Lame étincelante d’Héronéus | Shining Blade of Heironeous | 43
+Libérateur sacré | Holy Liberator | 45
+Pilleur de temple d’Olidammara | Temple Raider of Olidammara | 52
+Poing sacré | Sacred Fist | 55
+Prêtre déicide | Ur-Priest | 59
+Quêteur de l’Île des brumes | Seeker of the Misty Isle | 61
+Saccageur tellurique | Blighter | 64
+Seigneur des tempêtes | Stormlord | 66 | @divinite:talos
+Serviteur arc-en-ciel | Rainbow Servant | 68
+Templier consacré | Pious Templar | 73
+Traqueur consacré | Consecrated Harrier | 74
+== Codex Martial
+livre: CM
+Bellimorphe | Warshaper | 16
+Berserker frénétique | Frenzied Berserker | 18
+Cavalier émérite halfelin | Halfling Outrider | 20
+Chantelame | Bladesinger | 22
+Chantre de guerre | War Chanter | 24
+Chasseur sombre | Dark Hunter | 29
+Chevalier Dragon pourpre | Purple Dragon Knight | 31
+Chevalier du Calice | Knight of the Chalice | 33
+Chevalier protecteur | Knight Protector | 36
+Chevalier thayen | Thayan Knight | 39 | @faction:magiciens-rouges
+Combattant de la nature | Nature’s Warrior | 40
+Derviche flamboyant | Dervish | 43
+Gnome tueur de géants | Gnome Giant-Slayer | 45
+Guerrier ursidé | Bear Warrior | 47
+Initié de l’Ordre des archers | Order of the Bow Initiate | 49
+Justicier solitaire | Justiciar | 51
+Kensaï | Kensai | 53
+Lame invisible | Invisible Blade | 56
+Lanceur massif | Hulking Hurler | 59
+Lanceur virtuose | Master Thrower | 60
+Mage-berserker | Rage Mage | 62
+Magelame | Spellsword | 63
+Maître d’armes exotiques | Exotic Weapon Master | 65
+Maître de la main subtile | Master of the Unseen Hand | 67
+Maître de l’ivresse | Drunken Master | 69
+Moine tatoué | Tattooed Monk | 72
+Mouchard mental | Mindspy | 74
+Œil de Gruumsh | Eye of Gruumsh | 76
+Pourfendeur de mages | Occult Slayer | 78
+Preux cavalier | Cavalier | 80
+Pugiliste intrépide | Reaping Mauler | 82
+Ravageur implacable | Ravager | 84
+Ronin | Ronin | 86
+Seigneur de la pierre | Stonelord | 87
+Traqueur du bois obscur | Darkwood Stalker | 89
+== Codex Profane
+livre: CP
+Accord sublime | Sublime Chord | 18
+Acolyte de la peau | Acolyte of the Skin | 21
+Adepte de l’Étoile verdoyante | Green Star Adept | 24
+Aliéniste | Alienist | 27
+Arcanamach suellois | Suel Arcanamach | 29
+Géomètre | Geometer | 32
+Guide-voyageur | Wayfarer Guide | 34
+Initié du Voile septuple | Initiate of the Sevenfold Veil | 36
+Mage de l’Ordre profane | Mage of the Arcane Order | 41
+Mage du sang | Blood Magus | 44
+Mage sauvage | Wild Mage | 47
+Maître de l’esprit | Mindbender | 50
+Maître des effigies | Effigy Master | 52
+Maître du destin | Fatespinner | 55
+Maître transmogriffiste | Master Transmogrifist | 57
+Poing illuminé | Enlightened Fist | 60
+Quêteur de chant | Seeker of the Song | 62
+Savant d’argent | Argent Savant | 66
+Savant élémentaire | Elemental Savant | 68
+== Codex Aventureux
+livre: CAv
+Aède de Fochluchan | Fochlucan Lyrist | 22
+Animorphe enchantelame | Daggerspell Shaper | 27
+Cavalier des steppes | Wild Plains Outrider | 29
+Combattant de rue | Streetfighter | 31
+Exécutant du noctechant | Nightsong Enforcer | 34
+Figure exemplaire | Exemplar | 36
+Fouilleur de donjon | Dungeon Delver | 38
+Fureteur spirituel | Shadowmind | 41
+Inquisiteur fléombre | Shadowbane Inquisitor | 43
+Limier professionnel | Bloodhound | 47
+Mage enchantelame | Daggerspell Mage | 50
+Maître créateur | Maester | 55
+Maître des bêtes | Beastmaster | 57
+Maître des formes multiples | Master of Many Forms | 59
+Maître espion | Spymaster | 61
+Ollam | Ollam | 64
+Pirate flamboyant | Dread Pirate | 66
+Redresseur de torts | Vigilante | 69
+Seigneur des animaux | Animal Lord | 73
+Silence du noctechant | Nightsong Infiltrator | 77
+Tempête d’acier | Tempest | 80
+Traqueur des cimes | Highland Stalker | 81
+Traqueur fléombre | Shadowbane Stalker | 84
+Tueur fantôme | Ghost-Faced Killer | 86
+Virtuose itinérant | Virtuoso | 89
+Voleur-acrobate | Thief-Acrobat | 92
+== Libris Mortis
+livre: LM
+Élu de la Mort | Death’s Chosen | 41
+Hymnode funèbre | Dirgesinger | 43
+Pour des morts-vivants | | 53-57 | Gardien mortuaire 53, Maître vampire 54, Modèle éphémère 56, Terreur embusquée 57 | = Tomb Warden Master Vampire Ephemeral Exemplar Lurking Terror | @creature:mort-vivant
+== Manuel des Joueurs de Faerûn
+livre: MJF
+Adepte des Ombres | Shadow Adept | 48, RO 40 | @divinite:shar
+Agent ménestrel | Harper Agent | 49 | @faction:menestrels
+Champion divin | Divine Champion | 51, RO 42
+Chasseur shaaryen | Shaaryan Hunter | 53
+Chevalier Dragon pourpre | Purple Dragon Knight | 54, RO 43
+Dévot profane | Arcane Devotee | 55, RO 44
+Espion du Zhentarim | Zhentarim Spy | 58 | @faction:zhentarim
+Gardesort de Lunargent | Spellguard of Silverymoon | 60 | @lieu:lunargent
+Gardien funéraire evereskan | Evereskan Tomb Guardian | 61 | @lieu:evereska
+Hathran | Hathran | 63, RO 47 | @lieu:rashemenie
+Incantatrixe | Incantatrix | 65, MF 28 | elle modifie les sorts des autres avec sa métamagie | @regle:sort-persistant
+Justiciar de Tyr | Justiciar of Tyr | 67 | @divinite:tyr
+Lanceur de runes | Runecaster | 69, RO 49
+Marteau de Moradin | Hammer of Moradin | 70
+Moine de la Mort longue | Monk of the Long Death | 72 | @faction:longue-mort
+Œil d’Horus-Rê | Eye of Horus-Re | 74
+Quêteur divin | Divine Seeker | 75, RO 52
+Voleur de l’Ombre d’Amn | Shadow Thief of Amn | 77
+Voleur cognitif | Cognition Thief | 174
+Célébrante de Sharess | Celebrant of Sharess | 177
+Champion martyr d’Ilmater | Martyred Champion of Ilmater | 180
+Chasseur du sang noir | Black Blood Hunter | 181
+Parangon ménestrel | Harper Paragon | 183 | @faction:menestrels
+Seigneur muqueux | Slime Lord | 185
+Vierge de la souffrance | Maiden of Pain | 186
+Yathrinshee | Yathrinshee | 188
+Versions légendaires | epic prestige classes | 131-134 | Arcaniste nétherisse 132, Hiérophante magefeu 134 | = Netherese Arcanist épique
+== Les Royaumes Oubliés, Magie de Faerûn, Dogmes et Panthéon
+livre: DP
+Éclaireur ménestrel | Harper Scout | RO 46 | @faction:menestrels
+Voleur de guilde | Guild Thief | RO 53
+Artificier gnome | Gnome Artificer | MF 23
+Danseur de sorts | Spelldancer | MF 26
+Mage ménestrel | Harper Mage | MF 29 | @faction:menestrels
+Magicien de guerre du Cormyr | War Wizard of Cormyr | MF 31 | @lieu:cormyr
+Magicien de guilde d’Eauprofonde | Guild Wizard of Waterdeep | MF 32 | @lieu:eauprofonde
+Maître alchimiste | Master Alchemist | MF 34
+Modeleur de magefeu | Spellfire Channeler | MF 35
+Mystique errant | Mystic Wanderer | MF 37
+Tueur de mage | Mage-Killer | MF 40
+Adepte oculaire | Ocular Adept | 182 | @creature:tyrannoeil
+Arachnée | Arachne | 184
+Archonte élémentaire | Elemental Archon | 186
+Auspicien | Auspician | 188 | @divinite:tymora
+Étoile d’argent | Silverstar | 191 | @divinite:selune
+Garde du cœur | Heartwarder | 192
+Gardien des mystères | Dweomerkeeper | 195 | @divinite:mystra
+Lame dansante | Sword Dancer | 196
+Maître-tyran | Dreadmaster | 198 | @divinite:baine
+Maître des conflits | Strifeleader | 199 | @divinite:cyric
+Maître sylvain | Forest Master | 201
+Manteau de la nuit | Nightcloak | 202 | @divinite:shar
+Marcheur du vent | Windwalker | 203
+Œil doré | Goldeneye | 205
+Porteur de pourpre | Wearer of Purple | 206 | @creature:dragon
+Seigneur des tempêtes de Talos | Stormlord | 208 | @divinite:talos
+Serviteur de l’onde | Waveservant | 209
+Techno-forgeron | Techsmith | 210
+== Autres livres des Royaumes
+livre: RF
+Chanteur de sorts | Spellsinger | 180
+Frondeur embusqué | Warsling Sniper | 181
+Gardien des cieux de la Grande Faille | Great Rift Skyguard | 182
+Gnome des terriers | Breachgnome | 184
+Guerrier scalde | Warrior Skald | 185
+Guerroyeur effréné | Battlerager | 186
+Haut mage elfe | Elven High Mage | 187
+Seigneur de guerre orque | Orc Warlord | 189
+Arachnomancien | Arachnomancer | Out 28
+Arpenteur de toiles de Yathchol | Yathchol Webrider | Out 30
+Devin des profondeurs | Deep Diviner | Out 32
+Dompteur illithid | Illithid Body Tamer | Out 33
+Façonneur d’ombres | Shadowcrafter | Out 35
+Fouet de Mère Océan | Sea Mother Whip | Out 36
+Garde-vermines | Vermin Keeper | Out 37
+Guide des profondeurs | Prime Underdark Guide | Out 39
+Inquisiteur de la Déesse noyée | Inquisitor of the Drowning Goddess | Out 41
+Magistrat drow | Drow Judicator | Out 42
+Seigneur des cavernes | Cavelord | Out 45
+Vengeur imaskari | Imaskari Vengeance Taker | Out 45
+Ancien halruéen | Halruaan Elder | SE 22 | @lieu:halruaa
+Croisé maquar | Maquar Crusader | SE 25
+Gardien des marches de Luiren | Luiren Marchwarden | SE 27
+Limier magique halruéen | Halruaan Magehound | SE 29 | @lieu:halruaa
+Main de l’Adama | Hand of the Adama | SE 32
+Maraudeur des ombres crinti | Crinti Shadow Marauder | SE 33
+Protecteur des profondeurs de la Grande Faille | Great Rift Deep Defender | SE 36
+Vierge barbelée | Scourge Maiden | SE 38
+Vizir jordain | Jordain Vizier | SE 39
+Archer hors pair | Peerless Archer | MA 109
+Briseur de horde | Hordebreaker | MA 111
+Chevalier errant de Lunargent | Knight-Errant of Silverymoon | MA 112 | @lieu:lunargent
+Éclaireur orque | Orc Scout | MA 114
+Éclaireur sauvage | Wild Scout | MA 116
+Tueur de géants | Giant-Killer | MA 117
+Berserker scarifié | Runescarred Berserker | IO 18
+Démoniste nar | Nar Demonbinder | IO 20
+Disciple shou | Shou Disciple | IO 22
+Durthan | Durthan | IO 24
+Esclavagiste thayen | Thayan Slaver | IO 25 | @lieu:thay
+Griffonnier aglarondien | Aglarondan Griffonrider | IO 29
+Mage de guerre raumathari | Raumathari Battlemage | IO 31
+Maître du bois de Yuir | Master of the Yuirwood | IO 33
+Pisteur nentyar | Nentyar Hunter | IO 35
+Seigneur de l’ombre de Telflamme | Telflammar Shadowlord | IO 36
+Seigneur putride de Talona | Talontar Blightlord | IO 38
+Seigneur du pal | Spur Lord | SdT 11 | @divinite:cyric
+Masque de ténèbres | Darkmask | SdT 33
+Magiciel du Zhentarim | Zhentarim Skymage | SdT 102 | @faction:zhentarim
+Entropiste | Entropist | SdT 138
+== Draconomicon
+livre: Drac
+Pour des dragons | | 86-97 | Ascendant draconique 86, Disciple d’Ashardalon 88, Dragon ciselé 89, Fureur ensanglantée 91, Gardien sacré de Bahamut 92, Maître élémentaire 93, Ravageur maudit de Tiamat 96, Veilleur de Chronepsis 97 | @creature:dragon
+Cavalier draconique | Dragonrider | 121
+Chevalier de platine | Platinum Knight | 122
+Dracolyte | Dracolyte | 124
+Dragosh | Dragonkith | 125
+Initié des mystères draconiques | Initiate of the Draconic Mysteries | 126
+Pilleur de trésors | Hoardstealer | 128
+Poète draconique | Dragonsong Lyrist | 129
+Serre de Tiamat | Talon of Tiamat | 131
+Traqueur de dragons | Dragonstalker | 132 | @creature:dragon
+Tueur de dragons | Dragonslayer | 134 | @creature:dragon
+== Livres d’autres règles
+livre: AE
+Barde, Paladin et Rôdeur de prestige | Prestigious Bard, Paladin, Ranger | 69-71 | ~variant/classes/prestigiousCharacterClasses.htm
+Héritiers : foi, guerre, magie, vivacité | Faith, Battle, Spell, Swift Scion | 164-169 | la classe qui accompagne une arme légendaire | @personnage:kismet
+Ensorceleur souillé, Guerrier souillé | Tainted Sorcerer, Tainted Warrior | 191, 193
+Psioniques | | GMP 141-154 | Cérébromancien 141, Génie belliciste 143, Métamédium et Poing de Zuoken 145, Psion évanescent 147, Pyrokinésiste 150, Translocateur 151, Tueur d’illithids 153, Veneur d’âmes 154
+Classes légendaires, au-delà du niveau 20 | epic prestige classes | CL 24-35 | ~epic/prestigeClassProgressions.htm
+Agent divin, Baroudeur planaire, Champion planaire, Resquilleur | Divine Agent, Planeshifter, Planar Champion, Gatecrasher | MdP 24-30
+Fiélons corrupteur, impie et possesseur | Fiend of Corruption, Blasphemy, Possession | FF 200-204 | @creature:demon
+== Chapitres sacrés et Chapitres interdits : pour les très bons et les très mauvais
+livre: ChS
+Dons exaltés, vœux | exalted feats, sacred vows | 39-48 | réservés à qui ne commet jamais le Mal ; Renvoi exalté page 45, vœux pages 47 et 48 | @regle:alignement
+Apôtre de la Paix | Apostle of Peace | 50
+Champion de Gwynharwyf | Champion of Gwynharwyf | 51
+Chevalier de l’onction | Anointed Knight | 53
+Cycnus | Swanmay | 55
+Émissaire de Barachiel | Emissary of Barachiel | 57
+Faiseur de prodiges | Wonderworker | 58
+Gardien de Sealtiel | Defender of Sealtiel | 59
+Initié de Pistis Sophia | Initiate of Pistis Sophia | 61
+Lion de Talisid | Lion of Talisid | 62
+Mage exalté | Exalted Arcanist | 63
+Martyr exalté | Risen Martyr | 65
+Mystique céleste | Celestial Mystic | 66
+Poing de Raziel | Fist of Raziel | 67
+Prophète d’Érathaol | Prophet of Erathaol | 69
+Seigneur des cieux | Skylord | 70
+Sentinelle de Bharraï | Sentinel of Bharrai | 73
+Sœur de Valarian | Beloved of Valarian | 74
+Traqueur de Kharash | Stalker of Kharash | 76
+Troubadour des étoiles | Troubadour of Stars | 78
+Tueur de Domiel | Slayer of Domiel | 79
+Vassal de Bahamut | Vassal of Bahamut | 80
+Pour les mauvais (*Chapitres interdits*) | | ChI 51-76 | Buveur d’âmes 51, Buveur de sang 53, Chasseur de mortels 54, Démonologue 56, Diaboliste 57, disciples d’Asmodée 58, de Belzébuth 60, de Dispater 61, de Mammon 62 et de Méphistophélès 63, Mage délétère 65, Prêtre déicide 67, Seigneur des vermines 68, serviteurs de Démogorgon 70, de Graz’zt 71, de Juiblex 72 et d’Orcus 73, Soldat des ténèbres 75 | @creature:demon
+
+[Équipement | équipement] Les tables d’armes, d’armures et de matériel.
+livre: MdJ
+srd: equipment/weapons.htm
+Monnaie, revente | wealth, selling loot | 112 | on revend à la moitié du prix | ~equipment/wealthAndMoney.htm
+Armes (table) | weapons | 116 
+Armes (descriptions) | weapon descriptions | 114-121 
+Pique | longspear | 116, 121 | la seule arme courante à allonge : deux mains, 1d8, ×3, 5 po ; touche à 3 m mais pas au contact, et double ses dégâts contre une charge si l’on s’y est préparé | @progression.html#armes-et-armure
+Catégories d’armes, taille des armes | weapon categories, weapon size | 112-114, GdM 28
+Munitions | ammunition | 113, 121
+Armes de maître | masterwork weapons | 121 | +1 à l’attaque ; à avoir avant d’enchanter l’arme
+Armures (table) | armor | 122-123 | ~equipment/armor.htm
+Enfiler et ôter une armure | donning armor | 122-123 | ~equipment/armor.htm
+Armures de maître, armures insolites | masterwork armor | 125 | ~equipment/armor.htm
+Matériel d’aventure | adventuring gear | 126-128 | ~equipment/goodsAndServices.htm | = corde torche lanterne
+Eau bénite | holy water | 127-128 | contact à distance : 2d4 à un mort-vivant ou à un Extérieur mauvais | ~equipment/goodsAndServices.htm | @objet:eau-benite
+Feu grégeois, acide, pierres à tonnerre, sacoche immobilisante | alchemist’s fire, acid, thunderstone, tanglefoot bag | 128 | ~equipment/goodsAndServices.htm
+Matériel de classe | class tools and kits | 129 | symbole sacré, sacoche à composantes, outils | ~equipment/goodsAndServices.htm
+Montures, nourriture, logement, transport | mounts, food, lodging | 130-132 | ~equipment/goodsAndServices.htm
+Payer un sort | spellcasting services | 132, GdM 107 | niveau du sort × niveau du lanceur × 10 po | ~equipment/goodsAndServices.htm
+
+[[Les créatures]]
+
+[Morts-vivants | mort-vivant] Connaître son ennemi : le Libris Mortis surtout, et le Manuel des Monstres.
+Mort-vivant : ce que donne ce type | undead type | MM 312, LM 9-11 | immunisé aux effets mentaux, poisons, paralysie, critiques et affaiblissements ; détruit à 0 point de vie | ~typesSubtypes.htm#undeadType | @creature:mort-vivant
+Combattre les morts-vivants | | LM 18-22 | tactiques, faiblesses, préparation | @creature:mort-vivant
+Énergie positive et lumière du soleil contre eux | | LM 20, LM 141 | quels sorts et objets blessent, et qui craint le jour | @creature:mort-vivant, @regle:renvoi
+Retrouver ses niveaux perdus | | LM 22 | restauration, restauration suprême, et le reste | @creature:mort-vivant
+Propagation : devenir mort-vivant | create spawn | LM 11 | @creature:mort-vivant
+Ce que les morts-vivants absorbent ou affaiblissent | | LM 138-139 | par monstre, avec le DD et la caractéristique | @creature:mort-vivant
+Liche | lich | MM 168-170, LM 153 | toucher paralysant, aura de terreur, RD 15/contondant et magique | ~monsters/lich.htm | @creature:liche
+Phylactère | phylactery | MM 170, LM 153 | la liche revient en 1d10 jours tant qu’il n’est pas détruit ; solidité 20, 40 points de résistance (MM) ; dix exemples dans LM | ~monsters/lich.htm | @creature:liche
+Variantes de liches | | LM 158, MoF 88-90, CL 180 | dont la demi-liche (CL) et la liche bonne (MoF) | ~- | @creature:liche
+Dracoliche | dracolich | Drac 150-152 | ~- | @creature:liche, @creature:dragon
+Vampire, vampirien | vampire, vampire spawn | MM 251-254, LM 164, LM 39 | ~monsters/vampire.htm | @creature:vampire
+Goule, blême | ghoul, ghast | MM 143-144, LM 35 | paralysent ; les elfes résistent à la goule, pas à la blême | ~monsters/ghoul.htm | @creature:goule
+Mohrg | mohrg | MM 192, LM 36 | langue paralysante ; ses victimes se relèvent zombis | ~monsters/mohrg.htm | @creature:mohrg
+Fantôme | ghost | MM 110, LM 144-151 | revient tant que sa raison d’être demeure | ~monsters/ghost.htm | @creature:fantome
+Âme-en-peine, allip | wraith, allip | MM 11 | intangibles ; l’une fait baisser la Constitution, l’autre la Sagesse | ~monsters/wraith.htm | @creature:fantome
+Spectre | spectre | MM 229 | intangible, deux niveaux négatifs au toucher | ~monsters/spectre.htm | @creature:fantome
+Ombre | shadow | MM 209 | intangible, affaiblit la Force | ~monsters/shadow.htm | @creature:fantome
+Nécrophage | wight | MM 200 | un niveau négatif par coup | ~monsters/wight.htm | @creature:goule
+Momie | mummy | MM 194 | ~monsters/mummy.htm | @creature:mort-vivant
+Squelette | skeleton | MM 232, LM 159-163 | ~monsters/skeleton.htm | @creature:mort-vivant
+Zombi | zombie | MM 265-267 | ~monsters/zombie.htm | @creature:mort-vivant
+Dévoreur | devourer | MM 59 | ~monsters/devourer.htm | @creature:mort-vivant
+Dieux des morts-vivants | | LM 15-18 | ~- | @creature:mort-vivant
+
+[Autres créatures | créature] Les types de créatures, puis les monstres que la campagne a croisés ou annoncés.
+livre: MM
+srd: monsters/*.htm
+Types et sous-types | creature types | 305-317 | ce que chaque type donne : dés de vie, immunités, vision | ~typesSubtypes.htm
+Lire la fiche d’un monstre | | 5-7 | ~- 
+Monstres par type, par facteur de puissance | | 4, 318 | ~-
+Faire évoluer un monstre, archétypes | improving monsters | 290-294 | ~improvingMonsters.htm
+Créer un monstre | | 295-302 | ~-
+Dons des monstres | monster feats | 303-304 | ~monsterFeats.htm
+Étreinte, engloutissement, constriction, piétinement | improved grab, swallow whole, constrict | 305-317 | au glossaire, par ordre alphabétique | ~specialAbilities.htm
+Aboleth | aboleth | 8 | @creature:aboleth
+Anges, archons | angel, archon | 13, 22 | ~monsters/angel.htm
+Araignées, scorpions, mille-pattes | vermin | 284-289 | ~-
+Démons | demon | 47-58 | ~monsters/demon.htm | @creature:demon | = succube
+Diables | devil | 60-70 | ~monsters/devil.htm | @creature:demon
+Dragons | dragon | 71-91 | noir 76, rouge 78, vert 80 | ~monsters/dragonTrue.htm | @creature:dragon
+Demi-dragon | half-dragon | 44 | ~monsters/halfDragon.htm | @creature:dragon
+Dragon vampirique, drakes | | Drac 175, Drac 179-183 | ~- | @creature:dragon
+Drow | drow | 104 | ~monsters/elf.htm
+Élémentaires | elemental | 96 | ~monsters/elemental.htm
+Gargouille | gargoyle | 120
+Géants | giant | 121-127 | ~monsters/giant.htm | @creature:geant
+Génies : djinn, éfrit | genie | 127-129 | ~monsters/genie.htm | @creature:genie
+Gobelins, gobelours, hobgobelins | goblin, bugbear, hobgoblin | 136, 138, 152 | ~monsters/goblin.htm | @creature:gobelinoide
+Golems | golem | 139-141 | immunisés à tout sort soumis à la résistance à la magie | ~monsters/golem.htm | @creature:golem
+Guenaudes | hag | 147 | ~monsters/hag.htm
+Hippogriffe | hippogriff | 152 | @creature:hippogriffe
+Lycanthropes | lycanthrope | 174-182 | loup-garou, rat-garou… ; la maladie, l’argent, la guérison | ~monsters/lycanthrope.htm | @creature:lycanthrope
+Méduse | medusa | 186
+Molosse d’ombre, molosse satanique | shadow mastiff, hell hound | 193 | ~monsters/hellHound.htm
+Naga | naga | 196-198 | @creature:naga
+Nuées | swarm | 201 | ~monsters/swarm.htm
+Ogres, orques | ogre, orc | 206, 210 | ~monsters/ogre.htm | @creature:geant, creature:gobelinoide
+Troll | troll | 248-249 | régénère, sauf l’acide et le feu | @creature:geant
+Tyrannœil, gauth | beholder, gauth | 249-250, MoF 80 | un cône antimagie, et un rayon par petit œil ; le tyrannœil mage est dans MoF | ~- | @creature:tyrannoeil
+Wiverne | wyvern | 259
+Yuan-ti | yuan-ti | 263 | ~- | @creature:naga | = homme-serpent
+Élu, liche bonne et autres créatures des Royaumes | | MoF 35, MoF 89 | ~-
+
+[Pouvoirs et effets spéciaux | pouvoir] Ce que font les monstres et les sorts, et comment s’en protéger.
+livre: GdM
+srd: specialAbilities.htm#*
+Absorption d’énergie et niveaux négatifs | energy drain and negative levels | 289, LM 22, LM 138 | un jet de Vigueur 24 h après ; raté, le niveau négatif devient un niveau perdu | = vidé vampire nécrophage | @creature:mort-vivant
+Antimagie | antimagic | 290-291 | sorts et objets réprimés ; les morts-vivants tangibles y entrent, les intangibles en disparaissent
+Attaque de mort | death attacks | 291 | Vigueur ou la mort ; Rappel à la vie n’y peut rien, Protection contre la mort en protège
+Attaque de regard | gaze attacks | 291 | une sauvegarde par round ; détourner les yeux l’évite une fois sur deux | = méduse basilic
+Attaque de souffle | breath weapon | 291 | @creature:dragon
+Charme et coercition | charm and compulsion | 291-292 | = domination enchantement contrôle mental
+Esquive totale et esquive extraordinaire | evasion and improved evasion | 292
+État gazeux | gaseous form | 292 | @creature:vampire
+Facultés psioniques | psionics | 292
+Guérison accélérée | fast healing | 292
+Immunité contre le feu, contre le froid | fire immunity, cold immunity | 292
+Intangibilité | incorporeality | 293, LM 141-142 | une arme magique ne touche qu’une fois sur deux ; les armes spectrales et la force touchent toujours ; l’armure ne protège pas | @creature:fantome
+Invisibilité | invisibility | 293-294 | Détection DD 20 pour deviner une présence à 9 m
+Maladies | disease | 294 | une table des maladies et de leur incubation | @creature:mohrg
+Métamorphose | polymorph | 294-295
+Odorat | scent | 295 | repère à 9 m ; 18 m si le vent porte l’odeur, 4,50 m dans le cas contraire
+Paralysie | paralysis | 295 | @creature:goule
+Passage dans l’éther | etherealness | 295 | = éthéré
+Perception des vibrations | tremorsense | 295
+Perte de niveau | level loss | 295
+Poisons et venins | poison | 296-297, CAv 98 | deux effets : tout de suite, puis une minute après ; 5 % de risque de s’empoisonner en enduisant une arme
+Rayons | rays | 297 | attaque de contact à distance, sans malus de portée
+Réduction des dégâts | damage reduction | 297 | 10/argent : dix points ignorés à chaque coup, sauf avec une arme en argent | = RD
+Régénération | regeneration | 297-298 | les dégâts deviennent non-létaux, sauf (en général) ceux du feu et de l’acide | = troll
+Résistance à la magie, sort par sort | spell resistance | 298-299 | ni l’énergie du renvoi ni les pouvoirs surnaturels n’y sont soumis | = RM
+Résistance aux énergies destructives | resistance to energy | 299 | deux sources ne se cumulent pas
+Terreur | fear | 299 | trois degrés : secoué, effrayé, paniqué
+Vision et perception aveugles | blindsight, blindsense | 299 | ~specialAbilities.htm#blindsightAndBlindsense
+Table des pouvoirs spéciaux | | 290 | ce que la dissipation, l’antimagie et la résistance à la magie peuvent contre chacun | ~specialAbilities.htm
+
+[[Les Royaumes]]
+
+[Faerûn : la campagne dans les livres | Faerûn] Ce que les livres officiels disent des lieux et des gens de la campagne, vers 1372. Le MJ a pu tout changer, et Isidoro ne le sait pas forcément.
+livre: RO
+srd: -
+== Autour du Lac de Vapeur
+Lac de Vapeur | Lake of Steam | 137-139, SE 176 | une baie de la Mer étincelante, aux eaux jaunâtres et chaudes ; des cités-États au nord, les Royaumes frontaliers au sud | @lieu:lac-vapeur, lieu:lac-vapeur-region | = Arnaden
+Mintar | Mintar | 138, SdT 96 | 21 500 habitants, prise pour Xvim, puis pour Baine, par l’armée de Teldorn Sombrespoir ; l’Académie de l’épée tirée prépare des raids contre ses camps isolés | @lieu:mintar, intrigue:chute-de-mintar, faction:main-noire
+Saelmur | Saelmur | 138 | 25 294 habitants, jadis la cité la plus propre du lac, surpeuplée par les réfugiés de Mintar ; les magiciens de l’École des maîtres-lames, et les églises de Heaume, Torm et Tyr, qui débattent sans fin de la menace baînite | @lieu:saelmur, divinite:heaume, divinite:torm, divinite:tyr
+Kzelter | Kzelter | 138 | ancienne cité du Téthyr, prise par la même armée que Mintar | @lieu:kzelter
+Ankhapur | Ankhapur | 138-139 | 33 524 habitants ; longtemps gouvernée par un roi mort-vivant, que Janol Famisso a renversé ; ses tressyms disparaissent autour du solstice d’été | @lieu:ankhapur, personnage:janol
+Innarlith | Innarlith | 138, SE 178, SdT 65 | 48 691 habitants ; tout s’y achète, poisons compris ; le ransar Pristolèphe sert Cyric en secret, et une enclave de Magiciens Rouges y a pignon sur rue | @lieu:innarlith, divinite:cyric, faction:cyricistes, faction:magiciens-rouges
+Arnroc | Arnrock | 138, MF 46 | volcan actif, qui a explosé il y a environ mille ans ; des halfelins, les Arns, vivent dans son cratère | @lieu:arnroc, intrigue:arnroc
+Cercle de Herkemon | | MF 46 | des dolmens sur la rive ouest du lac, d’où trois chemins féeriques mènent à Arnroc, à l’île de Nykkara et au désert de Calim | @lieu:arnroc, regle:portails, lieu:calimshan | = croisement raccourci voyage
+Yhep | Yhep | 138 | ses perles rouges et ses navires qui glissent au-dessus de l’eau ; un tyrannœil du Bois d’Épines y a des laquais, alliés aux baînites de Mintar | @faction:main-noire, creature:tyrannoeil
+Valperdu | Dalelost | 138 | ruine occupée par des prêtres de Baine que manipule la Rune tordue | @faction:main-noire
+Royaumes frontaliers, Derlusk, Yallasch | Border Kingdoms | 138, SE 176 | des villes d’un à deux mille habitants, dont les seigneurs changent sans cesse | @lieu:derlusk, lieu:yallasch
+Suldolphor et le détroit des Tempêtes | Suldolphor, Strait of Storms | 138, 186 | l’entrée du lac ; vers le nord, on attend parfois des jours un vent favorable | @lieu:suldolphor
+Forêt de Qurth | Qurth Forest | 137, SE 177 | presque impossible à traverser ; un ensorceleur calishite y a maudit un royaume, et il reste des cités en ruine, des nagas et des champignons intelligents | @lieu:qurth, intrigue:malediction-de-qurth, creature:naga
+Bois d’Épines | Thornwood | 137 | des humanoïdes maléfiques et un tyrannœil, contre des elfes et des druides ; tous les dix ans, une épée verte y pousserait dans une clairière | @lieu:bois-epines, creature:tyrannoeil | = épée sylvestre
+Bois d’Hiver | Winterwood | 137 | elfes sauvages, orques, et Lamécarté, vieux dragon vert aux pouvoirs de druide | @creature:dragon | = Foilsunder
+Bois de Jundar | Jundarwood | 137 | des araignées de toutes tailles, et un volcan qui crache une fois par mois
+Bois du Crépuscule | Duskwood | 137, SE 177 | des plantes rares, et des étangs qui répareraient les objets magiques | = Vauntagar
+Îles d’Olodel et de Fort Felmer | Olodel | 138 | Olodel est aux tyrannœils ; Fort Felmer est un volcan éteint qui a l’air d’une forteresse | @creature:tyrannoeil
+Xonox, sous le lac | | Out 121, SdT 116 | un royaume de tyrannœils, dans l’Outreterre | @creature:tyrannoeil
+LoobliShar, cité des Ténèbres bienvenues | | Out 148-149 | des kuo-toas voués à Shar ; deux de leurs quatorze portails s’ouvrent dans le Lac de Vapeur | @divinite:shar, regle:portails
+Zombis de Brume-tyrane | tyrantfog zombie | MoF 86 | en 1370, un brouillard de Xvim parti de Mintar a tué des cyricistes jusqu’à Saradush ; ils se sont relevés, et hantent toujours la région | @lieu:mintar, lieu:saradush, creature:mort-vivant, divinite:cyric
+Monastère de la Longue Mort | Monks of the Long Death | SdT 166-167, MJF 72 | dans les montagnes Trempfeu, au sud-ouest d’Innarlith : une centaine de moines menés par Lenet la froide ; des prêtres de Velsharoon les courtisent, ceux de Lathandre les combattent | @faction:longue-mort, lieu:longue-mort, divinite:velsharoon, divinite:lathandre, divinite:myrkul | = Mort longue Firesteap
+Montagnes Trempfeu | Firesteap Mountains | SE 178 | de la pointe est du lac au bois de Chondal ; la Route Dorée les franchit par un col que patrouillent les milices d’Innarlith | @lieu:route-doree, lieu:chondal
+Chalsembyr, le royaume mortel de Torm | | DP 74 | les théories les plus crédibles le placent au sud du Lac de Vapeur | @divinite:torm
+Un temple de Lathandre : l’Antichambre de la brume matinale | Morningmist Hall | MF 53 | à Marsembre, au Cormyr ; six navires contre les pirates | @divinite:lathandre, lieu:cormyr
+Des rumeurs à suivre | | 138-139 | un démon échappé de Mintar juste avant sa chute ; à Ankhapur, un objet à vendre qui donne plusieurs corps | @lieu:mintar, lieu:ankhapur | = gorgerin de Thringal Ilmur Baraskro
+== Des gens que la campagne connaît
+Teldorn Sombrespoir | Teldorn Darkhope | 138, SdT 96 | prêtre 9 de Baine, seigneur du Zhentarim à Mintar ; il attend l’ordre de prendre d’autres villes | @personnage:teldorn-sombrespoir
+Scyllua Sombrespoir | Scyllua Darkhope | 144, SdT 96 | sa fiche : paladin de Tyr devenue chevalier noir de Baine, châtelaine de Château-Zhentil ; elle doit son surnom à la maison d’un cousin de Teldorn | @personnage:scyllua-sombrespoir, lieu:chateau-zhentil
+Fzoul Chembryl | Fzoul Chembryl | 143-144, SdT 118, CL 303 | sa fiche : Élu de Baine, maître du Zhentarim ; il vise Arrabar, pour tenir les esclaves du Lac de Vapeur, puis le Chondath et le Séspech | @personnage:fzoul-chembryl, faction:zhentarim, divinite:baine, lieu:bief-vilhon
+Sceptre de l’œil du tyran | Scepter of the Tyrant’s Eye | 138, 144 | la relique que Fzoul et Teldorn ont forgée à Mintar ; elle affaiblit et absorbe qui la touche sans servir Baine | @objet:sceptre-de-fzoul
+Khelben « Bâton Noir » Arunsun | Khelben “Blackstaff” Arunsun | 279-280, SdT 98, CL 300 | sa fiche ; sa trêve secrète avec Fzoul l’a brouillé avec les Ménestrels, et il a fondé son propre groupe | @personnage:khelben-baton-noir, faction:menestrels | = Lunétoiles Étoiles de lune
+Janol Famisso | | 138 | roi d’Ankhapur, humain neutre, roublard 10 ; il a baissé les taxes des marchands et monté celles des nobles | @personnage:janol, lieu:ankhapur
+Arrk | Arrk | 139 | sa fiche : un troll guerrier 2, mercenaire du lac ; il remplit toujours son contrat, et mange qui refuse de payer | @personnage:arrk, creature:geant
+Balagos Flammevolante | Balagos the Flying Flame | 183-184, 187 | dracosire rouge, légendaire par sa taille et sa mauvaise humeur, et qui lance des sorts ; il vit dans les Montagnes aux trolls, avec un second repaire en Téthyr | @personnage:balagos, intrigue:balagos, creature:dragon
+== Factions
+livre: SdT
+Zhentarim | Zhentarim | 95-108, RO 282-283 | qui le dirige, ses forteresses, ses caravanes ; ennemis : le Trône de Fer, le Culte du Dragon, Cyric | @faction:zhentarim, lieu:route-noire | = Réseau Noir
+Église de Baine | Church of Bane | 118-121 | @faction:main-noire, divinite:baine
+Trône de Fer | Iron Throne | 141-144 | marchands d’armes, siège à Suzail, plus de trois mille membres ; il engage des aventuriers par contrat, et son chef est un géant des tempêtes déguisé | @faction:trone-de-fer, lieu:suzail
+Magiciens Rouges de Thay | Red Wizards of Thay | 55-77, RO 132-135 | leurs enclaves dans les villes : pages 65 à 70 | @faction:magiciens-rouges, lieu:thay
+Église de Cyric | Church of Cyric | 6-17 | @faction:cyricistes, divinite:cyric
+Église de Shar | Church of Shar | 122-125 | @divinite:shar
+Pénombre | Shade | 78-94, RO 99-102, MJF 166-170 | la cité volante, le prince Telamont et ses quelque cinq cents reflets | @faction:penombre, intrigue:nord-en-guerre, lieu:anauroch | = Shadovar
+Mythallar | mythallar | 80, 90 | ce qui faisait voler les cités de Néthéril ; page 90, les débris d’un mythallar qui a explosé | @faction:netheril, intrigue:ankharia
+Néthéril et Karsus | Netheril | 80-81, RO 262 | la guerre contre les phaerimms, puis la chute | @faction:netheril, intrigue:livres-de-karsus
+Ménestrels | Harpers | RO 278-281 | @faction:menestrels
+Culte du Dragon | Cult of the Dragon | 18-27 | ils font des dracoliches | @creature:dragon, creature:liche
+Couteaux enflammés, Masques de la nuit, Voleurs de l’Ombre | | 134, 38, 171-172 | trois guildes de voleurs et d’assassins | = assassins vampire Orbakh
+Confrérie des arcanes, Entropistes, Tyrannœils, drows | | 109, 137, 116, 28 | d’autres puissances en quête d’alliés ou de victimes
+Phaerimms | phaerimm | MoF 64-66, SdT 80-81, MJF 167-170 | @intrigue:nord-en-guerre, lieu:evereska
+Les événements récents | | MJF 166-171 | l’attaque d’Evereska, le retour de Pénombre, la destruction de Tilverton | @intrigue:nord-en-guerre, faction:penombre, lieu:tilverton, lieu:evereska
+== Pays et villes
+livre: RO
+Anauroch | Anauroch | 99-102 | @lieu:anauroch
+Bief de Vilhon | Vilhon Reach | 103-108 | Chondath et Hlondeth 104, Arrabar 105, Séspech 106, Ormpetarr 107, Turmish et Alaghôn 108 | @lieu:bief-vilhon, lieu:chondath, lieu:hlondeth, lieu:sespech, lieu:ormpetarr, lieu:turmish, lieu:alaghon
+Contrées du Mitan occidentales | Western Heartlands | 109-117 | Haute Lande et Mécage de Chélimbre 112, Château-Suif 113, Porte de Baldur, Iriaebor et Evereska 114, Sombrefort et Sécombre 115 | @lieu:haute-lande, lieu:mecage-de-chelimbre, lieu:chateau-suif, lieu:porte-baldur, lieu:iriaebor, lieu:evereska, lieu:secombre
+Cormyr | Cormyr | 118-121 | Arabel 119, Suzail et Tilverton 120 | @lieu:cormyr, lieu:arabel, lieu:suzail, lieu:tilverton
+Côte des Dragons | Dragon Coast | 122-125 | @lieu:lac-dragons
+Rashéménie | Rashemen | 130 | @lieu:rashemenie
+Mer de Lune | Moonsea | 139-144 | Château-Zhentil 140, Citadelle du Corbeau 141, Phlan 142 | @lieu:mer-lune, lieu:chateau-zhentil, lieu:citadelle-corbeau, lieu:phlan
+Côte des Épées, Luskan | Sword Coast | 145-147 | @lieu:cote-epees, lieu:luskan
+Eauprofonde | Waterdeep | 147-150 | @lieu:eauprofonde
+Frontière sauvage | Savage Frontier | 151-153 | Terres Déchues et Llorkh 152 | @lieu:le-nord, lieu:terres-dechues, lieu:llorkh
+Haute-Forêt | High Forest | 154-156 | Monts Étoilés 155 | @lieu:haute-foret, lieu:monts-etoiles
+Marches d’Argent | Silver Marches | 157-160, MA 6 | Lunargent 158, Sundabar 159 ; un livre entier leur est consacré | @lieu:marches-argent, lieu:lunargent, lieu:sundabar
+Outreterre | Underdark | 161-163, Out 101 | s’y déplacer, y survivre : *Outreterre*, à partir de la page 101 | @regle:portails
+Chult | Chult | 165 | @lieu:chult
+Sembie | Sembia | 173-175 | Ordulin et Daerlune 174, Yhaunne 175 | @lieu:sembie, lieu:ordulin, lieu:daerlune, lieu:yhaunne
+Halruaa | Halruaa | 179, SE 127 | @lieu:halruaa
+Shaar | the Shaar | 181-183, SE 173-174 | Lhesper, ruine aux yuan-tis ; Shaarmid et son marché | @lieu:le-shaar, lieu:lhesper, lieu:shaarmid
+Calimshan | Calimshan | 185-186 | Portcalim (Calimport), Memnon fondée par les éfrits, Suldolphor | @lieu:calimshan, lieu:calimport, lieu:memnon, creature:genie
+Téthyr | Tethyr | 186-188 | Saradush 187 | @lieu:tethyr, lieu:saradush, intrigue:enfants-de-bhaal
+Damarie, Vaasie | Damara, Vaasa | 190, 193 | @lieu:damarie, lieu:vaasie
+Vaste, Vaux, Cormanthor | the Vast, the Dales | 194, 196, 198 | Myth Drannor 199 | @lieu:le-vaste, lieu:les-vaux, lieu:cormanthor, lieu:myth-drannor
+Chessenta, Mulhorande, Unther | | 222, 223, 225 | @lieu:chessenta, lieu:cimbar, lieu:mulhorande, lieu:unther
+
+[Dieux de Faerûn | dieu] Leur page dans *Dogmes et Panthéon*, puis dans *Les Royaumes Oubliés*, et les domaines qu’ils accordent.
+livre: DP
+srd: -
+Tous les dieux, alignements et domaines (tableaux) | deities of Faerûn | RO 232-239 | le panthéon de Faerûn : pages 232-233 ; les autres panthéons ensuite
+Lathandre | Lathander | 37-40, RO 243 | Bien, Force, Noblesse, Protection, Renouvellement, Soleil ; son arme de prédilection est une masse d’armes, l’Oraison de l’Aube ; il déteste les morts-vivants et Shar, et s’entend avec Kelemvor et Chauntéa | @divinite:lathandre, regle:domaines, regle:alignement
+Amaunator | Amaunator | RF 76, RF 78-79 | le dieu-soleil de Néthéril ; *Races de Faerûn* écrit que Lathandre est Amaunator ressuscité | @divinite:amaunator, divinite:lathandre, faction:soleil-glorieux, faction:netheril
+Kelemvor | Kelemvor | 33, RO 242 | Destin, Loi, Protection, Repos éternel, Voyage | @divinite:kelemvor
+Velsharoon | Velsharoon | 110-111, MF 7-8 | Magie, Mal, Mort, Morts-vivants | @divinite:velsharoon
+Shar | Shar | 58, RO 248 | Cavernes, Connaissance, Mal, Obscurité | @divinite:shar
+Baine | Bane | 14, RO 236 | Destruction, Haine, Loi, Mal, Tyrannie | @divinite:baine
+Cyric | Cyric | 20 | Chaos, Destruction, Duperie, Illusion, Mal | @divinite:cyric
+Talos | Talos | 68, RO 251 | Chaos, Destruction, Feu, Mal, Tempête | @divinite:talos
+Torm | Torm | 74, RO 252-253 | Bien, Force, Guérison, Loi, Protection | @divinite:torm
+Tyr | Tyr | 79, RO 253-254 | Bien, Connaissance, Guerre, Justice, Loi | @divinite:tyr
+Heaume | Helm | 28 | Force, Loi, Organisation, Protection | @divinite:heaume
+Tymora | Tymora | 77, RO 253 | Bien, Chance, Chaos, Protection, Voyage | @divinite:tymora
+Mystra | Mystra | 49-52, RO 246 | Bien, Connaissance, Illusion, Magie, Runes, Sorts | @divinite:mystra
+Séluné | Selûne | 55, RO 247 | Bien, Chaos, Lune, Protection, Voyage | @divinite:selune
+Oghma | Oghma | 53, RO 247 | Chance, Charme, Connaissance, Duperie, Équilibre, Voyage | @divinite:oghma
+Déneir | Deneir | 93 | Bien, Connaissance, Protection, Runes | @divinite:deneir
+Chevalière Rouge | the Red Knight | 92 | Guerre, Loi, Noblesse, Organisation | @divinite:chevaliere-rouge
+Bhaal, Myrkul, et les dieux tombés au Temps des Troubles | Time of Troubles | RO 264-265 | Baine tue les assassins de Bhaal pour prendre leur pouvoir, puis Cyric abat Bhaal au pont de Boreskyr | @divinite:bhaal, divinite:myrkul, divinite:cyric, intrigue:enfants-de-bhaal
+Sseth | Sseth | RF 151-153 | le dieu des yuan-tis ; Seth l’a vaincu et dévoré, et accorde les sorts à sa place | @divinite:sseth, creature:naga
+Azouth | Azuth | 12, RO 235 | Connaissance, Illusion, Loi, Magie, Sorts
+Chauntéa | Chauntea | 17, RO 237 | Bien, Faune, Flore, Protection, Renouvellement, Terre
+Ilmater | Ilmater | 30, RO 242 | Bien, Force, Guérison, Loi, Souffrance
+Mailikki | Mielikki | 43, RO 245 | Bien, Faune, Flore, Voyage
+Tempus | Tempus | 71 | Chaos, Force, Guerre, Protection
+Rang divin | divine rank | 5-11 | ce qui sépare un dieu d’un mortel : quasi-dieu au rang 0, demi-dieu de 1 à 5, puis dieux mineurs, intermédiaires et supérieurs | @intrigue:alcatar-dieu | ~divine/divineRanksAndPowers.htm
+Pouvoirs divins | divine abilities | 11, 216-220 | créer un avatar, rendre la vie, donner la mort | @intrigue:alcatar-dieu | ~divine/divineRanksAndPowers.htm
+Élu de Baine | Chosen of Bane | 213 | l’archétype, et ce que Fzoul y gagne : tyramorts, ombre servante, immunités ; Baine peut tout reprendre, et il n’y a qu’un Élu à la fois | @personnage:fzoul-chembryl, divinite:baine, intrigue:alcatar-dieu
+Élus des autres dieux | Chosen | RO 56, RO 246, CL 300-303, MoF 35 | surtout ceux de Mystra | @divinite:mystra, intrigue:alcatar-dieu
+
+[Magie et vie dans les Royaumes | Royaumes] Ce que Faerûn ajoute aux règles : la Toile, les portails, le calendrier, les armes à feu.
+livre: RO
+srd: -
+Créer un personnage de Faerûn | | 8-39 | races, classes 22-26, dons 28-33, région natale 30, divinité tutélaire 39
+Région du Lac de Vapeur | Lake of Steam | MJF 14 | langues, dieux, dons régionaux et équipement de départ de ses habitants | @lieu:lac-vapeur-region, isidoro.html
+Dons régionaux | regional feats | MJF 8, MJF 33-47 | un seul, et au niveau 1 seulement ; au Lac de Vapeur : Cœur des tempêtes 36, Sang de serpent 44, Surineur 46 | @lieu:lac-vapeur-region
+Langues mortes : nétherisse, loross | dead languages, Netherese, Loross | 85, RF 79 | un point de Langue pour chacune, ou Décryptage DD 25 ; le loross était la langue des nobles de Néthéril, le nétherisse celle du peuple | @faction:netheril, isidoro.html | = néthérisien
+La Toile, magie sauvage, magie morte | the Weave, wild magic, dead magic | 54-56, MF 5-7 | Mystra est la Toile ; où elle est déchirée, la magie déraille ou s’éteint | @divinite:mystra
+Toile d’Ombre | Shadow Weave | 57, MJF 41, MF 7-10 | la Toile de Shar : elle marche même en zone de magie morte, sert mieux les sorts qui abîment la vie ou l’esprit, et interdit la lumière | @divinite:shar
+Feu d’argent, magefeu | silver fire, spellfire | 56, MF 17
+Magie des runes | rune magic | 58 | un sort de prêtre déposé dans une inscription, qui attend d’être déclenché
+Magie de cercle | circle magic | 59 | des magiciens rouges qui mettent leurs sorts en commun | @faction:magiciens-rouges
+Portails | portals | 59-61 | les trouver, les lire, les créer ; clés et conditions | @regle:portails
+Croisements féeriques et chemins de traverse | fey crossroads | MF 46 | des raccourcis entre deux lieux sauvages | @regle:portails
+Mythals | mythal | MF 47 | les champs de magie des cités elfes, et la liste de ceux qu’on connaît
+Tourbillons, étincelles, tumulus des fées | places of power | MF 42-45 | des lieux qui renforcent ou dérèglent la magie
+Cercles de druides, monastères, temples | | MF 48-55 | de la petite chapelle à la cathédrale, avec des plans
+Foires aux mages, commerce des objets magiques | magefairs | MF 62-66 | @regle:parchemins-et-baguettes
+Domaines de Faerûn | cleric domains | 62-66 | leurs pouvoirs : « Domaines de prêtre » | @regle:domaines
+Sorts de Faerûn | | 66-75, MF 68, MJF 87
+Calendrier de Harptos | Calendar of Harptos | 77-78 | douze mois de trente jours, et cinq fêtes entre les mois | @chronologie.html#calendrier
+Séluné et ses phases, Larmes de Séluné | Selûne | 228-229 | @divinite:selune
+Vivre à Faerûn : climat, société, noblesse, langues | | 78-86
+Poudre fumigène, armes à feu | smokepowder, firearms | 97, MF 166, GdM 145 | pistolet 250 po, mousquet 500 po ; en Faerûn, la poudre vient surtout du Lantan et de l’Église de Gond, et le Zhentarim en fait la contrebande | @objet:poudre, faction:zhentarim
+Histoire de Faerûn | history of Faerûn | 260-272 | frise des dates : à partir de la page 267
+Calim et Memnon | Calim, Memnon | 263, 267 | deux génies ennemis ; vers −6100, des elfes les ont enfermés dans une même gemme, où ils se battent toujours | @intrigue:livres-de-karsus, creature:genie, lieu:memnon, lieu:calimshan
+Karsus | Karsus | 55, 155, 262 | l’archimage nétherisse qui a volé un instant le pouvoir d’une déesse ; ses restes sont une butte de pierres rouges, dans la Haute-Forêt | @intrigue:livres-de-karsus, intrigue:alcatar-dieu, faction:netheril, divinite:mystra, lieu:haute-foret
+Tyramort | death tyrant | 309-310, SdT 117 | un tyrannœil zombi : lent, mais il garde ses rayons et son cône antimagie | @personnage:tyramort, creature:tyrannoeil, creature:mort-vivant
+Tressym | tressym | 309 | le chat ailé, immunisé aux poisons
+Liches bonnes et baelnorns | archlich, baelnorn | MoF 89-90, LM 158 | @creature:liche
+
+[[Pour le MJ]]
+
+[Rencontres, trésors et PNJ | MJ] Calculer une rencontre, garnir un trésor, décrire un plan d’existence.
+livre: GdM
+srd: -
+Difficulté d’une rencontre, facteur de puissance | encounter level, challenge rating | 48-49 | = FP niveau de rencontre
+Trésors | treasure | 51-56 | ~treasure.htm
+Rencontres aléatoires, monstres errants | wandering monsters | 77-81, 95-96, 101-102
+Exemples de degrés de difficulté | sample DCs | 31
+Employés et salaires | hirelings | 105
+Réputation et Prestige | reputation, leadership | 106
+Classes de PNJ | NPC classes | 107-110
+PNJ prêts à jouer par classe et niveau | NPC statistics | 110-127 | prêtres page 123
+Équipement des PNJ | NPC gear value | 127
+Attitude des PNJ | NPC attitudes | 128, MdJ 74 | ~skills/diplomacy.htm
+Taille des villes, garde, prix maximum | generating towns | 137-140 | ce qu’on peut acheter ou faire lancer selon la ville
+Lois, religion, classes sociales | | 142-143
+Règles optionnelles de combat | combat variants | 22-28 | initiative à chaque round, dégâts excessifs selon la taille, maladresses
+Plans : traits et cosmologie | the planes | 147-167, MdP 16 | ~planes.htm
+Plan Éthéré, plan de l’Ombre, plan Astral | Ethereal, Shadow, Astral | 151-154 | ~planes.htm
+Plans des énergies positive et négative | Energy Planes | 157 | ~planes.htm
+Abysses, Neuf Enfers, Élysée | Abyss, Nine Hells, Elysium | 160, 162, 165 | l’Élysée est le plan du neutre bon
+
+[Variantes | variante] Les règles au choix des *Arcanes Exhumés* : aucune n’est en vigueur sans l’accord du MJ.
+livre: AE
+srd: -
+Classes variantes | class variants | 47-58 | dont le prêtre cloîtré, pages 56-57 | @regle:pretre-cloitre | ~variant/classes/variantCharacterClasses.htm
+Traits | traits | 85-90 | un petit avantage contre un petit défaut | @regle:traits | ~variant/buildingCharacters/characterTraits.htm
+Handicaps | flaws | 91 | un défaut contre un don de plus | @regle:traits | ~variant/buildingCharacters/characterFlaws.htm
+Empreinte magique | spelltouched feats | 92-94
+Familles d’armes | weapon groups | 95-96
+Points de création | craft points | 98-99 | créer des objets sans dépenser de PX
+Vécu du personnage | character background | 100-108 | ~variant/buildingCharacters/characterBackground.htm
+Bonus de défense | defense bonus | 109-110 | la CA monte avec le niveau, sans armure
+L’armure réduit les dégâts | armor as damage reduction | 111-112
+Blessures à la place des points de vie | injury | 112-114 | ~variant/adventuring/injury.htm
+Vitalité et santé | vitality and wound points | 115-117 | ~variant/adventuring/vitalityAndWoundPoints.htm
+Points de récupération | reserve points | 118 | des points de vie en réserve, qui reviennent d’eux-mêmes
+Seuil de dégâts excessifs | massive damage threshold | 119
+Flirter avec la mort | death and dying | 120-121 | un jet de Vigueur au lieu de perdre un point de vie par round
+Points d’action | action points | 121-122 | ~variant/adventuring/actionPoints.htm
+Orientation du personnage, grille d’hexagones | facing, hex grid | 123-127
+Dés ou courbe : modificateurs variables, 3d6 au lieu d’1d20 | bell curve rolls | 128-132
+Les joueurs lancent tous les dés | players roll all the dice | 133
+Rang de magie | magic rating | 135 | cumule les niveaux de lanceur de plusieurs classes | ~variant/magic/magicRating.htm
+Listes de convocation à thème | summon monster variants | 136 | ~variant/magic/summonMonsterVariants.htm
+Composantes métamagiques | metamagic components | 140-141
+Métamagie quotidienne, métamagie spontanée | daily, spontaneous metamagic | 151-152 | @regle:sort-persistant
+Points de sorts | spell points | 153-157 | ~variant/magic/spellPoints.htm
+Sorts rechargés | recharge magic | 158-162
+Armes légendaires | legendary weapons | 162-170 | une arme qui grandit avec son porteur, par une classe de prestige à elle | @personnage:kismet
+Objets familiers | item familiars | 170-173
+Rituels | incantations | 174-178 | un long rite que même un non-magicien peut tenter | ~variant/magic/incantations.htm
+Contacts, réputation, honneur | contacts, reputation, honor | 179-188
+Souillure | taint | 189-193 | ~variant/campaigns/taint.htm
+Santé mentale | sanity | 194-209 | ~variant/campaigns/sanity.htm
+Classes de prestige sur épreuve | test-based prerequisites | 210-213 | ~variant/campaigns/testBasedPrerequisites.htm

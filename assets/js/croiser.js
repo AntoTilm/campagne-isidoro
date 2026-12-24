@@ -129,6 +129,8 @@
     });
     var objets = P.catalogue.filter(function (c) { return choisis.every(function (i) { return c.etiquettes.indexOf(i) >= 0; }); });
     if (objets.length && !filtre) html += '<h3 class="croiser__genre">Objets et sorts</h3><ul class="extraits">' + objets.slice(0, 20).map(function (o) { return '<li><a class="extraits__titre" href="' + h(o.url) + '">' + h(o.nom) + '</a><span class="extraits__nature">' + h(o.detail) + '</span></li>'; }).join('') + '</ul>';
+    var lus = P.regles.filter(function (x) { return choisis.every(function (i) { return x.etiquettes.indexOf(i) >= 0; }); });
+    if (lus.length && !filtre) html += '<h3 class="croiser__genre">Dans les livres officiels</h3><ul class="extraits">' + lus.slice(0, 20).map(function (x) { return '<li><a class="extraits__titre" href="' + h(x.url) + '">' + h(x.nom) + '</a><span class="extraits__nature">' + h(x.ou) + '</span></li>'; }).join('') + '</ul>';
     if (R && !filtre) {
       var romans = reunir(R, choisis);
       html += '<h3 class="croiser__genre">Romans</h3>' + (romans.length ? '<ul class="extraits">' + romans.slice(0, 30).map(entree).join('') + '</ul>' : '<p class="croiser__rien">Aucun roman ne les réunit, d’après ce que leurs fiches en tirent pour la campagne.</p>');

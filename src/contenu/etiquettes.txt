@@ -84,7 +84,7 @@ torm | Torm | Torm | Le dieu des paladins ; son temple de Saelmur est tombé. | 
 tyr | Tyr | Tyr | Le dieu de la justice, et ses légions venues du Chessenta. | faction:coalition
 heaume | Heaume | Heaume | Le dieu gardien, qui avait un temple et une caserne à Saelmur. | faction:coalition, lieu:saelmur
 kelemvor | Kelemvor, le juge des morts | Kelemvor | Son clergé détruit les phylactères : l'allié naturel d'Isidoro. | intrigue:phylacteres, creature:mort-vivant
-talos | Talos, le Seigneur des Tempêtes | Talos | Il attendait Saelmur en tribut ; il a peut-être une créance sur l'âme d'Alcatar. | intrigue:dette-de-talos, divinite:velsharoon
+talos | Talos, le Seigneur des Tempêtes | Talos, Seigneur des Tempêtes | Il attendait Saelmur en tribut ; il a peut-être une créance sur l'âme d'Alcatar. | intrigue:dette-de-talos, divinite:velsharoon
 cyric | Cyric | Cyric | Le Prince des mensonges, que servait Morgus. | faction:cyricistes, personnage:morgus
 baine | Baine | Baine, Bane, Xvim, Iyachtu Xvim | Le dieu de la tyrannie, revenu en 1372. | faction:main-noire
 bhaal | Bhaal | Bhaal | Le dieu du meurtre, mort au Temps des Troubles. | intrigue:enfants-de-bhaal

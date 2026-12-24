@@ -1,5 +1,5 @@
-// Recoupe tout ce que le site sait d'un nom, d'une étiquette ou d'un mot : ses liens (src/contenu/relations.txt), puis chaque
-// passage, avec son fichier et sa ligne.
+// Recoupe tout ce que le site sait d'un nom, d'une étiquette ou d'un mot : ses liens (src/contenu/relations.txt), chaque
+// passage, avec son fichier et sa ligne, puis où les livres officiels en parlent (src/contenu/regles-index.txt).
 //
 //   node src/recouper.mjs malakar                     tout ce qui parle de Malakar
 //   node src/recouper.mjs alcatar talos               ce qui lie les deux, directement ou par d'autres, et les passages qui en parlent
@@ -17,6 +17,7 @@
 //   --liens                  adresses des pages au lieu des fichiers
 //   --liste [famille]        les étiquettes d'une famille, avec leur nombre de passages
 //   --sans-etiquette         les passages qui n'ont aucune étiquette, pour en poser à la main
+//   --regles                 cherche seulement dans l'index des règles, en français ou en anglais : --regles turn undead
 //   --catalogue              cherche dans les objets et les sorts : node src/recouper.mjs --catalogue ecole:illusion discretion
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -24,6 +25,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FAMILLES, GENRES, VOCABULAIRE, lireNomsRomans, lirePassages, reperer } from './etiquettes.mjs';
 import { chemin, lireRelations, voisins } from './relations.mjs';
+import { lireRegles, ouLire } from './regles-index.mjs';
 import { sansAccents, slug } from './outils.mjs';
 
 const SITE = 'https://antotilm.github.io/campagne-isidoro/';
@@ -57,6 +59,15 @@ if (options.catalogue) {
   const trouves = tout.filter((x) => teste.every((t) => t.garde(x)));
   imprimer(`${teste.map((t) => t.nom).join(' + ')} : ${trouves.length} objet(s) et sort(s)`, '');
   for (const x of trouves) imprimer(`- ${x.nom} (${x.niveaux || x.prix + (/\d$/.test(x.prix) ? ' po' : '')} ; ${x.livre} p. ${x.page}) : ${x.effet || '—'}  [${[...x.usages.split(','), ...(x.etiquettes || '').split(',')].filter(Boolean).join(', ')}]`);
+  process.exit(0);
+}
+
+// ---------------------------------------------------------------- index des règles
+const ligneRegle = (x) => `  ${x.nom.replace(/\*/g, '')}${x.vo ? ` (${x.vo})` : ''} — ${x.rubrique.nature}, ${ouLire(x)}${x.bref ? ` : ${x.bref}` : ''}`;
+if (options.regles) {
+  const mots = demandes.flatMap((d) => plier(d).split(/[^a-z0-9]+/)).filter(Boolean);
+  const l = lireRegles().lignes.filter((x) => { const t = ` ${plier([x.nom, x.vo, x.bref, x.mots, x.rubrique.titre, x.bloc.titre].join(' ')).replace(/[^a-z0-9]+/g, ' ')}`; return mots.every((m) => t.includes(` ${m}`)); });
+  imprimer(`« ${demandes.join(' ')} » : ${l.length} ligne(s) de l'index des règles`, '', ...l.map(ligneRegle));
   process.exit(0);
 }
 
@@ -160,6 +171,12 @@ for (const [genre, titre] of Object.entries(GENRES)) {
     avant = tete;
     imprimer(`  ${ou}${p.encadre ? `  (${p.encadre})` : ''}  ${extrait(p)}`);
   }
+}
+
+// ---------------------------------------------------------------- dans les livres officiels
+if (!options.genre) {
+  const l = lireRegles().lignes.filter((x) => voulus.every((c) => (c.ids.length ? x.etiquettes.some((e) => c.ids.includes(e.id)) : plier(`${x.nom} ${x.vo} ${x.bref}`).includes(plier(c.nom.replace(/^« | »$/g, ''))))));
+  if (l.length) imprimer('', `== Dans les livres officiels (${l.length})`, ...l.slice(0, 25).map(ligneRegle), ...(l.length > 25 ? [`  … et ${l.length - 25} autres`] : []));
 }
 
 // ---------------------------------------------------------------- dans les romans : livres et chapitres, d'après l'index des noms

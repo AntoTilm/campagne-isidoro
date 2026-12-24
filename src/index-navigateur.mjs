@@ -10,10 +10,13 @@
 //   passages    [section, texte, étiquettes]
 //   relations   { sortes: [clé, ce qu'on dit de a à b, puis de b à a, 1 si elle vaut dans les deux sens, poids],
 //                 liens: [sorte, a, b, précision, 1 si supposé, source] }   (la campagne seulement ; voir src/relations.mjs)
+//   regles      [ancre dans index-regles.html, nom, nom anglais, nature, livres et pages, mots cachés, étiquettes]
+//               (la campagne seulement ; voir src/regles-index.mjs)
 
 import { FAMILLES, GENRES, VOCABULAIRE } from './etiquettes.mjs';
 import { FAMILLES_DOSSIERS, formesLisibles, lireCatalogue, nomCourt } from './dossiers.mjs';
 import { POIDS } from './relations.mjs';
+import { lireRegles, ouLire } from './regles-index.mjs';
 import { typo } from './outils.mjs';
 
 const CAMPAGNE = /campagne/i;   // section d'une fiche de roman qui dit ce qu'on peut en tirer
@@ -83,10 +86,15 @@ export function donneesNavigateur({ passages, dossiers, resumes, ancres, motsCle
     return [x.id, typo(x.nom), x.sorte === 'sort' ? x.niveaux : /^\d+$/.test(x.prix_po) ? `${typo(String(x.prix_po).replace(/\B(?=(\d{3})+$)/g, ' '))} po` : typo(x.prix), ...(e.length ? [e] : [])];
   });
 
+  const regles = lireRegles().lignes.map((x) => {
+    const e = x.etiquettes.map((y) => numero(y.id)).filter((n) => n >= 0);
+    return [x.id, typo(x.nom.replace(/\*/g, '')), typo(x.vo), typo(x.rubrique.nature), typo(ouLire(x)), x.mots, ...(e.length ? [e] : [])];
+  });
+
   const principal = {
     familles: Object.fromEntries(FAMILLES_DOSSIERS.map((f) => [f, FAMILLES.get(f).titre])), genres: GENRES,
     etiquettes: etiquettes.map((e) => [e.id, typo(nomCourt(e)), typo(e.phrase || ''), dossiers.has(e.id) ? dossiers.get(e.id).nombre : 0, e.ancre || '', dossiers.has(e.id) ? 1 : 0, formesLisibles(e).join('|'), ...(nomCourt(e) !== e.nom ? [typo(e.nom)] : [])]),
-    pages: c.pages, sections: c.sections, passages: c.passages, catalogue, synonymes,
+    pages: c.pages, sections: c.sections, passages: c.passages, catalogue, regles, synonymes,
     relations: {
       sortes: [...relations.sortes.values()].map((s) => [s.cle, typo(s.ab), typo(s.ba), s.double ? 1 : 0, POIDS[s.cle] || 1]),
       liens: relations.liens.map((l) => [[...relations.sortes.keys()].indexOf(l.sorte.cle), numero(l.a.id), numero(l.b.id), typo(l.note), l.suppose ? 1 : 0, ...(l.source ? [l.source] : [])]),

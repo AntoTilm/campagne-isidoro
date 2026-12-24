@@ -1,12 +1,12 @@
 ---
 rubrique: heros
 titre: Règles
-sous-titre: Ce qui a été vérifié dans les livres, ce qui reste à trancher, et la bibliothèque d'Antoine.
+sous-titre: Ce qui a été vérifié pour la campagne, ce qui reste à trancher, et la bibliothèque d'Antoine.
 description: Règles D&D 3.5 VF vérifiées pour le build d'Isidoro, points de règles notés à la table et bibliothèque d'Antoine.
 sommaire: oui
 ---
 
-<p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle.</p>
+<p class="prose">Méthode de travail : chaque règle porte un statut. <span class="statut statut--verifie">vérifié</span> lu sur une photo du livre ; <span class="statut statut--verifier">à vérifier</span> page non vue ou ambiguë ; <span class="statut statut--maison">règle maison</span> décision du MJ ou contenu de campagne, jamais une base de recommandation. La terminologie est celle de la VF officielle. Pour toute autre règle, un don ou un monstre : l'<a href="index-regles.html">index des règles</a> dit dans quel livre et à quelle page.</p>
 
 ## Le moteur du build
 
@@ -35,7 +35,10 @@ Le guide [Le Persistant](progression.html) conseille le domaine du Bien pour ce 
 | --- | --- |
 | Arme alignée | Prê 2, 1 min par niveau, contact. Bien supérieure à Armes glorieuses (*Codex Divin* p. 79), qui ne dure que jusqu'à la fin du prochain tour. À poser une fois par allié pour passer la RD. |
 | Arme destructrice | Prê 5. Les morts-vivants qui ont moins de DV que le niveau de lanceur sont détruits sur un jet de Volonté raté ; la résistance à la magie ne s'applique pas. À poser sur l'arme du guerrier ou du barbare. |
-| Vitalité sacrée | Don divin (*Libris Mortis*) : immunité à l'absorption d'énergie, l'arme principale d'Alcatar. Remplace l'idée impossible de persister Protection contre la mort. Coût et durée <span class="statut statut--verifier">à vérifier</span> p. 25 et suivantes. |
+| Vitalité sacrée | Don divin, *Libris Mortis* p. 31 <span class="statut statut--verifie">vérifié</span> : une action simple et une tentative de renvoi donnent une minute d'immunité à l'absorption d'énergie, l'arme principale d'Alcatar, et aussi aux affaiblissements et aux diminutions de caractéristique. Remplace l'idée impossible de persister Protection contre la mort. |
+| Pique | La seule arme courante à deux mains qui ait l'allonge (*Manuel des Joueurs* p. 116, table 7-5, et p. 121) <span class="statut statut--verifie">vérifié</span> : 1d8, ×3, 5 po, 4,5 kg. Elle touche à 3 m, pas au contact, et double ses dégâts contre un adversaire qui charge si l'on a préparé une action pour le recevoir. |
+| Dons régionaux | Un seul, et seulement au niveau 1 (*Manuel des Joueurs de Faerûn* p. 8) <span class="statut statut--verifie">vérifié</span>. La région d'Isidoro est le Lac de Vapeur (p. 14), où Lathandre compte parmi les dieux de prédilection : Cœur des tempêtes (p. 36), Sang de serpent (p. 44) ou Surineur (p. 46). Au niveau 4, il est trop tard, sauf accord du MJ. |
+| Langues mortes | Le nétherisse, langue du peuple de Néthéril, et le loross, celle de ses nobles, s'apprennent chacun avec un point de Langue ; sinon, Décryptage DD 25 (*Les Royaumes Oubliés* p. 85, *Races de Faerûn* p. 79) <span class="statut statut--verifie">vérifié</span>. |
 | Extension d'effet | En VF, c'est l'équivalent d'*Empower* (+2 niveaux), pas d'*Extend*. Erreur fréquente. |
 | Spontanéité de domaine | *Codex Divin* p. 86 : un seul domaine par prise du don. |
 | Maître contemplatif | Entrée au niveau 11 au plus tôt (Connaissances religion 13 degrés), pas au niveau 7. |
@@ -64,7 +67,7 @@ Relevés pendant l'aventure 2 ; certains restent à trancher avec le MJ.
 
 ## La bibliothèque d'Antoine
 
-Livres VF confirmés sur photos (24 août 2026).
+Livres VF confirmés sur photos (24 août 2026). L'[index des règles](index-regles.html) dit où chercher dans vingt-neuf livres, et lesquels datent de la version 3.0.
 
 - **Règles de base et suppléments** : Manuel du Joueur, Guide du Maître, Les Arcanes Exhumés (*Unearthed Arcana*), Codex Profane (*Complete Arcane*), Codex Divin (*Complete Divine*), Compendium Arcanique (*Spell Compendium*), Libris Mortis, Les Chapitres Sacrés (*Book of Exalted Deeds*), Les Chapitres Interdits (*Book of Vile Darkness*), Dieux et Demi-Dieux (3.0, sans les dieux de Faerûn), Manuel des Monstres II et III, Manuel des Plans, Manuel et Grand Manuel des Psioniques, Draconomicon, Fiend Folio, Campagnes Légendaires, Guide des personnages monstrueux.
 - **En VO seulement** : Monster Manual IV et V.

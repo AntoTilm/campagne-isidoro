@@ -188,7 +188,7 @@ const RANGES = [   // les groupes d'un dossier, dans l'ordre
   { id: 'archives', titre: 'Archives', genres: ['archive'], parPage: true },
 ];
 
-export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu, trajets, passages, relations, commun }) {
+export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu, trajets, passages, relations, commun, regles }) {
   const { e } = d, r = '../', groupes = [];
   const petit = d.sections.length <= 14;
   for (const g of RANGES) {
@@ -217,6 +217,16 @@ export function pageDossier(d, { dossiers, fiches, lieux, noms, romans, contenu,
     const liste = utiles.length ? `<ul class="extraits">${utiles.slice(0, 8).map(ligne).join('')}</ul>${utiles.length > 8 ? `<details class="extraits__suite"><summary>Voir les ${utiles.length - 8} autres</summary><ul class="extraits">${utiles.slice(8, 60).map(ligne).join('')}</ul></details>` : ''}` : '';
     const boutons = [...(utiles.length ? [`<a class="etiq etiq--usage" href="${r}catalogue.html#etiquette=${e.id}">Tout voir dans le catalogue</a>`] : []), ...parUsage.map((u) => `<a class="etiq etiq--usage" href="${r}${u.ancre}">${e_(u.nom)}</a>`)];
     groupes.push({ id: 'objets-et-sorts', titre: 'Objets et sorts', n: utiles.length, html: `${liste}<p class="etiquettes">${boutons.join('')}</p>` });
+  }
+
+  // Livres officiels : les lignes de l'index des règles qui portent l'étiquette (src/regles-index.mjs)
+  const lus = regles.par.get(e.id) || [];
+  if (lus.length) {
+    const ligne = (x) => `<li><a class="extraits__titre" href="${r}${regles.adresse(x)}">${regles.nom(x)}</a><span class="extraits__nature">${e_(x.rubrique.nature)}</span><p>${x.bref ? `${regles.bref(x)} ` : ''}<span class="dossier__source">${e_(regles.source(x))}</span></p></li>`;
+    const monde = !['regle', 'creature', 'objet'].includes(e.famille);
+    groupes.push({ id: 'livres-officiels', titre: 'Dans les livres officiels', n: lus.length, html:
+      (monde ? '<p class="dossier__reserve">Ce que les livres disent des Royaumes, vers 1372. Le MJ a pu tout changer, et Isidoro ne le sait pas forcément.</p>' : '') +
+      `<ul class="extraits">${lus.slice(0, 6).map(ligne).join('')}</ul>${lus.length > 6 ? `<details class="extraits__suite"><summary>Voir ${lus.length === 7 ? 'l’autre' : `les ${lus.length - 6} autres`}</summary><ul class="extraits">${lus.slice(6).map(ligne).join('')}</ul></details>` : ''}` });
   }
 
   // Romans : ce que leurs fiches en tirent pour la campagne, puis les livres et les chapitres où le nom revient

@@ -110,6 +110,7 @@ window.Lames = (function () {
       return { sorte: { cle: s[0], ab: s[1], ba: s[2], double: !!s[3], poids: s[4] }, a: P.etiquettes[l[1]], b: P.etiquettes[l[2]], note: l[3], suppose: !!l[4], source: l[5] || '' };
     });
     if (D.catalogue) P.catalogue = D.catalogue.map(function (c) { return { id: c[0], nom: c[1], detail: c[2], etiquettes: c[3] ? ids(c[3]) : [], url: 'catalogue.html#fiche=' + encodeURIComponent(c[0]) }; });
+    if (D.regles) P.regles = D.regles.map(function (x) { return { nom: x[1], vo: x[2], nature: x[3], ou: x[4], mots: x[5], etiquettes: x[6] ? ids(x[6]) : [], url: 'index-regles.html#' + x[0] }; });
     return P;
   }
 
@@ -383,7 +384,7 @@ window.Lames = (function () {
       P.sections.forEach(function (s) { (s.nTitre + s.nTextes.join('')).split(' ').forEach(function (m) { if (m.length > 3) P.lexique[m] = (P.lexique[m] || 0) + 1; }); });
       P.noms_ = {};
       P.etiquettes.forEach(function (e) { plat(e.nom + ' ' + e.formes.join(' ')).split(' ').forEach(function (m) { if (m.length > 3) P.noms_[m] = 1; }); });
-      (P.catalogue || []).forEach(function (c) { plat(c.nom).split(' ').forEach(function (m) { if (m.length > 3) P.lexique[m] = P.lexique[m] || 1; }); });
+      P.catalogue.concat(P.regles).forEach(function (c) { plat(c.nom + ' ' + (c.vo || '')).split(' ').forEach(function (m) { if (m.length > 3) P.lexique[m] = P.lexique[m] || 1; }); });
     }
     var max = mot.length < 6 ? 1 : mot.length < 9 ? 2 : 3, choix = '', mieux = 99;
     Object.keys(P.lexique).forEach(function (m) {
@@ -410,6 +411,18 @@ window.Lames = (function () {
     return P.catalogue.filter(function (c) { if (!c.plat) c.plat = plat(c.nom); return contient(c.plat, mots); })
       .sort(function (a, b) { return a.plat.length - b.plat.length || a.nom.localeCompare(b.nom, 'fr'); });
   }
+  // Index des règles, par nom français ou anglais : le nom exact, puis ceux qui commencent ainsi, puis les plus courts.
+  // Un mot peut dire de quoi il s'agit (« domaine soleil », « don vigilance »), s'il en reste un pour le nom.
+  function chercherRegles(P, mots) {
+    var q = ' ' + mots.map(function (m) { return m.mot; }).join(' ') + ' ', tape = plat(champ.value);
+    return P.regles.filter(function (x) {
+      if (!x.plat) { x.nNom = plat(x.nom); x.nVo = plat(x.vo); x.plat = x.nNom + x.nVo + plat(x.mots); x.sorte = plat(x.nature); }
+      return contient(x.plat, mots) || (mots.length > 1 && contient(x.plat + x.sorte, mots) && mots.some(function (m) { return contient(x.plat, [m]); }));
+    }).map(function (x) {
+      var rang = function (n, exact) { return n === q || n === tape ? exact : n.indexOf(q.slice(0, -1)) === 0 ? 2 : contient(n, mots) ? 1 : 0; };
+      return { x: x, r: Math.max(rang(x.nNom, 4), rang(x.nVo, 3)) };
+    }).sort(function (a, b) { return b.r - a.r || a.x.plat.length - b.x.plat.length; }).map(function (y) { y.x.exacte = y.r > 2; return y.x; });
+  }
 
   // ------------------------------------------------------------ afficher
   function lien(s, r, regles) {
@@ -425,12 +438,18 @@ window.Lames = (function () {
   function listeObjets(l) {
     return '<ol class="recherche__objets">' + l.map(function (o) { return '<li><a href="' + racine + h(o.url) + '"><span class="recherche__lieu"><b>' + h(o.nom) + '</b> <span class="recherche__detail">' + h(o.detail) + '</span></span></a></li>'; }).join('') + '</ol>';
   }
+  function listeRegles(l) {
+    return '<ol class="recherche__objets">' + l.map(function (x) { return '<li><a href="' + racine + h(x.url) + '"><span class="recherche__lieu"><b>' + h(x.nom) + '</b> <span class="recherche__detail">' + (x.vo && plat(x.vo) !== plat(x.nom) ? '<i lang="en">' + h(x.vo) + '</i> · ' : '') + h(x.nature + ' · ' + x.ou) + '</span></span></a></li>'; }).join('') + '</ol>';
+  }
   function rendre(P, R) {
     var c = courante, html = '', regles = Lames.regles(formesDe(c.mots));
     // Le nom exact d'un sort ou d'un objet passe devant tout le reste.
     var exacts = filtre ? [] : c.objets.filter(function (o) { return o.plat.trim() === c.mots.map(function (m) { return m.mot; }).join(' ') || o.plat === plat(champ.value); }).slice(0, 3), autres = c.objets.filter(function (o) { return exacts.indexOf(o) < 0; });
     if (c.note) html += '<p class="recherche__note">' + c.note + '</p>';
     if (exacts.length) html += '<p class="recherche__groupe">Objets et sorts</p>' + listeObjets(exacts);
+    // Celui d'une règle aussi, si la campagne n'en parle guère : « bousculade », « bull rush ».
+    var directes = filtre || c.sections.length > 14 || c.etiquettes.length ? [] : c.regles.filter(function (x) { return x.exacte; }).slice(0, 3), suivantes = c.regles.filter(function (x) { return directes.indexOf(x) < 0; });
+    if (directes.length) html += '<p class="recherche__groupe">Index des règles</p>' + listeRegles(directes);
     if (c.etiquettes.length) html += '<p class="recherche__groupe">Dossiers</p><p class="etiquettes recherche__dossiers">' + c.etiquettes.slice(0, 8).map(puce).join('') + '</p>';
     else if (c.croisables.length > 1) html += '<p class="recherche__groupe">Dossiers</p><p class="etiquettes recherche__dossiers">' + c.croisables.map(puce).join('') + '<a class="etiq etiq--croiser" href="' + racine + 'dossiers.html#croiser=' + c.croisables.map(function (e) { return e.id; }).join(',') + '">Les croiser</a></p>';
     // Passages de la campagne, par sorte de page
@@ -445,12 +464,17 @@ window.Lames = (function () {
     }
     var l = c.sections.filter(function (r) { return !filtre || r.s.page.genre === filtre; }), n = tous ? 80 : PREMIERS;
     if (l.length) {
+      if (html && genres.length < 2) html += '<p class="recherche__groupe">Dans la campagne</p>';
       html += '<ol>' + l.slice(0, n).map(function (r) { return lien(r.s, r, regles); }).join('') + '</ol>';
       if (l.length > n) html += '<p class="recherche__suite"><button type="button" data-tous>' + (tous ? 'Précisez la recherche pour voir les ' + (l.length - n) + ' autres' : 'Voir ' + (l.length - n === 1 ? 'l’autre passage' : 'les ' + (l.length - n) + ' autres')) + '</button></p>';
     }
     if (autres.length && !filtre) {
       html += '<p class="recherche__groupe">' + (exacts.length ? 'Autres objets et sorts' : 'Objets et sorts') + '</p>' + listeObjets(autres.slice(0, 5)) +
         (c.objets.length > 5 ? '<p class="recherche__suite"><a href="' + racine + 'catalogue.html#q=' + encodeURIComponent(champ.value.trim()) + '">Les ' + c.objets.length + ' entrées du catalogue</a></p>' : '');
+    }
+    if (suivantes.length && !filtre) {
+      html += '<p class="recherche__groupe">' + (directes.length ? 'Aussi dans l’index des règles' : 'Index des règles') + '</p>' + listeRegles(suivantes.slice(0, 5)) +
+        (suivantes.length > 5 ? '<p class="recherche__suite"><a href="' + racine + 'index-regles.html#mots=' + encodeURIComponent(champ.value.trim()) + '">Tout voir dans l’index</a></p>' : '');
     }
     if (!html) html = '<p class="recherche__vide">Rien dans la campagne.</p>';
     if (!filtre) {
@@ -481,10 +505,10 @@ window.Lames = (function () {
         if (moi !== tour) return;
         var mots = analyser(q, P), note = '';
         if (!mots.length) { accueillir(); return; }
-        var res = classer(P, mots), etiquettes = chercherEtiquettes(P, mots), objets = chercherObjets(P, mots);
+        var res = classer(P, mots), etiquettes = chercherEtiquettes(P, mots), objets = chercherObjets(P, mots), regles = chercherRegles(P, mots);
         var complets = function (l) { return l.filter(function (r) { return r.note > 0; }); };
         // Un mot que le site ne connaît pas : on tente le plus proche.
-        if (!complets(res).length && !etiquettes.length && !objets.length) {
+        if (!complets(res).length && !etiquettes.length && !objets.length && !regles.length) {
           var corriges = [];
           mots = mots.map(function (m) {
             if (res.some(function (r) { return noter(r.s, [m]).note > 0; })) return m;
@@ -492,16 +516,16 @@ window.Lames = (function () {
             corriges.push('«\u00A0' + h(c) + '\u00A0» au lieu de «\u00A0' + h(m.mot) + '\u00A0»');
             return motDe(c, P);
           });
-          if (corriges.length) { note = 'Rien d’exact. Recherche avec ' + corriges.join(', ') + '.'; res = classer(P, mots); etiquettes = chercherEtiquettes(P, mots); objets = chercherObjets(P, mots); }
+          if (corriges.length) { note = 'Rien d’exact. Recherche avec ' + corriges.join(', ') + '.'; res = classer(P, mots); etiquettes = chercherEtiquettes(P, mots); objets = chercherObjets(P, mots); regles = chercherRegles(P, mots); }
         }
         var bons = complets(res);
-        if (!bons.length && mots.length > 1 && res.length && !etiquettes.length) { note = (note ? note + ' ' : '') + 'Aucun passage ne réunit tous ces mots ; voici les plus proches.'; bons = res.slice(0, PREMIERS); }
+        if (!bons.length && mots.length > 1 && res.length && !etiquettes.length && !regles.length) { note = (note ? note + ' ' : '') + 'Aucun passage ne réunit tous ces mots ; voici les plus proches.'; bons = res.slice(0, PREMIERS); }
         // Plusieurs noms à la fois : le dossier de chacun, et de quoi les croiser.
         var croisables = etiquettes.length || mots.length < 2 || mots.length > 4 ? [] : mots.map(function (m) { return chercherEtiquettes(P, [m]).filter(function (e) { return e.dossier; })[0]; }).filter(function (e, i, l) { return e && l.indexOf(e) === i; });
-        courante = { mots: mots, note: note, etiquettes: etiquettes, croisables: croisables, objets: objets, sections: bons, romans: R ? complets(classer(R, mots)) : [] };
+        courante = { mots: mots, note: note, etiquettes: etiquettes, croisables: croisables, objets: objets, regles: regles, sections: bons, romans: R ? complets(classer(R, mots)) : [] };
         rendre(P, R);
         // Rien dans la campagne : les romans se cherchent d'eux-mêmes.
-        if (!R && !bons.length && !etiquettes.length && !objets.length) ouvrirRomans();
+        if (!R && !bons.length && !etiquettes.length && !objets.length && !regles.length) ouvrirRomans();
       };
       if (avecRomans) Lames.passages('romans').then(suite, function () { suite(null); }); else suite(null);
     }, function () { if (moi === tour) { boite.innerHTML = '<p class="recherche__vide">La recherche n’a pas pu se charger : vérifiez la connexion.</p>'; boite.hidden = false; } });
@@ -528,7 +552,7 @@ window.Lames = (function () {
     tour++; courante = null; filtre = ''; tous = false;
     var l = recentes();
     boite.innerHTML = (l.length ? '<p class="recherche__groupe">Dernières recherches</p><p class="etiquettes recherche__dossiers">' + l.map(function (q) { return '<button type="button" class="etiq" data-q="' + h(q) + '">' + h(q) + '</button>'; }).join('') + '</p>' : '') +
-      '<p class="recherche__groupe">Ou par ici</p><p class="etiquettes recherche__dossiers"><a class="etiq" href="' + racine + 'dossiers.html">Tous les dossiers</a><a class="etiq" href="' + racine + 'signets.html">Mes signets</a><a class="etiq" href="' + racine + 'catalogue.html">Objets et sorts</a></p>';
+      '<p class="recherche__groupe">Ou par ici</p><p class="etiquettes recherche__dossiers"><a class="etiq" href="' + racine + 'dossiers.html">Tous les dossiers</a><a class="etiq" href="' + racine + 'signets.html">Mes signets</a><a class="etiq" href="' + racine + 'catalogue.html">Objets et sorts</a><a class="etiq" href="' + racine + 'index-regles.html">Index des règles</a></p>';
     boite.hidden = false; actif = -1;
   }
   function fermer() { tour++; boite.hidden = true; boite.innerHTML = ''; champ.setAttribute('aria-expanded', 'false'); }
@@ -789,7 +813,7 @@ Lames.signets = (function () {
     bulle.setAttribute('role', 'dialog');
     bulle.setAttribute('aria-label', f.n);
     var dossier = /^dossiers\//.test(u) ? u : f.i ? 'dossiers/' + f.i.replace(':', '-') + '.html' : '';
-    var liens = (dossier !== u ? '<a href="' + h(racine + u) + '">' + (/^carte/.test(u) ? 'Voir sur la carte' : /^catalogue/.test(u) ? 'Voir dans le catalogue' : /#jour=/.test(u) ? 'Voir dans le calendrier' : 'Ouvrir la fiche') + '</a>' : '') +
+    var liens = (dossier !== u ? '<a href="' + h(racine + u) + '">' + (/^carte/.test(u) ? 'Voir sur la carte' : /^catalogue/.test(u) ? 'Voir dans le catalogue' : /^index-regles/.test(u) ? 'Voir dans l’index des règles' : /#jour=/.test(u) ? 'Voir dans le calendrier' : 'Ouvrir la fiche') + '</a>' : '') +
       (dossier ? '<a href="' + h(racine + dossier) + '">' + 'Dossier <span class="etiq__n">' + f.d + '</span></a>' : '');
     bulle.innerHTML = (f.c ? '<p class="bulle__camp">' + h(f.c) + '</p>' : '') +
       '<p class="bulle__nom">' + h(f.n) + '</p>' +

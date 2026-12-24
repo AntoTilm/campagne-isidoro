@@ -1000,6 +1000,7 @@ a.etiq:hover { border-color: var(--teinte); background: var(--papier-2); }
 .dossier__groupe { max-width: 52rem; }
 .dossier__groupe > h2 { margin: 2.1rem 0 .5rem; }
 .dossier__entiere { margin: 0 0 .7rem; font-size: 1.1rem; }
+.dossier__reserve { margin: 0 0 .4rem; font-size: 1rem; font-style: italic; color: var(--encre-douce); max-width: var(--mesure); }
 .dossier__entiere span, .dossier__source { font-size: .9rem; color: var(--encre-douce); }
 .dossier__chapitres { columns: 2 17rem; column-gap: 2rem; list-style: none; padding: .3rem 0 0; font-size: 1rem; line-height: 1.4; }
 .dossier__chapitres li { break-inside: avoid; }

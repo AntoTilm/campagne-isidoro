@@ -184,7 +184,7 @@ Isidoro est prêtre de Lathandre et membre de la **Confrérie du Soleil Glorieux
 
 Pour lui, un mort-vivant n'est pas une horreur : c'est une **dette non honorée envers la mort**, une clause violée. On ne le hait pas, on l'exécute.
 
-<p><span class="statut statut--verifier">à vérifier</span> Le détail de la Confrérie et des hérésies vient de <em>Lost Empires of Faerûn</em> (2005), probablement absent en VF ; à croiser avec <em>Dogmes et Panthéon</em> p. 37.</p>
+<p><span class="statut statut--verifie">vérifié</span> <em>Races de Faerûn</em> l'écrit aussi : Amaunator est ressuscité sous le nom de Lathandre (p. 76 et 78). <span class="statut statut--verifier">à vérifier</span> Le détail de la Confrérie et des hérésies vient de <em>Lost Empires of Faerûn</em> (2005), probablement absent en VF.</p>
 
 ## La famille
 
@@ -251,8 +251,9 @@ Les règles vérifiées et les leçons de table sont sur la page [Règles](regle
 6. Manferic III, la liche d'Ankhapur (roman *King Pinch*), fait-il partie du canon de la table ?
 7. Pour qui le père d'Isidoro fouillait-il les ruines ?
 
-**À vérifier dans les livres**
+**Trouvé dans les livres** (décembre 2026)
 
-- Vitalité sacrée : coût en tentatives et durée (*Libris Mortis* p. 25 et suivantes).
-- Le nom VF de l'arme courante à deux mains avec allonge (*Manuel des Joueurs* p. 116, table 7-5).
-- La région à choisir pour les dons régionaux, et l'accès au néthérisien comme langue morte.
+- [Vitalité sacrée](index-regles.html#r-vitalite-sacree) : une action simple et une tentative de renvoi, pour une minute (*Libris Mortis* p. 31).
+- L'arme courante à deux mains avec allonge est la [pique](index-regles.html#r-pique) (*Manuel des Joueurs* p. 116 et 121).
+- Sa région est le [Lac de Vapeur](index-regles.html#r-region-du-lac-de-vapeur) (*Manuel des Joueurs de Faerûn* p. 14), mais un don régional ne se prend qu'au niveau 1 (p. 8).
+- Le néthérisien s'écrit « nétherisse » dans les livres : une [langue morte](index-regles.html#r-langues-mortes-netherisse-loross), qui s'apprend avec un point de Langue (*Les Royaumes Oubliés* p. 85).

@@ -1,0 +1,52 @@
+/* Index des règles (index-regles.html) : des lignes courtes, en colonnes, comme l'index à la fin d'un livre.
+   assets/js/index-regles.js les filtre. */
+.regles [hidden] { display: none !important; }
+.regles__filtres { grid-template-columns: minmax(0, 5fr) minmax(0, 2fr); margin-top: .4rem; }
+@media (max-width: 40rem) { .regles__filtres { grid-template-columns: minmax(0, 1fr); padding: .8rem; } }
+.regles__compte { scroll-margin-top: 1rem; margin: 1rem 0 0; min-height: 1.7rem; color: var(--encre-douce); }
+.regles__compte b { color: var(--encre); }
+.regles__compte button { font: inherit; color: var(--aurore); background: none; border: 0; padding: .4rem 0; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; cursor: pointer; }
+
+.page .regles__legende { margin: 0; font-size: .97rem; line-height: 1.5; color: var(--encre-douce); max-width: var(--mesure); }
+.regles__legende b { font-weight: 600; }
+.regles summary { flex-wrap: nowrap; }
+
+/* familles de rubriques, rubriques, et leurs parties */
+.regles__famille { margin-top: 1.5rem; }
+.regles__titre { margin: 0 0 .35rem; font-family: var(--capitales); color: var(--encre-douce); }
+.regles__famille > .repli { margin-top: 0; }
+.regles__famille > .repli > summary { padding: .62rem 0; }
+.regles__famille > .repli:last-child { border-bottom: 1px solid var(--filet); }
+.regles .repli--h2 > summary h2 { font-size: 1.42rem; }
+.regles .repli h3 { font-size: 1.16rem; }
+.regles__bloc { margin-top: .5rem; border-top-style: dotted; }
+.regles__bloc + .regles__bloc { margin-top: 0; }
+.regles__bloc > summary { padding: .6rem 0; }
+.page .regles .repli__corps > :is(.regles__phrase, .regles__livre) { margin: .1rem 0 .6rem; max-width: var(--mesure); color: var(--encre-douce); }
+.regles__sources { margin-top: 1.6rem; }
+.regles--filtrees .regles__phrase { display: none; }
+
+/* une ligne : nom, nom anglais, page ; puis le résumé et les liens */
+.page .regles .repli__corps > .regles__liste { list-style: none; margin: .3rem 0 .6rem; padding: 0; max-width: none; columns: 19.5rem 3; column-gap: 2.2rem; }
+.regles__liste > li { position: relative; margin: 0; padding: .5rem 0 .55rem; border-top: 1px solid var(--filet); break-inside: avoid; }
+.regles__liste .etoile { position: absolute; top: .1rem; right: -.4rem; opacity: .55; }
+.regles__liste .etoile:is(:hover, :focus-visible, [aria-pressed="true"]) { opacity: 1; }
+.regles__liste .regle__tete { padding-right: 1.9rem; }
+.regles__liste p { margin: 0; font-size: 1rem; line-height: 1.42; }
+.regles__liste .regle__tete { font-size: 1.06rem; }
+.regle__tete b { font-weight: 600; }
+.regle__tete i { color: var(--encre-douce); font-size: .95em; margin-left: .15rem; }
+.regle__ou { font-family: var(--capitales); font-size: .94em; color: var(--aurore); margin-left: .3rem; font-variant-numeric: lining-nums tabular-nums; }
+.regles__liste .etiquettes { margin: .35rem 0 .1rem; gap: .3rem .4rem; }
+.regles__liste .etiq { font-size: .9rem; }
+.regle__srd { font-family: var(--capitales); font-size: .82rem; color: var(--encre-douce); text-decoration: none; margin-left: .35rem; padding: .3rem .15rem; white-space: nowrap; }
+.regle__srd::after { content: "\00A0↗"; }
+.regle__srd:hover { text-decoration: underline; }
+.regles__liste > li.est-vise { box-shadow: 0 0 0 3px rgba(200, 150, 58, .5); border-radius: 4px; padding-left: .6rem; padding-right: .6rem; }
+
+.regles__livres { list-style: none; margin: .2rem 0 1rem; padding: 0; }
+.regles__livres li { margin: .15rem 0; }
+.regles__livres b { font-weight: 400; }
+.regles__livres i { color: var(--encre-douce); }
+@media (pointer: coarse) { .regle__srd { padding: .6rem .3rem; } }
+@media print { .regles__filtres, .regles__compte, .regle__srd { display: none; } .regles__liste .regle__tete { padding-right: 0; } }

@@ -22,6 +22,7 @@ import { listeLiens } from './page-liens.mjs';
 import { creerLiens } from './liens.mjs';
 import { donneesNavigateur } from './index-navigateur.mjs';
 import { lireThemes, listeRomans } from './romans.mjs';
+import { adresseRegle, lireRegles, listeRegles, natureDe, ouLire, reglesParEtiquette, sourceRegle } from './regles-index.mjs';
 import { adresseTrajet, etapesDe, lireTrajets, listeTrajets, passagesPar } from './trajets.mjs';
 import { adresseJour, creerCalendrier, daterFrise, lireDates, nomJour, rang as rangDuJour } from './calendrier.mjs';
 
@@ -58,7 +59,8 @@ const RUBRIQUES = {
   heros: { lien: 'isidoro.html', titre: 'Les héros', court: 'Héros', onglets: [
     ['isidoro.html', 'Isidoro', 'sa fiche, sa foi, sa famille, ses rêves'],
     ['progression.html', 'Progression', 'niveau par niveau, jusqu’au Serviteur radieux'],
-    ['regles.html', 'Règles', 'ce qui a été vérifié dans les livres'],
+    ['regles.html', 'Règles', 'ce qui a été vérifié pour la campagne'],
+    ['index-regles.html', 'Index des règles', 'dans quel livre, à quelle page : dons, domaines, états, monstres'],
     ['lames-de-tymora.html', 'Les Lames de Tymora', 'Théodoric, sa compagnie et l’épée Kismet']] },
 };
 const annuaire = () => Object.values(RUBRIQUES).map((rub) => `<section class="annuaire__groupe"><h2 id="${slug(rub.titre)}">${typo(echapper(rub.titre))}</h2><ul>${rub.onglets.map(([href, nom, phrase]) => `<li><a href="${href}">${typo(echapper(nom))}</a> <span>${typo(phrase)}</span></li>`).join('')}</ul></section>`).join('\n');
@@ -673,6 +675,7 @@ function liste(nom) {
   if (nom === 'dossiers') return listeDossiers(DOSSIERS);
   if (nom === 'liens') return listeLiens(RELATIONS, { dossiers: DOSSIERS, commun: EN_COMMUN, r: '' });
   if (nom === 'romans') return listeRomans(collections.bibliotheque, lireThemes(readFileSync(join(CONTENU, 'romans-themes.txt'), 'utf8'), collections.bibliotheque), enLigne);
+  if (nom === 'regles') return listeRegles({ dossiers: DOSSIERS, enLigne, nomsDePages: new Map(Object.values(RUBRIQUES).flatMap((r) => r.onglets.map(([u, n]) => [u, n]))) });
   if (nom === 'seances') return listeSeances();
   if (nom === 'journal') return listeJournal();
   if (nom === 'documents') return listeDocuments();
@@ -829,6 +832,7 @@ for (const f of readdirSync(join(CONTENU, 'pages')).filter((f) => /\.(html|md)$/
 // Une page par étiquette, remplie d'elle-même (voir src/dossiers.mjs). Un dossier qui n'a plus de passage disparaît.
 {
   const contexte = { dossiers: DOSSIERS, fiches: cartesFiches, lieux: cartesLieux, noms: lireNomsRomans(), contenu: CONTENU, trajets: TRAJETS, passages: passagesPar(TRAJETS), relations: RELATIONS, commun: EN_COMMUN,
+    regles: { par: reglesParEtiquette(), adresse: adresseRegle, source: sourceRegle, nom: (x) => enLigne(x.nom), bref: (x) => enLigne(x.bref) },
     romans: new Map(collections.bibliotheque.map((it) => [+it.meta.ordre, { titre: it.meta.titre, url: it.url }])) };
   const ecrits = new Set();
   for (const d of DOSSIERS.values()) {
@@ -907,11 +911,13 @@ for (const l of RELATIONS.liens) {
 // Aperçus (assets/js/apercus.js) : ce que dit la bulle quand on touche un nom lié, rangé par adresse.
 {
   const { fiches, livres } = lireCatalogue(CONTENU), catalogue = new Map(fiches.map((x) => [`catalogue.html#fiche=${encodeURIComponent(x.id)}`, x]));
+  const regles = new Map(lireRegles().lignes.map((l) => [adresseRegle(l), l]));
   const parAdresse = new Map([...DOSSIERS.values()].map((d) => [adresse(d.e), d]));
   const textes = {};
   for (const u of [...ADRESSES_LIEES].sort()) {
     const e = etiquetteFiche.get(u), d = e ? DOSSIERS.get(e.id) : parAdresse.get(u), x = catalogue.get(u);
-    if (x) textes[u] = { n: typo(x.nom), c: x.sorte === 'sort' ? 'Sort' : 'Objet', q: typo(x.effet ? x.effet[0].toUpperCase() + x.effet.slice(1) : ''), e: '', s: typo([x.sorte === 'sort' ? x.niveaux : /^\d+$/.test(x.prix_po) ? `${x.prix_po} po` : x.prix, `${(livres[x.livre] || [x.livre])[0]}, p. ${x.page}`].filter(Boolean).join(' · ')) };
+    if (regles.has(u)) { const l = regles.get(u); textes[u] = { n: texteCellule(typo(l.nom)), c: natureDe(l), q: texteBrut(enLigne(l.bref)).replace(/^./, (c) => c.toUpperCase()), e: '', s: typo(ouLire(l)) }; }
+    else if (x) textes[u] = { n: typo(x.nom), c: x.sorte === 'sort' ? 'Sort' : 'Objet', q: typo(x.effet ? x.effet[0].toUpperCase() + x.effet.slice(1) : ''), e: '', s: typo([x.sorte === 'sort' ? x.niveaux : /^\d+$/.test(x.prix_po) ? `${x.prix_po} po` : x.prix, `${(livres[x.livre] || [x.livre])[0]}, p. ${x.page}`].filter(Boolean).join(' · ')) };
     else if (e && apercus[u]) textes[u] = { ...apercus[u], ...(d ? { i: e.id, d: d.nombre } : {}) };
     else if (d) textes[u] = { n: typo(d.e.nom), c: NOM_FAMILLE[d.e.famille], q: typo(d.e.phrase || ''), e: '', d: d.nombre };
   }

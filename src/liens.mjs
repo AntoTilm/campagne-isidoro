@@ -3,6 +3,7 @@
 //   un personnage, un lieu              -> sa fiche (personnages.html, carte.html)
 //   dieu, faction, créature, objet…     -> son dossier (dossiers/…)
 //   *boule de feu*, un nom en italique  -> son entrée dans Objets et sorts
+//   Métamagie divine, Disciple du Soleil -> sa ligne dans l'index des règles (dons et classes de prestige, avec leur majuscule)
 //   16 Mirtul                           -> ce jour dans le calendrier (chronologie.html), si une autre page en parle
 //
 // Seule la première mention est liée (par page, par section ou par fiche). Les noms viennent de src/etiquettes.mjs : un mot
@@ -11,11 +12,12 @@
 import { FAMILLES, reperer } from './etiquettes.mjs';
 import { FAMILLES_DOSSIERS, NOMS_DE_ROMAN, adresse, lienEtiquette, lireCatalogue } from './dossiers.mjs';
 import { AN, adresseJour, lireDates, nomJour } from './calendrier.mjs';
+import { adresseRegle, lireRegles } from './regles-index.mjs';
 import { sansAccents } from './outils.mjs';
 
 const SAUTER = /^<(a|h[1-6]|code|pre|script|style|summary|button|abbr|svg|label|title)\b|^<\w+ [^>]*class="(registre__(etiquette|aide)|fiche__label|frise__(an|source)|recoupement__source|provenance__titre|etiquettes|statut|surtitre|maintenant__date|a-jour|chapeau|lieu__(nom|vo|liens|approx))\b/i;
 const JAMAIS = new Set(['personnage:isidoro']);                                    // il est partout
-const PRIORITE = ['personnage', 'lieu', 'objet', 'divinite', 'faction', 'creature', 'intrigue', 'catalogue', 'regle'];
+const PRIORITE = ['personnage', 'lieu', 'objet', 'divinite', 'faction', 'creature', 'intrigue', 'catalogue', 'regle', 'index'];
 // Fiche de roman, hors de sa section « Pour la campagne » : les personnages sont des homonymes, « l'abbaye » n'est pas la nôtre.
 // On n'y lie que les noms propres de lieux, de dieux et de factions des Royaumes.
 const DES_TABLES = new Set(['faction:lames-de-tymora', 'faction:coalition', 'faction:bridgestone', 'faction:elfes-de-qurth']);
@@ -28,7 +30,7 @@ const cle = (s) => sansAccents(s).replace(/œ/g, 'oe').replace(/&nbsp;|[\u00A0\u
 const COURANTS = new Set(['puits d ombre', 'absorption d energie', 'energie negative', 'flux d energie negative', 'fleches enflammees', 'liberte de mouvement', 'aura de lumiere', 'feu noir', 'vision dans le noir', 'arme magique',
   'resistance a la magie', 'explosion de force', 'tremblement de terre', 'raz de maree', 'volte face', 'petite harpe', 'mur de pierre', 'zone de silence']);
 let noms = null;
-const parDebut = new Map();   // premier mot -> noms de plusieurs mots, du plus long au plus court
+const parDebut = new Map(), donsParDebut = new Map();   // premier mot -> noms de plusieurs mots, du plus long au plus court
 function lireNoms(contenu) {
   noms = new Map();
   const rang = (x) => ({ MdJ: 0, GdM: 1 }[x.livre] ?? 2) + (x.sorte === 'sort' ? 0 : 0.5);
@@ -39,14 +41,25 @@ function lireNoms(contenu) {
     if (!parDebut.has(mots[0])) parDebut.set(mots[0], []);
     parDebut.get(mots[0]).push({ mots, x });
   }
-  for (const l of parDebut.values()) l.sort((a, b) => b.mots.length - a.mots.length);
+  // Dons et classes de prestige : les noms de plusieurs mots seulement (« Assassin », « Magie » veulent dire autre chose).
+  for (const x of lireRegles().lignes) {
+    if (!['don', 'classe de prestige'].includes(x.rubrique.nature)) continue;
+    for (const nom of x.nom.replace(/\*|\s*\([^)]*\)/g, '').split(', ')) {
+      const k = cle(nom), mots = k.split(' ');
+      if (mots.length < 2 || noms.has(k) || !/^[a-z ]+$/.test(k)) continue;
+      if (!donsParDebut.has(mots[0])) donsParDebut.set(mots[0], []);
+      if (!donsParDebut.get(mots[0]).some((d) => d.x.nom === x.nom)) donsParDebut.get(mots[0]).push({ mots, x });
+    }
+  }
+  for (const l of [...parDebut.values(), ...donsParDebut.values()]) l.sort((a, b) => b.mots.length - a.mots.length);
 }
 const objetNomme = (texte) => noms.get(cle(texte)) || noms.get(cle(texte).replace(/s\b/g, '')) || null;
 // Les noms de plusieurs mots (« boule de feu ») se reconnaissent aussi dans une phrase.
-function objetsDans(texte) {
+function nomsDans(texte, table, majuscule = false) {
   const mots = [...texte.matchAll(/[\p{L}\p{N}]+/gu)].map((m) => ({ d: m.index, f: m.index + m[0].length, mot: cle(m[0]) })), trouves = [];
   for (let i = 0; i < mots.length; i++) {
-    const n = (parDebut.get(mots[i].mot) || parDebut.get(mots[i].mot.replace(/s$/, '')) || []).find(({ mots: l }) => l.every((w, k) => mots[i + k] && (mots[i + k].mot === w || (k === 0 && mots[i].mot === w + 's')) && (!k || mots[i + k].d - mots[i + k - 1].f <= 3)));
+    if (majuscule && !/\p{Lu}/u.test(texte[mots[i].d])) continue;
+    const n = (table.get(mots[i].mot) || table.get(mots[i].mot.replace(/s$/, '')) || []).find(({ mots: l }) => l.every((w, k) => mots[i + k] && (mots[i + k].mot === w || (k === 0 && mots[i].mot === w + 's')) && (!k || mots[i + k].d - mots[i + k - 1].f <= 3)));
     if (n) { trouves.push({ x: n.x, debut: mots[i].d, fin: mots[i + n.mots.length - 1].f }); i += n.mots.length - 1; }
   }
   return trouves;
@@ -95,7 +108,8 @@ export function creerLiens({ dossiers, contenu, calendrier }) {
           return `<a class="lien-fiche lien-objet" href="${r}${href}">${m}</a>`;
         }
       }
-      const mentions = [...reperer(m).filter((t) => t.fin > t.debut).map((t) => ({ ...t, fin: t.debut + m.slice(t.debut, t.fin).replace(/\s*\($/, '').length })), ...(roman ? [] : objetsDans(m).map((o) => ({ ...o, e: { id: o.x.id, famille: 'catalogue' } }))),
+      const mentions = [...reperer(m).filter((t) => t.fin > t.debut).map((t) => ({ ...t, fin: t.debut + m.slice(t.debut, t.fin).replace(/\s*\($/, '').length })), ...(roman ? [] : nomsDans(m, parDebut).map((o) => ({ ...o, e: { id: o.x.id, famille: 'catalogue' }, href: `catalogue.html#fiche=${encodeURIComponent(o.x.id)}` }))),
+        ...(roman ? [] : nomsDans(m, donsParDebut, true).map((o) => ({ ...o, e: { id: o.x.id, famille: 'index' }, href: adresseRegle(o.x) }))),
         ...(roman || page === 'chronologie.html' ? [] : lireDates(m).filter(jourUtile).map((d) => ({ ...d, jour: d.jours[0], e: { id: '', famille: 'jour' } })))]
         .sort((a, b) => a.debut - b.debut || (b.fin - b.debut) - (a.fin - a.debut) || PRIORITE.indexOf(a.e.famille) - PRIORITE.indexOf(b.e.famille));
       let c = 0, fin = 0, sortie = '';
@@ -104,7 +118,7 @@ export function creerLiens({ dossiers, contenu, calendrier }) {
         fin = t.fin;
         const { e } = t;
         if (t.partagee || JAMAIS.has(e.id) || sauf.has(e.id) || (!campagne && !dansUnRoman(e, m.slice(t.debut, t.fin)))) continue;
-        const href = t.x ? `catalogue.html#fiche=${encodeURIComponent(t.x.id)}` : t.jour ? adresseJour(t.jour) : cible(e);
+        const href = t.href || (t.jour ? adresseJour(t.jour) : cible(e));
         if (!href || faits.has(href) || href === ici || href === page) continue;
         faits.add(href); if (t.jour) jours.add(t.jour); else utiles.add(href);
         sortie += m.slice(c, t.debut) + `<a class="lien-fiche${t.x ? ' lien-objet' : ''}" href="${r}${href}">${m.slice(t.debut, t.fin)}</a>`;

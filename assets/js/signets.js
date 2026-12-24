@@ -7,7 +7,7 @@
   var h = Lames.echapper, S = Lames.signets, P = null, filtre = '';
   var GROUPES = [
     [/^dossiers\//, 'Dossiers'], [/^personnages\.html/, 'Personnages'], [/^carte\.html/, 'Lieux'], [/^(prochaine-seance|recoupements|archives|operation-kzelter)\.html/, 'La suite et les recoupements'],
-    [/^seances\//, 'Séances'], [/^journal\//, 'Journal d’Isidoro'], [/^documents\//, 'Documents'], [/^chronologie\.html/, 'Chronologie'], [/^bibliotheque/, 'Romans'], [/./, 'Autres pages']
+    [/^seances\//, 'Séances'], [/^journal\//, 'Journal d’Isidoro'], [/^documents\//, 'Documents'], [/^chronologie\.html/, 'Chronologie'], [/^index-regles\.html#r-/, 'Règles, dons et monstres'], [/^bibliotheque/, 'Romans'], [/./, 'Autres pages']
   ];
   function catalogue() { try { return JSON.parse(localStorage.getItem('catalogue-signets') || '[]'); } catch (e) { return []; } }
   function racineSite() { return location.href.replace(/[^/]*$/, ''); }
@@ -21,6 +21,8 @@
       if (e) { d.t = e.nom; d.p = P.familles[e.famille]; d.texte = e.phrase; d.etiquettes = [e.id]; }
       return d;
     }
+    var x = /^index-regles\.html#r-/.test(s.u) && P.regles.filter(function (y) { return y.url === s.u; })[0];
+    if (x) { d.t = x.nom; d.p = x.ou; d.texte = x.nature.replace(/^./, function (c) { return c.toUpperCase(); }) + (x.vo && x.vo !== x.nom ? ' (' + x.vo + ')' : ''); d.etiquettes = x.etiquettes; return d; }
     var o = P.parUrl[s.u];
     if (!o) return d;
     d.t = o.titre || o.page.titre; d.p = o.titre && o.titre !== o.page.titre ? o.page.titre : '';
@@ -36,7 +38,7 @@
   function rendre() {
     var l = S.lire().map(details), objets = objetsGardes(), html = '';
     if (!l.length && !catalogue().length) {
-      hote.innerHTML = '<div class="signets__vide"><p>Aucun signet pour l’instant.</p><ul><li>Touchez <b>☆</b> près d’un titre, d’un personnage ou d’un dossier.</li><li>Sur téléphone, « Signet », en bas de l’écran, garde ce que vous êtes en train de lire.</li><li>Dans <a href="catalogue.html">Objets et sorts</a>, touchez « ☆ Garder » sous une entrée.</li></ul><p>Tout se retrouve ici, avec une note si vous voulez, et ce que vos signets ont en commun.</p></div>';
+      hote.innerHTML = '<div class="signets__vide"><p>Aucun signet pour l’instant.</p><ul><li>Touchez <b>☆</b> près d’un titre, d’un personnage ou d’un dossier.</li><li>Sur téléphone, « Signet », en bas de l’écran, garde ce que vous êtes en train de lire.</li><li>Dans <a href="catalogue.html">Objets et sorts</a>, touchez « ☆ Garder » sous une entrée ; dans l’<a href="index-regles.html">index des règles</a>, l’étoile au bout de la ligne.</li></ul><p>Tout se retrouve ici, avec une note si vous voulez, et ce que vos signets ont en commun.</p></div>';
       return;
     }
     // Ce qu'ils ont en commun
