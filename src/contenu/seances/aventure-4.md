@@ -23,7 +23,7 @@ resume: Le commando de la belladone : les notes de Mirel, Théodoric sur la grè
 **Ce que l'on sait désormais**
 
 - **Mirel** servait Alcatar de son plein gré ; Talos exigeait qu'une cité soit rasée, et les prophéties ont désigné Saelmur ([ses carnets](../documents/carnets-mirel.html)).
-- **Morgus**, meurtrier de Bhaal devenu prêtre de Cyric, conseillait Brixen Sombrespoir et trahissait Alcatar ([son journal](../documents/journal-morgus.html)).
+- **Morgus**, assassin au service de Bhaal devenu prêtre de Cyric, conseillait Brixen Sombrespoir et trahissait Alcatar ([son journal](../documents/journal-morgus.html)).
 - **À Kzelter**, un jeune prêtre d'Amaunator élevé à Derlusk est prisonnier.
 - **Le maréchal** renonce à Saelmur : il veut reprendre Bridgestone pour couper la route du nord à Mintar.
 - **À la Pinte sans Fond**, de nouveaux documents : [le journal de Vandor](../documents/journal-vandor.html), [Velsharoon selon Thay](../documents/velsharoon-thay.html) et trois documents de Mintar ([Teldorn](../documents/chroniques-teldorn-sombrespoir.html), [Dreadnis et Barthélemy](../documents/chroniques-dreadnis-barthelemy.html), [le mandat](../documents/mandat-trone-de-fer.html)).

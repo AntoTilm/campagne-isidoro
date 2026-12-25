@@ -23,7 +23,7 @@ Prochaine séance : date à confirmer. <!-- jusque: aventure-7 -->
 
 ### À demander au MJ
 
-- [ ] Le mot de passe de Malakar vaut-il encore, vingt jours après ? Qui le leur a donné, et où est sa tour ? <!-- jusque: malakar -->
+- [ ] Le mot de passe de Malakar a sans doute déjà changé ([pourquoi](#le-mot-de-passe-et-la-lune)) : comment avoir le nouveau, ou approcher sans lui ? Qui l'avait donné, et où est sa tour ? <!-- jusque: malakar -->
 - [ ] L'expérience de Kzelter fait-elle passer Isidoro au niveau 5 ? <!-- jusque: niveau-5 -->
 - [ ] Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
 
@@ -61,6 +61,17 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 - **Le niveau 5** : le MJ parle de « petits aventuriers de niveau 5 ». Sur la fiche du niveau 4 restaient à vérifier les points de vie et l'expérience, les sauvegardes (+8 et +9 sur la fiche, +7 et +8 attendus), les dégâts de la masse d'armes (1d10 ou 1d8 ?) et la page des aptitudes, floue. <!-- jusque: niveau-5 -->
 - **L'équipement** : les achats de l'enclave (baguette de *silence*, 9 charges restantes ; disque de portail silencieux ; potions de *soins légers* et de *protection contre le Mal*), ce qui a été bu à Kzelter (deux potions d'*invisibilité*, toutes les *pattes d'araignée*), les charges de la baguette de soins et la part de la vente de l'anneau de Morgus (625 po). <!-- jusque: aventure-7 -->
 
+### Le mot de passe et la lune
+
+<!-- jusque: malakar -->
+
+Le mot de passe a été donné quelques jours avant le 15 Tarsakh ; nous sommes vers le 4 Mirtul. Il change à chaque pleine lune, et il y en a eu une entre-temps, quelle que soit la façon de compter :
+
+- **D'après le calendrier des Royaumes** : pleine lune la nuit d'Herbeverte, entre Tarsakh et Mirtul. C'est ce qui s'accorde avec le MJ, qui la donnait « dans une vingtaine de jours ». La suivante tombe le 30 Mirtul.
+- **D'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html)** : pleine lune le 15 Tarsakh, donc la suivante vers le 14 Mirtul.
+
+Il faut donc prévoir d'arriver sans mot de passe valable : se faire annoncer au nom du père d'Isidoro, ou chercher qui transmet les nouveaux mots.
+
 ### Les autres questions au MJ
 
 1. Où sont les Pics des Crépuscules ?
@@ -79,7 +90,7 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 - **Les runes de plomb** : ne pas les briser avant de pouvoir détruire le phylactère. Elles masquent sans doute son aura (hypothèse). Le coffre est lui aussi de plomb, et le plomb arrête *détection de la magie*, *localisation d'objet* et les sorts de scrutation (*Manuel des Joueurs*, p. 229, 252 et 172) : inutile de chercher le coffre par la magie, il faut suivre le convoi.
 - **Le détruire** : un phylactère a une solidité de 20, 40 points de résistance et un DD 40 pour le briser (*Manuel des Monstres*, p. 170). Une arme d'adamantium ignore « jusqu'à 20 points de solidité » d'après le *Guide du Maître* en français (p. 288), mais « moins de 20 » d'après le texte anglais : au MJ de dire si elle suffit. Piste de campagne : le pousser dans un portail de l'Ombre, qui exploserait selon Teldorn.
 - **Le neutraliser** : dans une *zone d'antimagie*, un phylactère ne peut pas ramener sa liche ; elle ne revient qu'une fois la zone disparue (*Libris Mortis*, p. 153).
-- **Ce n'est pas le seul** : Élysia garde un autre phylactère dans les Monts Nethères, et Alcatar a un second sanctuaire sous l'Anauroch ([journal de Vandor](documents/journal-vandor.html#18-de-eleint-l-annee-du-bouclier-1367-cv)) ; une part de son âme est liée au Mini-Mythallar d'Ankharia ([carnet d'Urth](documents/carnet-urth.html#chapitre-5-l-emergence-de-la-liche-et-le-sacrifice-de-l-ame)). Le coffre du convoi n'est qu'un réceptacle parmi d'autres : le reprendre sert surtout à l'enlever à Fzoul et à Thay.
+- **Ce n'est pas le seul** : Élysia garde un autre phylactère dans les Monts Néther, et Alcatar a un second sanctuaire sous l'Anauroch ([journal de Vandor](documents/journal-vandor.html#18-de-eleint-l-annee-du-bouclier-1367-cv)) ; une part de son âme est liée au Mini-Mythallar d'Ankharia ([carnet d'Urth](documents/carnet-urth.html#chapitre-5-l-emergence-de-la-liche-et-le-sacrifice-de-l-ame)). Le coffre du convoi n'est qu'un réceptacle parmi d'autres : le reprendre sert surtout à l'enlever à Fzoul et à Thay.
 
 ### Le calendrier du convoi
 
@@ -97,7 +108,7 @@ Les étapes du convoi encore devant nous, si Teldorn a tenu ses dates.
 | 11 Eleint | Le phylactère arrive chez Fzoul, à la Citadelle du Corbeau | Trop tard |
 
 ::: note
-Deux dates ne s'accordent pas : l'itinéraire de Teldorn fait passer le convoi à Ankhapur le 16 Ches, le MJ le 16 Tarsakh ([aventure 5](seances/aventure-5.html)). S'il a un mois de retard, Cimbar tomberait vers le 16 Kythorn. Et la date exacte d'aujourd'hui, en Mirtul, reste à confirmer. <!-- jusque: convoi -->
+Deux dates ne s'accordent pas : l'itinéraire de Teldorn fait passer le convoi à Ankhapur le 16 Ches, le MJ le 16 Tarsakh ([aventure 5](seances/aventure-5.html)). S'il a un mois de retard, Cimbar tomberait vers le 16 Kythorn. La question décide du plan : avec les dates de Teldorn, il reste une douzaine de jours pour voir Malakar puis traverser jusqu'au Chessenta, un trajet pour lequel le convoi compte deux mois depuis Ankhapur ; sans portail, il faudrait viser Selgaunt. Et la date exacte d'aujourd'hui, en Mirtul, reste à confirmer. <!-- jusque: convoi -->
 :::
 
 Sources : [l'itinéraire du convoi](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde) et [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).
