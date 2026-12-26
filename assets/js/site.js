@@ -676,6 +676,8 @@ Lames.signets = (function () {
     return i < 0;
   }
   window.addEventListener('storage', function (ev) { if (ev.key === CLE) { memoire = null; prevenir(); } });
+  // Revenir en arrière rend la page telle qu'on l'avait quittée : elle ignore les signets posés entre-temps.
+  window.addEventListener('pageshow', function (ev) { if (ev.persisted) { memoire = null; prevenir(); } });
 
   // Une étoile qui pose ou retire un signet
   function etoile(s) {

@@ -265,6 +265,7 @@
     } catch (e) { /* stockage indisponible */ }
   }
   document.addEventListener('visibilitychange', function () { if (!document.hidden) relire(); });
+  window.addEventListener('pageshow', function (ev) { if (ev.persisted) relire(); });
   window.addEventListener('storage', function (ev) { if (ev.key === CLE) relire(); });
 
   champ.value = C.brouillon || '';
