@@ -11,6 +11,8 @@ sommaire: oui
 
 Prochaine séance : date à confirmer. <!-- jusque: aventure-7 -->
 
+À table : le [carnet de séance](carnet.html), pour noter en deux gestes et repartir avec la trame du compte rendu.
+
 ## L'essentiel
 
 **L'objectif** : [Malakar](personnages.html#p-malakar), pour réconcilier l'ancienne compagnie du père d'Isidoro contre Balagos. Ensuite le convoi du phylactère, attendu à Cimbar le 16 Mirtul si Teldorn a tenu ses dates, puis les Monts Néther. <!-- jusque: malakar, convoi -->
@@ -51,7 +53,7 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 - [ ] **Le prochain niveau** : une quatrième langue ; *Création de parchemins*, que suggère le MJ (des parchemins de soins que Lucas lirait par Utilisation d'objets magiques) ; *compréhension des langages* et *don des langues* pour les voyages. <!-- jusque: niveau-5 -->
 - [ ] **[Le livre de Memnon](documents/codex-memnon.html)** : le recevoir de Nour et Roland, et le lire. <!-- jusque: memnon -->
 - [ ] **La statuette d'Alcatar** : ne parler de rien d'important devant elle ; savoir qui la garde.
-- [ ] **Le compte rendu au MJ** : chaque compte rendu envoyé rapporte 250 XP au trait de scribe.
+- [ ] **Le compte rendu au MJ** : chaque compte rendu envoyé rapporte 250 XP au trait de scribe. Le [carnet de séance](carnet.html) en donne la trame.
 - [ ] **Les dates** : le MJ place Kzelter la nuit du 15 Tarsakh, avant le conseil de la Pinte sans Fond, puis avance l'horloge jusqu'en Mirtul. Faire confirmer la date exacte. <!-- jusque: aventure-7 -->
 - [ ] **Les questions** : celles de [l'aventure 6](seances/aventure-6.html#questions-pour-le-mj) (l'autre ville brûlée par Balagos, l'abbaye, le message de Lucas, Théodoric au conseil de guerre, Saradush, Arnroc) et celles de [l'aventure 5](seances/aventure-5.html#questions-pour-le-mj) encore ouvertes : d'où vient la statuette, le passé de Roland, l'accord de Malakar avec Théodoric. Et toujours : l'homme de la proue (le personnage de Thôn) est-il Roland ? Les cousins Sir Gareth et Garrick de Bridgestone, à placer dans [l'arbre de la famille](personnages.html#la-famille-bridgestone) ; l'âge de Théodoric (né en 1355 selon le testament, vers 1357 selon Jérôme). Le détail est dans [les recoupements](recoupements.html#contradictions-entre-les-sources). <!-- jusque: aventure-7 -->
 - [ ] **Les documents** : relire [les carnets de Mirel](documents/carnets-mirel.html), [le journal de Morgus](documents/journal-morgus.html) et [Velsharoon selon Thay](documents/velsharoon-thay.html), puis les documents de Mintar remis par Nour et Roland : [Teldorn](documents/chroniques-teldorn-sombrespoir.html), [Dreadnis et Barthélemy](documents/chroniques-dreadnis-barthelemy.html), [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).

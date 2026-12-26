@@ -18,6 +18,8 @@ Les pages générées se commitent aussi. Chaque `push` sur `main` publie le sit
 
 ## Après une séance
 
+Les notes prises à table viennent du [carnet de séance](https://antotilm.github.io/campagne-isidoro/carnet.html) (`pages/carnet.md`, `assets/js/carnet.js`) : « Copier pour Claude » les donne dans l'ordre, avec les noms nouveaux et ceux que le registre connaît déjà. Elles restent dans le navigateur de l'appareil ; rien n'est écrit dans le dépôt. Ce qu'elles ne disent pas se demande, il ne s'invente pas.
+
 1. **La séance** : `src/contenu/seances/aventure-N.md`, avec `ordre: N`, `points:` (4 ou 5 puces séparées par `|`) et un bloc `::: essentiel` ([sa forme](#une-séance--lessentiel-le-journal-le-déroulé)). Dans l'en-tête, `maintenant:` (le lieu), `maintenant-date:` (« Mirtul 1373 CV (?) ») et `maintenant-jour:` (`4 Mirtul`, pour compter les jours) ; dans l'essentiel, un paragraphe `**Où l'on s'est arrêté** : …`. L'accueil, « La suite », la chronologie et le calendrier en tirent seuls « Où nous en sommes ».
 2. **Le journal** : `src/contenu/journal/aventure-N.md`, même `ordre`, et `chapitre:`. Les entrées d'un chapitre se replient sous son Livre (l'entrée qui porte `livre: oui`) ; tant qu'il n'en a pas, elles restent dépliées.
 3. **La suite** (`pages/prochaine-seance.md`) : refaire d'abord « L'essentiel », qui tient sur un écran de téléphone (l'objectif, trois choses à préparer en `- [ ]`, les questions au MJ), puis les fils (`statut--encours`, `statut--ouvert`). La page ne parle que de l'avenir : ce qui est joué ou résolu se déplace, sans rien supprimer, dans `pages/archives.md`. Reprendre aussi la phrase de « La suite » dans `pages/index.html`.

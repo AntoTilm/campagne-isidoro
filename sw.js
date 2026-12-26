@@ -4,6 +4,7 @@ const FICHIERS = {
  "assets/carte/faerun-apercu.webp": "1d6c9210",
  "assets/carte/traces.svg": "baf97506",
  "assets/css/calendrier.css": "1bf76f44",
+ "assets/css/carnet.css": "288cef4a",
  "assets/css/carte.css": "4a03bf17",
  "assets/css/regles.css": "17be230c",
  "assets/css/romans.css": "54c0f085",
@@ -24,6 +25,7 @@ const FICHIERS = {
  "assets/img/soleil.svg": "fa598775",
  "assets/js/apercus.js": "aaa5e9d6",
  "assets/js/calendrier.js": "c4ae3438",
+ "assets/js/carnet.js": "7d2e6eca",
  "assets/js/carte.js": "26310448",
  "assets/js/catalogue-donnees.js": "1928e0b5",
  "assets/js/catalogue.js": "d45273b6",
@@ -32,12 +34,13 @@ const FICHIERS = {
  "assets/js/index-regles.js": "848a5962",
  "assets/js/introuvable.js": "f9f65c28",
  "assets/js/jours.js": "da6e370a",
- "assets/js/passages.js": "c43a7cbe",
+ "assets/js/passages.js": "2dd8cd17",
  "assets/js/relations.js": "b4f98cb3",
  "assets/js/romans.js": "ee61fdbf",
  "assets/js/signets.js": "0a8314cd",
  "assets/js/site.js": "09c14758",
  "bibliotheque.html": "264c51e8",
+ "carnet.html": "291e49d6",
  "carte.html": "ef220003",
  "catalogue.html": "d77bf179",
  "chez-malakar.html": "c59c0189",
@@ -61,7 +64,7 @@ const FICHIERS = {
  "fils-ouverts.html": "f654ab8e",
  "futur-de-la-campagne.html": "1adf9c5a",
  "index-regles.html": "76c8b618",
- "index.html": "ad3b7c63",
+ "index.html": "69ce6708",
  "isidoro.html": "330d901b",
  "journal.html": "cd985326",
  "journal/aventure-2.html": "19b000d9",
@@ -78,7 +81,7 @@ const FICHIERS = {
  "operation-kzelter.html": "020e3f18",
  "personnages.html": "615ab925",
  "preparer-une-mission.html": "e9ac47ac",
- "prochaine-seance.html": "15232ece",
+ "prochaine-seance.html": "fa715d42",
  "progression.html": "b81f4db6",
  "recoupements.html": "a0f31f71",
  "regles.html": "9661d3c1",
@@ -421,7 +424,7 @@ const ENSUITE = {
  "dossiers/regle-renvoi.html": "67145048",
  "dossiers/regle-serviteur-radieux.html": "9de934b9",
  "dossiers/regle-sort-persistant.html": "520d4eff",
- "dossiers/regle-traits.html": "f54c61a2"
+ "dossiers/regle-traits.html": "cb1638d4"
 };
 // Lecture hors ligne. Modèle : build.mjs met devant les listes FICHIERS et ENSUITE (fichier -> empreinte).
 // FICHIERS s'installe d'un coup ; ENSUITE (les dossiers) se télécharge doucement, quand une page le demande.

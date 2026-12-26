@@ -1,0 +1,31 @@
+/* Le carnet de séance (carnet.html) : pensé pour un téléphone tenu d'une main, à table. */
+.carnet { max-width: var(--mesure); }
+.carnet__tete { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; margin: 1rem 0 .6rem; }
+.carnet__tete label { font-family: var(--display); font-size: 1.5rem; }
+.carnet__tete input { font: inherit; width: 3.4ch; padding: 0 .2rem; border: 0; border-bottom: 1px dashed var(--filet); background: transparent; color: var(--encre); -moz-appearance: textfield; appearance: textfield; }
+.carnet__tete input::-webkit-inner-spin-button { display: none; }
+.carnet__compte { color: var(--encre-douce); font-size: .98rem; }
+.carnet__saisie { padding: .9rem; background: var(--papier-2); border-radius: 6px; }
+.carnet__saisie .etiquettes { margin: 0 0 .7rem; }
+.carnet button.etiq { min-height: 2.6rem; }
+.carnet button.etiq--sorte::before { display: none; }
+.carnet button.etiq--sorte[aria-checked="true"] { background: var(--encre); color: var(--papier); border-color: var(--encre); }
+.carnet textarea { display: block; width: 100%; font: inherit; font-size: 1.125rem; line-height: 1.5; padding: .6rem .7rem; border: 1px solid var(--filet); border-radius: 6px; background: var(--papier); color: var(--encre); resize: vertical; field-sizing: content; min-height: 4.6rem; }
+.carnet__noms { min-height: 3.1rem; margin: .5rem 0 0 !important; }
+.carnet__pour { margin: 0 0 .5rem; padding-left: .8rem; border-left: 3px solid var(--or); font-style: italic; }
+.carnet__actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: .6rem 0 0; }
+.carnet__actions .ecran__bouton:not(.ecran__bouton--discret) { flex: 1 1 9rem; }
+.carnet__liste { list-style: none; margin: 1.2rem 0 0; padding: 0; }
+.carnet__liste > li { padding: .7rem 0; border-top: 1px solid var(--filet); }
+.carnet__liste p { margin: .1rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.carnet__quand { display: flex; align-items: baseline; gap: .7rem; font-size: .95rem; color: var(--encre-douce); }
+.carnet__quand b { font-family: var(--capitales); font-weight: 500; color: var(--aurore); }
+.carnet__quand button { font: inherit; padding: .35rem .3rem; margin: -.35rem 0; border: 0; background: none; color: var(--encre-douce); text-decoration: underline; text-decoration-color: var(--filet); text-underline-offset: 3px; cursor: pointer; }
+.carnet__quand button:first-of-type { margin-left: auto; }
+.carnet__corrige { display: inline-flex; margin-top: .4rem; }
+.carnet__vide { color: var(--encre-douce); font-style: italic; }
+.carnet__fin { margin-top: 2rem; }
+.carnet__questions li { margin: .5rem 0; }
+.carnet__questions button { margin-left: .4rem; }
+.carnet__anciens li { margin: .6rem 0; }
+@media print { .carnet__saisie, .carnet__fin, .carnet__quand button, .carnet__corrige { display: none; } }
