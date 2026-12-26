@@ -17,14 +17,16 @@ Prochaine séance : date à confirmer. <!-- jusque: aventure-7 -->
 
 ### À préparer
 
-- [ ] **Malakar** : ce qu'Isidoro dira de son père, du père de Lucas, du maître du temple et de Balagos. <!-- jusque: malakar -->
-- [ ] **La fiche** : la passer au niveau 5 dès que le MJ confirme l'expérience de Kzelter, puis la photographier. <!-- jusque: niveau-5 -->
+- [ ] **Malakar** : relire [Chez Malakar](chez-malakar.html), avec ce qu'Isidoro dira, apportera et demandera ; et interroger avant de partir le barde de Derlusk, Micheline et le jeune frère. <!-- jusque: malakar -->
+- [ ] **Le jeune frère** : lui choisir [un nom](#le-jeune-frere-ses-forces-ses-yeux-un-nom), et le soigner. <!-- jusque: aventure-7 -->
+- [ ] **La fiche** : la passer [au niveau 5, ligne par ligne](progression.html#sur-la-fiche-ligne-par-ligne), dès que le MJ confirme l'expérience de Kzelter, puis la photographier. <!-- jusque: niveau-5 -->
 - [ ] **L'équipement** : reporter sur [la fiche](isidoro.html) les achats de l'enclave et ce qui a été bu à Kzelter ([le détail](#le-detail)). <!-- jusque: aventure-7 -->
 
 ### À demander au MJ
 
 - [ ] Le mot de passe de Malakar a sans doute déjà changé ([pourquoi](#le-mot-de-passe-et-la-lune)) : comment avoir le nouveau, ou approcher sans lui ? Qui l'avait donné, et où est sa tour ? <!-- jusque: malakar -->
 - [ ] L'expérience de Kzelter fait-elle passer Isidoro au niveau 5 ? <!-- jusque: niveau-5 -->
+- [ ] Pendant ces vingt jours, Isidoro a-t-il pu soigner le jeune frère, et écrire à son père ? <!-- jusque: aventure-7 -->
 - [ ] Quel jour sommes-nous, vers le 4 Mirtul ou plutôt vers le 20 ([pourquoi](#le-calendrier-du-convoi)) ? Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
 
 Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les archives](archives.html).
@@ -46,7 +48,6 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 ## Avant de jouer, le reste
 
 - [ ] **Le butin restant** : 500 po de bijoux de Morgus, 1 258 po de son coffre, les 400 po de bijoux de Mirel, le remboursement fixé au procès ; le livre de Mirel, maléfique, à brûler ou à vendre (950 po ?). <!-- jusque: aventure-7 -->
-- [ ] **Le nom du jeune frère** : le MJ laisse Antoine le choisir ; le reporter ensuite dans [la séance](seances/aventure-6.html#etape-10-le-jeune-frere) et sur [les personnages](personnages.html#p-le-prisonnier-de-kzelter). <!-- jusque: aventure-7 -->
 - [ ] **Le prochain niveau** : une quatrième langue ; *Création de parchemins*, que suggère le MJ (des parchemins de soins que Lucas lirait par Utilisation d'objets magiques) ; *compréhension des langages* et *don des langues* pour les voyages. <!-- jusque: niveau-5 -->
 - [ ] **[Le livre de Memnon](documents/codex-memnon.html)** : le recevoir de Nour et Roland, et le lire. <!-- jusque: memnon -->
 - [ ] **La statuette d'Alcatar** : ne parler de rien d'important devant elle ; savoir qui la garde.
@@ -77,6 +78,35 @@ Il faut donc prévoir d'arriver sans mot de passe valable : se faire annoncer au
 1. Où sont les Pics des Crépuscules ?
 2. Le phylactère du convoi peut-il être détruit, et comment ? L'adamantium suffit-il contre sa solidité de 20 ([les règles](#le-phylactere-d-alcatar)) ?
 3. Le père d'Isidoro, ancien fouilleur de ruines néthérisiennes, a-t-il fouillé Ankharia ?
+:::
+
+::: repli
+## Le jeune frère : ses forces, ses yeux, un nom
+
+<!-- jusque: aventure-7 -->
+
+Il est à la Pinte sans Fond, lui aussi, depuis vingt jours. Isidoro a de quoi le remettre debout, avec ses propres sorts.
+
+| Son état | Le sort | Quand |
+| --- | --- | --- |
+| Force, Dextérité et Constitution au plus bas | *Restauration partielle* (prêtre 2, *Manuel des Joueurs* p. 284) : 1d4 points d'une caractéristique par sort | Dès maintenant. À deux ou trois par jour pendant vingt jours, il devrait avoir retrouvé ses forces |
+| Aveugle | *Guérison de la cécité/surdité* (prêtre 3, *Manuel des Joueurs* p. 246) | Au niveau 5, ou par un parchemin à 375 po. Si les yeux ont été détruits, et non blessés, il faut *Régénération* (prêtre 7, p. 281) |
+
+**La scène** : à l'aube, l'heure de Lathandre, un prêtre du Soleil rend la lumière à un frère qui avait cru ne plus la voir. Elle vaut mieux qu'une ligne dans un compte rendu : la proposer au MJ.
+
+**Le nom.** À Derlusk, Théodoro, Isidoro et Antonio finissent en -o. Aucun de ceux-ci n'est déjà pris dans la campagne :
+
+| Nom | D'où il vient | Pourquoi lui |
+| --- | --- | --- |
+| **Siméo** | Siméon, « il a entendu » | Il ne voit plus, il écoute : c'est à la voix qu'il a reconnu un ami |
+| **Célestino** | « du ciel » | Un prêtre du Soleil que l'on a tiré de sous terre |
+| **Tobio** | Tobie ; dans son livre, un fils rend la vue à son père | Le nom annonce la guérison |
+| **Théodulo** | « serviteur du dieu » | Parent de Théodoro : un orphelin que le temple a nommé |
+| **Ambrosio** | « l'immortel » | Morgus voulait en faire une momie ; il est vivant |
+
+À éviter : Lucio (trop près de Lucas), Elio (d'Élysia et d'Elrayck), Aurelio (d'Aurélia). Le conseil : **Siméo**, court et facile à entendre à la table. « Michael » peut rester le nom que lui donnaient ses geôliers.
+
+Une fois choisi, le reporter dans [la séance](seances/aventure-6.html#etape-10-le-jeune-frere) et sur [les personnages](personnages.html#p-le-prisonnier-de-kzelter).
 :::
 
 ::: repli
@@ -134,7 +164,7 @@ Une vision montre Isidoro reformant la compagnie de son père, avec un magicien 
 
 | Allié | Ce qu'il apporte | Comment l'approcher |
 | --- | --- | --- |
-| [Malakar](personnages.html#p-malakar) et l'ancienne compagnie du père | Un archimage, le père d'Isidoro, celui de Lucas et le maître du temple : peut-être de quoi arrêter Balagos | Le mot de passe, s'il vaut encore ; les réconcilier <!-- jusque: malakar --> |
+| [Malakar](personnages.html#p-malakar) et l'ancienne compagnie du père | Un archimage, le père d'Isidoro, celui de Lucas et le maître du temple : peut-être de quoi arrêter Balagos | [Chez Malakar](chez-malakar.html) : se faire annoncer, donner avant de demander, les réconcilier <!-- jusque: malakar --> |
 | Ankhapur : [Lissa](personnages.html#p-lissa), le roi Janol, Khelben Bâton-Noir | Peut-être de quoi détruire le phylactère ; ils ont chassé le Trône de Fer | Par Lissa, qu'Isidoro a connue à Derlusk |
 | [Les Lames de Tymora](lames-de-tymora.html) | Des commandos, des documents ; plus tard Marius, Ninfaya et Kismet | La charte de Théodoric |
 | [Charles Bridgestone](personnages.html#p-charles) | Bridgestone et sa légitimité | À Bridgestone, reprise avant le 15 Tarsakh |

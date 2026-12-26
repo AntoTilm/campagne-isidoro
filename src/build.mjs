@@ -771,7 +771,7 @@ const cartesLieux = new Map(); // carte.html#l-… -> { desc, zone }
 // Pages de référence où les noms deviennent des liens, et ce qui y sépare deux « premières mentions ».
 const SECTION = /^<h[23]\b/i;
 const COUPES = {
-  'prochaine-seance.html': SECTION, 'recoupements.html': SECTION, 'personnages.html': /^<article\b/i, 'carte.html': /^<li\b/i, 'chronologie.html': /^<li\b/i, 'isidoro.html': SECTION,
+  'prochaine-seance.html': SECTION, 'chez-malakar.html': SECTION, 'recoupements.html': SECTION, 'personnages.html': /^<article\b/i, 'carte.html': /^<li\b/i, 'chronologie.html': /^<li\b/i, 'isidoro.html': SECTION,
   'progression.html': SECTION, 'regles.html': SECTION, 'lames-de-tymora.html': SECTION, 'operation-kzelter.html': SECTION, 'archives.html': SECTION,
 };
 // Sous chaque recoupement : les intrigues, objets et règles qu'il touche (les personnes et les lieux sont liés dans son texte).

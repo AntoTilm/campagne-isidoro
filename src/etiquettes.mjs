@@ -370,7 +370,7 @@ function decouperHtml(html, premiere, { ajouter, titre, poserSection, etat }) {
 // ---------------------------------------------------------------- tout le site
 
 const PAGES = {   // pages de référence, dans l'ordre où un dossier les montre
-  'prochaine-seance.md': 'suite', 'recoupements.html': 'recoupement', 'personnages.md': 'fiche', 'carte.html': 'carte', 'chronologie.html': 'chronologie',
+  'prochaine-seance.md': 'suite', 'chez-malakar.md': 'suite', 'recoupements.html': 'recoupement', 'personnages.md': 'fiche', 'carte.html': 'carte', 'chronologie.html': 'chronologie',
   'isidoro.md': 'heros', 'progression.html': 'heros', 'regles.md': 'regle', 'lames-de-tymora.md': 'heros', 'operation-kzelter.md': 'archive', 'archives.md': 'archive',
 };
 export const GENRES = {
