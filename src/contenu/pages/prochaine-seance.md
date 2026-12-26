@@ -25,7 +25,7 @@ Prochaine séance : date à confirmer. <!-- jusque: aventure-7 -->
 
 - [ ] Le mot de passe de Malakar a sans doute déjà changé ([pourquoi](#le-mot-de-passe-et-la-lune)) : comment avoir le nouveau, ou approcher sans lui ? Qui l'avait donné, et où est sa tour ? <!-- jusque: malakar -->
 - [ ] L'expérience de Kzelter fait-elle passer Isidoro au niveau 5 ? <!-- jusque: niveau-5 -->
-- [ ] Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
+- [ ] Quel jour sommes-nous, vers le 4 Mirtul ou plutôt vers le 20 ([pourquoi](#le-calendrier-du-convoi)) ? Le convoi est-il passé à Ankhapur le 16 Ches ou le 16 Tarsakh, et où est-il aujourd'hui ? Combien de jours jusqu'à Cimbar, et peut-on apprendre où et quand le Trône de Fer frappera ?
 
 Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les archives](archives.html).
 
@@ -67,7 +67,7 @@ Le reste est replié ci-dessous. Ce qui est joué ou réglé passe dans [les arc
 
 Le mot de passe a été donné quelques jours avant le 15 Tarsakh ; nous sommes vers le 4 Mirtul. Il change à chaque pleine lune, et il y en a eu une entre-temps, quelle que soit la façon de compter :
 
-- **D'après le calendrier des Royaumes** : pleine lune la nuit d'Herbeverte, entre Tarsakh et Mirtul. C'est ce qui s'accorde avec le MJ, qui la donnait « dans une vingtaine de jours ». La suivante tombe le 30 Mirtul.
+- **D'après le calendrier des Royaumes** : pleine lune la nuit d'Herbeverte, entre Tarsakh et Mirtul. C'est ce qui s'accorde avec le MJ, pour qui il restait alors une vingtaine de jours avant la prochaine ([aventure 6](seances/aventure-6.html#etape-4-le-plan)). La suivante tombe le 30 Mirtul.
 - **D'après [le sacrifice de Mintar](seances/sacrifice-de-mintar.html)** : pleine lune le 15 Tarsakh, donc la suivante vers le 14 Mirtul.
 
 Il faut donc prévoir d'arriver sans mot de passe valable : se faire annoncer au nom du père d'Isidoro, ou chercher qui transmet les nouveaux mots.
@@ -108,7 +108,7 @@ Les étapes du convoi encore devant nous, si Teldorn a tenu ses dates.
 | 11 Eleint | Le phylactère arrive chez Fzoul, à la Citadelle du Corbeau | Trop tard |
 
 ::: note
-Deux dates ne s'accordent pas : l'itinéraire de Teldorn fait passer le convoi à Ankhapur le 16 Ches, le MJ le 16 Tarsakh ([aventure 5](seances/aventure-5.html)). S'il a un mois de retard, Cimbar tomberait vers le 16 Kythorn. La question décide du plan : avec les dates de Teldorn, il reste une douzaine de jours pour voir Malakar puis traverser jusqu'au Chessenta, un trajet pour lequel le convoi compte deux mois depuis Ankhapur ; sans portail, il faudrait viser Selgaunt. Et la date exacte d'aujourd'hui, en Mirtul, reste à confirmer. <!-- jusque: convoi -->
+Deux dates ne s'accordent pas : l'itinéraire de Teldorn fait passer le convoi à Ankhapur le 16 Ches, le MJ le 16 Tarsakh ([aventure 5](seances/aventure-5.html)). S'il a un mois de retard, Cimbar tomberait vers le 16 Kythorn. La question décide du plan : avec les dates de Teldorn, il reste une douzaine de jours pour voir Malakar puis traverser jusqu'au Chessenta, un trajet pour lequel le convoi compte deux mois depuis Ankhapur, en partie par mer. Même à cheval, c'est sans doute trop court : sans portail, il faudrait viser Selgaunt. Et la date d'aujourd'hui reste à confirmer : une vingtaine de jours après la chute de Mintar, c'est vers le 4 Mirtul ; mais le MJ a aussi parlé de deux mois environ après celle de Saelmur, soit vers le 20 Mirtul ([aventure 6](seances/aventure-6.html#etape-13-vingt-jours-plus-tard)). Le convoi de Teldorn aurait alors déjà quitté Cimbar. <!-- jusque: convoi -->
 :::
 
 Sources : [l'itinéraire du convoi](documents/chroniques-teldorn-sombrespoir.html#iv-l-otage-du-phylactere-et-la-lente-route-du-convoi-blinde) et [le mandat du Trône de Fer](documents/mandat-trone-de-fer.html).

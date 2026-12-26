@@ -26,7 +26,7 @@ Sur la route, nous avons rejoint l'armée de Torm, de Tyr et de Heaume qui monta
 
 ## La route de l'ouest
 
-Nous avons marché trois jours par les collines, à une lieue de la route. Lucas lit un pays comme je lis un manuscrit : la mousse, le relief, les fougères. Je n'ai pas tout compris ; je note que l'enfant des villes est devenu un homme des bois, et qu'il en est fier, à juste titre. Le premier soir, il a rapporté du gibier, et j'ai rendu grâce au Seigneur du Matin en lui demandant du pain pour ceux qui n'en ont pas.
+Nous avons marché trois jours par les collines, à un quart de lieue de la route. Lucas lit un pays comme je lis un manuscrit : la mousse, le relief, les fougères. Je n'ai pas tout compris ; je note que l'enfant des villes est devenu un homme des bois, et qu'il en est fier, à juste titre. Le premier soir, il a rapporté du gibier, et j'ai rendu grâce au Seigneur du Matin en lui demandant du pain pour ceux qui n'en ont pas.
 
 Le deuxième jour, il y avait trop de mouvement de l'autre côté de la route. J'ai caché mon soleil sous mon manteau, et j'en ai demandé pardon. Lucas y est allé seul. Il est revenu vite : plusieurs centaines de Zhentarim préparaient une embuscade sur la route qu'allait prendre le maréchal. Tous portaient une rose noire. Lucas a caché un message dans un petit tas de pierres, au bord du chemin, avec un signe qu'un éclaireur saurait lire. C'était tout ce que deux hommes pouvaient faire contre plusieurs centaines. Je me demande encore si c'était assez.
 
