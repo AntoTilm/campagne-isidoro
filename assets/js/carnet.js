@@ -255,6 +255,18 @@
     }
   });
 
+  // Le site ouvert dans deux onglets : celui qui revient à l'écran relit la mémoire, pour ne pas effacer ce qui a été noté dans l'autre.
+  function relire() {
+    try {
+      var t = localStorage.getItem(CLE), x = t && t !== JSON.stringify(C) && JSON.parse(t);
+      if (!x || !Array.isArray(x.notes)) return;
+      C = x; if (!Array.isArray(C.anciens)) C.anciens = [];
+      edite = -1; champ.value = C.brouillon || ''; sortes(); liste(); questions();
+    } catch (e) { /* stockage indisponible */ }
+  }
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) relire(); });
+  window.addEventListener('storage', function (ev) { if (ev.key === CLE) relire(); });
+
   champ.value = C.brouillon || '';
   sortes(); liste();
   // Le registre des noms pèse lourd : il se charge une fois la page prête, ou dès qu'on touche au carnet.

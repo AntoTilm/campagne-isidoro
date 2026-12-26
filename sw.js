@@ -25,7 +25,7 @@ const FICHIERS = {
  "assets/img/soleil.svg": "fa598775",
  "assets/js/apercus.js": "d67136df",
  "assets/js/calendrier.js": "c4ae3438",
- "assets/js/carnet.js": "22d7e7ec",
+ "assets/js/carnet.js": "e0323846",
  "assets/js/carte.js": "26310448",
  "assets/js/catalogue-donnees.js": "1928e0b5",
  "assets/js/catalogue.js": "d45273b6",
