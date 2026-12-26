@@ -31,7 +31,7 @@
   }
 
   // ---------------------------------------------------------------- les noms du registre
-  var noms = [], connus = {}, propres = [];
+  var noms = [], connus = {}, ecrits = {}, propres = [];
   var HORS = /^(Intrigue|Ce jour-là|Règle|Don|Nuit|Classe)/, CHOSES = /^(Sort|Objet)/;
   function ajouterNom(nom, chose) {
     nom = nom.replace(/\s*[«(].*$/, '').replace(/^(?:L’|L'|Le |La |Les )(?=\p{Lu})/u, '').trim();
@@ -39,7 +39,7 @@
     connus['=' + nom] = 1;
     var mots = Lames.aplatir(nom).trim().split(' ');
     noms.push({ nom: nom, mots: mots, chose: chose });
-    if (!chose) mots.forEach(function (m, i) { if (m.length >= 4) { if (!connus[m]) propres.push(m); connus[m] = nom.split(/[\s'’-]+/)[i] || nom; } });
+    if (!chose) mots.forEach(function (m, i) { if (m.length >= 4) { if (!connus[m]) propres.push(m); connus[m] = (nom.split(/[\s'’-]+/)[i] || nom).replace(/[^\p{L}]+$/u, ''); } });
   }
   function chargerNoms() {
     return Lames.charger('apercus.js').then(function () {
@@ -51,6 +51,11 @@
       return Lames.passages('campagne');
     }).then(function (P) {
       (P.catalogue || []).forEach(function (o) { ajouterNom(o.nom, true); });
+      // Pour la correction : un mot déjà écrit dans le registre est bon ; un nom qui s'y écrit aussi sans majuscule n'est pas un nom propre.
+      var tout = P.sections.map(function (s) { return s.titre + ' ' + s.passages.map(function (p) { return p.texte; }).join(' '); }).join(' '), communs = {};
+      (tout.match(/(?<![\p{L}’'-])\p{Ll}\p{L}{3,}/gu) || []).forEach(function (w) { communs[Lames.aplatir(w).trim()] = 1; });
+      Lames.aplatir(tout).split(/\s+/).forEach(function (w) { ecrits[w] = 1; });
+      propres = propres.filter(function (w) { return !communs[w]; });
       if (!C.n) {
         P.sections.forEach(function (s) { var m = /^seances\/aventure-(\d+)\.html/.exec(s.url); if (m) C.n = Math.max(C.n, Number(m[1])); });
         C.n++; garder(); tete();
@@ -75,6 +80,10 @@
     }
     return p[b.length];
   }
+  // Comme ça se dicte : « Derlusque » et « Derlusk », « Alquatar » et « Alcatar » donnent le même son.
+  function son(w) {
+    return w.replace(/ph/g, 'f').replace(/qu|ck|q/g, 'k').replace(/c(?![eiyh])/g, 'k').replace(/y/g, 'i').replace(/([a-z])\1/g, '$1').replace(/(.{3})e?s?$/, '$1');
+  }
   function proposer(debut) {
     var m = /([\p{L}\p{N}][\p{L}\p{N}’'-]*)$/u.exec(debut);
     if (!m || m[1].length < 3) return [];
@@ -92,12 +101,17 @@
   }
   // Un nom propre presque connu, « Malacar ». En tête de phrase, la majuscule ne prouve rien : on y est plus prudent.
   function correction(texte) {
-    var re = /(^|[.!?:«\n]\s*)?(?<![\p{L}’'-])(\p{Lu}[\p{L}’'-]{4,})/gu, m;
+    var re = /(^|[.!?:«\n]\s*)?(?<![\p{L}-])(\p{Lu}[\p{L}’'-]{4,})/gu, m;
     while ((m = re.exec(texte))) {
       var w = Lames.aplatir(m[2]).trim(), tete = m[1] != null;
-      if (connus[w] || w.indexOf(' ') >= 0 || (tete && w.length < 6)) continue;
+      if (connus[w] || ecrits[w] || w.indexOf(' ') >= 0 || (tete && w.length < 6)) continue;
       var max = w.length > 7 && !tete ? 2 : 1, mieux = null, d = max + 1;
-      propres.forEach(function (p) { if (p.length < 5) return; var e = ecart(w, p, max); if (e < d) { d = e; mieux = p; } });
+      propres.forEach(function (p) {
+        if (p.length < 5) return;
+        var e = ecart(w, p, max);
+        if (e > 1 && son(w) === son(p)) e = 1;
+        if (e < d) { d = e; mieux = p; }
+      });
       if (mieux) return { mot: m[2], nom: connus[mieux] };
     }
     return null;

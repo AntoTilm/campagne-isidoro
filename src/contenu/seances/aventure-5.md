@@ -99,7 +99,7 @@ S'y ajoute le **convoi du phylactère**, que Fzoul attend à Château-Zhentil : 
 - **Combien** : au moins trois. Le convoi ; celui qu'Élysia garde dans les Monts Néther ; la part d'âme liée au Mini-Mythallar d'Ankharia. Peut-être d'autres au Shaar, où Alcatar a fait son bâton d'onyx, et sous l'Anauroch. Le seul moyen de le tuer vraiment : tous les détruire.
 - **Le convoi** : Teldorn croyait tenir l'unique phylactère. Un vrai, ou un leurre ? Personne ne sait le dire.
 - **Les portails** : Teldorn écrit que le phylactère ne peut pas passer par ses portails de l'ombre sans faire sauter le réseau. Idée lancée : l'y faire passer exprès. Isidoro demande d'abord pourquoi Teldorn l'a écrit.
-- **Faeltar** : s'il vit, il en sait long sur Alcatar ; sa piste passe par Rougemélèze, chez Andbar, au bout du portail de la Surbin.
+- **Faeltar** : s'il vit, il en sait long sur Alcatar ; sa piste passe par Rougemélèze, chez Andbar, au bout du portail de la Surbrin.
 - **Le Trône de Fer** : payé par Teldorn, il doit frapper le convoi. Le MJ le dit implanté à Ankhapur. Le convoi a quitté Ankhapur le 16 Tarsakh pour remonter vers le nord, puis prendre un bateau jusqu'à Château-Zhentil.
 - **Le dragon** : ce que l'on sait s'arrête juste après Mintar, que le dragon est venu brûler.
 
