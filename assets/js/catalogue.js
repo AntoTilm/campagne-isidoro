@@ -8,6 +8,9 @@
   if (!hote || !D) return;
   var PAR_BESOIN = 8, PAR_LISTE = 40;
   var GENRES = [['', 'Tout'], ['objet', 'Objets'], ['potion', 'Potions'], ['parchemin', 'Parchemins'], ['baguette', 'Baguettes'], ['prepare', 'Sorts d’Isidoro']];
+  var CLASSES = [['', 'Toutes'], ['pretre', 'Prêtre'], ['mage', 'Ensorceleur ou magicien'], ['druide', 'Druide'], ['barde', 'Barde'], ['paladin', 'Paladin'], ['rodeur', 'Rôdeur'], ['assassin', 'Assassin']];
+  var SIGLES = { pretre: 'Prê', mage: 'Ens/Mag', druide: 'Dru', barde: 'Bard', paladin: 'Pal', rodeur: 'Rôd', assassin: 'Asn' };
+  var DOMAINES_ISIDORO = ['Soleil', 'Force', 'Connaissance'];
   var PRIX = [['', 'Tous les prix'], ['50', '50 po au plus'], ['300', '300 po au plus'], ['1000', '1 000 po au plus'], ['5000', '5 000 po au plus'], ['20000', '20 000 po au plus']];
   var LIVRES = [['', 'Tous les livres'], ['base', 'MdJ et GdM seulement'], ['35', 'Livres 3.5']].concat(
     Object.keys(D.livres).map(function (c) { return [c, D.livres[c][0]]; }));
@@ -17,8 +20,9 @@
   var ACCENTS = { necromancie: 'Nécromancie', evocation: 'Évocation', creation: 'Création', guerison: 'Guérison', teleportation: 'Téléportation', chimere: 'Chimère', electricite: 'Électricité', lumiere: 'Lumière', obscurite: 'Obscurité',
     vegetaux: 'Végétaux', propriete: 'Propriété d’arme ou d’armure', baton: 'Bâton', fleche: 'Flèche', tete: 'Tête', epaules: 'Épaules', saintete: 'Sainteté', resistance: 'Résistance', alteration: 'Altération', inne: 'Inné',
     'armure-naturelle': 'Armure naturelle', 'mort-vivant': 'Morts-vivants', demon: 'Démons et diables', golem: 'Golems et créatures artificielles', tyrannoeil: 'Tyrannœil', phylacteres: 'Phylactères', 'eau-benite': 'Eau bénite', 'baguette-de-silence': 'Baguette de silence', 'baguette-de-soins': 'Baguette de soins',  merveilleux: 'Objet merveilleux' };
+  D.sorts.forEach(function (s) { s[13].forEach(function (d) { var n = d.replace(/ \d$/, ''); ACCENTS[clef(n)] = ACCENTS[clef(n)] || n; }); });
   function intitule(e) { var v = e.split(':')[1]; return ACCENTS[v] || (v.charAt(0).toUpperCase() + v.slice(1)).replace(/-/g, ' '); }
-  var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'niveau', 'livre', 'usage', 'etiquette', 'idees', 'signets'];
+  var CLES = ['fiche', 'mission', 'q', 'genre', 'max', 'classe', 'niveau', 'livre', 'usage', 'etiquette', 'idees', 'signets'];
   var etat = lire(), ouverts = {};
 
   function lire() {
@@ -42,9 +46,13 @@
   var TOUT = D.objets.map(function (o) {
     return { sorte: 'objet', nom: o[0], prix: o[1], texte: o[2], livre: o[3], page: o[4], usages: o[5], effet: o[6], marques: o[7] };
   }).concat(D.sorts.map(function (s) {
-    var n = /Prê (\d)/.exec(s[1]);
-    return { sorte: 'sort', nom: s[0], niveaux: s[1], livre: s[2], page: s[3], usages: s[4], effet: s[5], nls: s[6], parchemin: s[7], divin: s[8], baguette: s[9], potion: s[10], comp: s[11], marques: s[12],
-      pretre: n ? +n[1] : null, niveau: Math.min.apply(null, s[1].match(/\d/g).map(Number)) };
+    var par = {}, moi = [];                     // niveau de chaque classe, puis les façons dont Isidoro prépare ce sort
+    s[1].split(', ').forEach(function (c) { var m = /^(.+) (\d)$/.exec(c); par[m[1]] = +m[2]; });
+    if (par['Prê'] !== undefined) moi.push([par['Prê'], 'sort de prêtre, niveau ' + par['Prê']]);
+    if (s[14] !== null) moi.push([s[14], (moi.length ? 'niveau ' + s[14] + ' pour un prêtre cloîtré' : 'sort de prêtre cloîtré, niveau ' + s[14]) + ' (Arcanes Exhumés p.\u00A057)']);
+    s[13].forEach(function (d) { var m = /^(.+) (\d)$/.exec(d); if (DOMAINES_ISIDORO.indexOf(m[1]) >= 0) moi.push([+m[2], 'sort de domaine (' + d + ')']); });
+    return { sorte: 'sort', nom: s[0], niveaux: s[1], livre: s[2], page: s[3], usages: s[4], effet: s[5], nls: s[6], parchemin: s[7], divin: s[8], baguette: s[9], potion: s[10], comp: s[11], marques: s[12], domaines: s[13], par: par,
+      moi: moi.map(function (m) { return m[1]; }).join(' ; '), isidoro: moi.length ? Math.min.apply(null, moi.map(function (m) { return m[0]; })) : null, niveau: Math.min.apply(null, s[1].match(/\d/g).map(Number)) };
   }));
   var PAR_ID = {};
   function clef(s) { return plat(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -103,10 +111,11 @@
     if (g === 'objet' && x.sorte !== 'objet') return false;
     if (g && g !== 'objet') {
       if (x.sorte === 'objet') { if (g === 'prepare' || !new RegExp('^' + (g === 'potion' ? '(potion|huile|elixir|philtre|serum|onguent|baume)' : g)).test(x.titre)) return false; }
-      else if (g === 'potion' ? !x.potion || x.potion === '?' : g === 'baguette' ? !x.baguette : g === 'prepare' ? x.pretre === null : false) return false;
+      else if (g === 'potion' ? !x.potion || x.potion === '?' : g === 'baguette' ? !x.baguette : g === 'prepare' ? x.isidoro === null : false) return false;
     }
+    if (etat.classe && (x.sorte !== 'sort' || x.par[SIGLES[etat.classe]] === undefined)) return false;
     if (etat.max) { var p = prixDe(x); if (p === null || p === '' || p > +etat.max) return false; }
-    if (etat.niveau && (x.sorte !== 'sort' || (g === 'prepare' && x.pretre !== null ? x.pretre : x.niveau) > +etat.niveau)) return false;
+    if (etat.niveau && (x.sorte !== 'sort' || (etat.classe ? x.par[SIGLES[etat.classe]] : g === 'prepare' ? x.isidoro : x.niveau) > +etat.niveau)) return false;
     if (etat.livre) {
       var l = D.livres[x.livre];
       if (etat.livre === 'base' ? l[1] !== 'base' : etat.livre === '35' ? l[1] === '3.0' : etat.livre !== x.livre) return false;
@@ -144,7 +153,7 @@
       if (x.baguette) forme('Baguette', po(x.baguette));
       if (x.potion) forme('Potion', x.potion === '?' ? 'à vérifier' : po(x.potion));
       li.appendChild(f);
-      li.appendChild(el('p', 'catalogue__qui', (x.pretre !== null ? 'Isidoro : sort de prêtre, niveau ' + x.pretre + '.' : 'Pas un sort de prêtre : parchemin par Lucas, DD ' + (20 + x.nls) + ' ; baguette, DD 20.')
+      li.appendChild(el('p', 'catalogue__qui', (x.isidoro !== null ? 'Isidoro : ' + x.moi + '.' : 'Pas un sort de prêtre : parchemin par Lucas, DD ' + (20 + x.nls) + ' ; baguette, DD 20.')
         + (x.comp ? ' Composante : ' + po(x.comp) + (x.nom === 'Animation des morts' ? ' par dé de vie' : '') + ' par lancement, comprise.' : '')));
     }
     var bas = el('p', 'catalogue__bas'), l = D.livres[x.livre];
@@ -156,7 +165,7 @@
     var pied = el('p', 'catalogue__etiquettes');
     x.usages.forEach(function (u) { if (u === 'idee' || u === 'mal') return; var a = el('a', '', D.usages[u]); a.href = '#usage=' + u; pied.appendChild(a); });
     x.marques.forEach(function (e) {
-      var f = e.split(':')[0], a = el('a', 'catalogue__marque', (f === 'bonus' ? 'Bonus : ' : f === 'domaine' ? 'Domaine : ' : '') + intitule(e));
+      var f = e.split(':')[0], a = el('a', 'catalogue__marque', f === 'domaine' ? 'Domaine : ' + ((x.domaines || []).filter(function (d) { return 'domaine:' + clef(d.replace(/ \d$/, '')) === e; })[0] || intitule(e)) : (f === 'bonus' ? 'Bonus : ' : '') + intitule(e));
       a.href = FAMILLES[f] ? '#etiquette=' + e : 'dossiers/' + e.replace(':', '-') + '.html'; pied.appendChild(a);
       if (D.dossiers && D.dossiers.indexOf(e) >= 0) {
         var d = el('a', 'catalogue__marque', 'Dossier →'); d.href = 'dossiers/' + e.replace(':', '-') + '.html'; d.setAttribute('aria-label', 'Dossier : ' + intitule(e)); pied.appendChild(d);
@@ -207,6 +216,12 @@
       .sort(function (b, c) { return score(c) - score(b) || Math.abs(prix(b) - prix(x)) - Math.abs(prix(c) - prix(x)) || b.nom.localeCompare(c.nom, 'fr'); }).slice(0, 24)), 'g');
   }
 
+  // Ce qui est filtré, en mots : on arrive souvent ici par un lien, sans avoir vu les réglages.
+  function filtre() {
+    var nom = function (l, v) { return v && l.filter(function (c) { return c[0] === v; }).map(function (c) { return c[1]; })[0]; };
+    return [etat.mission && D.missions[etat.mission].nom, nom(GENRES, etat.genre), etat.q && '« ' + etat.q + ' »', D.usages[etat.usage], etat.etiquette && intitule(etat.etiquette), nom(PRIX, etat.max),
+      etat.classe && 'sorts ' + (/^[EA]/.test(nom(CLASSES, etat.classe)) ? 'd’' : 'de ') + nom(CLASSES, etat.classe).toLowerCase(), etat.niveau && (etat.niveau === '1' ? 'niveaux 0 et 1' : 'niveau ' + etat.niveau + ' au plus'), nom(LIVRES, etat.livre), etat.idees && 'ce à quoi on pense moins', etat.signets && 'mes signets'].filter(Boolean).join(', ');
+  }
   function rendre() {
     ecrire();
     puces.forEach(function (p) { p.b.setAttribute('aria-pressed', String((etat.mission || '') === p.id)); });
@@ -234,7 +249,7 @@
         var s = el('section', 'catalogue__besoin'); s.dataset.cle = 'b' + i; s.tabIndex = -1;
         s.appendChild(el('h2', '', b[0]));
         var objets = tas[i].filter(function (x) { return x.sorte === 'objet'; }).sort(tri), sorts = tas[i].filter(function (x) { return x.sorte === 'sort'; })
-          .sort(function (a, c) { return (c.pretre !== null) - (a.pretre !== null) || tri(a, c); });
+          .sort(function (a, c) { return (c.isidoro !== null) - (a.isidoro !== null) || tri(a, c); });
         [['o', 'Objets', objets], ['s', 'Sorts, parchemins, baguettes et potions', sorts]].forEach(function (g) {
           if (!g[2].length) return;
           var d = el('div'); d.dataset.cle = 'b' + i + g[0];
@@ -248,8 +263,8 @@
       total = trouves.length; trouves.sort(tri);
       var s = el('div'); s.dataset.cle = 'l'; s.appendChild(liste(trouves, 'l', PAR_LISTE)); resultats.appendChild(s);
     }
-    compte.textContent = !total && etat.signets ? 'Aucun signet ici : touchez « ☆ Garder » sous une entrée.' : total ? total + (total > 1 ? ' entrées' : ' entrée') : 'Rien ne correspond : enlevez un filtre ou essayez un autre mot.';
-    effacer.hidden = !CLES.some(function (k) { return etat[k]; });
+    compte.textContent = !total && etat.signets ? 'Aucun signet ici : touchez « ☆ Garder » sous une entrée.' : total ? total + (total > 1 ? ' entrées' : ' entrée') + (filtre() ? '\u00A0· ' + filtre() : '') : 'Rien ne correspond : enlevez un filtre ou essayez un autre mot.';
+    effacer.hidden = !filtree();
   }
   function regler(k, v) { if (v) etat[k] = v; else delete etat[k]; ouverts = {}; rendre(); }
 
@@ -281,6 +296,7 @@
   var q = champ('Chercher', el('input')), attente; q.type = 'search'; q.placeholder = 'silence, corde, vampire…'; champs.q = q;
   q.addEventListener('input', function () { clearTimeout(attente); attente = setTimeout(function () { regler('q', q.value.trim()); }, 180); });
   choix('Prix', 'max', PRIX);
+  choix('Classe', 'classe', CLASSES);
   choix('Niveau de sort', 'niveau', [['', 'Tous'], ['1', '0 et 1'], ['2', '2 au plus'], ['3', '3 au plus'], ['4', '4 au plus'], ['5', '5 au plus'], ['6', '6 au plus'], ['7', '7 au plus'], ['8', '8 au plus'], ['9', '9 au plus']]);
   choix('Usage', 'usage', [['', 'Tous les usages']].concat(USAGES.filter(function (u) { return u !== 'idee'; }).map(function (u) { return [u, D.usages[u]]; }).sort(function (a, b) { return a[1].localeCompare(b[1], 'fr'); })));
   choix('Livre', 'livre', LIVRES);
@@ -303,8 +319,13 @@
   var resultats = el('div', 'catalogue__resultats'); hote.appendChild(resultats);
 
   function remplir() { Object.keys(champs).forEach(function (k) { champs[k].value = etat[k] || ''; }); idees.checked = !!etat.idees; }
+  // Un lien qui filtre (« #usage=silence ») ou qui ouvre une fiche mène aux réponses ; les réglages restent au-dessus.
+  function filtree() { return CLES.some(function (k) { return etat[k]; }); }
+  function viser() { (etat.fiche || !filtree() ? hote : barre).scrollIntoView({ block: 'start' }); }
   window.addEventListener('hashchange', function () {
-    if (/=/.test(location.hash) || !location.hash || location.hash === '#') { etat = lire(); ouverts = {}; remplir(); rendre(); hote.scrollIntoView({ block: 'start' }); }
+    if (/=/.test(location.hash) || !location.hash || location.hash === '#') { etat = lire(); ouverts = {}; remplir(); rendre(); viser(); }
   });
   remplir(); rendre();
+  var entree = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (filtree() && (!entree || entree.type === 'navigate')) viser();   // en revenant sur la page, on la retrouve où on l'avait laissée
 })();

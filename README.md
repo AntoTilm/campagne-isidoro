@@ -125,11 +125,11 @@ La frise est dans `pages/chronologie.html`. Au-dessus, le calendrier de 1373 se 
 
 ## Objets et sorts
 
-`catalogue.html` affiche `src/contenu/catalogue/` : `objets.tsv`, `sorts.tsv` (niveaux 0 à 9, prix en parchemin, baguette et potion), `missions.json` (les besoins de chaque mission) et `reperes.json` (titres des livres, noms des usages). L'affichage et les filtres sont dans `assets/js/catalogue.js`.
+`catalogue.html` affiche `src/contenu/catalogue/` : `objets.tsv`, `sorts.tsv` (niveaux 0 à 9, prix en parchemin, baguette et potion, domaines, niveau du prêtre cloîtré quand il diffère), `missions.json` (les besoins de chaque mission) et `reperes.json` (titres des livres, noms des usages). L'affichage et les filtres sont dans `assets/js/catalogue.js`.
 
 Les trois premiers fichiers viennent de l'inventaire du projet Claude (`inventaire-missions/`) : corriger là-bas, puis `python3 vers-le-site.py CHEMIN_DU_DEPOT` et `node src/build.mjs`.
 
-L'adresse garde les filtres, pour envoyer une sélection : `catalogue.html#mission=infiltration&max=500&genre=potion`. Clés : `mission`, `q` (mots), `genre` (objet, potion, parchemin, baguette, prepare), `max`, `niveau`, `livre` (base, 35 ou un sigle), `usage`, `etiquette` (`ecole:illusion`), `idees=1`, `signets=1`, `fiche` (une entrée).
+L'adresse garde les filtres, pour envoyer une sélection : `catalogue.html#mission=infiltration&max=500&genre=potion`. Clés : `mission`, `q` (mots), `genre` (objet, potion, parchemin, baguette, prepare), `max`, `classe` (pretre, mage, druide, barde, paladin, rodeur, assassin), `niveau`, `livre` (base, 35 ou un sigle), `usage`, `etiquette` (`ecole:illusion`), `idees=1`, `signets=1`, `fiche` (une entrée).
 
 ## L'index des règles
 

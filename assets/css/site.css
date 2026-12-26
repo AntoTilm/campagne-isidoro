@@ -920,6 +920,7 @@ a.ecran__bouton { display: inline-block; line-height: 2.1rem; text-decoration: n
 .catalogue__case { grid-column: 1 / -1; display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; }
 .catalogue__case input { width: 1.25rem; height: 1.25rem; flex: none; accent-color: var(--aurore); }
 .catalogue__barre { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.75rem; margin: .8rem 0 0; }
+.catalogue__barre button { flex: none; white-space: nowrap; }
 .catalogue__compte { margin: 0; }
 .catalogue__besoin > h2 { margin: 2rem 0 .3rem; font-size: 1.5rem; }
 .catalogue__besoin { scroll-margin-top: 1rem; outline: none; }

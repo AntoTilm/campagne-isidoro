@@ -56,7 +56,7 @@ Onguent d'insaisissabilité	1000	1000	GdM	250	fuite,conso,idee	+20 aux tests d'�
 Perle de thaumaturgie (1er niveau)	1000	1000	GdM	250	sorts	récupère un sort de niveau 1 déjà lancé, 1/jour	type:merveilleux
 Perle de thaumaturgie (2e niveau)	4000	4000	GdM	250	sorts	récupère un sort de niveau 2, 1/jour	type:merveilleux
 Perle de thaumaturgie (3e niveau)	9000	9000	GdM	250	sorts	récupère un sort de niveau 3, 1/jour	type:merveilleux
-Phylactère du croyant	1000	1000	GdM	251	info,saves,idee	prévient avant un acte contraire à la foi ou à l'alignement	type:merveilleux,intrigue:phylacteres
+Phylactère du croyant	1000	1000	GdM	251	info,saves,idee	prévient avant un acte contraire à la foi ou à l'alignement	type:merveilleux
 Élixir de souffle enflammé	1100	1100	GdM	246	degats,conso	crache trois fois 4d6 de feu en 1 h	type:potion
 Flûte d'Hameln	1150	1150	GdM	247	invocation,distraction,idee	attire et dirige des rats	type:instrument
 Poudre d'illusion	1200	1200	GdM	252	deguisement,illusion,conso	change l'apparence d'une créature pendant 2 h	type:alchimie
@@ -133,7 +133,7 @@ Collier d'adaptation	9000	9000	GdM	244	eau,survie,saves,idee	immunité aux gaz e
 Talisman des sphères	9000	9000	GdM	236-238	force		type:merveilleux,emplacement:cou
 Gant de rangement	10000	10000	GdM	247	cache,idee	une arme ou un objet disparaît dans le gant : entrer « désarmé »	type:merveilleux
 Cape de prestidigitateur	10080	10080	GdM	240	fuite,mobilite	porte dimensionnelle 1/jour	type:merveilleux,emplacement:epaules
-Phylactère d'ascendant sur les morts-vivants	11000	11000	GdM	251	renvoi,anti-mort-vivant	renvoie comme un prêtre de 4 niveaux de plus	type:merveilleux,creature:mort-vivant,intrigue:phylacteres
+Phylactère d'ascendant sur les morts-vivants	11000	11000	GdM	251	renvoi,anti-mort-vivant	renvoie comme un prêtre de 4 niveaux de plus	type:merveilleux,creature:mort-vivant
 Gantelet de rouille	11500	11500	GdM	247	degats,anti-golem	désagrège le métal	type:merveilleux,emplacement:mains,creature:golem
 Bottes de rapidité	12000	12000	GdM	239	mobilite,force	rapidité 10 rounds/jour	type:merveilleux,emplacement:pieds
 Lunettes de nyctalope	12000	12000	GdM	249	vision,discretion	vision dans le noir 18 m : agir sans lumière	type:merveilleux,emplacement:yeux
@@ -175,7 +175,7 @@ Armure de mimétisme	2700	2700	GdM	230	deguisement,cache,idee	propriété : l'ar
 Chemise de mailles en mithral	1100	1100	GdM	231	armure,discretion	armure légère presque sans malus	type:armure,emplacement:torse
 Argent alchimique (dague, projectiles)	22	22	GdM	288	anti-fielon,degats	contourne la réduction des dégâts /argent (dague +20 po)	type:alchimie,creature:demon
 Fer froid (arme)	voir livre		GdM	288	anti-fielon,degats	coûte le double de l'arme : démons et fées	type:arme,creature:demon
-Adamantium (arme)	3000	3000	GdM	288	acces,anti-golem,degats	+3 000 po : ignore la solidité, casse serrures et golems	type:arme,creature:golem,objet:adamantium
+Adamantium (arme)	3000	3000	GdM	288	acces,anti-golem,degats	+3 000 po : ignore la solidité, casse serrures et golems	type:arme,creature:golem,objet:adamantium,intrigue:phylacteres
 Baume guérisseur	10	10	CAv	118	soins,conso	+1 en Premiers secours	type:alchimie
 Boule flash	50	50	CAv	118	controle,fuite,distraction,conso,idee	ressemble à un bouton ; aveugle 1 round dans 1,50 m (Vig DD 15)	
 Chandelle de méticulosité	100	100	CAv	118	pieges,info,conso	+1 Contrefaçon, Décryptage, Estimation, Fouille pendant 1 h	
@@ -360,7 +360,7 @@ Masque de pierre lunaire	12000	12000	MF	164	vision,discretion	vision dans le noi
 Masque miroir	8759	8759	MF	165	protection		type:merveilleux
 Pierres de communication	15000	15000	MF	166	communication	un message 1/jour	type:merveilleux
 Pendentif de la licorne	28000	28000	MF	165	soins,poison		type:merveilleux,emplacement:cou
-Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de liche ou un cimetière	type:merveilleux,emplacement:cou,creature:mort-vivant,creature:dragon
+Talisman du crâne de dragon	4000	4000	MF	167	anti-mort-vivant,discretion,fuite,idee	invisibilité pour les morts-vivants 30 min pour trois personnes : traverser un repaire de liche ou un cimetière	type:merveilleux,emplacement:cou,creature:mort-vivant,creature:liche,creature:dragon
 Torque de la déesse +1	4500	4500	MF	168	saves,armure	torque de Séluné, contre les lycanthropes	type:merveilleux,emplacement:cou,creature:lycanthrope
 Tatouage (protection)	80000	80000	MF	167	protection		type:merveilleux
 Anneau du Dragon Pourpre	215	215	MF	145	social,lumiere,idee	insigne des officiers du Cormyr	type:anneau,emplacement:doigts,creature:dragon
@@ -435,8 +435,8 @@ Dague de maître en argent	322	322	GdM	225	degats,anti-fielon	passe la RD des ly
 Javeline de foudre	1500	1500	GdM	226	degats,conso	éclair 5d6 en ligne, une seule fois ; pas de jet d'attaque	type:arme
 Flèche mortelle	2282	2282	GdM	226	degats,conso	liée à un type de créature : Vigueur DD 20 ou la mort (les morts-vivants sont détruits)	type:munition,creature:mort-vivant
 Grande flèche mortelle	4057	4057	GdM	226	degats,conso	comme la flèche mortelle, Vigueur DD 23	type:merveilleux
-Dague en adamantium	3002	3002	GdM	225	degats,acces,anti-golem	entame serrures, chaînes et golems	type:arme,creature:golem,objet:adamantium
-Hache d'armes en adamantium	3010	3010	GdM	226	acces,degats,anti-golem	abat une porte ou un mur en ignorant la solidité inférieure à 20	type:arme,creature:golem,objet:adamantium
+Dague en adamantium	3002	3002	GdM	225	degats,acces,anti-golem	entame serrures, chaînes et golems	type:arme,creature:golem,objet:adamantium,intrigue:phylacteres
+Hache d'armes en adamantium	3010	3010	GdM	226	acces,degats,anti-golem	abat une porte ou un mur en ignorant la solidité inférieure à 20	type:arme,creature:golem,objet:adamantium,intrigue:phylacteres
 Brise-arme	4315	4315	GdM	225	degats	épée longue +1, +5 pour briser l'arme adverse	type:merveilleux
 Dague venimeuse	8302	8302	GdM	225	poison,degats	dague +1 qui empoisonne 1 fois/jour (DD 14)	type:arme
 Trident d'alerte sous-marine	10115	10115	GdM	227	eau,detection	repère les prédateurs aquatiques	type:arme
@@ -1362,7 +1362,7 @@ Céphalomètre	36450	36450	Out	73	info,controle,charme	sonde les pensées d'un s
 Disque dérivant	113760	113760	Out	73	vol,transport	disque de pierre volant, porte 150 kg	type:merveilleux
 Extension de tentacule	32000	32000	Out	74	degats,idee	+2 et allonge d'un tentacule	type:merveilleux
 Statuette merveilleuse (pierreux volant)	16500	16500	Out	74	vol,transport	monture volante de pierre	type:merveilleux
-Torque d'antimagie	25000	25000	Out	75	anti-mage,protection,fuite	zone d'antimagie sur soi, 1 fois par jour	type:merveilleux,emplacement:cou
+Torque d'antimagie	25000	25000	Out	75	anti-mage,protection,fuite	zone d'antimagie sur soi, 1 fois par jour	type:merveilleux,emplacement:cou,intrigue:phylacteres
 Sceptre d'annulation de faerzress	50000	50000	Out	75	acces,sorts	annule la faerzress à 3 m, 1 heure par jour	type:sceptre
 Sceptre de tissage	90000	90000	Out	75	mobilite,controle,protection	peau et toiles d'araignée, liberté de mouvement dans les toiles	type:sceptre
 Bâton des portails	120000	120000	Out	72	transport,fuite	analyse et détourne les portails, porte dimensionnelle, éther	type:baton

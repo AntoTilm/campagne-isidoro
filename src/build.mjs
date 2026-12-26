@@ -900,7 +900,7 @@ for (const l of RELATIONS.liens) {
     livres: Object.fromEntries(Object.entries(livres).filter(([k]) => cites.has(k)).map(([k, [nom, regles]]) => [k, [typo(nom), regles]])),
     usages, missions,
     objets: objets.map((o) => [typo(o.nom), nombre(o.prix_po), o.prix, o.livre, o.page, etiquettes(o), typo(o.effet), marques(o)]),
-    sorts: sorts.map((s) => [typo(s.nom), s.niveaux, s.livre, s.page, etiquettes(s), typo(s.effet), Number(s.nls), nombre(s.parchemin), nombre(s.parchemin_divin), nombre(s.baguette), nombre(s.potion), nombre(s.composante), marques(s)]),
+    sorts: sorts.map((s) => [typo(s.nom), s.niveaux, s.livre, s.page, etiquettes(s), typo(s.effet), Number(s.nls), nombre(s.parchemin), nombre(s.parchemin_divin), nombre(s.baguette), nombre(s.potion), nombre(s.composante), marques(s), s.domaines ? s.domaines.split(', ') : [], nombre(s.cloitre || '')]),
     dossiers: [...DOSSIERS.keys()].filter((id) => /^(creature|intrigue|objet):/.test(id)),
   };
   ecrire('assets/js/catalogue-donnees.js', '// Généré par src/build.mjs\nwindow.CATALOGUE = ' + JSON.stringify(donnees) + ';\n');
