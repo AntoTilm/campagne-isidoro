@@ -161,7 +161,10 @@
     champ.focus();
   }
   form.addEventListener('submit', function (ev) { ev.preventDefault(); noter(); });
-  champ.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); noter(); } });
+  // Entrée note ; Maj + Entrée passe à la ligne. Sur téléphone, le clavier est souvent « en train de composer » : c'est alors le saut de ligne qu'on arrête.
+  var maj = false;
+  champ.addEventListener('keydown', function (ev) { maj = ev.shiftKey; if (ev.key === 'Enter' && !maj && !ev.isComposing) { ev.preventDefault(); noter(); } });
+  champ.addEventListener('beforeinput', function (ev) { if (ev.inputType === 'insertLineBreak' && !maj) { ev.preventDefault(); noter(); } });
   champ.addEventListener('input', function () { C.brouillon = champ.value; garder(); suggestions(); });
   champ.addEventListener('click', suggestions);
   q('[data-n]').addEventListener('change', function (ev) { C.n = Math.max(1, Math.round(Number(ev.target.value)) || C.n || 1); garder(); tete(); });
