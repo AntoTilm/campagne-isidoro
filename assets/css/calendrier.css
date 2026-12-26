@@ -1,5 +1,5 @@
 /* Le Registre d'Isidoro — le calendrier de 1373 (chronologie.html) */
-.calendrier { --prevu: #6f3a8a; margin: 0 0 3.2rem; }
+.calendrier { --prevu: #6f3a8a; margin: 0 0 3.2rem; min-height: 100vh; }   /* sa place dès le départ : la frise ne saute pas quand il se dessine */
 .calendrier__intro { max-width: var(--mesure); color: var(--encre-douce); margin: 0 0 1rem; }
 .calendrier button { font: inherit; color: inherit; cursor: pointer; }
 .calendrier button:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }

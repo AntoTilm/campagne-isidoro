@@ -122,7 +122,7 @@
     '<form class="carnet__saisie" data-saisie><p class="etiquettes" role="radiogroup" aria-label="Sorte de note">' + SORTES.map(function (s) {
       return '<button type="button" class="etiq etiq--sorte" role="radio" data-sorte="' + s[0] + '">' + s[1] + '</button>';
     }).join('') + '</p><p class="carnet__pour" data-pour hidden></p><textarea id="carnet-texte" rows="2" aria-label="Note" enterkeyhint="send" autocapitalize="sentences"></textarea>' +
-    '<p class="etiquettes carnet__noms" data-noms aria-label="Noms du registre"></p><p class="carnet__actions"><button type="submit" class="ecran__bouton">Noter</button><button type="button" class="ecran__bouton ecran__bouton--discret" data-laisser hidden>Laisser cette question</button></p></form>' +
+    '<p class="etiquettes carnet__noms" data-noms role="group" aria-label="Noms du registre"></p><p class="carnet__actions"><button type="submit" class="ecran__bouton">Noter</button><button type="button" class="ecran__bouton ecran__bouton--discret" data-laisser hidden>Laisser cette question</button></p></form>' +
     '<ol class="carnet__liste" data-liste aria-label="Notes, la plus récente d’abord"></ol><div data-questions></div><div class="carnet__fin" data-fin></div>';
   function q(s) { return hote.querySelector(s); }
   var champ = q('textarea'), form = q('[data-saisie]');
@@ -256,5 +256,10 @@
   });
 
   champ.value = C.brouillon || '';
-  sortes(); liste(); chargerNoms();
+  sortes(); liste();
+  // Le registre des noms pèse lourd : il se charge une fois la page prête, ou dès qu'on touche au carnet.
+  var demande = false;
+  function chercherNoms() { if (!demande) { demande = true; chargerNoms(); } }
+  champ.addEventListener('focus', chercherNoms);
+  if (window.requestIdleCallback) requestIdleCallback(chercherNoms, { timeout: 2500 }); else setTimeout(chercherNoms, 600);
 })();

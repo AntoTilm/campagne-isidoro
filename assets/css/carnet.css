@@ -1,5 +1,5 @@
 /* Le carnet de séance (carnet.html) : pensé pour un téléphone tenu d'une main, à table. */
-.carnet { max-width: var(--mesure); }
+.carnet { max-width: var(--mesure); min-height: 28rem; }   /* sa place dès le départ : la page ne saute pas */
 .carnet__tete { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; margin: 1rem 0 .6rem; }
 .carnet__tete label { font-family: var(--display); font-size: 1.5rem; }
 .carnet__tete input { font: inherit; width: 3.4ch; padding: 0 .2rem; border: 0; border-bottom: 1px dashed var(--filet); background: transparent; color: var(--encre); -moz-appearance: textfield; appearance: textfield; }
